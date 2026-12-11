@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wortwelt – learn the 5,000 most common German words</title>
+<meta name="description" content="A pixel-art travel game that takes you from your first German word to B2: 5,000 words, spoken villagers, conversations, stories, writing and exams. Try the first village free, then $10 once.">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/fonts/pixelify.css">
+<link rel="stylesheet" href="/site.css">
+</head>
+<body>
+<div class="wrap">
+  <h1>Wortwelt</h1>
+  <p class="lead">Travel through ten German villages and learn the 5,000 most common German words, from your very first word to B2.</p>
+  <div class="acts"><a class="btn" href="/play/">Play the first village free</a><span class="muted">No sign-up. Works in your browser, on computer and phone.</span></div>
+  <img class="shot" src="/shot.png" width="1200" height="720" alt="The village of Lindenau in pixel art: the player stands on the village road, a dotted path leads to Anna at the market, and a gold bar shows the next goal.">
+  <p class="muted" style="margin:0">Everything starts grey. Learn its German word and it turns to colour.</p>
+
+  <h2>How it works</h2>
+  <div class="grid">
+    <div class="card"><b>Most common words first</b><br>Every village brings the next most frequent words, so what you learn is what Germans actually say.</div>
+    <div class="card"><b>Hear and speak</b><br>Villagers say every word and sentence aloud. Answer by typing or by speaking into your microphone.</div>
+    <div class="card"><b>Practise until it sticks</b><br>Spaced reviews, sentence drills and quick-fire checks. A word only counts as solid when you get it right on two different days.</div>
+    <div class="card"><b>Real conversations</b><br>Each villager tests you in a conversation before you move on. Stories, writing tasks and grammar grow with your level.</div>
+    <div class="card"><b>Always know what's next</b><br>A gold arrow walks you to your next goal. 15, 30 or 60 minutes a day, at your pace.</div>
+    <div class="card"><b>An exam opens each road</b><br>The mayor's exam in every village checks you're ready before the road to the next one opens.</div>
+  </div>
+
+  <h2>Price</h2>
+  <div class="price">
+    <div class="big">$10</div>
+    <p style="margin:6px 0 14px">One payment. No subscription. All ten villages and all 5,000 words.</p>
+    <div class="acts"><a class="btn" id="buy" href="#">Buy the full game</a><a class="btn alt" href="/play/">Try it first</a></div>
+    <p style="margin:14px 0 0;font-size:15px">After paying you get a licence key by email. Enter it in the game when you leave the first village. Your progress is kept.</p>
+  </div>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>Your progress is saved in your browser. To move to another device, use <i>Pass → Sichern</i> to save a file, then <i>Laden</i> on the other device.</li>
+    <li>The game is in German, with English translations on hover or tap.</li>
+    <li>Speaking needs a browser with speech recognition, such as Chrome, Edge or Safari. Everything else works in any modern browser.</li>
+  </ul>
+
+  <footer>
+    <a href="/terms.html">Terms &amp; refunds</a> · <a href="/privacy.html">Privacy</a> · <a href="/credits.html">Credits</a> · <a href="/imprint.html">Contact</a>
+  </footer>
+</div>
+<script src="/play/config.js"></script>
+<script>document.getElementById('buy').href = (window.WW_CONFIG || {}).checkout || '#';</script>
+</body>
+</html>

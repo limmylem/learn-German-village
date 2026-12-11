@@ -1,0 +1,16 @@
+{
+  "name": "wortwelt-web",
+  "version": "1.0.0",
+  "description": "Wortwelt website: the game, licence check and AI marking",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "deploy": "wrangler pages deploy",
+    "test": "node test/unit.mjs"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  }
+}
