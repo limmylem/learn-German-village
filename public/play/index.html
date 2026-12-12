@@ -384,12 +384,50 @@ textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
 @keyframes rec{0%,100%{box-shadow:0 0 0 0 rgba(224,71,94,.6),3px 3px 0 #000}50%{box-shadow:0 0 0 12px rgba(224,71,94,0),3px 3px 0 #000}}
 .mist{background:#fffdf3;border:2px solid #000;border-left:8px solid #e0475e;padding:8px 12px;box-shadow:3px 3px 0 #0002}
 @media(max-width:600px){.thead{grid-template-columns:44px minmax(0,1fr);margin-right:44px}.thead .tci{width:44px;height:44px;font-size:22px}.spkw{grid-template-columns:1fr}.bigmic .mic{width:80px;height:80px}.say.qbig{font-size:20px}}
+
+/* world & village v2 */
+#vic{width:32px;height:32px;image-rendering:pixelated;filter:drop-shadow(2px 2px 0 #000);flex:none}
+#tags{gap:7px}
+#goal{position:relative;padding:6px 12px 6px 46px;border-radius:4px;min-height:44px}
+#goal::before{content:'';position:absolute;left:8px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;background:radial-gradient(circle,#d92b45 0 3px,#fff 3px 6px,#d92b45 6px 9px,#fff 9px 11px,#d92b45 11px 13px);border:0;box-shadow:0 0 0 2px #000;animation:gpulse 2.4s ease-in-out infinite}
+@keyframes gpulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+#goal small.bil{color:#5a4300}
+.tag{border-radius:4px;padding:4px 10px}
+#vtag{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:#e8ecff}
+#vtag b{color:#ffe27a}
+#vtag .vb{display:inline-block;width:90px;height:8px;background:#000;border:1px solid #4a5590;position:relative;overflow:hidden}
+#vtag .vb>i{position:absolute;inset:0 auto 0 0;background:linear-gradient(#9cf0a8,#2fb35a);transition:width .4s}
+#vtag .open{font-size:12px;background:#16924a;color:#fff;border:1px solid #000;padding:0 6px;border-radius:3px}
+#daygoal{border-radius:4px;color:#cfe8ff;background:linear-gradient(#141a30e6,#0d1222e6)}
+#daygoal b{color:#fff}
+#mission{border-radius:4px;background:linear-gradient(#fffdf4,#f4ecd3);border-left:8px solid #3b7be8}
+#hint{border-radius:6px;background:linear-gradient(#fffdf4,#f1e8cc);box-shadow:3px 3px 0 #000,inset 0 2px 0 #fff}
+#hint b{display:inline-block;min-width:1.5em;padding:0 5px;margin:0 1px;background:linear-gradient(#fff,#e5dfcb);color:#b5121b;border:2px solid #000;border-radius:4px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.15);line-height:1.25}
+#toast{left:auto;right:12px;top:12px;transform:translateX(calc(100% + 30px));border-radius:6px;background:linear-gradient(#2fbf68,#16924a);box-shadow:3px 3px 0 #000,inset 0 2px 0 #9cf0b8;text-shadow:1px 1px 0 #0006;transition:transform .3s cubic-bezier(.2,1.4,.4,1)}
+#toast.on{transform:translateX(0)}
+#vban{position:absolute;left:50%;top:22%;transform:translate(-50%,-20px) scale(.9);opacity:0;pointer-events:none;display:flex;align-items:center;gap:14px;padding:12px 22px 12px 14px;background:linear-gradient(#202a4a,#0d1222);color:#fff;border:3px solid #000;box-shadow:4px 4px 0 #000,inset 0 0 0 2px #ffcc2e66;border-radius:6px;white-space:nowrap}
+#vban.on{animation:vban 2.8s ease forwards}
+#vban img{width:64px;height:64px;image-rendering:pixelated;filter:drop-shadow(3px 3px 0 #000)}
+#vban small{display:block;color:#cfd6f5;font-size:14px}
+#vban b{display:block;font-size:34px;line-height:1.05;background:linear-gradient(#fff3a8,#ffcc2e 55%,#e09a00);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(2px 2px 0 #000)}
+#vban span{display:block;color:#ffe9b0;font-size:14px}#vban i{color:#cfd6f5;font-style:normal}
+@keyframes vban{0%{opacity:0;transform:translate(-50%,-20px) scale(.9)}12%,82%{opacity:1;transform:translate(-50%,0) scale(1)}100%{opacity:0;transform:translate(-50%,-10px) scale(.97)}}
+.trip{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;margin:12px 0 4px}
+.tv{display:grid;justify-items:center;gap:2px}.tv img{width:48px;height:48px;image-rendering:pixelated;filter:drop-shadow(2px 2px 0 #000)}.tv small{font-size:12px;color:#5a5866}
+.road{position:relative;padding-top:36px}
+.road .hills{position:absolute;left:0;right:0;top:6px;height:26px;background:radial-gradient(ellipse 40px 22px at 15% 100%,#7fc36a 98%,transparent),radial-gradient(ellipse 60px 26px at 55% 100%,#5fae54 98%,transparent),radial-gradient(ellipse 46px 20px at 88% 100%,#8fcf74 98%,transparent);opacity:.8}
+.road .qbar{margin:0;height:12px;background:repeating-linear-gradient(90deg,#c99a5b 0 10px,#b8874a 10px 20px)}
+.walker{position:absolute;top:2px;left:0;transform:translateX(-50%);transition:left .12s linear}
+.walker img{width:36px;height:36px;image-rendering:pixelated;animation:walkb .3s steps(2) infinite}
+@keyframes walkb{50%{transform:translateY(-3px)}}
+@media(max-width:600px){#toast{right:auto;left:50%;top:46%;transform:translate(-50%,0) scale(.6);opacity:0;transition:transform .25s,opacity .25s;max-width:calc(100% - 24px);white-space:normal;text-align:center}#toast.on{transform:translate(-50%,0) scale(1);opacity:1}#goal,#vtag,#daygoal,#mission{font-size:13px}#goal{min-height:0;padding-top:4px;padding-bottom:4px}#goal::before{width:22px;height:22px;margin-top:-11px;background:radial-gradient(circle,#d92b45 0 2px,#fff 2px 5px,#d92b45 5px 8px,#fff 8px 10px,#d92b45 10px 11px)}#vic{display:none}#vban{top:38%;padding:10px 14px}#vban b{font-size:26px}#vban img{width:48px;height:48px}#goal{padding-left:42px}#vtag .vb{width:60px}}
+@media(prefers-reduced-motion:reduce){#vban.on{animation:none;opacity:1;transform:translate(-50%,0)}#goal::before,.walker img{animation:none}}
 </style>
 </head>
 <body>
 <header id="top">
   <h1>Wortwelt</h1>
-  <div id="where"><b id="vname">Lindenau</b><br><span id="vkind">Startdorf</span> · <span id="clock">08:00</span></div>
+  <img id="vic" alt="" width="32" height="32"><div id="where"><b id="vname">Lindenau</b><br><span id="vkind">Startdorf</span> · <span id="clock">08:00</span></div>
   <div id="prog" aria-label="Fortschritt">
     <div class="row"><span><b id="count">0</b> / 5000 Wörter</span><span id="lvl">Niveau A1</span></div>
     <div id="bar"><div id="fill"></div></div>
@@ -409,6 +447,7 @@ textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
   <div id="tags"><button id="goal" type="button"></button><div class="tag" id="vtag"></div><div class="tag" id="daygoal"></div><div id="mission"></div></div>
   <div id="hint"></div>
   <div id="toast"></div>
+  <div id="vban" aria-live="polite"></div>
   <div id="tip" role="tooltip"></div>
   <div id="panel" role="dialog" aria-modal="true"><div id="sheet"></div></div>
 </main>
@@ -943,19 +982,29 @@ function render(){
   const scr=(x,y)=>[(x-camX)*PX,(y-camY)*PX];
   ctx.textAlign='center';ctx.textBaseline='middle';
   LABELS.length=0;
-  const tag=(x,y,txt,bg,fg,size=13,en)=>{ctx.font='600 '+size+'px "Pixelify Sans",sans-serif';const w=ctx.measureText(txt).width+10;if(en)LABELS.push([x-w/2-2,y-10,w+4,20,en]);ctx.fillStyle='#000';ctx.fillRect(x-w/2-2,y-10,w+4,20);ctx.fillStyle=bg;ctx.fillRect(x-w/2,y-8,w,16);ctx.fillStyle=fg;ctx.fillText(txt,x,y+1)};
-  for(const L of VG.lots){const [x,y]=scr((L.x+8)*T,(L.north?L.y+13.5:L.y+0.5)*T);if(x>-100&&x<cw+100&&y>-20&&y<ch+20)tag(x,L.north?y+12:y-12,LOTNAME[L.ty]+(lotOpen(L)?'':' · später'),lotOpen(L)?'#7a4f2a':'#4a4458','#fff6d6',13,LOT_EN[L.ty]+(lotOpen(L)?'':' · closed for now: it opens when you get there in your learning path'))}
+  const rr=(x,y,w,h,r)=>{ctx.beginPath();ctx.roundRect?ctx.roundRect(x,y,w,h,r):ctx.rect(x,y,w,h)};
+  const tag=(x,y,txt,bg,fg,size=13,en,o={})=>{ctx.font='600 '+size+'px "Pixelify Sans",sans-serif';const w=ctx.measureText(txt).width+(o.pad||12);if(en)LABELS.push([x-w/2-2,y-10,w+4,20,en]);
+    const L=x-w/2,r=o.round?10:3;ctx.fillStyle='rgba(0,0,0,.35)';rr(L+1,y-7,w+2,18,r);ctx.fill();
+    if(o.tail){ctx.fillStyle='#000';ctx.beginPath();ctx.moveTo(x-5,y+8);ctx.lineTo(x+5,y+8);ctx.lineTo(x,y+14);ctx.fill();ctx.fillStyle=bg;ctx.beginPath();ctx.moveTo(x-3,y+7);ctx.lineTo(x+3,y+7);ctx.lineTo(x,y+11);ctx.fill()}
+    ctx.fillStyle='#000';rr(L-2,y-10,w+4,20,r+1);ctx.fill();ctx.fillStyle=bg;rr(L,y-8,w,16,r);ctx.fill();
+    if(o.stripe){ctx.fillStyle=o.stripe;rr(L,y-8,4,16,[r,0,0,r]);ctx.fill()}
+    if(o.wood){ctx.fillStyle='rgba(255,255,255,.18)';ctx.fillRect(L+2,y-7,w-4,2);ctx.fillStyle='rgba(0,0,0,.18)';ctx.fillRect(L+2,y+5,w-4,2)}
+    else{ctx.fillStyle='rgba(255,255,255,.45)';ctx.fillRect(L+3,y-7,w-6,1)}
+    ctx.fillStyle=fg;ctx.fillText(txt,x+(o.stripe?2:0),y+1)};
+  const badge=(x,y,txt,bg,en)=>{const R=11;if(en)LABELS.push([x-R,y-R,R*2,R*2,en]);ctx.fillStyle='rgba(0,0,0,.35)';ctx.beginPath();ctx.arc(x+2,y+2,R,0,7);ctx.fill();ctx.fillStyle='#000';ctx.beginPath();ctx.arc(x,y,R,0,7);ctx.fill();ctx.fillStyle=bg;ctx.beginPath();ctx.arc(x,y,R-2,0,7);ctx.fill();ctx.fillStyle='rgba(255,255,255,.55)';ctx.beginPath();ctx.arc(x-3,y-4,3,0,7);ctx.fill();
+    ctx.font='700 14px "Pixelify Sans",sans-serif';ctx.fillStyle='#1d1b22';ctx.fillText(txt,x,y+1)};
+  for(const L of VG.lots){const [x,y]=scr((L.x+8)*T,(L.north?L.y+13.5:L.y+0.5)*T);if(x>-100&&x<cw+100&&y>-20&&y<ch+20)tag(x,L.north?y+12:y-12,(lotOpen(L)?'':'🔒 ')+LOTNAME[L.ty]+(lotOpen(L)?'':' · später'),lotOpen(L)?'#8a5a2e':'#4a4458',lotOpen(L)?'#fff6d6':'#d8d2e6',13,LOT_EN[L.ty]+(lotOpen(L)?'':' · closed for now: it opens when you get there in your learning path'),{wood:lotOpen(L)})}
   {const [x,y]=scr(35*T,BAND0*T-4);tag(x,y,'der · die · das','#fbf7ea','#1d1b22',12,'Article houses: the (masculine · feminine · neuter)');const [bx,by]=scr(40.5*T,BAND0*T-4);tag(bx,by,'Dorfzeitung','#fbf7ea','#1d1b22',12,'Village newspaper')}
-  for(const [sx2,txt] of [[1.5,VG.v>0?'← '+VILL[VG.v-1].name:''],[73.5,VG.v<9?VILL[VG.v+1].name+' →':'']]){if(!txt)continue;const [x,y]=scr(sx2*T,(BAND0-1.5)*T);tag(x,y,txt,'#c99a5b','#1d1b22',12,sx2<5?'Road back to '+VILL[VG.v-1].name:'Road on to '+VILL[VG.v+1].name+(S.u>VG.v?'':' (pass the exam first)'))}
+  for(const [sx2,txt] of [[1.5,VG.v>0?'← '+VILL[VG.v-1].name:''],[73.5,VG.v<9?VILL[VG.v+1].name+' →':'']]){if(!txt)continue;const [x,y]=scr(sx2*T,(BAND0-1.5)*T);tag(x,y,txt,'#c99a5b','#1d1b22',12,sx2<5?'Road back to '+VILL[VG.v-1].name:'Road on to '+VILL[VG.v+1].name+(S.u>VG.v?'':' (pass the exam first)'),{wood:1})}
   for(const e of vis){
-    if(e.t==='npc'){const [x,y]=scr(e.x,e.y-(e.n.look.hat?29:25));tag(x,y,e.n.name,'#fbf7ea','#1d1b22',13,roleEn(e.n.role));
+    if(e.t==='npc'){const [x,y]=scr(e.x,e.y-(e.n.look.hat?29:25));tag(x,y,e.n.name,'#fbf7ea','#1d1b22',13,roleEn(e.n.role),{round:1});
       let mark='',bg='#ffcc2e',men='';if(e.n.kind==='teach'&&e.n.ti>CURST){mark='';}else if(e.n.kind==='teach'){const st=tState(e.n);mark=st==='done'?'✓':st==='test'?'💬':'!';bg=st==='done'?'#8fe0a0':st==='test'?'#9fd4ff':'#ffcc2e';men=st==='done'?'Conversation test passed':st==='test'?'Conversation test ready!':'Has new words for you'}
       if(e.n.kind==='elder'&&vReady(VG.v)&&S.u<=VG.v){mark='★';men='Exam ready'}if(e.n.kind==='post'&&due().length){mark='✉';men='Words to review'}if(e.n.kind==='coach'&&GOAL_&&GOAL_.ent===e){mark='!';men='Practice with the coach'}if(S.q&&S.q.got&&S.q.g===e.n.id)mark='✓';
-      if(mark){const [bx,by]=scr(e.x,e.y-(e.n.look.hat?38:34));tag(bx,by-Math.round(Math.sin(tm*5)*2),mark,bg,'#1d1b22',15,men)}
-      if(BUB&&BUB.e===e){const [bx,by]=scr(e.x,e.y-(e.n.look.hat?51:47));tag(bx,by,BUB.txt,'#fff','#1d1b22',13,BUB.en)}}
+      if(mark){const [bx,by]=scr(e.x,e.y-(e.n.look.hat?38:34));badge(bx,by-4-Math.round(Math.sin(tm*5)*2),mark,bg,men)}
+      if(BUB&&BUB.e===e){const [bx,by]=scr(e.x,e.y-(e.n.look.hat?51:47));tag(bx,by,BUB.txt,'#fff','#1d1b22',13,BUB.en,{round:1,tail:1})}}
     if(e.t==='obj'){const d=Math.hypot(e.x-P.x,e.y-P.y);
-      if(known(e.w.k)&&d<56&&!H_){const [x,y]=scr(e.x,e.y+15);tag(x,y,e.w.de,'#fbf7ea',e.w.art==='der'?'#2563eb':e.w.art==='die'?'#d92b45':'#16924a',12,e.w.en)}
-      else if(e===NEAR&&!known(e.w.k)){const [x,y]=scr(e.x,e.y-15);tag(x,y,'?','#ffcc2e','#1d1b22',15)}}
+      if(known(e.w.k)&&d<56&&!H_){const [x,y]=scr(e.x,e.y+15);{const ac=e.w.art==='der'?'#2563eb':e.w.art==='die'?'#d92b45':e.w.art==='das'?'#16924a':'#6a6478';tag(x,y,e.w.de,'#fbf7ea',ac,12,e.w.en,{stripe:ac,pad:16})}}
+      else if(e===NEAR&&!known(e.w.k)){const [x,y]=scr(e.x,e.y-15);badge(x,y-2-Math.round(Math.sin(tm*6)*2),'?','#ffcc2e')}}
   }
   const tg=!panelOpen&&target();
   if(tg){const [px,py]=scr(P.x,P.y-10);const ang=Math.atan2(tg.y-P.y,tg.x-P.x);const r=34;const ax=px+Math.cos(ang)*r,ay=py+Math.sin(ang)*r;
@@ -990,7 +1039,9 @@ function hud(){setTimeout(()=>tipify($('#top')),0);
   const n=nKnown();$('#count').textContent=n.toLocaleString('de-DE');$('#fill').style.width=Math.min(100,n/GOAL*100)+'%';$('#lvl').textContent='Niveau '+level(n);
   const dn=due().length;topLabels(dn);
   if(VG){const v=VG.v;$('#vname').textContent=VILL[v].name;$('#vkind').textContent=VILL[v].kind;
-    $('#vtag').textContent=`${VILL[v].name}: ${vKnown(v)} / ${Math.max(quota(v),VW[v].length)} Wörter`+(S.u>v?' · Weg offen':'');$('#vtag').dataset.en=lookup($('#vtag').textContent);}
+    {const vt=$('#vtag'),k=vKnown(v),q=Math.max(quota(v),VW[v].length),txt=`${VILL[v].name}: ${k} / ${q} Wörter`+(S.u>v?' · Weg offen':'');vt.dataset.en=lookup(txt);
+     vt.innerHTML=`<b>${esc(VILL[v].name)}</b> ${k} / ${q} Wörter<i class="vb"><i style="width:${Math.min(100,k/q*100)}%"></i></i>${S.u>v?'<span class="open">Weg offen</span>':''}`;}
+    const vi=$('#vic');if(vi&&vi.dataset.v!=v){vi.dataset.v=v;vi.src=iconURL(v,2)}}
   mission();goalBar();
 }
 (()=>{const bar=$('#bar');for(const [v,l] of [[500,'A1'],[1000,'A2'],[2000,'B1'],[4000,'B2']]){const i=document.createElement('i');i.style.left=v/GOAL*100+'%';bar.appendChild(i);const b=document.createElement('b');b.style.left=v/GOAL*100+'%';b.textContent=l;bar.appendChild(b)}})();
@@ -1003,6 +1054,7 @@ function hint0(){
   else if(NEAR.t==='thing')h.innerHTML=act+' · '+(NEAR.kind==='gender'?'Artikel-Häuser: der, die, das':'Dorfzeitung lesen');
   else h.innerHTML=known(NEAR.w.k)?(isDue(NEAR.w)?act+' · Kennst du das noch? (verblasst)':act+' · '+esc(NEAR.w.de)):act+' · Was ist das?';
 }
+let vbT=0;function vBanner(v){const el=$('#vban');if(!el)return;el.innerHTML=`<img alt="" src="${iconURL(v,4)}"><div><small>Willkommen in</small><b>${esc(VILL[v].name)}</b><span>${esc(VILL[v].kind)} · <i lang="en">${esc(VILL[v].en)}</i></span></div>`;el.classList.remove('on');void el.offsetWidth;el.classList.add('on');clearTimeout(vbT);vbT=setTimeout(()=>el.classList.remove('on'),2800)}
 let toT=0;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(toT);toT=setTimeout(()=>el.classList.remove('on'),1600)}
 function burst(x,y){const cs=['#ffcc2e','#e0393e','#2e6fd1','#16924a','#fff'];for(let i=0;i<22;i++){const a=Math.random()*6.28,s=20+Math.random()*40;parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-30,l:.7+Math.random()*.4,c:rnd(cs)})}}
 
@@ -1351,9 +1403,11 @@ function travel(v,from){
   if(VG&&v>VG.v&&!masteredAll()){P.path=null;keys.clear();if(P.x>(W-2)*T)P.x=(W-2.5)*T;const m=masterList().length;openPanel(`<h2>Noch nicht bereit</h2><p data-en="Before you travel on, every word you have learned needs all 5 ticks.">Erst brauchen alle deine Wörter 5 ✓.</p><p class="tr">Before you travel on, every word you have learned needs all 5 ticks. ${m} word${m===1?'':'s'} still need practice. Coach Sara helps you.</p><div class="acts"><button class="btn" data-act="go">Zu Trainerin Sara</button><button class="btn alt" data-act="close">OK</button></div>`,{go:()=>{closePanel();goalBar();$('#goal').click()}});return}
   if(PAY()&&v>=PAY().free){P.path=null;keys.clear();if(P.x>(W-2)*T)P.x=(W-2.5)*T;paywall(v);return}
   travelling=true;P.path=null;keys.clear();
-  openPanel(`<h2>Unterwegs nach ${esc(VILL[v].name)}</h2><p class="muted" style="margin:0">${esc(VILL[v].kind)} · ${esc(VILL[v].en)}</p><div class="qbar"><i id="tb" style="width:0"></i></div><p>Die Straße führt über Felder und Hügel…</p>`);
+  const fv=VG?VG.v:v;openPanel(`<h2>Unterwegs nach ${esc(VILL[v].name)}</h2><p class="muted" style="margin:0">${esc(VILL[v].kind)} · ${esc(VILL[v].en)}</p>
+   <div class="trip" data-notip><div class="tv"><img alt="" src="${iconURL(fv,3)}"><small>${esc(VILL[fv].name)}</small></div><div class="road"><i class="hills"></i><div class="qbar"><i id="tb" style="width:0"></i></div><span class="walker" id="tw"><img alt="" src="${portrait({id:'me',look:LOOK})}"></span></div><div class="tv"><img alt="" src="${iconURL(v,3)}"><small>${esc(VILL[v].name)}</small></div></div>
+   <p>Die Straße führt über Felder und Hügel…</p>`);
   speak('Auf nach '+VILL[v].name+'!');
-  let k=0;const iv=setInterval(()=>{k+=10;const b=$('#tb');if(b)b.style.width=k+'%';if(k>=100){clearInterval(iv);loadVillage(v);if(from==='east'){P.x=(W-3)*T;P.y=(BAND0+3)*T}travelling=false;closePanel();toast('Willkommen in '+VILL[v].name+'!');speak('Willkommen in '+VILL[v].name+'!')}},120);
+  let k=0;const iv=setInterval(()=>{k+=10;const b=$('#tb');if(b)b.style.width=k+'%';const tw=$('#tw');if(tw)tw.style.left=k+'%';if(k>=100){clearInterval(iv);loadVillage(v);if(from==='east'){P.x=(W-3)*T;P.y=(BAND0+3)*T}travelling=false;closePanel();vBanner(v);speak('Willkommen in '+VILL[v].name+'!')}},120);
 }
 function paywall(v){const p=window.WW_PAY;if(!p)return;
   const free=p.free===1?'das erste Dorf':'die ersten '+p.free+' Dörfer';
@@ -2442,7 +2496,7 @@ function start(data){
   S.cur=curCap(Math.min(S.cur||0,S.u));resize();loadVillage(S.cur,true);
   if(S.px&&S.py&&!blocked(S.px,S.py)){P.x=S.px;P.y=S.py}else{P.x=6*T;P.y=(BAND0+2.6)*T}
   clock();hud();hint();requestAnimationFrame(loop);
-  if(!S.seen.welcome&&!S.seen.all)setTimeout(welcome,700);
+  if(!S.seen.welcome&&!S.seen.all)setTimeout(welcome,700);else setTimeout(()=>{if(!panelOpen)vBanner(S.cur)},400);
   setInterval(()=>{if(Math.abs(S.px-P.x)+Math.abs(S.py-P.y)>8){S.px=Math.round(P.x);S.py=Math.round(P.y);saveSoon()}},5000);
   window.claude?.hot?.snapshot?.(()=>S);
   const cl=window.claude;if(cl?.use){
