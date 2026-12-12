@@ -363,6 +363,27 @@ textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
 .wmod{background:#fffdf3;border:2px solid #000;border-left:8px solid #3b7be8;padding:8px 12px;margin-top:8px;box-shadow:3px 3px 0 #0002}.wmod p{margin:4px 0 0}
 .redpen{background:repeating-linear-gradient(transparent 0 27px,rgba(181,18,27,.1) 27px 28px),#fffef8;border:2px solid #000;border-left:8px solid #b5121b;padding:8px 12px;margin-top:8px;box-shadow:3px 3px 0 #0002}.redpen b{color:#b5121b}.redpen p{margin:4px 0 0;line-height:28px}
 @media(max-width:600px){.player{grid-template-columns:60px minmax(0,1fr) 52px;gap:10px}.cover{width:60px;height:60px;padding:5px}.pinfo b{font-size:17px}.pbtn{width:52px;height:52px;font-size:20px}.wtask{padding-right:14px}.wst{display:none}.mast{margin-right:44px}.mast b{font-size:26px}}
+
+/* training v2 */
+.thead{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center;margin-right:52px}
+.thead .tci{width:52px;height:52px;font-size:28px;background:linear-gradient(#fff3c4,#ffd75a)}
+.thead h2{margin:0}
+.say.qbig{font-size:24px;font-weight:700;justify-content:center;text-align:center;padding:16px 12px;background:repeating-linear-gradient(45deg,rgba(59,123,232,.04) 0 6px,transparent 6px 12px),linear-gradient(#fff,#f3f6ff)}
+.listen{display:flex;align-items:center;gap:12px;margin:8px 0;padding:8px 12px;background:linear-gradient(135deg,#3a2a5a,#1d2647);color:#fff;border:3px solid #000;box-shadow:3px 3px 0 #0003;flex-wrap:wrap}
+.listen>div{flex:1}.listen b{display:block;color:#ffe27a;font-size:18px}.listen small{color:#dfe5ff}
+.listen .pbtn{width:56px;height:56px;font-size:22px}
+.opt small.bil{color:#5a5866}
+.prg{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:8px;margin-top:10px}
+.prc{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:start;background:linear-gradient(#fffdf6,#f4ecd5);border:2px solid #000;box-shadow:3px 3px 0 #0002;padding:8px}
+.key{min-height:56px;display:grid;place-items:center;font-size:20px;font-weight:700;background:linear-gradient(#ffffff,#e9e2cc);border:2px solid #000;border-radius:6px;box-shadow:inset 0 -5px 0 rgba(0,0,0,.15),2px 2px 0 #000;text-align:center;padding:2px 4px;word-break:break-word}
+.prc span[lang]{font-size:14px;line-height:1.35;display:block}
+.spkw{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:stretch;margin-top:8px}.spkw.nomic{grid-template-columns:1fr}.spkw textarea{width:100%;min-height:96px}
+.bigmic{display:grid;justify-items:center;align-content:center;gap:6px;text-align:center}
+.bigmic .mic{width:96px;height:96px;border-radius:50%;padding:0;font-size:15px;background:radial-gradient(circle at 35% 30%,#ff9aa6,#e0475e 60%,#a51e33);color:#fff;border:3px solid #000;box-shadow:3px 3px 0 #000;text-shadow:1px 1px 0 #000}
+.mic.rec{animation:rec 1s ease-in-out infinite;background:#e0475e!important;color:#fff}
+@keyframes rec{0%,100%{box-shadow:0 0 0 0 rgba(224,71,94,.6),3px 3px 0 #000}50%{box-shadow:0 0 0 12px rgba(224,71,94,0),3px 3px 0 #000}}
+.mist{background:#fffdf3;border:2px solid #000;border-left:8px solid #e0475e;padding:8px 12px;box-shadow:3px 3px 0 #0002}
+@media(max-width:600px){.thead{grid-template-columns:44px minmax(0,1fr);margin-right:44px}.thead .tci{width:44px;height:44px;font-size:22px}.spkw{grid-template-columns:1fr}.bigmic .mic{width:80px;height:80px}.say.qbig{font-size:20px}}
 </style>
 </head>
 <body>
@@ -506,7 +527,7 @@ let micCb=null,listening=false;
 function wireDict(){if(!DICT||DICT._w)return;DICT._w=1;
   DICT.onPartial(({text})=>{const i=$('#ci');if(i&&micCb===chatMic)i.placeholder=text||'…';const p=$('#micp');if(p)p.textContent=text||'…'});
   DICT.onFinal(({text})=>{const t=deAlias(text);if(!t)return;heardBuf=(heardBuf+' '+t).trim();micCb&&micCb(t,heardBuf)});
-  DICT.onState(({state})=>{listening=state==='listening';document.querySelectorAll('.mic').forEach(m=>m.textContent=listening?'Stopp':m.dataset.l||'Mikro')});}
+  DICT.onState(({state})=>{listening=state==='listening';document.querySelectorAll('.mic').forEach(m=>{m.textContent=listening?'⏹ Stopp':m.dataset.l||'Mikro';m.classList.toggle('rec',listening)})});}
 // German speech recognition: always ask for German, fall back if the viewer's account can't do it
 let dictLang='de-DE',heardBuf='';
 function micToggle(cb){if(!DICT)return;if(listening){DICT.stop().catch(()=>{});return}micCb=cb;heardBuf='';
@@ -2003,30 +2024,30 @@ function gbook(sec,back){const home=()=>gbook(null,back);
 const PRON=window.PRON||[],PRONPAIRS=window.PRONPAIRS||[],IVERB=window.IVERBS||[],SPEAK=window.SPEAK||[],CULT=window.CULT||[];
 GBOOK.push(...(window.GBOOK2||[]));
 // generic multiple choice: items {q, en, play:{text,rate}, opts:[...], ans, why, wen}
-function mcq(items,o){let i=0,ok=0;
+function mcq(items,o){let i=0,ok=0;const res=[];
   const play=(it,slow)=>{if(!it.play)return;const sl=(S.slow?.78:1)*SPD;const r=slow?.85:(it.play.rate||1);speak(it.play.text,{...NARR,rate:r/sl})};
   const sh=()=>{const it=items[i];
-    openPanel(`<h2>${esc(o.title)}</h2><p class="muted" style="margin:0">${esc(o.sub||'')} · Frage ${i+1} von ${items.length}</p><div class="qbar"><i style="width:${i/items.length*100}%"></i></div>
-     ${it.q?`<div class="say"><span>${esc(it.q)}</span></div>`:''}${it.en?`<p class="tr" lang="en" style="margin:2px 0 6px;font-size:15px">${esc(it.en)}</p>`:''}
-     ${it.play?`<div class="acts" style="margin:6px 0"><button class="btn" data-act="pl">🔊 Anhören</button>${o.slowBtn?'<button class="btn alt" data-act="ps">🐢 Langsam</button>':''}</div>`:''}
+    openPanel(`<div class="thead"><span class="tci">${o.icon||'🎯'}</span><div><h2>${esc(o.title)}</h2><p class="muted" style="margin:0">${esc(o.sub||'')} · Frage ${i+1} von ${items.length}</p></div></div><div class="qpips" data-notip>${items.map((_,j)=>`<i class="${j<i?(res[j]?'ok':'no'):j===i?'cur':''}"></i>`).join('')}</div>
+     ${it.q?`<div class="say qbig"><span>${esc(it.q)}</span></div>`:''}${it.en?`<p class="tr" lang="en" style="margin:2px 0 6px;font-size:15px">${esc(it.en)}</p>`:''}
+     ${it.play?`<div class="listen"><button class="pbtn" data-act="pl" aria-label="Anhören" title="Anhören">▶</button><div><b>Anhören</b><small class="bil">Listen – as often as you like</small></div>${o.slowBtn?'<button class="btn alt" data-act="ps">🐢 Langsam</button>':''}</div>`:''}
      <div class="opts" data-notip>${shuffle(it.opts.map((x,j)=>[x,j])).map(([x,j])=>`<button class="opt" data-act="a" data-j="${j}">${esc(x)}${it.oen?`<small class="bil" style="display:block">${esc(it.oen[j])}</small>`:''}</button>`).join('')}</div><div id="fbx"></div>`,
      {pl:()=>play(it),ps:()=>play(it,true),
-      a:b=>{if(b.disabled)return;const j=+b.dataset.j,good=j===it.ans;if(good)ok++;o.onAns?.(it,good);
+      a:b=>{if(b.disabled)return;const j=+b.dataset.j,good=j===it.ans;res[i]=good;if(good)ok++;o.onAns?.(it,good);
         document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(+x.dataset.j===it.ans)x.classList.add('ok');else if(x===b)x.classList.add('no')});
         $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Richtig!':'Fast!'}</b>${bil(good?'Richtig!':'Fast!')} ${good?'':'Richtig ist: <b>'+esc(it.opts[it.ans])+'</b>'}${it.why?`<br><span class="tr" lang="en" style="font-size:15px">${esc(it.why)}</span>`:''}</div><div class="acts"><button class="btn" data-act="nx" id="nx">${i<items.length-1?'Weiter':'Ergebnis'}</button></div>`;
         if(it.after)speak(it.after,NARR);$('#nx').focus()},
       nx:()=>{i++;if(i<items.length)sh();else done()}});
     if(it.play&&!o.noAuto)setTimeout(()=>play(it),250)};
-  const done=()=>{o.onDone?.(ok,items.length);openPanel(`<h2>${esc(o.title)}</h2>${resultHTML(ok,items.length)}<div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:o.again,back:o.back||closePanel})};
+  const done=()=>{o.onDone?.(ok,items.length);openPanel(`<div class="thead"><span class="tci">${o.icon||'🎯'}</span><div><h2>${esc(o.title)}</h2><p class="muted" style="margin:0">${esc(o.sub||'')}</p></div></div>${resultHTML(ok,items.length)}<div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:o.again,back:o.back||closePanel})};
   sh()}
 const pick3=(right,pool)=>{const w=shuffle([...new Set(pool.filter(x=>x&&x!==right))]).slice(0,2);return [right,...w]};
 // 1. pronunciation
 function pronGuide(back){const me=()=>pronGuide(back);
-  openPanel(`<h2>Aussprache</h2><p class="muted" style="margin:0" lang="en">How German sounds. Tap 🔊 to hear each example. German is spelled the way it is spoken – learn these rules once and you can read any word.</p>
-   <div class="list">${PRON.map(p=>`<div class="li" style="display:block;padding:8px"><b style="font-size:19px">${esc(p.s)}</b> <span lang="en" style="font-size:15px">– ${esc(p.h)}</span><div class="exl">${p.ex.map(w=>`${say(w)}<span class="sg r">${esc(w)}</span>`).join(' ')}</div></div>`).join('')}</div>
+  openPanel(`<div class="thead"><span class="tci">🔊</span><div><h2>Aussprache</h2><p class="muted" style="margin:0">Pronunciation · ${PRON.length} Laute</p></div></div><p class="muted" style="margin:6px 0 0" lang="en">How German sounds. Tap 🔊 to hear each example. German is spelled the way it is spoken – learn these rules once and you can read any word.</p>
+   <div class="prg">${PRON.map(p=>`<div class="prc"><span class="key">${esc(p.s)}</span><div><span lang="en">${esc(p.h)}</span><div class="exl">${p.ex.map(w=>`${say(w)}<span class="sg r">${esc(w)}</span>`).join(' ')}</div></div></div>`).join('')}</div>
    <div class="acts"><button class="btn" data-act="q">Hörtest: Welches Wort?</button><button class="btn alt" data-act="back">Zurück</button></div>`,{q:()=>pronQuiz(me),back:back||closePanel})}
 function pronQuiz(back){const items=shuffle(PRONPAIRS).slice(0,8).map(p=>{const a=Math.random()<.5?0:1;return {en:'Listen. Which word do you hear?',play:{text:p[a],rate:.9},opts:[p[0],p[1]],oen:[p[2],p[3]],ans:a,why:`You heard „${p[a]}“ (${p[a+2]}). The other word was „${p[1-a]}“ (${p[3-a]}).`}});
-  mcq(items,{title:'Hörtest',sub:'Aussprache',slowBtn:1,again:()=>pronQuiz(back),back})}
+  mcq(items,{title:'Hörtest',icon:'🔊',sub:'Aussprache',slowBtn:1,again:()=>pronQuiz(back),back})}
 // 2. irregular verbs
 const irregTab=()=>tabH([['Infinitiv','English','er/sie/es','Präteritum','Perfekt'],...IVERB.map(v=>[v[0],v[1],v[2],v[3],v[4]])]);
 function irregDrill(back){const pool=IVERB.slice(0,Math.min(IVERB.length,15+nKnown()/40|0));
@@ -2034,22 +2055,23 @@ function irregDrill(back){const pool=IVERB.slice(0,Math.min(IVERB.length,15+nKno
     if(ty===0)return {q:`er/sie/es ___ (${v[0]})`,en:`Present: he/she ${v[1].replace(/^to /,'')}s`,opts:pick3(v[2],[st+'t',st+'et',v[0]]),ans:0,why:`${v[0]} → er ${v[2]} · Präteritum ${v[3]} · Perfekt ${v[4]}`,after:'er '+v[2]};
     if(ty===1)return {q:`Gestern ___ er … (${v[0]}, Präteritum)`,en:`Simple past of "${v[1]}"`,opts:pick3(v[3],[st+'te',...IVERB.map(x=>x[3])]),ans:0,why:`${v[0]} – ${v[3]} – ${v[4]}`,after:'er '+v[3]};
     const p=v[4].split(' '),alt=(p[0]==='hat'?'ist ':'hat ')+p[1];return {q:`Er ___ (${v[0]}, Perfekt)`,en:`Perfekt of "${v[1]}" – hat or ist? Which participle?`,opts:pick3(v[4],[alt,p[0]+' ge'+st+'t']),ans:0,why:`${v[0]} → er ${v[4]}${p[0]==='ist'?' (ist: movement or change)':''}`,after:'er '+v[4]}});
-  mcq(items,{title:'Unregelmäßige Verben',sub:'Verben-Training',again:()=>irregDrill(back),back})}
+  mcq(items,{title:'Unregelmäßige Verben',icon:'🔁',sub:'Verben-Training',again:()=>irregDrill(back),back})}
 // 3. plurals
 const UML={a:'ä',o:'ö',u:'ü',A:'Ä',O:'Ö',U:'Ü'};const uml=s=>s.replace(/([aouAOU])(?!.*[aouAOU])/,(m)=>UML[m]).replace(/äu/,'äu');
 function plWrong(base){const u=base.replace(/au(?!.*[aou])/,'äu');const um=u===base?uml(base):u;if(/(en|er|el|chen|lein)$/.test(base))return [base,um,base+'s',/el$|er$/.test(base)?base+'n':base+'e'];const e=/e$/.test(base);return [base+(e?'n':'en'),base+'e',base+'er',um+'er',um+'e',base+'s',base]}
 function pluralGame(back){let ns=WORDS.filter(w=>w.art&&w.pl&&known(w.k));const all=ns.length>=4;if(!all)ns=WORDS.filter(w=>w.art&&w.pl).slice(0,30);
   const items=shuffle(ns).slice(0,8).map(w=>{const right=w.pl.split(',')[0].replace(/^die\s+/,'').trim();return {q:`${w.art} ${w.base} → die ___`,en:`${w.en} – which is the plural?`,opts:pick3(right,plWrong(w.base)),ans:0,why:`${w.art} ${w.base} → die ${right}. Tip: der-words often add -e, die-words -(e)n, das-words -er (with umlaut).`,after:'die '+right}});
-  mcq(items,{title:'Plural-Training',sub:all?'deine Wörter':'häufige Wörter',again:()=>pluralGame(back),back})}
+  mcq(items,{title:'Plural-Training',icon:'👥',sub:all?'deine Wörter':'häufige Wörter',again:()=>pluralGame(back),back})}
 // 4. free speaking
 function speakTask(back,idx){S.sp=S.sp||{};const av=SPEAK.map((p,i)=>i).filter(i=>SPEAK[i].v<=VG.v);const fresh=av.filter(i=>!S.sp[i]);
   const i=idx!=null?idx:(fresh.length?fresh[0]:shuffle(av)[0]);const p=SPEAK[i];
-  openPanel(`<h2>Frei sprechen</h2><p class="muted" style="margin:0" lang="en">Answer the question in German – say it with the microphone or type it. Then compare with a model answer.</p>
-   <div class="say">${say(p.q)}<span>${esc(p.q)}</span></div><p class="tr" lang="en" style="margin:2px 0">${esc(p.en)}</p>
-   <details><summary>Hilfe <small class="bil">(help: a sentence starter)</small></summary><p>${esc(p.hint)}</p></details>
-   <textarea id="spk" rows="3" style="width:100%;font:inherit;padding:6px;border:2px solid #000" placeholder="Deine Antwort…" data-notip></textarea>
+  const cn=findNpc('coach').n,done=Object.keys(S.sp).length;
+  openPanel(`<div class="thead"><span class="tci">🎤</span><div><h2>Frei sprechen</h2><p class="muted" style="margin:0">Frage ${av.indexOf(i)+1} von ${av.length} · ${done} geschafft</p></div></div><p class="muted" style="margin:6px 0 0" lang="en">Answer the question in German – say it with the microphone or type it. Then compare with a model answer.</p>
+   <div class="chat av" data-notip><div class="msg cur"><img class="av" alt="" src="${portrait(cn)}"><b>${esc(cn.name)}:</b> ${esc(p.q)} ${say(p.q)}<div class="t" lang="en">${esc(p.en)}</div></div></div>
+   <details class="gdet"><summary>💡 Hilfe <small class="bil">(help: a sentence starter)</small></summary><div class="tipb">${esc(p.hint)}</div></details>
+   <div class="spkw ${DICT?'':'nomic'}">${DICT?`<div class="bigmic">${micBtn('🎤 Sprechen')}<small class="bil">Tap, speak, tap again</small></div>`:''}<textarea id="spk" class="nb" rows="3" placeholder="Deine Antwort…" data-notip></textarea></div>
    <p id="micp" class="muted" style="margin:2px 0;font-size:14px"></p>
-   <div class="acts">${micBtn('🎤 Sprechen')}<button class="btn" data-act="ck">Prüfen</button><button class="btn alt" data-act="nx">Andere Frage</button><button class="btn alt" data-act="back">Zurück</button></div><div id="fbx"></div>`,
+   <div class="acts"><button class="btn" data-act="ck">Prüfen</button><button class="btn alt" data-act="nx">Andere Frage</button><button class="btn alt" data-act="back">Zurück</button></div><div id="fbx"></div>`,
    {mic:()=>micToggle(t=>{const a=$('#spk');if(a)a.value=(a.value?a.value+' ':'')+t}),
     nx:()=>speakTask(back,shuffle(av.filter(j=>j!==i))[0]??i),back:back||closePanel,
     ck:async()=>{const t=($('#spk').value||'').trim();if(!t)return;const n=(t.match(/\p{L}+/gu)||[]).length;const okN=n>=p.min,okR=new RegExp(p.need,'iu').test(t),eng=/\b(the|and|is|my|i|you|have)\b/i.test(t)&&!/\b(ich|du|ist|und)\b/i.test(t);
@@ -2060,16 +2082,16 @@ function speakTask(back,idx){S.sp=S.sp||{};const av=SPEAK.map((p,i)=>i).filter(i
       if(ai&&Array.isArray(ai.mistakes)){const m=ai.mistakes.filter(x=>x&&typeof x.bad==='string'&&typeof x.good==='string').slice(0,6).map(x=>({bad:x.bad.slice(0,80),good:x.good.slice(0,80),why:String(x.why||'').slice(0,200)}));for(const x of m)if(!iss.some(y=>y.bad===x.bad))iss.push(x)}
       const good=okN&&okR&&!eng&&!iss.length;if(good){S.sp[i]=(S.sp[i]||0)+1;meta()}
       const tips=[];if(eng)tips.push('Try to answer in German.');if(!okN)tips.push(`Say a bit more – at least ${p.min} words (you have ${n}).`);if(!okR)tips.push('Use the structure from the question – look at the help: '+p.hint);if(iss.length)tips.push(`${iss.length} grammar ${iss.length===1?'mistake':'mistakes'} – see below. Fix ${iss.length===1?'it':'them'} and press Prüfen again.`);
-      $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Gut gemacht!':'Fast!'}</b>${bil(good?'Gut gemacht!':'Fast!')}${tips.length?'<br><span class="tr" lang="en">'+tips.map(esc).join('<br>')+'</span>':''}${good?'<br><span class="tr" lang="en">No mistakes found – your grammar looks right.</span>':''}${gcHTML(iss,ai&&typeof ai.corrected==='string'&&ai.corrected.trim()?'':t)}${ai&&ai.corrected&&iss.length?`<div><b>Verbessert:</b> ${esc(String(ai.corrected).slice(0,400))}</div>`:''}<br>Beispiel-Antwort: <b>${esc(p.m)}</b> ${say(p.m)}<br><span class="tr" lang="en" style="font-size:14px">${ai?'Checked by the teacher AI and the game’s grammar rules.':'The game’s grammar check knows the most common beginner mistakes (verb endings, word order, articles, cases, capital letters, haben/sein). It can’t catch everything – compare with the model answer too.'}</span></div>`;speak(p.m,NARR)}});
+      $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Gut gemacht!':'Fast!'}</b>${bil(good?'Gut gemacht!':'Fast!')}${tips.length?'<br><span class="tr" lang="en">'+tips.map(esc).join('<br>')+'</span>':''}${good?'<br><span class="tr" lang="en">No mistakes found – your grammar looks right.</span>':''}${gcHTML(iss,ai&&typeof ai.corrected==='string'&&ai.corrected.trim()?'':t)}${ai&&ai.corrected&&iss.length?`<div><b>Verbessert:</b> ${esc(String(ai.corrected).slice(0,400))}</div>`:''}<div class="wmod"><b>Beispiel-Antwort</b> ${say(p.m)}<p>${esc(p.m)}</p></div><span class="tr" lang="en" style="font-size:14px">${ai?'Checked by the teacher AI and the game’s grammar rules.':'The game’s grammar check knows the most common beginner mistakes (verb endings, word order, articles, cases, capital letters, haben/sein). It can’t catch everything – compare with the model answer too.'}</span></div>`;speak(p.m,NARR)}});
   speak(p.q,NARR)}
 // 5. fast listening
 function fastListen(back){const kn=WORDS.filter(w=>known(w.k)&&w.ex&&w.exEn&&w.ex.split(' ').length>=3);const pool=kn.length>=6?kn:WORDS.filter(w=>w.ex&&w.exEn).slice(0,60);
   const sp=VG.v>=7?1.35:VG.v>=4?1.2:1.1;
   const items=shuffle(pool).slice(0,6).map(w=>({en:'Listen at real speed. What does it mean?',play:{text:w.ex,rate:sp},opts:pick3(w.exEn,pool.map(x=>x.exEn)),ans:0,why:`„${w.ex}“ = ${w.exEn}`}));
-  mcq(items,{title:'Schnell hören',sub:'echtes Sprechtempo',slowBtn:1,again:()=>fastListen(back),back})}
+  mcq(items,{title:'Schnell hören',icon:'⚡',sub:'echtes Sprechtempo',slowBtn:1,again:()=>fastListen(back),back})}
 // 6. culture
 function cultureQuiz(back){const items=shuffle(CULT).slice(0,8).map(c=>({en:c[0],opts:c[1],ans:0,why:c[2]}));
-  mcq(items,{title:'Kultur & Höflichkeit',sub:'Alltag in Deutschland',again:()=>cultureQuiz(back),back})}
+  mcq(items,{title:'Kultur & Höflichkeit',icon:'🤝',sub:'Alltag in Deutschland',again:()=>cultureQuiz(back),back})}
 // 7. grammar on a review schedule
 function grInit(){S.gr=S.gr||{};for(let i=0;i<GRAM.length;i++)if(gDone(i)&&!S.gr[i]){const d=typeof S.gm['g'+i]==='number'?S.gm['g'+i]:today();S.gr[i]=[0,Math.max(today(),d+1)+(i%3)]}}
 const grDue=()=>{grInit();return GRAM.map((_,i)=>i).filter(i=>gDone(i)&&S.gr[i]&&S.gr[i][1]<=today())};
