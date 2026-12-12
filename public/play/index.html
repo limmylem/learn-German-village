@@ -183,6 +183,42 @@ button.sg:disabled{opacity:.25;cursor:default}
 #goal{background:linear-gradient(#ffe066,#ffcc2e 60%,#f0b400);box-shadow:3px 3px 0 #000,inset 0 2px 0 #fff6c9}
 .fb.ok{background:linear-gradient(#e3fbe7,#c9f0d1)}.fb.no{background:linear-gradient(#fff0f1,#ffd9dd)}
 .gbi{display:block;width:100%;text-align:left;margin:4px 0}
+
+/* map & passport v2 */
+.wmap{position:relative;margin:12px 4px 6px;border:3px solid #000;box-shadow:0 0 0 3px #c9a75a,0 0 0 6px #000,5px 9px 0 6px rgba(0,0,0,.25);aspect-ratio:320/200;background:#7fbf5a}
+.wmap canvas{width:100%;height:100%;display:block;image-rendering:pixelated}
+.mpin{position:absolute;transform:translate(-50%,-50%);width:8%;aspect-ratio:1;border:0;background:none;border-radius:50%;padding:0;min-height:0}
+.mpin:hover,.mpin:focus-visible{outline:3px solid #ffcc2e;outline-offset:2px}
+.mpin.lock{cursor:default}
+.mpin span{position:absolute;top:100%;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fffdf4;border:2px solid #000;font-size:12px;line-height:1.2;padding:1px 5px;margin-top:2px;box-shadow:2px 2px 0 rgba(0,0,0,.35);pointer-events:none}
+.mpin.lock span{background:#ddd6c1;color:#6a6458}
+.mpin.here span{background:#ffcc2e;font-weight:700}
+.mpin .me{position:absolute;bottom:92%;left:50%;width:78%;transform:translateX(-50%);image-rendering:pixelated;border:2px solid #000;box-shadow:2px 2px 0 rgba(0,0,0,.35);animation:mbob .7s ease-in-out infinite alternate}
+@keyframes mbob{to{transform:translate(-50%,-5px)}}
+.vrow{grid-template-columns:48px minmax(0,1fr) auto auto;background:linear-gradient(#fffdf6,#f6efd9)}
+.vrow.lock{background:#ece6d4;color:#6a6458}.vrow.cur{box-shadow:inset 4px 0 0 #ffcc2e}
+.vic{width:48px;height:48px;image-rendering:pixelated;background:#fffdf4;border:2px solid #000;border-radius:50%;padding:5px;box-sizing:border-box}
+.vrow.lock .vic{background:#ddd6c1}
+.vbar{height:9px;border:2px solid #000;background:#efe7cf;margin:3px 0;max-width:260px}.vbar i{display:block;height:100%;background:linear-gradient(#7fe08a,#2a9a3b)}
+.vrow .mini{width:42px;height:42px}
+.pp{margin-top:10px;border:3px solid #000;border-radius:8px;overflow:hidden;background:radial-gradient(circle at 80% 40%,rgba(255,255,255,.7),transparent 60%),repeating-linear-gradient(45deg,rgba(42,122,59,.07) 0 1px,transparent 1px 7px),repeating-linear-gradient(-45deg,rgba(181,18,27,.06) 0 1px,transparent 1px 7px),#f4eedb;box-shadow:4px 5px 0 rgba(0,0,0,.3)}
+.pph{background:linear-gradient(#8a1826,#5a0e18);color:#f6d77a;display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:3px solid #000;letter-spacing:3px;text-shadow:1px 1px 0 #000}
+.pph img{width:32px;height:32px;image-rendering:pixelated}.pph b{display:block;font-size:20px;line-height:1.1}.pph span{font-size:11px;opacity:.9}
+.ppb{display:grid;grid-template-columns:auto 1fr;gap:16px;padding:12px 14px}
+.ppf{display:grid;justify-items:center;align-content:start;gap:4px;font-size:11px;color:#6a6458}
+.ppf .port{width:104px;height:104px;border:3px solid #000;box-shadow:0 0 0 3px #fff,0 0 0 4px #b9ab84}
+.pp dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0;font-size:15px;align-content:start}
+.pp dt{font-size:11px;text-transform:uppercase;color:#7a6a4a;letter-spacing:1px;align-self:center}
+.pp dd{margin:0;font-weight:700}
+.ppbar{display:inline-block;width:70px;height:9px;border:2px solid #000;vertical-align:middle;background:#fff;margin-left:4px}.ppbar i{display:block;height:100%;background:linear-gradient(#ffe27a,#f2b51e)}
+.mrz{font:13px/1.4 ui-monospace,Consolas,monospace;letter-spacing:2px;background:rgba(255,255,255,.55);border-top:2px dashed #b9ab84;padding:6px 14px;color:#3a3a3a;overflow:hidden;white-space:nowrap}
+.stamps.pg{background:repeating-linear-gradient(transparent 0 23px,rgba(29,78,158,.08) 23px 24px),#f6f1df;border:3px solid #000;border-radius:8px;padding:14px 10px;box-shadow:inset 0 0 0 4px #f6f1df,inset 0 0 0 5px #c9b48a,4px 5px 0 rgba(0,0,0,.25);grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}
+.ss{display:grid;justify-items:center;gap:2px;text-align:center;font-size:13px}
+.ss img{width:88px;height:88px}.ss img.no{opacity:.75}
+.stampin{width:110px;height:110px;animation:stampin .55s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes stampin{0%{transform:scale(2.4) rotate(0);opacity:0}60%{opacity:1}100%{transform:scale(1) rotate(var(--r))}}
+.cal i.on{background:linear-gradient(#ffe27a,#f2b51e);box-shadow:inset 0 -2px 0 rgba(0,0,0,.18)}
+@media(max-width:600px){.mpin span{font-size:9px;padding:0 3px;border-width:1px}.ppf .port{width:76px;height:76px}.ppb{gap:10px;padding:10px}.pp dl{font-size:14px}.mrz{font-size:10px;letter-spacing:1px}.vrow{grid-template-columns:40px minmax(0,1fr) auto}.vrow .mini{display:none}.vic{width:40px;height:40px}}
 </style>
 </head>
 <body>
@@ -1016,7 +1052,7 @@ function exam(n){
     const fin=(sc,tot,gok)=>{
     if(sc>=12&&gok){const first=S.u<=v;S.u=Math.max(S.u,v+1);S.stamps[v]=S.stamps[v]||today();meta();burst(P.x,P.y-12);
       const line=v===9?'Herzlichen Glückwunsch! Fünftausend Wörter! Jetzt kannst du mit Deutschen sprechen.':'Herzlichen Glückwunsch! Der Weg nach '+VILL[v+1].name+' ist offen.';
-      openPanel(`<h2>Bestanden!</h2><div class="stamps" style="grid-template-columns:auto 1fr;align-items:center"><div class="stamp" style="width:84px;height:84px;font-size:26px">${esc(VILL[v].name.slice(0,2))}</div><div><p class="big">${sc} / ${tot}</p><p style="margin:0">${first?'Neuer Stempel im Reisepass!':'Wieder bestanden!'}</p></div></div>
+      openPanel(`<h2>Bestanden!</h2><div class="stamps" style="grid-template-columns:auto 1fr;align-items:center"><img class="stampin" alt="" src="${stampURL(v,true)}" style="--r:${stampRot(v)}deg"><div><p class="big">${sc} / ${tot}</p><p style="margin:0">${first?'Neuer Stempel im Reisepass!':'Wieder bestanden!'}</p></div></div>
       <div class="say">${say(line,n.voice)}<span>${esc(line)}</span></div><div class="acts">${v<9?`<button class="btn" data-act="go">Nach ${esc(VILL[v+1].name)} reisen</button>`:''}<button class="btn alt" data-act="diary">Reisetagebuch lesen</button><button class="btn alt" data-act="close">Noch hierbleiben</button></div>`,{go:()=>{closePanel();travel(v+1,'west')},diary:()=>diary(v)});
       speak(line,n.voice);hud();
     }else{const line=sc>=12?'Die Wörter waren gut, aber bei der Grammatik brauchst du vier von fünf. Übe noch ein bisschen.':'Fast! Du brauchst zwölf richtige Antworten. Übe noch ein bisschen und komm wieder.';
@@ -1144,9 +1180,105 @@ function paywall(v){const p=window.WW_PAY;if(!p)return;
     if(!r||!r.ok){m.textContent=(r&&r.msg)||'Das hat nicht geklappt. Prüfe den Schlüssel und deine Internetverbindung.';return}
     closePanel();toast('Vollversion freigeschaltet!');try{SAMPLE=await window.claude.use('sample')}catch(err){}hud();if(v!=null)travel(v,'west')});
 }
+/* ================= map & passport art ================= */
+const VPOS=[[30,166],[74,138],[38,98],[96,72],[146,36],[218,52],[190,104],[138,134],[204,164],[278,140]];
+const VINK=['#b5121b','#1d4e9e','#2a7a3b','#0e6f7a','#5a4a3a','#1d4e9e','#7a2a8a','#0e6f7a','#a0521c','#b5121b'];
+function srng(s){return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+// 16x16 village icons; mono = single ink colour
+function vIcon(g,i,x,y,mono){const R=(c,a,b,w,h)=>{g.fillStyle=mono||c;g.fillRect(x+a,y+b,w,h)};const K='#1b1b22';
+  if(mono){R(0,0,0,0,0)}
+  switch(i){
+  case 0:/* linden tree */R(K,7,10,2,5);R('#6b3f1f',7,10,2,5);R(K,3,1,10,10);R('#2f7a35',3,2,10,8);R('#3f9844',4,2,7,6);R('#6fc25c',5,3,3,2);R(K,4,15,8,1);break;
+  case 1:/* barn */R(K,2,5,12,10);R('#b5332b',3,6,10,9);R(K,1,4,14,2);R('#7a1f1a',3,4,10,1);R('#fff',6,9,4,6);R('#b5332b',7,10,2,5);R('#e9c84a',0,13,2,3);R('#e9c84a',14,12,2,4);R(K,6,2,4,2);break;
+  case 2:/* market stall */R(K,1,3,14,4);for(let k=0;k<7;k++)R(k%2?'#fff':'#c8202a',1+k*2,4,2,3);R(K,2,7,1,8);R(K,13,7,1,8);R(K,2,10,12,2);R('#a06a3a',3,10,10,1);R('#f2a33a',4,8,2,2);R('#5fbf4a',7,8,2,2);R('#d23b3b',10,8,2,2);break;
+  case 3:/* mill wheel */R(K,4,4,8,8);R('#8a5a2b',5,5,6,6);R('#c9925a',7,1,2,14);R('#c9925a',1,7,14,2);R(K,6,6,4,4);R('#5a3a1a',7,7,2,2);R('#3a8ad8',0,13,16,3);R('#9fd0ff',2,14,4,1);R('#9fd0ff',10,14,3,1);break;
+  case 4:/* mountain */R(K,7,2,2,1);R(K,5,4,6,2);R(K,3,7,10,3);R(K,1,10,14,5);R('#6a6f7a',6,3,4,2);R('#6a6f7a',4,5,8,3);R('#6a6f7a',2,8,12,3);R('#7f8592',2,11,12,4);R('#fff',7,3,2,2);R('#fff',6,5,4,1);R('#3f9844',0,14,16,2);break;
+  case 5:/* anchor */R(K,6,1,4,4);R('#fff',7,2,2,2);R(K,7,5,2,9);R(K,4,6,8,2);R(K,2,10,2,3);R(K,12,10,2,3);R(K,3,12,10,2);R('#1d4e9e',7,6,2,7);R('#1d4e9e',4,12,8,1);break;
+  case 6:/* open book */R(K,1,3,14,11);R('#fff',2,4,5,9);R('#fff',9,4,5,9);R(K,7,3,2,11);for(let k=0;k<4;k++){R('#9aa',3,6+k*2,3,1);R('#9aa',10,6+k*2,3,1)}R('#7a2a8a',7,13,2,3);break;
+  case 7:/* spring / fountain */R(K,2,11,12,4);R('#9aa3b5',3,12,10,2);R('#3a8ad8',4,11,8,1);R(K,7,5,2,6);R('#3a8ad8',7,1,2,9);R('#9fd0ff',4,3,2,2);R('#9fd0ff',10,3,2,2);R('#9fd0ff',3,6,1,2);R('#9fd0ff',12,6,1,2);break;
+  case 8:/* tower */R(K,4,4,8,12);R('#b9a27a',5,5,6,11);R(K,3,1,10,3);R('#8a2a2a',4,0,8,3);R(K,7,7,2,3);R(K,6,12,4,4);R('#5a3a1a',7,13,2,3);R(K,3,4,2,1);R(K,11,4,2,1);break;
+  case 10:/* crest */R(K,2,1,12,2);R(K,1,2,14,8);R(K,2,10,12,2);R(K,4,12,8,2);R(K,6,14,4,2);R('#fff',2,3,12,7);R('#fff',3,10,10,2);R('#fff',5,12,6,2);R('#fff',7,14,2,1);if(!mono){R('#b5121b',4,4,1,6);R('#b5121b',11,4,1,6);R('#b5121b',5,9,2,1);R('#b5121b',9,9,2,1);R('#b5121b',7,7,2,2)}else{g.clearRect(x+4,y+4,1,6);g.clearRect(x+11,y+4,1,6);g.clearRect(x+5,y+9,2,1);g.clearRect(x+9,y+9,2,1);g.clearRect(x+7,y+7,2,2)}break;
+  case 9:/* city skyline */R(K,0,6,5,10);R('#5a6a8a',1,7,3,9);R(K,4,2,6,14);R('#7a8aaa',5,3,4,13);R(K,10,8,6,8);R('#5a6a8a',11,9,4,7);for(let k=0;k<5;k++){R('#ffd75a',6,4+k*2,1,1);R('#ffd75a',8,5+k*2,1,1)}R('#ffd75a',2,9,1,1);R('#ffd75a',12,11,1,1);break;}
+}
+const iconCache={};
+function iconURL(i,sc,mono){const key=i+'/'+sc+'/'+(mono||'');if(iconCache[key])return iconCache[key];const c=document.createElement('canvas');c.width=c.height=16*sc;const g=c.getContext('2d');g.scale(sc,sc);vIcon(g,i,0,0,mono);return iconCache[key]=c.toDataURL()}
+function drawMap(cv){const g=cv.getContext('2d'),Wm=320,Hm=200;cv.width=Wm;cv.height=Hm;const r=srng(7);
+  const F=(c,x,y,w,h)=>{g.fillStyle=c;g.fillRect(x|0,y|0,w,h)};
+  // meadow with dither
+  F('#7fbf5a',0,0,Wm,Hm);for(let k=0;k<1400;k++)F(r()<.5?'#74b350':'#8ccb64',r()*Wm,r()*Hm,1,1);
+  // fields near Kleefeld
+  const fc=['#e9c84a','#cfa94a','#a8c25a','#d9b65a','#8fae4a'];
+  for(let k=0;k<9;k++){const x=50+(k%3)*16+(k>5?6:0),y=118+((k/3)|0)*11;F('#5a7a32',x-1,y-1,16,11);F(fc[k%5],x,y,14,9);for(let s=1;s<9;s+=2)F('rgba(0,0,0,.08)',x,y+s,14,1)}
+  // sea top-right
+  g.fillStyle='#e8d79a';g.beginPath();g.moveTo(232,0);for(let y=0;y<=92;y+=4)g.lineTo(232+Math.sin(y/9)*6+y*.35,y);g.lineTo(Wm,92);g.lineTo(Wm,0);g.fill();
+  g.fillStyle='#3a78c2';g.beginPath();g.moveTo(240,0);for(let y=0;y<=86;y+=4)g.lineTo(240+Math.sin(y/9)*6+y*.35,y);g.lineTo(Wm,86);g.lineTo(Wm,0);g.fill();
+  for(let k=0;k<40;k++){const x=262+r()*56,y=4+r()*74;if(x>242+Math.sin(y/9)*6+y*.35+6)F('#8fc4f4',x,y,3,1)}
+  // little boat
+  F('#5a3a1a',290,40,9,3);F('#fff',294,32,1,8);F('#fff',295,33,4,5);
+  // river from mountains
+  const riv=[[124,0],[118,24],[104,52],[92,84],[100,116],[112,150],[104,200]];
+  const line=(pts,w,c)=>{g.strokeStyle=c;g.lineWidth=w;g.lineJoin=g.lineCap='round';g.beginPath();g.moveTo(...pts[0]);for(let k=1;k<pts.length-1;k++){const m=[(pts[k][0]+pts[k+1][0])/2,(pts[k][1]+pts[k+1][1])/2];g.quadraticCurveTo(...pts[k],...m)}g.lineTo(...pts[pts.length-1]);g.stroke()};
+  line(riv,9,'#2d5f9e');line(riv,6,'#3a8ad8');line(riv,2,'#8fc4f4');
+  // mountains
+  const mt=(x,y,s)=>{for(let k=0;k<s;k++){F('#4f5562',x-k,y+k,2*k+1,1);F('#7f8592',x-k,y+k,k+1,1)}const sn=(s/3)|0;for(let k=0;k<sn;k++)F('#fff',x-k,y+k,2*k+1,1)};
+  [[132,6,18],[160,10,16],[178,2,20],[150,18,14],[196,14,15],[112,14,12],[170,26,10]].forEach(a=>mt(...a));
+  // spa pond
+  g.fillStyle='#2d5f9e';g.beginPath();g.ellipse(160,146,9,5,0,0,7);g.fill();g.fillStyle='#6fb8f0';g.beginPath();g.ellipse(160,145,7,3,0,0,7);g.fill();
+  // city blocks
+  for(let k=0;k<14;k++){const x=258+(k%5)*11+(r()*3|0),y=156+((k/5)|0)*12,h=6+r()*6|0;F('#3a3f4a',x,y-h,9,h+2);F('#8a93a8',x+1,y-h+1,7,h);if(r()<.7)F('#ffd75a',x+3,y-h+3,1,1)}
+  // forests
+  const tree=(x,y)=>{F('#1f5a28',x-3,y-4,7,6);F('#2f7a35',x-2,y-5,5,5);F('#4fa84a',x-1,y-4,2,2);F('#5a3a1a',x,y+2,1,2)};
+  const near=(x,y,d)=>VPOS.some(p=>Math.hypot(p[0]-x,p[1]-y)<d);
+  for(let k=0;k<170;k++){const x=r()*Wm,y=r()*Hm;if(near(x,y,20)||(x>226&&y<96)||(x>250&&y>140)||(y<34&&x>100&&x<215)||(x>46&&x<102&&y>112&&y<150))continue;if(Math.abs(x-(108-(y-100)*.1))<8)continue;tree(x,y)}
+  // roads
+  const rp=[];for(let k=0;k<9;k++){const a=VPOS[k],b=VPOS[k+1],mx=(a[0]+b[0])/2+(k%2?10:-10),my=(a[1]+b[1])/2+(k%2?-6:6);rp.push([a,[mx,my],b])}
+  rp.forEach(([a,m,b],k)=>{const done=k<S.u;g.strokeStyle='#3a2a1a';g.lineWidth=5;g.lineCap='round';g.setLineDash([]);g.beginPath();g.moveTo(...a);g.quadraticCurveTo(...m,...b);g.stroke();
+    g.strokeStyle=done?'#e8c88a':'#c9b48a';g.lineWidth=3;g.beginPath();g.moveTo(...a);g.quadraticCurveTo(...m,...b);g.stroke();
+    if(!done){g.strokeStyle='#8a7a5a';g.lineWidth=1;g.setLineDash([2,3]);g.beginPath();g.moveTo(...a);g.quadraticCurveTo(...m,...b);g.stroke();g.setLineDash([])}});
+  // bridge where road crosses river (village 3 area)
+  F('#3a2a1a',97,84,10,6);F('#a06a3a',98,85,8,4);
+  // compass
+  const cx=300,cy=178;F('#3a2a1a',cx-1,cy-11,3,23);F('#3a2a1a',cx-11,cy-1,23,3);F('#c8202a',cx,cy-10,1,10);F('#fff',cx,cy,1,10);F('#fff',cx-10,cy,20,1);F('#ffcc2e',cx-1,cy-1,3,3);
+  // nodes
+  VPOS.forEach(([x,y],i)=>{const open=i<=S.u;g.fillStyle='rgba(0,0,0,.3)';g.beginPath();g.ellipse(x,y+11,11,3,0,0,7);g.fill();
+    g.fillStyle='#1b1b22';g.beginPath();g.arc(x,y,12,0,7);g.fill();g.fillStyle=open?(S.stamps[i]?'#fff3c4':'#fffdf4'):'#cfc8b4';g.beginPath();g.arc(x,y,10.5,0,7);g.fill();
+    vIcon(g,i,x-8,y-8,open?null:'#8f8878');
+    if(S.stamps[i]){F('#1b1b22',x+5,y-12,8,8);F('#2a9a3b',x+6,y-11,6,6);F('#fff',x+7,y-8,1,1);F('#fff',x+8,y-7,1,1);F('#fff',x+9,y-8,1,1);F('#fff',x+10,y-9,1,1)}
+    if(!open){F('#1b1b22',x+4,y+2,8,8);F('#ffcc2e',x+5,y+5,6,4);F('#1b1b22',x+6,y+1,4,1);F('#1b1b22',x+6,y+1,1,4);F('#1b1b22',x+9,y+1,1,4);F('#1b1b22',x+7,y+6,2,2)}
+  });
+  // parchment edge
+  const gr=g.createRadialGradient(Wm/2,Hm/2,Hm*.45,Wm/2,Hm/2,Wm*.62);gr.addColorStop(0,'rgba(120,80,30,0)');gr.addColorStop(1,'rgba(120,80,30,.45)');g.fillStyle=gr;g.fillRect(0,0,Wm,Hm);
+}
+const stampCache={};
+function stampURL(i,got){const d=got?S.stamps[i]:0,key=i+'/'+d+'/'+(document.fonts&&document.fonts.status);if(stampCache[key])return stampCache[key];
+  const c=document.createElement('canvas'),N=128;c.width=c.height=N;const g=c.getContext('2d'),ink=got?VINK[i]:'#c9c1aa',cx=N/2,cy=N/2,shape=i%4;g.strokeStyle=g.fillStyle=ink;
+  if(!got)g.setLineDash([6,5]);
+  if(shape===0||shape===2){g.lineWidth=5;g.beginPath();g.arc(cx,cy,58,0,7);g.stroke();g.lineWidth=2;g.beginPath();g.arc(cx,cy,49,0,7);g.stroke();if(shape===2){g.beginPath();g.arc(cx,cy,30,0,7);g.stroke()}}
+  else if(shape===1){g.lineWidth=5;g.beginPath();g.roundRect?g.roundRect(8,18,112,92,14):g.rect(8,18,112,92);g.stroke();g.lineWidth=2;g.strokeRect(16,26,96,76)}
+  else{g.lineWidth=5;g.beginPath();for(let k=0;k<8;k++){const a=k*Math.PI/4+Math.PI/8;g.lineTo(cx+Math.cos(a)*60,cy+Math.sin(a)*60)}g.closePath();g.stroke();g.lineWidth=2;g.beginPath();g.arc(cx,cy,46,0,7);g.stroke()}
+  g.setLineDash([]);
+  const name=VILL[i].name.toUpperCase();g.font='700 13px "Pixelify Sans",monospace';g.textAlign='center';g.textBaseline='middle';
+  if(shape===1){g.fillText(name,cx,38);}
+  else{const rad=shape===3?38:42,span=Math.min(Math.PI*1.1,name.length*.2);for(let k=0;k<name.length;k++){const a=-Math.PI/2-span/2+span*(k+.5)/name.length;g.save();g.translate(cx+Math.cos(a)*rad,cy+Math.sin(a)*rad);g.rotate(a+Math.PI/2);g.fillText(name[k],0,0);g.restore()}}
+  const ic=document.createElement('canvas');ic.width=ic.height=16;vIcon(ic.getContext('2d'),i,0,0,ink);g.imageSmoothingEnabled=false;g.globalAlpha=got?1:.5;g.drawImage(ic,cx-18,cy-20,36,36);g.globalAlpha=1;
+  g.font='700 12px "Pixelify Sans",monospace';
+  if(got){const dt=new Date(d*864e5),s=String(dt.getUTCDate()).padStart(2,'0')+'.'+String(dt.getUTCMonth()+1).padStart(2,'0')+'.'+dt.getUTCFullYear();g.fillText(s,cx,shape===1?96:cy+30)}
+  else g.fillText('?',cx,shape===1?96:cy+30);
+  if(got){// ink texture: specks + uneven pressure
+    const r=srng(i*97+d);g.globalCompositeOperation='destination-out';for(let k=0;k<420;k++){g.globalAlpha=.4+r()*.6;g.fillRect(r()*N,r()*N,1+r()*2,1+r()*2)}
+    g.globalAlpha=.35;const gr=g.createLinearGradient(0,0,N,N);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,1)');g.fillStyle=gr;g.fillRect(0,0,N,N);g.globalAlpha=1;g.globalCompositeOperation='source-over'}
+  return stampCache[key]=c.toDataURL()}
+const stampRot=i=>[-12,8,-5,14,-9,4,-15,10,-3,7][i];
+const fmtDay=d=>{const dt=new Date(d*864e5);return dt.getUTCDate()+'.'+(dt.getUTCMonth()+1)+'.'+dt.getUTCFullYear()};
 function mapPanel(){
-  openPanel(`<h2>Deine Reise</h2><p class="muted" style="margin:0" data-en="Each village brings the next most common words. The mayor's exam opens the road.">Jedes Dorf bringt die nächsten häufigsten Wörter. Die Prüfung der Bürgermeisterin öffnet den Weg.</p><p class="muted" style="margin:4px 0 0;font-size:13px" data-notip>Wortliste: die 5.000 häufigsten Wörter aus FrequencyWords (OpenSubtitles, Hermit Dave), CC BY-SA 4.0.</p><div class="vill">${VILL.map((V,i)=>{const open=i<=S.u;const kn=vKnown(i),q=Math.max(quota(i),VW[i].length);
-    return `<div class="vrow"><div class="stamp ${S.stamps[i]?'':'no'}">${esc(V.name.slice(0,2))}</div><div><b>${i+1}. ${esc(V.name)}</b> <span class="muted">${esc(V.kind)}</span><br><span class="muted" style="font-size:14px">bis ${CUM[i]} Wörter · ${kn} / ${q} gelernt${i===VG.v?' · Du bist hier':''}</span></div>${open&&i!==VG.v?`<button class="btn sm" data-act="go" data-v="${i}">Reisen</button>`:open?'':'<span class="muted">gesperrt</span>'}</div>`}).join('')}</div>`,{go:b=>{closePanel();travel(+b.dataset.v,'west')}});
+  const here=VG.v;
+  openPanel(`<h2>Deine Reise</h2><p class="muted" style="margin:0" data-en="Each village brings the next most common words. The mayor's exam opens the road. Tap a village to travel.">Jedes Dorf bringt die nächsten häufigsten Wörter. Die Prüfung der Bürgermeisterin öffnet den Weg.</p>
+  <div class="wmap"><canvas id="wmc"></canvas>${VILL.map((V,i)=>{const [x,y]=VPOS[i],open=i<=S.u;return `<button class="mpin ${open?'':'lock'} ${i===here?'here':''}" style="left:${(x/3.2).toFixed(2)}%;top:${(y/2).toFixed(2)}%" data-act="${open&&i!==here?'go':'info'}" data-v="${i}" aria-label="${esc(V.name)}" data-en="${esc(V.en)}${open?'':' · locked'}">${i===here?`<img class="me" alt="" src="${portrait({id:'me',look:LOOK})}">`:''}<span>${esc(V.name)}</span></button>`}).join('')}</div>
+  <div class="vill">${VILL.map((V,i)=>{const open=i<=S.u;const kn=vKnown(i),q=Math.max(quota(i),VW[i].length),pc=q?Math.round(100*kn/q):0;
+    return `<div class="vrow ${open?'':'lock'} ${i===here?'cur':''}"><img class="vic" alt="" src="${iconURL(i,3,open?null:'#a8a08c')}"><div><b>${i+1}. ${esc(V.name)}</b> <span class="muted">${esc(V.kind)}</span><div class="vbar"><i style="width:${pc}%"></i></div><span class="muted" style="font-size:14px">bis ${CUM[i]} Wörter · ${kn} / ${q} gelernt${i===here?' · <b>Du bist hier</b>':''}</span></div>${S.stamps[i]?`<img class="mini" alt="Stempel" src="${stampURL(i,true)}" style="transform:rotate(${stampRot(i)}deg)">`:''}${open&&i!==here?`<button class="btn sm" data-act="go" data-v="${i}">Reisen</button>`:open?'':'<span class="muted">🔒</span>'}</div>`}).join('')}</div>
+  <p class="muted" style="margin:8px 0 0;font-size:13px" data-notip>Wortliste: die 5.000 häufigsten Wörter aus FrequencyWords (OpenSubtitles, Hermit Dave), CC BY-SA 4.0.</p>`,
+  {go:b=>{closePanel();travel(+b.dataset.v,'west')},info:b=>{const v=+b.dataset.v;toast(v===here?'Du bist hier: '+VILL[v].name:'Noch gesperrt – bestehe zuerst die Prüfung in '+VILL[Math.max(0,v-1)].name)}});
+  const cv=$('#wmc');if(cv)drawMap(cv);
 }
 function resetAsk(){
   openPanel(`<h2>Neu anfangen?</h2><p data-en="This deletes all your progress: every word you learned, your stamps, tests and streak. You start again in Lindenau with 0 words. It can't be undone, unless you saved a backup file first.">Das löscht deinen ganzen Fortschritt: alle gelernten Wörter, Stempel, Tests und deine Serie. Du beginnst wieder in Lindenau mit 0 Wörtern. Das kann man nicht rückgängig machen – außer du hast vorher eine Datei gesichert.</p>
@@ -1165,16 +1297,21 @@ function resetGame(){
 function passport(){
   const n=nKnown();const col=WORDS.filter(w=>w.emo&&known(w.k)).length;const t=today();
   const cal=[...Array(28)].map((_,i)=>{const d=t-27+i;return `<i class="${S.cal[d]?'on':''} ${d===t?'t':''}" title="">${new Date(d*864e5).getUTCDate()}</i>`}).join('');
-  openPanel(`<h2>Reisepass</h2><div class="card"><img class="port" alt="" src="${portrait({id:'me',look:LOOK})}"><div data-en="Traveller · level ${level(n)} · ${n} words · ${col} things coloured in · you understand about ${understood()}% of everyday spoken German (estimate) · daily-goal streak: ${goalStreak()} day(s)"><b>Reisende(r) · Niveau ${level(n)}</b><br>${n} Wörter · ${col} Dinge bunt<br>Du verstehst ca. <b>${understood()}%</b> gesprochenes Deutsch<br>Tagesziel-Serie: <b>${goalStreak()}</b> ${goalStreak()===1?'Tag':'Tage'}</div></div>
+  const nst=Object.keys(S.stamps).filter(k=>S.stamps[k]).length,lv=level(n),mz=(t,l=30)=>(t+'<'.repeat(l)).slice(0,l).replace(/</g,'&lt;');
+  openPanel(`<h2>Reisepass</h2><div class="pp"><div class="pph"><img alt="" src="${iconURL(10,2,'#f6d77a')}"><div><b>REISEPASS</b><span>PASSPORT · WORTWELT</span></div></div>
+  <div class="ppb"><div class="ppf"><img class="port" alt="" src="${portrait({id:'me',look:LOOK})}"><small>Nr. WW-${String(n).padStart(4,'0')}</small></div>
+  <dl data-en="Traveller · level ${lv} · ${n} words · ${col} things coloured in · you understand about ${understood()}% of everyday spoken German (estimate) · daily-goal streak: ${goalStreak()} day(s) · ${nst} of 10 stamps">
+  <dt>Name</dt><dd>Reisende(r)</dd><dt>Niveau</dt><dd>${lv}</dd><dt>Wörter</dt><dd>${n} / 5000 <span class="ppbar"><i style="width:${Math.min(100,n/50)}%"></i></span></dd><dt>Bunte Dinge</dt><dd>${col}</dd><dt>Verstehen</dt><dd>ca. ${understood()}%</dd><dt>Serie</dt><dd>${goalStreak()} ${goalStreak()===1?'Tag':'Tage'} 🔥</dd><dt>Stempel</dt><dd>${nst} / 10</dd></dl></div>
+  <div class="mrz" data-notip>${mz('P<WWT<<REISENDE<<'+VILL[S.cur||0].name.toUpperCase().replace(/Ä/g,'AE').replace(/Ö/g,'OE').replace(/Ü/g,'UE').replace(/[^A-Z]/g,''))}<br>${mz('WW'+String(n).padStart(4,'0')+'<'+lv.replace('+','')+'<'+understood()+'<<'+nst+'<10')}</div></div>
   <h3>Tagesziel</h3><p style="margin:0" data-en="Daily goal: ${S.pace||10} new words, and review every word that is due today (at least 20). Gold days = goal reached.">Heute: ${Math.min(S.day.n,S.pace||10)}/${S.pace||10} neu · ${Math.min(S.day.r,rgoal())}/${rgoal()} geübt</p><div class="cal">${cal}</div>
   <h3>Tempo</h3><div class="chips" data-notip>${Object.entries(PACE).map(([k,[m]])=>`<button class="chip ${+k===(S.pace||10)?'on':''}" data-act="pace" data-p="${k}">${m} Min. · ${k} neu</button>`).join('')}</div>
   <p style="margin:4px 0 0" data-en="${nKnown()>=5000?'You have learned all 5000 words!':'At this pace, if you play on most days, you reach 5000 words (B2) in about '+paceLeft()+' months. This includes practising every word to 5 ticks before each new village. Reviews grow with the pace: about 90 a day at 15 min, 160 at 30 min, 270 at 60 min.'}">${nKnown()>=5000?'Alle 5000 Wörter gelernt!':'Bei diesem Tempo: noch ca. <b>'+String(paceLeft()).replace('.',',')+' Monate</b> bis 5000 Wörter (B2), wenn du fast jeden Tag spielst – mit Üben, bis jedes Wort 5 ✓ hat.'}</p>
   ${levelPlan()}
-  <h3>Stempel</h3><div class="stamps">${VILL.map((V,i)=>`<div><div class="stamp ${S.stamps[i]?'':'no'}">${esc(V.name.slice(0,2))}</div>${esc(V.name)}${S.stamps[i]?`<button class="lk" data-act="diary" data-v="${i}">Tagebuch</button>`:'<span class="muted">noch offen</span>'}</div>`).join('')}</div>
+  <h3>Stempel</h3><div class="stamps pg">${VILL.map((V,i)=>`<div class="ss"><img alt="" class="${S.stamps[i]?'':'no'}" src="${stampURL(i,!!S.stamps[i])}" style="transform:rotate(${S.stamps[i]?stampRot(i):0}deg)"><b>${esc(V.name)}</b>${S.stamps[i]?`<button class="lk" data-act="diary" data-v="${i}">Tagebuch</button>`:'<span class="muted">noch offen</span>'}</div>`).join('')}</div>
   <h3>Schwache Wörter</h3><p style="margin:0" data-en="Words you often get wrong.">${weakList().slice(0,8).map(w=>esc(w.de)).join(', ')||'Noch keine.'}</p>
   ${window.WW_PAY?`<h3>Version</h3><p style="margin:0">${window.WW_PAY.ok()?'Vollversion – danke!':'Probeversion · <button class="lk" data-act="buy">Vollversion freischalten</button>'}</p>`:''}
   <h3>Spielstand</h3><p class="muted" style="margin:0;font-size:14px" data-en="Save your progress as a file, or load it on another device.">Speichere deinen Fortschritt als Datei oder lade ihn auf einem anderen Gerät.</p>
-  <div class="acts"><button class="btn alt" data-act="exp">Sichern (Datei)</button><button class="btn alt" data-act="imp">Laden</button><button class="btn alt" data-act="reset">Neu anfangen</button>${weakList().length?'<button class="btn alt" data-act="weak">Schwache Wörter üben</button>':''}<input type="file" id="impf" accept="application/json,.json" hidden></div><p class="muted" id="impm"></p>`,
+  <div class="acts"><button class="btn alt" data-act="exp">Sichern (Datei)</button><button class="btn alt" data-act="imp" data-en="Load a saved file">Laden</button><button class="btn alt" data-act="reset">Neu anfangen</button>${weakList().length?'<button class="btn alt" data-act="weak">Schwache Wörter üben</button>':''}<input type="file" id="impf" accept="application/json,.json" hidden></div><p class="muted" id="impm"></p>`,
   {buy:()=>paywall(null),diary:b=>diary(+b.dataset.v,passport),weak:weakDrill,pace:b=>{S.pace=+b.dataset.p;S.day.t=Math.min(10*S.pace,Math.max(20,due().length));meta();hud();passport()},
    exp:async()=>{const data=JSON.stringify({app:'wortwelt',v:2,saved:new Date().toISOString(),S});
      try{const dl=window.claude?.use?await window.claude.use('downloads'):null;
