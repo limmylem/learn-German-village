@@ -159,6 +159,29 @@ button.sg:disabled{opacity:.25;cursor:default}
 .sg small{display:block;font-size:11px;font-weight:400;color:#3b3a44;line-height:1.1}
 .easy{margin:8px 0;padding:8px 12px;background:#eef2ff;border:2px solid #000;color:#1d1b22;font-size:15px}.easy h4{margin:0 0 4px;font-size:16px}.easy ol{margin:4px 0;padding-left:22px}.easy li{margin:2px 0}
 .mist{margin:6px 0 0;padding:6px 8px;background:#fff;border:2px dashed #000}.mist .mx{color:#b5121b;text-decoration:line-through}.mist .my{color:#16924a;font-weight:700}
+/* --- visual polish v2 --- */
+#top{background:linear-gradient(#18203a,#0d1222 70%);border-bottom:3px solid #000;box-shadow:0 3px 0 #2a3357 inset,0 -1px 0 #ffcc2e33 inset}
+#top h1{background:linear-gradient(#fff3a8,#ffcc2e 55%,#e09a00);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(2px 2px 0 #000)}
+#bar{background:repeating-linear-gradient(90deg,#222a48 0 6px,#2a3150 6px 12px)}
+#fill{box-shadow:inset 0 2px 0 #fff6c9,inset 0 -2px 0 #b98200}
+#panel{background:radial-gradient(ellipse at center,#0a0c1a66,#05060dcc);backdrop-filter:blur(1.5px)}
+#sheet{background:linear-gradient(#fffaf0,#fbf3dd 40%,#f4e9c8);border:4px solid #000;box-shadow:inset 0 0 0 3px #e3cf9a,inset 0 0 0 5px #fffaf0,inset 0 0 0 6px #c9a75a,8px 8px 0 #000a;animation:pop .14s steps(3)}
+#sheet::before,#sheet::after{content:"";position:absolute;width:10px;height:10px;background:#ffcc2e;border:2px solid #000;top:6px;left:6px;box-shadow:0 0 0 1px #fff6c9 inset}
+#sheet::after{left:auto;right:6px;top:auto;bottom:6px}
+@keyframes pop{0%{transform:translateY(8px) scale(.98);opacity:.4}100%{transform:none;opacity:1}}
+#sheet h2{color:#2a1f12;text-shadow:2px 2px 0 #ffe27a}
+#sheet h3{border-bottom:2px dashed #c9a75a;padding-bottom:2px}
+.say{background:linear-gradient(#ffffff,#f7f9ff);box-shadow:3px 3px 0 #0002}
+.opt{background:linear-gradient(#ffffff,#f5f1e6);transition:transform .06s}
+.opt:hover:not(:disabled){transform:translate(-1px,-1px);box-shadow:3px 3px 0 #000}
+.opt.ok{background:linear-gradient(#d9f7df,#b9ecc4)}.opt.no{background:linear-gradient(#ffe0e3,#ffc7cd)}
+.btn{background:linear-gradient(#ffe066,#ffcc2e 55%,#f0b400);text-shadow:0 1px 0 #fff6c9}
+.btn.alt{background:linear-gradient(#f6f1e2,#e9e4d4 55%,#d9d2bd)}
+.btn.dark{background:linear-gradient(#3a4470,#2a3357);color:#fff}
+.li{background:linear-gradient(#ffffff,#faf6ea)}
+.tag{background:linear-gradient(#141a30f0,#0d1222f0);box-shadow:2px 2px 0 #0008}
+#goal{background:linear-gradient(#ffe066,#ffcc2e 60%,#f0b400);box-shadow:3px 3px 0 #000,inset 0 2px 0 #fff6c9}
+.fb.ok{background:linear-gradient(#e3fbe7,#c9f0d1)}.fb.no{background:linear-gradient(#fff0f1,#ffd9dd)}
 .gbi{display:block;width:100%;text-align:left;margin:4px 0}
 </style>
 </head>
@@ -332,24 +355,37 @@ function houseURL(col){const k='h'+col;if(urlCache[k])return urlCache[k];const c
   x.fillStyle=col;x.fillRect(2,4,12,2);x.fillRect(4,2,8,2);x.fillStyle='#f4ecd2';x.fillRect(3,7,10,7);x.fillStyle=col;x.fillRect(7,10,3,4);x.fillStyle='#8fd3ff';x.fillRect(4,8,2,2);x.fillRect(11,8,1,2);
   return urlCache[k]=c.toDataURL()}
 
-/* ================= pixel people ================= */
+/* ================= pixel people (v2: outlined, shaded, animated) ================= */
 let p;
 function person(x,y,lk,t,dir,walking){
-  x=Math.round(x);y=Math.round(y);const st=walking?(Math.floor(t*8)%2?1:-1):0;
-  p.fillStyle='rgba(0,0,0,.25)';p.fillRect(x-5,y-1,10,2);
-  p.fillStyle=lk.pants;p.fillRect(x-3,y-5-(st>0?1:0),2,5);p.fillRect(x+1,y-5-(st<0?1:0),2,5);
-  p.fillStyle='#1d1b22';p.fillRect(x-3,y-1,2,1);p.fillRect(x+1,y-1,2,1);
-  p.fillStyle=lk.shirt;p.fillRect(x-4,y-11,8,7);if(lk.coat){p.fillStyle=lk.coat;p.fillRect(x-4,y-11,2,7);p.fillRect(x+2,y-11,2,7)}
-  p.fillStyle='rgba(0,0,0,.18)';p.fillRect(x-4,y-5,8,1);p.fillRect(x+3,y-11,1,6);
-  p.fillStyle=lk.skin;p.fillRect(x-5,y-10+(st>0?1:0),1,4);p.fillRect(x+4,y-10+(st<0?1:0),1,4);p.fillRect(x-3,y-17,6,6);
-  p.fillStyle=lk.hair;p.fillRect(x-3,y-18,6,2);p.fillRect(x-4,y-17,1,lk.long?6:3);p.fillRect(x+3,y-17,1,lk.long?6:3);
-  if(lk.hat){p.fillStyle=lk.hat;p.fillRect(x-4,y-20,8,2);p.fillRect(x-3,y-22,6,2)}
-  if(lk.bag){p.fillStyle=lk.bag;p.fillRect(x+3,y-9,3,4)}
-  p.fillStyle='#1d1b22';const ex=dir<0?-1:dir>0?1:0;p.fillRect(x-2+ex,y-14,1,1);p.fillRect(x+1+ex,y-14,1,1);
+  x=Math.round(x);y=Math.round(y);const ph=walking?Math.floor(t*8)%4:0;const st=walking?[0,1,0,-1][ph]:0;const bob=walking&&(ph%2)?1:0;const idle=walking?0:(Math.floor(t*1.6+x)%6===0?1:0);
+  const sk=lk.skin,shirt=lk.shirt,hair=lk.hair,pants=lk.pants;const sd=c=>shade(c,.78),hl=c=>shade(c,1.18);
+  p.fillStyle='rgba(0,0,0,.28)';p.fillRect(x-5,y-1,11,2);p.fillRect(x-4,y+1,9,1);
+  const Y=y-bob;const R=(c,a,b,w,h)=>{p.fillStyle=c;p.fillRect(x+a,Y+b,w,h)};const O=(a,b,w,h)=>{p.fillStyle=OUT;p.fillRect(x+a-1,Y+b-1,w+2,h+2)};
+  // outline pass
+  O(-3,-5+(st>0?-1:0),2,5);O(1,-5+(st<0?-1:0),2,5);O(-4,-12,8,8);O(-5,-11+st,1,5);O(4,-11-st,1,5);O(-4,-20,8,8);if(lk.long)O(-5,-19,10,8);if(lk.hat){O(-5,-21,10,1);O(-3,-24,6,3)}if(lk.bag)O(4,-9,3,4);
+  // legs & shoes
+  R(pants,-3,-5+(st>0?-1:0),2,5);R(pants,1,-5+(st<0?-1:0),2,5);R(sd(pants),-2,-5+(st>0?-1:0),1,5);R(sd(pants),2,-5+(st<0?-1:0),1,5);R('#2b2530',-3,-1+(st>0?-1:0),2,1);R('#2b2530',1,-1+(st<0?-1:0),2,1);
+  // torso with shading, collar and belt
+  R(shirt,-4,-12,8,8);R(hl(shirt),-4,-12,8,1);R(sd(shirt),2,-11,2,7);R(sd(shirt),-4,-5,8,1);if(lk.coat){R(lk.coat,-4,-12,2,8);R(lk.coat,2,-12,2,8);R(sd(lk.coat),3,-12,1,8)}
+  R(shade(pants,.9),-4,-5,8,1);R(sk,-1,-12,2,1);
+  // arms swing
+  R(shirt,-5,-11+st,1,4);R(sk,-5,-7+st,1,2);R(sd(shirt),4,-11-st,1,4);R(sk,4,-7-st,1,2);
+  // head
+  R(sk,-4,-20,8,8);R(hl(sk),-3,-20,5,1);R(sd(sk),-4,-13,8,1);R(shade(sk,.92),3,-19,1,6);
+  // face: eyes (blink), cheeks
+  const ex=dir<0?-1:dir>0?1:0;if(idle){R(OUT,-2+ex,-16,2,1);R(OUT,1+ex,-16,2,1)}else{R(OUT,-2+ex,-17,1,2);R(OUT,1+ex,-17,1,2);R('#fff',-2+ex,-17,1,1);R('#fff',1+ex,-17,1,1)}
+  R('#f08a8a',-3+ex,-15,1,1);R('#f08a8a',2+ex,-15,1,1);R(sd(sk),-1+ex,-14,2,1);
+  // hair with highlight
+  R(hair,-4,-21,8,3);R(hair,-5,-20,1,lk.long?8:4);R(hair,4,-20,1,lk.long?8:4);R(hl(hair),-3,-21,4,1);R(sd(hair),-4,-18,8,1);if(dir>0)R(hair,-4,-18,2,2);else if(dir<0)R(hair,2,-18,2,2);else R(hair,-2,-18,3,1);
+  if(lk.long){R(hair,-5,-13,1,2);R(hair,4,-13,1,2)}
+  if(lk.hat){R(lk.hat,-5,-21,10,1);R(lk.hat,-3,-24,6,3);R(hl(lk.hat),-3,-24,6,1);R(sd(lk.hat),-5,-21,10,1);R(hl(lk.hat),-4,-21,3,1)}
+  if(lk.bag){R(lk.bag,4,-9,3,4);R(hl(lk.bag),4,-9,3,1);R(sd(lk.bag),5,-11,1,2)}
 }
 const portCache={};
 function portrait(n){if(portCache[n.id])return portCache[n.id];const c=document.createElement('canvas');c.width=c.height=24;const old=p;p=c.getContext('2d');
-  p.fillStyle='#efe7cf';p.fillRect(0,0,24,24);person(12,24,n.look,0,0,false);p=old;return portCache[n.id]=c.toDataURL()}
+  const gr=p.createLinearGradient(0,0,0,24);gr.addColorStop(0,'#fff6d6');gr.addColorStop(1,'#e6d6a8');p.fillStyle=gr;p.fillRect(0,0,24,24);p.fillStyle='rgba(255,204,46,.35)';p.fillRect(0,18,24,6);
+  person(12,30,n.look,0,0,false);p.fillStyle='#000';p.fillRect(0,23,24,1);p=old;return portCache[n.id]=c.toDataURL()}
 
 /* ================= village layout ================= */
 let VG=null; // current village geometry
@@ -396,76 +432,137 @@ function makeVillage(v){
 }
 const solidT=(tx,ty)=>{if(ty<0||ty>=H)return true;if(tx<0||tx>=W)return !(ty>=BAND0&&ty<=BAND1);if(VG.solid[ty*W+tx])return true;if(LOCKM&&LOCKM[ty*W+tx])return true;if(tx>=74&&ty>=BAND0&&ty<=BAND1&&!(S.u>VG.v))return true;return false};
 
-/* ================= ground render ================= */
+/* ================= ground render (pixel art v2) ================= */
 const ground=document.createElement('canvas');ground.width=W*T;ground.height=H*T;
 function shade(hex,f){const n=parseInt(hex.slice(1),16);const c=[n>>16,n>>8&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(v*f))));return 'rgb('+c.join(',')+')'}
+function mix(hex,hex2,t){const a=parseInt(hex.slice(1),16),b=parseInt(hex2.slice(1),16);const c=[16,8,0].map(s=>Math.round(((a>>s)&255)*(1-t)+((b>>s)&255)*t));return 'rgb('+c.join(',')+')'}
+const OUT='#1d1b22';
 const FLOOR={haus:['#c8955a','#7a4f2a','planks'],schule:['#efe0a8','#8f7a3a','tiles'],laden:['#e8b4c6','#93465f','tiles'],praxis:['#cfe8ec','#3f7f8c','tiles'],markt:['#b9ab95','#6e6150','cobble'],platz:['#c4bdb0','#5d564b','cobble'],natur:['#7fc25a','#3f7a2c','meadow'],hof:['#d9c06a','#8a6d22','straw']};
+const R_=(g,c,x,y,w,h)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
+function grassTile(g,X,Y,base,v){// one 16px grass tile with tufts, dither and the odd flower
+  const d=shade(base,.86),dd=shade(base,.74),l=shade(base,1.1),ll=shade(base,1.2);
+  for(let i=0;i<5;i++){R_(g,srand()<.5?d:l,X+(srand()*16|0),Y+(srand()*16|0),1,1)}
+  if(srand()<.55){const x=X+(srand()*13|0),y=Y+3+(srand()*11|0);R_(g,dd,x,y,1,2);R_(g,dd,x+2,y,1,2);R_(g,d,x+1,y-1,1,3);R_(g,ll,x+1,y-2,1,1)}
+  if(srand()<.18){const x=X+(srand()*12|0)+2,y=Y+(srand()*12|0)+2;const fc=v===4?['#fff','#d9e7ff','#ffd84a'][srand()*3|0]:['#fff','#ffd84a','#ff8fb0','#b7a6ff','#ff6b5a'][srand()*5|0];
+    R_(g,dd,x,y+2,1,2);R_(g,fc,x-1,y,3,1);R_(g,fc,x,y-1,1,3);R_(g,v===4?'#ffcc2e':'#ffcc2e',x,y,1,1)}
+  if(srand()<.05){const x=X+(srand()*12|0)+2,y=Y+(srand()*12|0)+2;R_(g,'#8c8f94',x,y,3,2);R_(g,'#b4b7bb',x,y,2,1);R_(g,'#5d6066',x,y+2,3,1)}
+}
 function drawGround(v){
   const g=ground.getContext('2d'),G=VG,V=VILL[v];seed=11+v;
   const grass=V.grass;g.fillStyle=grass;g.fillRect(0,0,ground.width,ground.height);
-  const gd=shade(grass,.9),gl=shade(grass,1.08);
-  for(let i=0;i<7000;i++){g.fillStyle=srand()<.5?gd:gl;g.fillRect(srand()*ground.width|0,srand()*ground.height|0,1+(srand()*2|0),1)}
-  for(let i=0;i<350;i++){g.fillStyle=['#fff','#ffd84a','#ff8fb0'][i%3];g.fillRect(srand()*ground.width|0,srand()*ground.height|0,1,1)}
-  if(v===5){g.fillStyle='#3d8fd1';g.fillRect(0,H*T-26,W*T,26);g.fillStyle='#6fb6ea';for(let x=0;x<W*T;x+=12)g.fillRect(x+(srand()*6|0),H*T-22+(srand()*16|0),5,1);g.fillStyle='#e8d9a8';g.fillRect(0,H*T-30,W*T,4)}
-  if(v===4){for(let i=0;i<60;i++){const x=srand()*W*T|0,y=srand()*H*T|0;g.fillStyle='#8c8f94';g.fillRect(x,y,6,4);g.fillStyle='#b4b7bb';g.fillRect(x+1,y,3,1)}}
+  // soft light/dark meadow patches
+  for(let i=0;i<70;i++){const cx=srand()*W*T,cy=srand()*H*T,r=10+srand()*26,c=srand()<.5?shade(grass,.94):shade(grass,1.05);g.fillStyle=c;
+    for(let y=-r;y<r;y+=2)for(let x=-r;x<r;x+=2)if(x*x+y*y<r*r&&((x+y)/2&1)===0)g.fillRect(cx+x|0,cy+y|0,2,2)}
+  for(let ty=0;ty<H;ty++)for(let tx=0;tx<W;tx++)grassTile(g,tx*T,ty*T,grass,v);
+  if(v===5){const Y=H*T-26;R_(g,'#e8d9a8',0,Y-6,W*T,8);for(let x=0;x<W*T;x+=2)R_(g,srand()<.5?'#d8c48e':'#f2e6bd',x,Y-6+(srand()*8|0),1,1);
+    R_(g,'#2f74b5',0,Y,W*T,26);R_(g,'#3d8fd1',0,Y+3,W*T,23);for(let x=0;x<W*T;x+=4)R_(g,'#e9f6ff',x,Y+(Math.sin(x/9)*1.5+1|0),3,1);for(let i=0;i<120;i++)R_(g,'#6fb6ea',srand()*W*T|0,Y+6+(srand()*18|0),4+(srand()*4|0),1)}
+  if(v===4){for(let i=0;i<70;i++){const x=srand()*W*T|0,y=srand()*H*T|0;R_(g,OUT,x-1,y-1,9,6);R_(g,'#8c8f94',x,y,7,4);R_(g,'#b4b7bb',x+1,y,4,1);R_(g,'#6c6f75',x,y+3,7,1);R_(g,'#fff',x+1,y,2,1)}}
   // road band
-  const paved=v>=8;
-  g.fillStyle=paved?'#a9a39a':'#d8c08a';g.fillRect(0,BAND0*T,W*T,(BAND1-BAND0+1)*T);
-  g.fillStyle=paved?'#958f86':'#c4aa72';for(let i=0;i<1400;i++)g.fillRect(srand()*W*T|0,BAND0*T+srand()*(BAND1-BAND0+1)*T|0,2,1);
-  if(paved){g.fillStyle='#8a847b';for(let y=BAND0*T;y<(BAND1+1)*T;y+=8)for(let x=(y/8%2)*8;x<W*T;x+=16)g.fillRect(x,y,1,8)}
-  g.fillStyle=paved?'#7d776e':'#b39a63';g.fillRect(0,BAND0*T,W*T,1);g.fillRect(0,(BAND1+1)*T-1,W*T,1);
+  const paved=v>=8,rb=BAND0*T,rh=(BAND1-BAND0+1)*T;
+  if(paved){R_(g,'#8a847b',0,rb,W*T,rh);for(let y=rb;y<rb+rh;y+=6)for(let x=((y-rb)/6%2)*5-5;x<W*T;x+=10){const c=['#a9a39a','#b3ada4','#9f998f'][srand()*3|0];R_(g,c,x+1,y+1,8,4);R_(g,shade('#b3ada4',1.12),x+1,y+1,7,1);R_(g,'#7d776e',x+2,y+5,8,1)}
+    R_(g,'#d9d4c8',0,rb,W*T,3);R_(g,'#d9d4c8',0,rb+rh-3,W*T,3);R_(g,'#9d978c',0,rb+3,W*T,1);R_(g,'#9d978c',0,rb+rh-4,W*T,1)}
+  else{R_(g,'#d8c08a',0,rb,W*T,rh);for(let i=0;i<2600;i++){const c=['#c4aa72','#e6d3a3','#cbb37d','#b39a63'][srand()*4|0];R_(g,c,srand()*W*T|0,rb+srand()*rh|0,1+(srand()*2|0),1)}
+    for(let i=0;i<260;i++){const x=srand()*W*T|0,y=rb+3+(srand()*(rh-6)|0);R_(g,'#9c8a62',x,y+1,3,1);R_(g,'#e9dcb5',x,y,2,1)}
+    for(const ry of [rb+rh*.33|0,rb+rh*.66|0]){for(let x=0;x<W*T;x++){if(srand()<.55)R_(g,srand()<.5?'#cfb880':'#d1bb84',x,ry+(srand()<.3?1:0),1+(srand()*2|0),1)}}}
+  // grass fringe over the road edges
+  for(let x=0;x<W*T;x+=2){const h1=1+(srand()*3|0),h2=1+(srand()*3|0);R_(g,shade(grass,.9),x,rb,1,h1);R_(g,shade(grass,1.05),x+1,rb,1,Math.max(1,h1-1));R_(g,shade(grass,.9),x,rb+rh-h2,1,h2)}
+  R_(g,'rgba(0,0,0,.10)',0,rb+3,W*T,2);
+  const pathC=paved?'#a9a39a':'#d8c08a',pathD=paved?'#8a847b':'#c4aa72';
   for(const L of G.lots){
     const [fl,ln,pat]=FLOOR[L.ty];const X=L.x*T,Y=L.y*T,Wd=L.w*T,Hd=L.h*T;
-    // path from lot to band
-    g.fillStyle=paved?'#a9a39a':'#d8c08a';const cx=L.ty==='haus'?[X+3*T,X+11*T]:L.ty==='schule'||L.ty==='laden'||L.ty==='praxis'?[X+7*T]:[X+7*T];
-    for(const px of cx){if(L.north)g.fillRect(px,Y+Hd-T,2*T,(BAND0*T)-(Y+Hd-T));else g.fillRect(px,(BAND1+1)*T,2*T,Y+T-(BAND1+1)*T+T)}
-    const outdoor=!['haus','schule','laden','praxis'].includes(L.ty);
-    if(outdoor){floor(g,X,Y,Wd,Hd,fl,pat)}
+    const cx=L.ty==='haus'?[X+3*T,X+11*T]:[X+7*T];
+    for(const px of cx){const y0=L.north?Y+Hd-T:(BAND1+1)*T,hh=L.north?(BAND0*T)-(Y+Hd-T):Y+T-(BAND1+1)*T+T;R_(g,pathC,px,y0,2*T,hh);
+      for(let i=0;i<hh*2;i++)R_(g,pathD,px+(srand()*2*T|0),y0+(srand()*hh|0),1,1);for(let y=y0;y<y0+hh;y+=2){R_(g,shade(grass,.85),px-1,y,1,1+(srand()*2|0));R_(g,shade(grass,.85),px+2*T,y,1,1+(srand()*2|0))}}
+    if(!['haus','schule','laden','praxis'].includes(L.ty)){floor(g,X,Y,Wd,Hd,fl,pat);R_(g,'rgba(0,0,0,.12)',X,Y,Wd,2);R_(g,'rgba(255,255,255,.10)',X,Y+Hd-2,Wd,2)}
   }
-  for(const B of G.buildings){const [fl,ln,pat]=FLOOR[B.ty];const X=B.x*T,Y=B.y*T,Wd=B.w*T,Hd=B.h*T;
-    floor(g,X,Y,Wd,Hd,fl,pat);
-    const wall=shade(ln,1),roof=B.ty==='haus'?'#a63d2a':B.ty==='schule'?'#3b5f9e':B.ty==='laden'?'#8e3b6a':'#2f6f78';
-    g.fillStyle='#1d1b22';g.fillRect(X,Y,Wd,T);g.fillRect(X,Y+Hd-T,Wd,T);g.fillRect(X,Y,T,Hd);g.fillRect(X+Wd-T,Y,T,Hd);
-    g.fillStyle=wall;g.fillRect(X+1,Y+1,Wd-2,T-2);g.fillRect(X+1,Y+Hd-T+1,Wd-2,T-2);g.fillRect(X+1,Y+1,T-2,Hd-2);g.fillRect(X+Wd-T+1,Y+1,T-2,Hd-2);
-    // roof trim on the far wall
-    const rY=B.north?Y:Y+Hd-T;g.fillStyle=roof;g.fillRect(X+1,rY+1,Wd-2,T-3);g.fillStyle=shade(roof,1.25);for(let x=X+2;x<X+Wd-2;x+=4)g.fillRect(x,rY+2,2,2);g.fillStyle=shade(roof,.7);g.fillRect(X+1,rY+T-4,Wd-2,1);
-    // windows on side walls
-    g.fillStyle='#8fd3ff';for(let j=3;j<B.h-2;j+=3){g.fillRect(X+5,Y+j*T+4,6,7);g.fillRect(X+Wd-11,Y+j*T+4,6,7)}
-    // door gap
-    const dX=X+B.door*T,dY=B.north?Y+Hd-T:Y;g.fillStyle=fl;g.fillRect(dX,dY,2*T,T);g.fillStyle='#6b4a2a';g.fillRect(dX,dY+(B.north?T-3:0),2*T,3);
-  }
-  for(const [x,y,w,h,ft] of G.ponds){const X=x*T,Y=y*T;
-    if(ft){g.fillStyle='#1d1b22';g.fillRect(X-1,Y-1,w*T+2,h*T+2);g.fillStyle='#9aa0a8';g.fillRect(X,Y,w*T,h*T);g.fillStyle='#3d8fd1';g.fillRect(X+4,Y+4,w*T-8,h*T-8);g.fillStyle='#bfe6ff';g.fillRect(X+w*T/2-1,Y+6,2,6);continue}
-    g.fillStyle='#2c6aa0';g.fillRect(X+2,Y,w*T-4,h*T);g.fillRect(X,Y+2,w*T,h*T-4);g.fillStyle='#3d8fd1';g.fillRect(X+3,Y+2,w*T-6,h*T-4);g.fillStyle='#8fd3ff';for(let i=0;i<w*3;i++)g.fillRect(X+4+srand()*(w*T-10)|0,Y+4+srand()*(h*T-8)|0,4,1)}
-  for(const L of G.fences){const X=L.x*T,Y=L.y*T;g.fillStyle='#7a4f2a';
+  for(const B of G.buildings)building(g,B);
+  for(const [x,y,w,h,ft] of G.ponds){const X=x*T,Y=y*T,Wp=w*T,Hp=h*T;
+    if(ft){R_(g,OUT,X-2,Y-2,Wp+4,Hp+4);R_(g,'#b9bec6',X-1,Y-1,Wp+2,Hp+2);R_(g,'#d9dde3',X-1,Y-1,Wp+2,2);R_(g,'#868b93',X-1,Y+Hp-1,Wp+2,2);R_(g,'#2f74b5',X+3,Y+3,Wp-6,Hp-6);R_(g,'#4d9be0',X+4,Y+4,Wp-8,Hp-9);
+      R_(g,'#868b93',X+Wp/2-3,Y+Hp/2-3,6,6);R_(g,'#d9dde3',X+Wp/2-2,Y+Hp/2-3,4,2);R_(g,'#bfe6ff',X+Wp/2-1,Y+4,2,8);continue}
+    // rounded pond with sandy shore, depth and lily pads
+    const ell=(pad,c)=>{for(let yy=0;yy<Hp+pad*2;yy++){const ny=(yy-(Hp+pad*2)/2+.5)/((Hp+pad*2)/2);const half=Math.sqrt(Math.max(0,1-ny*ny))*(Wp/2+pad);R_(g,c,X+Wp/2-half|0,Y-pad+yy,half*2|0,1)}};
+    ell(3,'#c9b986');ell(2,'#a8996a');ell(1,'#2a5f8f');ell(-1,'#2f74b5');ell(-3,'#3d8fd1');
+    for(let i=0;i<w*2;i++){const lx=X+4+srand()*(Wp-12)|0,ly=Y+4+srand()*(Hp-10)|0;R_(g,'#2e7d3a',lx,ly,5,3);R_(g,'#4caf50',lx,ly,4,2);R_(g,'#3d8fd1',lx+2,ly+1,1,1);if(srand()<.4){R_(g,'#ff9ec4',lx+1,ly-1,2,2);R_(g,'#fff',lx+1,ly-1,1,1)}}
+    for(let i=0;i<5;i++){const rx=X+(srand()<.5?1:Wp-4),ry=Y+2+(srand()*(Hp-6)|0);R_(g,'#3b7a2a',rx,ry,1,5);R_(g,'#3b7a2a',rx+2,ry+1,1,4);R_(g,'#7a4f2a',rx,ry-1,1,2)}}
+  for(const L of G.fences){const X=L.x*T,Y=L.y*T;
     for(let i=0;i<16;i++){const gate=i>=7&&i<9;if(!(gate&&L.north))fence(g,X+i*T,Y+13*T);if(!(gate&&!L.north))fence(g,X+i*T,Y)}
     for(let j=0;j<14;j++){fence(g,X,Y+j*T,1);fence(g,X+15*T,Y+j*T,1)}}
-  for(const [x,y,w] of G.stalls){const X=x*T,Y=y*T;const col=['#d92b45','#2e6fd1','#16924a','#e0a400'][(x+y)%4];
-    g.fillStyle='#1d1b22';g.fillRect(X-1,Y+T-1,w*T+2,T+2);g.fillStyle='#a8763e';g.fillRect(X,Y+T,w*T,T);g.fillStyle='#8a5a2a';g.fillRect(X,Y+2*T-3,w*T,3);
-    g.fillStyle='#1d1b22';g.fillRect(X-1,Y-1,w*T+2,T-2);for(let i=0;i<w*T;i+=6){g.fillStyle=(i/6)%2?'#fff':col;g.fillRect(X+i,Y,6,T-4)}
-    g.fillStyle='#ffcc2e';g.fillRect(X+3,Y+T+3,4,4);g.fillStyle='#e8414f';g.fillRect(X+10,Y+T+4,4,3);g.fillStyle='#7fc25a';g.fillRect(X+20,Y+T+3,5,4)}
-  for(const [tx,ty] of G.trees){const x=tx*T+8,y=ty*T+14;
-    g.fillStyle='rgba(0,0,0,.22)';g.fillRect(x-7,y,15,3);g.fillStyle='#6b4a2a';g.fillRect(x-1,y-5,3,6);
-    const dark=v===4?'#2e5f3a':'#2f7a35',mid=v===4?'#3f7a4a':'#3f9844';g.fillStyle='#1d1b22';g.fillRect(x-8,y-15,17,11);
-    g.fillStyle=dark;g.fillRect(x-7,y-14,15,9);g.fillRect(x-5,y-17,11,3);g.fillStyle=mid;g.fillRect(x-5,y-14,9,5);g.fillStyle='#5cb85c';g.fillRect(x-3,y-15,3,2)}
-  // lamp posts
-  for(let x=6;x<W;x+=12){g.fillStyle='#1d1b22';g.fillRect(x*T,BAND0*T+2,2,14);g.fillRect(x*T-2,BAND0*T,6,3);g.fillStyle='#ffe27a';g.fillRect(x*T-1,BAND0*T+1,4,1)}
-  // gender houses
-  ['#2563eb','#d92b45','#16924a'].forEach((c,i)=>{const X=(32+i*2)*T,Y=BAND0*T;const im=new Image();im.src=houseURL(c);im.onload=()=>{g.imageSmoothingEnabled=false;g.drawImage(im,X,Y,2*T,2*T)}});
-  // notice board
-  {const X=40*T,Y=BAND0*T;g.fillStyle='#1d1b22';g.fillRect(X+1,Y+1,14,12);g.fillRect(X+3,Y+12,2,8);g.fillRect(X+11,Y+12,2,8);g.fillStyle='#a8763e';g.fillRect(X+2,Y+2,12,10);g.fillStyle='#fff';g.fillRect(X+4,Y+4,4,3);g.fillRect(X+9,Y+5,3,4);g.fillStyle='#ffe27a';g.fillRect(X+4,Y+8,4,2)}
-  // signposts at the ends
-  for(const sx of [1,73]){const X=sx*T,Y=(BAND0-1)*T;g.fillStyle='#1d1b22';g.fillRect(X+6,Y+2,3,14);g.fillRect(X,Y,16,7);g.fillStyle='#c99a5b';g.fillRect(X+1,Y+1,14,5)}
+  for(const [x,y,w] of G.stalls)stall(g,x*T,y*T,w);
+  const kinds=v===4?[1,1,0,2]:v>=8?[0,2,0,0]:v===5?[0,0,2,1]:[0,0,0,1,2,3];
+  for(const [tx,ty] of G.trees)tree(g,tx*T+8,ty*T+14,kinds[srand()*kinds.length|0],v);
+  for(let x=6;x<W;x+=12)lamp(g,x*T,BAND0*T);
+  ['#2563eb','#d92b45','#16924a'].forEach((c,i)=>artHouse(g,(32+i*2)*T,BAND0*T,c));
+  {const X=40*T,Y=BAND0*T;R_(g,OUT,X,Y-2,16,3);R_(g,'#8e3b2a',X+1,Y-1,14,1);R_(g,OUT,X+1,Y+1,14,12);R_(g,OUT,X+3,Y+12,2,8);R_(g,OUT,X+11,Y+12,2,8);R_(g,'#a8763e',X+2,Y+2,12,10);R_(g,'#c99a5b',X+2,Y+2,12,1);
+    R_(g,'#fff',X+3,Y+4,4,4);R_(g,'#b9c3d6',X+3,Y+5,4,1);R_(g,'#fff6c9',X+8,Y+3,5,5);R_(g,'#d92b45',X+10,Y+3,1,1);R_(g,'#ffe27a',X+4,Y+9,6,2);R_(g,'#8a5a2a',X+4,Y+13,1,7);R_(g,'#8a5a2a',X+12,Y+13,1,7)}
+  for(const sx of [1,73]){const X=sx*T,Y=(BAND0-1)*T;R_(g,OUT,X+6,Y+2,4,14);R_(g,'#8a5a2a',X+7,Y+3,2,13);R_(g,OUT,X-1,Y-1,18,8);R_(g,'#c99a5b',X,Y,16,6);R_(g,'#e2b97a',X,Y,16,1);R_(g,'#a8763e',X,Y+5,16,1);
+    if(sx===73){R_(g,OUT,X+16,Y+1,2,4)}else{R_(g,OUT,X-2,Y+1,2,4)}}
+}
+function building(g,B){const [fl,ln,pat]=FLOOR[B.ty];const X=B.x*T,Y=B.y*T,Wd=B.w*T,Hd=B.h*T;
+  floor(g,X,Y,Wd,Hd,fl,pat);
+  // ambient shadow inside the walls
+  for(let i=0;i<4;i++){g.fillStyle=`rgba(0,0,0,${.16-i*.035})`;g.fillRect(X+T+i,Y+T+i,Wd-2*T-2*i,1);g.fillRect(X+T+i,Y+T+i,1,Hd-2*T-2*i)}
+  const isH=B.ty==='haus';const wall=isH?'#f1e3c2':B.ty==='schule'?'#d9b48a':B.ty==='laden'?'#e7c9d6':'#e3eef0';const roof=isH?'#b34a2e':B.ty==='schule'?'#3b5f9e':B.ty==='laden'?'#8e3b6a':'#2f6f78';
+  R_(g,OUT,X,Y,Wd,T);R_(g,OUT,X,Y+Hd-T,Wd,T);R_(g,OUT,X,Y,T,Hd);R_(g,OUT,X+Wd-T,Y,T,Hd);
+  const wallSeg=(x,y,w,h,horiz)=>{R_(g,wall,x,y,w,h);R_(g,shade(wall.startsWith('#')?wall:'#ffffff',1.08),x,y,w,1);R_(g,shade(wall,.82),x,y+h-1,w,1);
+    if(isH){g.fillStyle='#6b4226';if(horiz){for(let i=x;i<x+w;i+=12)g.fillRect(i,y,2,h);g.fillRect(x,y+h/2|0,w,1)}else{for(let j=y;j<y+h;j+=12)g.fillRect(x,j,w,2);g.fillRect(x+w/2|0,y,1,h)}}
+    else{g.fillStyle=shade(wall,.88);if(horiz){for(let j=0;j<h;j+=4)for(let i=(j/4%2)*4;i<w;i+=8)g.fillRect(x+i,y+j,1,4);for(let j=4;j<h;j+=4)g.fillRect(x,y+j,w,1)}else{for(let j=0;j<h;j+=4){g.fillRect(x,y+j,w,1);g.fillRect(x+((j/4%2)?3:9),y+j,1,4)}}}};
+  wallSeg(X+1,Y+1,Wd-2,T-2,1);wallSeg(X+1,Y+Hd-T+1,Wd-2,T-2,1);wallSeg(X+1,Y+1,T-2,Hd-2,0);wallSeg(X+Wd-T+1,Y+1,T-2,Hd-2,0);
+  // roof on the far wall: shingle rows with ridge and gutter
+  const rY=B.north?Y:Y+Hd-T;R_(g,roof,X+1,rY+1,Wd-2,T-2);for(let r=0;r<3;r++){const yy=rY+2+r*4;g.fillStyle=shade(roof,1.18-r*.08);for(let x=X+2+(r%2)*3;x<X+Wd-3;x+=6)g.fillRect(x,yy,4,2);g.fillStyle=shade(roof,.72);g.fillRect(X+1,yy+3,Wd-2,1)}
+  R_(g,shade(roof,1.35),X+1,rY+1,Wd-2,1);R_(g,'rgba(0,0,0,.25)',X+1,rY+T-2,Wd-2,1);
+  // chimney
+  if(isH){const cx=X+Wd-T*2.5|0;R_(g,OUT,cx-1,rY-3,8,8);R_(g,'#9a5a3a',cx,rY-2,6,6);R_(g,'#c47b52',cx,rY-2,6,1);R_(g,'#5c3a26',cx+1,rY-2,4,1)}
+  // windows with frames, cross and shine + flower boxes on houses
+  for(let j=3;j<B.h-2;j+=3)for(const wx of [X+4,X+Wd-12]){const wy=Y+j*T+3;R_(g,OUT,wx-1,wy-1,10,10);R_(g,'#fff6d6',wx,wy,8,8);R_(g,'#6fb8e8',wx+1,wy+1,6,6);R_(g,'#a9dcff',wx+1,wy+1,3,2);R_(g,'#fff',wx+1,wy+1,1,1);R_(g,'#fff6d6',wx+4,wy+1,1,6);R_(g,'#fff6d6',wx+1,wy+4,6,1);
+    if(isH){R_(g,'#7a4f2a',wx-1,wy+8,10,2);R_(g,'#e8414f',wx,wy+7,2,1);R_(g,'#ffcc2e',wx+3,wy+7,2,1);R_(g,'#ff8fb0',wx+6,wy+7,2,1)}}
+  // door: frame, step and mat
+  const dX=X+B.door*T,dY=B.north?Y+Hd-T:Y;floor(g,dX,dY,2*T,T,fl,pat);R_(g,OUT,dX-1,dY,1,T);R_(g,OUT,dX+2*T,dY,1,T);
+  const mY=B.north?dY+T-5:dY+1;R_(g,'#8a5a2a',dX+3,mY,2*T-6,4);R_(g,'#b5834a',dX+4,mY+1,2*T-8,2);R_(g,'#d9a35f',dX+5,mY+1,2,1);
+  // a few floor details inside: rugs in houses, desks in the school
+  if(isH){const rx=X+T+5,ry=Y+Hd/2-8|0;R_(g,OUT,rx-1,ry-1,22,14);R_(g,'#a63d2a',rx,ry,20,12);R_(g,'#e2b04a',rx+2,ry+2,16,8);R_(g,'#a63d2a',rx+4,ry+4,12,4)}
 }
 function floor(g,X,Y,Wd,Hd,fl,pat){
-  g.fillStyle=fl;g.fillRect(X,Y,Wd,Hd);const d=shade(fl,.88),l=shade(fl,1.08);
-  if(pat==='planks'){g.fillStyle=d;for(let y=0;y<Hd;y+=6){g.fillRect(X,Y+y,Wd,1);for(let x=((y/6)%2)*12;x<Wd;x+=24)g.fillRect(X+x,Y+y,1,6)}}
-  if(pat==='tiles'){g.fillStyle=d;for(let y=0;y<Hd;y+=12)g.fillRect(X,Y+y,Wd,1);for(let x=0;x<Wd;x+=12)g.fillRect(X+x,Y,1,Hd)}
-  if(pat==='cobble'){for(let y=0;y<Hd;y+=5)for(let x=(y/5%2)*3;x<Wd;x+=6){g.fillStyle=srand()<.5?d:l;g.fillRect(X+x,Y+y,5,4)}}
-  if(pat==='meadow'){for(let i=0;i<Wd*Hd/14;i++){g.fillStyle=srand()<.7?d:l;g.fillRect(X+srand()*Wd|0,Y+srand()*Hd|0,1,2)}for(let i=0;i<90;i++){g.fillStyle=['#fff','#ffd84a','#ff6fa0','#8fd3ff'][i%4];g.fillRect(X+srand()*Wd|0,Y+srand()*Hd|0,2,2)}}
-  if(pat==='straw'){for(let i=0;i<Wd*Hd/9;i++){g.fillStyle=srand()<.5?d:l;g.fillRect(X+srand()*Wd|0,Y+srand()*Hd|0,3,1)}}
+  g.fillStyle=fl;g.fillRect(X,Y,Wd,Hd);const d=shade(fl,.88),dd=shade(fl,.8),l=shade(fl,1.08);
+  if(pat==='planks'){for(let y=0;y<Hd;y+=6){R_(g,dd,X,Y+y,Wd,1);R_(g,l,X,Y+y+1,Wd,1);for(let x=((y/6)%3)*8;x<Wd;x+=24){R_(g,dd,X+x,Y+y,1,6);R_(g,d,X+x+5,Y+y+3,3,1)}}}
+  if(pat==='tiles'){for(let y=0;y<Hd;y+=8)for(let x=0;x<Wd;x+=8){R_(g,((x+y)/8)%2?fl:shade(fl,.95),X+x,Y+y,8,8);R_(g,l,X+x,Y+y,7,1);R_(g,d,X+x+7,Y+y,1,8);R_(g,d,X+x,Y+y+7,8,1)}}
+  if(pat==='cobble'){for(let y=0;y<Hd;y+=5)for(let x=(y/5%2)*3-3;x<Wd;x+=6){const c=[fl,d,l][srand()*3|0];R_(g,c,X+x+1,Y+y+1,4,3);R_(g,shade(fl,1.15),X+x+1,Y+y+1,3,1);R_(g,dd,X+x+1,Y+y+4,5,1)}}
+  if(pat==='meadow'){for(let i=0;i<Wd*Hd/12;i++){R_(g,srand()<.7?d:l,X+srand()*Wd|0,Y+srand()*Hd|0,1,2)}for(let i=0;i<110;i++){const fx=X+srand()*(Wd-2)|0,fy=Y+srand()*(Hd-3)|0,c=['#fff','#ffd84a','#ff6fa0','#8fd3ff','#c9a0ff'][i%5];R_(g,dd,fx+1,fy+2,1,2);R_(g,c,fx,fy,3,1);R_(g,c,fx+1,fy-1,1,3);R_(g,'#ffcc2e',fx+1,fy,1,1)}}
+  if(pat==='straw'){for(let i=0;i<Wd*Hd/7;i++){const x=X+srand()*Wd|0,y=Y+srand()*Hd|0;R_(g,srand()<.5?d:l,x,y,3,1);if(srand()<.2)R_(g,dd,x+1,y+1,2,1)}for(let i=0;i<6;i++){const x=X+8+srand()*(Wd-24)|0,y=Y+8+srand()*(Hd-20)|0;R_(g,OUT,x-1,y-1,12,9);R_(g,'#e6c65a',x,y,10,7);R_(g,'#c9a63a',x,y+3,10,1);R_(g,'#f6dd84',x,y,10,1)}}
 }
-function fence(g,X,Y,vert){g.fillStyle='#1d1b22';g.fillRect(X+6,Y+2,4,13);g.fillStyle='#a8763e';g.fillRect(X+7,Y+3,2,11);g.fillStyle='#8a5a2a';if(vert)g.fillRect(X+7,Y,2,16);else{g.fillRect(X,Y+6,16,2);g.fillRect(X,Y+11,16,2)}}
+function fence(g,X,Y,vert){if(vert){R_(g,OUT,X+6,Y,4,16);R_(g,'#a8763e',X+7,Y,2,16);R_(g,'#c99a5b',X+7,Y,1,16);R_(g,OUT,X+5,Y+6,6,5);R_(g,'#8a5a2a',X+6,Y+7,4,3);return}
+  R_(g,OUT,X,Y+5,16,4);R_(g,OUT,X,Y+10,16,4);R_(g,'#a8763e',X,Y+6,16,2);R_(g,'#a8763e',X,Y+11,16,2);R_(g,'#c99a5b',X,Y+6,16,1);R_(g,'#c99a5b',X,Y+11,16,1);
+  R_(g,OUT,X+6,Y+1,5,15);R_(g,'#b5834a',X+7,Y+2,3,13);R_(g,'#d9a35f',X+7,Y+2,1,13);R_(g,'#e6c08a',X+7,Y+2,3,1);R_(g,'rgba(0,0,0,.2)',X+6,Y+15,6,2)}
+function stall(g,X,Y,w){const col=['#d92b45','#2e6fd1','#16924a','#e0a400'][(X/T+Y/T)%4|0];const Wd=w*T;
+  R_(g,'rgba(0,0,0,.22)',X+1,Y+2*T,Wd,3);R_(g,OUT,X-1,Y+T-1,Wd+2,T+2);R_(g,'#a8763e',X,Y+T,Wd,T);R_(g,'#c99a5b',X,Y+T,Wd,2);R_(g,'#8a5a2a',X,Y+2*T-3,Wd,3);for(let i=4;i<Wd;i+=8)R_(g,'#8a5a2a',X+i,Y+T+3,1,T-6);
+  const goods=[['#ffcc2e','#e0a400'],['#e8414f','#a8202f'],['#7fc25a','#3f8a2c'],['#ff9a3c','#c96a1c'],['#b07cff','#7a4fc4']];
+  for(let i=0;i<w*3;i++){const [a,b]=goods[(i+X)%goods.length];const gx=X+2+i*5,gy=Y+T+4;R_(g,b,gx,gy+1,4,3);R_(g,a,gx,gy,4,2);R_(g,'#fff',gx+1,gy,1,1)}
+  R_(g,OUT,X-2,Y-2,Wd+4,T-1);for(let i=0;i<Wd+2;i+=6){R_(g,(i/6)%2?'#fff6e6':col,X-1+i,Y-1,6,T-4)}R_(g,'rgba(0,0,0,.18)',X-1,Y+T-7,Wd+2,2);
+  for(let i=0;i<Wd+2;i+=6){R_(g,OUT,X-1+i,Y+T-5,6,2);R_(g,(i/6)%2?'#fff6e6':col,X+i,Y+T-5,4,2)}
+  R_(g,OUT,X-1,Y-2,2,2*T);R_(g,OUT,X+Wd-1,Y-2,2,2*T)}
+function tree(g,x,y,kind,v){const pal=v===4?['#1f4a2c','#2e5f3a','#3f7a4a','#5f9a66']:v===9?['#24502a','#2f6b35','#3f8a44','#6bbf5c']:['#1f5a28','#2f7a35','#3f9844','#6fc25c'];
+  R_(g,'rgba(0,0,0,.22)',x-8,y,17,3);R_(g,'rgba(0,0,0,.12)',x-6,y+3,13,1);
+  if(kind===1){// pine
+    R_(g,OUT,x-1,y-6,4,7);R_(g,'#6b4a2a',x,y-5,2,6);for(let r=0;r<4;r++){const w=13-r*3,yy=y-8-r*5;R_(g,OUT,x-w/2-1|0,yy-1,w+2,6);R_(g,pal[1],x-w/2|0,yy,w,4);R_(g,pal[2],x-w/2+1|0,yy,w-4,2);R_(g,pal[0],x-w/2|0,yy+3,w,1)}
+    R_(g,OUT,x-1,y-29,3,3);R_(g,pal[2],x,y-28,1,2);if(v===4){R_(g,'#fff',x-4,y-23,5,1);R_(g,'#fff',x-5,y-13,6,1)}return}
+  if(kind===2){// bush with berries
+    R_(g,OUT,x-7,y-8,15,9);R_(g,OUT,x-5,y-10,11,2);R_(g,pal[1],x-6,y-7,13,7);R_(g,pal[1],x-4,y-9,9,2);R_(g,pal[2],x-4,y-7,8,3);R_(g,pal[3],x-3,y-8,3,1);R_(g,pal[0],x-6,y-1,13,1);
+    for(let i=0;i<4;i++)R_(g,['#e8414f','#5b8cff','#fff'][v%3],x-4+(srand()*9|0),y-6+(srand()*5|0),1,1);return}
+  // round leafy tree (optionally with fruit/blossom)
+  R_(g,OUT,x-2,y-7,5,8);R_(g,'#6b4a2a',x-1,y-6,3,7);R_(g,'#8a6038',x-1,y-6,1,7);R_(g,'#6b4a2a',x-3,y,2,1);R_(g,'#6b4a2a',x+2,y,2,1);
+  const blob=(cx,cy,r,c)=>{for(let yy=-r;yy<=r;yy++){const hw=Math.round(Math.sqrt(r*r-yy*yy));R_(g,c,cx-hw,cy+yy,hw*2+1,1)}};
+  const cy=y-14;blob(x,cy,9,OUT);blob(x-5,cy+2,6,OUT);blob(x+5,cy+2,6,OUT);blob(x,cy,8,pal[1]);blob(x-5,cy+2,5,pal[1]);blob(x+5,cy+2,5,pal[1]);
+  blob(x-1,cy-2,5,pal[2]);blob(x-4,cy+1,3,pal[2]);R_(g,pal[0],x-9,cy+6,19,2);R_(g,pal[0],x+3,cy+3,5,2);
+  R_(g,pal[3],x-4,cy-5,3,1);R_(g,pal[3],x-5,cy-4,2,1);R_(g,pal[3],x+1,cy-6,2,1);
+  for(let i=0;i<10;i++)R_(g,srand()<.5?pal[0]:pal[3],x-7+(srand()*14|0),cy-6+(srand()*12|0),1,1);
+  if(kind===3||(srand()<.2&&v!==4)){const fc=v===6?'#ffb3cf':['#e8414f','#ffcc2e','#ff9ec4'][srand()*3|0];for(let i=0;i<6;i++){const fx=x-6+(srand()*12|0),fy=cy-5+(srand()*10|0);R_(g,fc,fx,fy,2,2);R_(g,'#fff',fx,fy,1,1)}}}
+function lamp(g,X,Y){R_(g,'rgba(0,0,0,.2)',X-2,Y+16,7,2);R_(g,OUT,X,Y+3,3,14);R_(g,'#3a3a46',X+1,Y+4,1,12);R_(g,OUT,X-2,Y+15,7,2);
+  R_(g,OUT,X-3,Y-4,9,8);R_(g,'#ffe27a',X-2,Y-3,7,6);R_(g,'#fff6c9',X-1,Y-2,2,3);R_(g,OUT,X-3,Y-1,9,1);R_(g,OUT,X+1,Y-3,1,6);R_(g,OUT,X-2,Y-6,7,2)}
+function artHouse(g,X,Y,c){// 32x32 article house
+  R_(g,'rgba(0,0,0,.25)',X+2,Y+30,30,3);R_(g,OUT,X+3,Y+12,26,19);R_(g,'#f4ecd2',X+4,Y+13,24,17);R_(g,'#fffaf0',X+4,Y+13,24,1);R_(g,'#d9cfb4',X+4,Y+29,24,1);
+  for(let r=0;r<6;r++){const w=30-r*4;R_(g,OUT,X+16-w/2-1,Y+12-r*2-1,w+2,3);R_(g,c,X+16-w/2,Y+12-r*2,w,2)}R_(g,shade(c,1.3),X+6,Y+11,20,1);R_(g,shade(c,1.3),X+10,Y+7,12,1);R_(g,shade(c,.7),X+2,Y+13,28,1);
+  R_(g,OUT,X+13,Y+19,7,12);R_(g,c,X+14,Y+20,5,11);R_(g,shade(c,1.25),X+14,Y+20,5,1);R_(g,'#ffcc2e',X+17,Y+25,1,1);
+  for(const wx of [X+6,X+22]){R_(g,OUT,wx-1,Y+16,6,6);R_(g,'#8fd3ff',wx,Y+17,4,4);R_(g,'#fff',wx,Y+17,1,1)}}
+
 
 /* ================= villagers & entities ================= */
 let ENTS=[],TEACH=[];
@@ -563,6 +660,23 @@ function target(){
   if(!t)t=goalTarget();if(!t)return null;
   return Math.hypot(t.x-P.x,(t.t?entY(t):t.y)-P.y)>40?t:null;
 }
+const CRIT=[];let CLOUDS=null;
+function ambient(lw,lh){const night=isNight();const h=S.clock/60;
+  // drifting cloud shadows
+  if(!CLOUDS){CLOUDS=[];for(let i=0;i<6;i++)CLOUDS.push({x:Math.random()*W*T,y:Math.random()*H*T,r:30+Math.random()*40})}
+  if(!night){p.fillStyle='rgba(20,30,60,.045)';for(const c of CLOUDS){c.x=(c.x+0.05)%(W*T+120);const cx=c.x-60,cy=c.y;if(cx<camX-c.r*2||cx>camX+lw+c.r*2)continue;for(let k=0;k<3;k++){const ox=k*c.r*.6-c.r*.6,r=c.r*(k===1?1:.7);for(let yy=-r;yy<r;yy+=2){const hw=Math.sqrt(r*r-yy*yy)*1.3;p.fillRect(Math.round(cx+ox-hw),Math.round(cy+yy*.6),Math.round(hw*2),2)}}}}
+  // water shimmer
+  const sp=Math.floor(tm*3);for(const [x,y,w,hh,ft] of VG.ponds){if(ft)continue;for(let k=0;k<w*2;k++){const sx=x*T+4+((k*37+sp*13)%(w*T-8)),sy=y*T+4+((k*23+sp*7)%(hh*T-8));if(((k+sp)%3)===0){p.fillStyle='#e9f6ff';p.fillRect(sx,sy,2,1)}}}
+  if(VG.v===5){p.fillStyle='#ffffff';for(let k=0;k<30;k++){const sx=((k*97+Math.floor(tm*20))%(W*T)),sy=H*T-20+((k*13)%16);if(((k+sp)%4)===0)p.fillRect(sx,sy,3,1)}}
+  // fountain spray
+  for(const [x,y,w,hh,ft] of VG.ponds){if(!ft)continue;const cx=x*T+w*T/2,cy=y*T+hh*T/2;for(let k=0;k<8;k++){const ph=(tm*1.5+k/8)%1;const ang=k/8*6.28;p.fillStyle=k%2?'#bfe6ff':'#ffffff';p.fillRect(Math.round(cx+Math.cos(ang)*ph*8),Math.round(cy-6-Math.sin(ph*3.14)*9+ph*4),1,2)}}
+  // butterflies by day, fireflies at night
+  if(CRIT.length<14)CRIT.push({x:camX+Math.random()*lw,y:camY+Math.random()*lh,a:Math.random()*6.28,c:['#fff','#ffd84a','#ff8fb0','#8fd3ff'][CRIT.length%4]});
+  for(const c of CRIT){c.a+=(Math.random()-.5)*.4;c.x+=Math.cos(c.a)*.35;c.y+=Math.sin(c.a)*.25;if(c.x<camX-20||c.x>camX+lw+20||c.y<camY-20||c.y>camY+lh+20){c.x=camX+Math.random()*lw;c.y=camY+Math.random()*lh}
+    const X=Math.round(c.x),Y=Math.round(c.y);
+    if(night){const on=(Math.sin(tm*3+c.a*5)+1)/2;p.globalAlpha=on;p.fillStyle='#fff7a8';p.fillRect(X,Y,1,1);p.globalAlpha=on*.35;p.fillRect(X-1,Y,3,1);p.fillRect(X,Y-1,1,3);p.globalAlpha=1}
+    else if(h>7&&h<19){const f=Math.floor(tm*10+c.a)%2;p.fillStyle=c.c;if(f){p.fillRect(X-2,Y,2,1);p.fillRect(X+1,Y,2,1);p.fillRect(X-1,Y+1,1,1);p.fillRect(X+1,Y+1,1,1)}else{p.fillRect(X-1,Y,1,2);p.fillRect(X+1,Y,1,2)}p.fillStyle='#3a2a1a';p.fillRect(X,Y,1,2)}}
+}
 function render(){
   const lw=low.width,lh=low.height,Wp=W*T,Hp=H*T;
   camX=Math.round(lw>=Wp?(Wp-lw)/2:Math.max(0,Math.min(Wp-lw,P.x-lw/2)));
@@ -580,7 +694,7 @@ function render(){
     if(e.t==='obj'){
       const bob=e===NEAR?Math.round(Math.sin(tm*8)):0;const X=Math.round(e.x-SPR/2),Y=Math.round(e.y-SPR/2)-bob;
       if(e.w.place==='markt'){p.fillStyle='#1d1b22';p.fillRect(X+2,Math.round(e.y)+3,SPR-4,7);p.fillStyle='#a8763e';p.fillRect(X+3,Math.round(e.y)+4,SPR-6,5);p.fillStyle='#8a5a2a';p.fillRect(X+3,Math.round(e.y)+6,SPR-6,1)}
-      else{p.fillStyle='rgba(0,0,0,.22)';p.fillRect(X+4,Math.round(e.y+8),SPR-8,2)}
+      else{p.fillStyle='rgba(0,0,0,.22)';p.fillRect(X+5,Math.round(e.y+8),SPR-10,2);p.fillRect(X+3,Math.round(e.y+9),SPR-6,1)}
       const s=sprite(e.w.emo);const flip=e.wander&&e.vx<0;
       if(flip){p.save();p.translate(X+SPR,Y);p.scale(-1,1);p.drawImage(s.g,0,0);if(e.fade>0){p.globalAlpha=e.fade;p.drawImage(s.c,0,0);p.globalAlpha=1}p.restore()}
       else{p.drawImage(s.g,X,Y);if(e.fade>0){p.globalAlpha=e.fade;p.drawImage(s.c,X,Y);p.globalAlpha=1}}
@@ -590,12 +704,20 @@ function render(){
   if(LOCKM)for(const L of VG.lots)if(!lotOpen(L)){const X=L.x*T,Y=L.y*T,Wd=L.w*T,Hd=L.h*T;p.fillStyle='rgba(18,16,28,.6)';p.fillRect(X,Y,Wd,Hd);
     const ey=L.north?Y+Hd-4:Y;for(let x=X;x<X+Wd;x+=8){p.fillStyle=((x-X)/8)%2?'#fff':'#d92b45';p.fillRect(x,ey,8,4)}}
   for(const q of parts){p.fillStyle=q.c;p.fillRect(Math.round(q.x),Math.round(q.y),2,2)}
+  ambient(lw,lh);
   // day / night
-  const h=S.clock/60;let a=0;if(h>=19&&h<21)a=(h-19)/2*.55;else if(h>=21||h<5)a=.55;else if(h>=5&&h<7)a=(7-h)/2*.55;
-  if(a>0){p.setTransform(1,0,0,1,0,0);p.globalCompositeOperation='multiply';p.fillStyle=`rgba(${Math.round(255-a*190)},${Math.round(255-a*170)},${Math.round(255-a*60)},1)`;p.fillRect(0,0,lw,lh);p.globalCompositeOperation='source-over';
-    p.globalAlpha=Math.min(1,a*1.6);p.fillStyle='#ffe27a';for(let x=6;x<W;x+=12){const X=x*T-camX,Y=BAND0*T-camY;p.fillRect(X-2,Y,6,3);p.globalAlpha=Math.min(.35,a*.6);p.fillRect(X-8,Y+3,18,14);p.globalAlpha=Math.min(1,a*1.6)}
-    for(const B of VG.buildings){p.fillStyle='#ffd65a';for(let j=3;j<B.h-2;j+=3){p.fillRect(B.x*T+5-camX,(B.y+j)*T+4-camY,6,7);p.fillRect((B.x+B.w)*T-11-camX,(B.y+j)*T+4-camY,6,7)}}
-    p.globalAlpha=1}
+  const h=S.clock/60;let a=0;if(h>=19&&h<21)a=(h-19)/2*.6;else if(h>=21||h<5)a=.6;else if(h>=5&&h<7)a=(7-h)/2*.6;
+  p.setTransform(1,0,0,1,0,0);
+  const gold=h>=16.5&&h<19.5?Math.sin((h-16.5)/3*Math.PI)*.22:h>=5.5&&h<8?Math.sin((h-5.5)/2.5*Math.PI)*.14:0;
+  if(gold>0){p.globalCompositeOperation='soft-light';p.globalAlpha=gold;p.fillStyle='#ff9a3c';p.fillRect(0,0,lw,lh);p.globalAlpha=1;p.globalCompositeOperation='source-over'}
+  if(a>0){p.globalCompositeOperation='multiply';p.fillStyle=`rgb(${Math.round(255-a*200)},${Math.round(255-a*175)},${Math.round(255-a*70)})`;p.fillRect(0,0,lw,lh);p.globalCompositeOperation='lighter';
+    const glow=(X,Y,r,al)=>{const gr=p.createRadialGradient(X,Y,0,X,Y,r);gr.addColorStop(0,`rgba(255,200,90,${al})`);gr.addColorStop(1,'rgba(255,170,60,0)');p.fillStyle=gr;p.fillRect(X-r,Y-r,r*2,r*2)};
+    for(let x=6;x<W;x+=12){const X=x*T+1-camX,Y=BAND0*T-camY;if(X>-60&&X<lw+60)glow(X,Y,46,a*.75)}
+    for(const B of VG.buildings)for(let j=3;j<B.h-2;j+=3)for(const wx of [B.x*T+8,(B.x+B.w)*T-8]){const X=wx-camX,Y=(B.y+j)*T+7-camY;if(X>-30&&X<lw+30&&Y>-30&&Y<lh+30){glow(X,Y,14,a*.6);p.fillStyle=`rgba(255,214,90,${a*1.4})`;p.fillRect(X-3,Y-3,6,6)}}
+    glow(P.x-camX,P.y-10-camY,30,a*.35);
+    p.globalCompositeOperation='source-over'}
+  // soft vignette
+  {const vg=p.createRadialGradient(lw/2,lh/2,Math.min(lw,lh)*.45,lw/2,lh/2,Math.max(lw,lh)*.75);vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,`rgba(10,8,30,${.22+a*.3})`);p.fillStyle=vg;p.fillRect(0,0,lw,lh)}
   p.setTransform(1,0,0,1,0,0);
   ctx.setTransform(1,0,0,1,0,0);ctx.imageSmoothingEnabled=false;ctx.drawImage(low,0,0,lw,lh,0,0,lw*PX*dpr,lh*PX*dpr);
   ctx.setTransform(dpr,0,0,dpr,0,0);
@@ -607,11 +729,11 @@ function render(){
   {const [x,y]=scr(35*T,BAND0*T-4);tag(x,y,'der · die · das','#fbf7ea','#1d1b22',12,'Article houses: the (masculine · feminine · neuter)');const [bx,by]=scr(40.5*T,BAND0*T-4);tag(bx,by,'Dorfzeitung','#fbf7ea','#1d1b22',12,'Village newspaper')}
   for(const [sx2,txt] of [[1.5,VG.v>0?'← '+VILL[VG.v-1].name:''],[73.5,VG.v<9?VILL[VG.v+1].name+' →':'']]){if(!txt)continue;const [x,y]=scr(sx2*T,(BAND0-1.5)*T);tag(x,y,txt,'#c99a5b','#1d1b22',12,sx2<5?'Road back to '+VILL[VG.v-1].name:'Road on to '+VILL[VG.v+1].name+(S.u>VG.v?'':' (pass the exam first)'))}
   for(const e of vis){
-    if(e.t==='npc'){const [x,y]=scr(e.x,e.y-(e.n.look.hat?26:22));tag(x,y,e.n.name,'#fbf7ea','#1d1b22',13,roleEn(e.n.role));
+    if(e.t==='npc'){const [x,y]=scr(e.x,e.y-(e.n.look.hat?29:25));tag(x,y,e.n.name,'#fbf7ea','#1d1b22',13,roleEn(e.n.role));
       let mark='',bg='#ffcc2e',men='';if(e.n.kind==='teach'&&e.n.ti>CURST){mark='';}else if(e.n.kind==='teach'){const st=tState(e.n);mark=st==='done'?'✓':st==='test'?'💬':'!';bg=st==='done'?'#8fe0a0':st==='test'?'#9fd4ff':'#ffcc2e';men=st==='done'?'Conversation test passed':st==='test'?'Conversation test ready!':'Has new words for you'}
       if(e.n.kind==='elder'&&vReady(VG.v)&&S.u<=VG.v){mark='★';men='Exam ready'}if(e.n.kind==='post'&&due().length){mark='✉';men='Words to review'}if(e.n.kind==='coach'&&GOAL_&&GOAL_.ent===e){mark='!';men='Practice with the coach'}if(S.q&&S.q.got&&S.q.g===e.n.id)mark='✓';
-      if(mark){const [bx,by]=scr(e.x,e.y-(e.n.look.hat?35:31));tag(bx,by-Math.round(Math.sin(tm*5)*2),mark,bg,'#1d1b22',15,men)}
-      if(BUB&&BUB.e===e){const [bx,by]=scr(e.x,e.y-(e.n.look.hat?48:44));tag(bx,by,BUB.txt,'#fff','#1d1b22',13,BUB.en)}}
+      if(mark){const [bx,by]=scr(e.x,e.y-(e.n.look.hat?38:34));tag(bx,by-Math.round(Math.sin(tm*5)*2),mark,bg,'#1d1b22',15,men)}
+      if(BUB&&BUB.e===e){const [bx,by]=scr(e.x,e.y-(e.n.look.hat?51:47));tag(bx,by,BUB.txt,'#fff','#1d1b22',13,BUB.en)}}
     if(e.t==='obj'){const d=Math.hypot(e.x-P.x,e.y-P.y);
       if(known(e.w.k)&&d<56&&!H_){const [x,y]=scr(e.x,e.y+15);tag(x,y,e.w.de,'#fbf7ea',e.w.art==='der'?'#2563eb':e.w.art==='die'?'#d92b45':'#16924a',12,e.w.en)}
       else if(e===NEAR&&!known(e.w.k)){const [x,y]=scr(e.x,e.y-15);tag(x,y,'?','#ffcc2e','#1d1b22',15)}}
@@ -1466,7 +1588,7 @@ function writing(v,back){const w=WRITE[v];if(!w){back?.();return}let busy=false;
       if(pass){S.wr[v]=S.wr[v]||today();meta()}
       $('#wfb').innerHTML=r?`<div class="fb ${pass?'ok':'no'}"><b>${pass?'Gut geschrieben!':'Noch nicht ganz.'}</b> ${r.score!=null?esc(r.score)+' / 100':''}<br><span>${esc(r.feedback||'')}</span>${r.corrected?`<br><b>Korrigiert:</b> ${esc(r.corrected)} ${say(r.corrected)}`:''}</div>`
         :`<div class="fb"><b>Selbst prüfen</b> <span data-en="No automatic correction is available right now. Compare your text with the example, fix what you can, then tick it off.">Gerade gibt es keine automatische Korrektur. Vergleiche deinen Text mit dem Beispiel und verbessere ihn.</span><br><b>Beispiel:</b> ${esc(w.model)}
-          <ul style="margin:6px 0 0 18px;padding:0" data-en="Check: did you answer every part of the task? Is the verb in position 2 (at the end after weil/dass)? Nouns with a capital letter? Right article and endings?"><li>Hast du alle Teile der Aufgabe beantwortet?</li><li>Steht das Verb an Position 2 (nach weil/dass am Ende)?</li><li>Schreibst du Nomen groß?</li><li>Stimmen Artikel und Endungen?</li></ul></div><div class="acts"><button class="btn" data-act="sok">Geprüft und verbessert</button></div>`;
+          ${gcHTML(gcheck(t),t)}<ul style="margin:6px 0 0 18px;padding:0" data-en="Check: did you answer every part of the task? Is the verb in position 2 (at the end after weil/dass)? Nouns with a capital letter? Right article and endings?"><li>Hast du alle Teile der Aufgabe beantwortet?</li><li>Steht das Verb an Position 2 (nach weil/dass am Ende)?</li><li>Schreibst du Nomen groß?</li><li>Stimmen Artikel und Endungen?</li></ul></div><div class="acts"><button class="btn" data-act="sok">Geprüft und verbessert</button></div>`;
       if(pass)$('#wfb').insertAdjacentHTML('beforeend','<div class="acts"><button class="btn" data-act="back">Weiter</button></div>');hud()},
     back:back||closePanel});
   const ta=$('#wt');const up=()=>{$('#wwc').textContent=cnt(ta.value)+' / '+w.min+' Wörter'};ta.addEventListener('input',up);up();ta.focus()}
@@ -1621,10 +1743,15 @@ function speakTask(back,idx){S.sp=S.sp||{};const av=SPEAK.map((p,i)=>i).filter(i
    <div class="acts">${micBtn('🎤 Sprechen')}<button class="btn" data-act="ck">Prüfen</button><button class="btn alt" data-act="nx">Andere Frage</button><button class="btn alt" data-act="back">Zurück</button></div><div id="fbx"></div>`,
    {mic:()=>micToggle(t=>{const a=$('#spk');if(a)a.value=(a.value?a.value+' ':'')+t}),
     nx:()=>speakTask(back,shuffle(av.filter(j=>j!==i))[0]??i),back:back||closePanel,
-    ck:()=>{const t=($('#spk').value||'').trim();const n=(t.match(/\p{L}+/gu)||[]).length;const okN=n>=p.min,okR=new RegExp(p.need,'iu').test(t),eng=/\b(the|and|is|my|i|you|have)\b/i.test(t)&&!/\b(ich|du|ist|und)\b/i.test(t);
-      const good=okN&&okR&&!eng;if(good){S.sp[i]=(S.sp[i]||0)+1;meta()}
-      const tips=[];if(eng)tips.push('Try to answer in German.');if(!okN)tips.push(`Say a bit more – at least ${p.min} words (you have ${n}).`);if(!okR)tips.push('Use the structure from the question – look at the help: '+p.hint);
-      $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Gut gemacht!':'Fast!'}</b>${bil(good?'Gut gemacht!':'Fast!')}${tips.length?'<br><span class="tr" lang="en">'+tips.map(esc).join('<br>')+'</span>':''}<br>Beispiel-Antwort: <b>${esc(p.m)}</b> ${say(p.m)}<br><span class="tr" lang="en" style="font-size:14px">Read the model answer aloud and compare it with yours. This check only looks at length and sentence structure – it can’t spot every mistake.</span></div>`;speak(p.m,NARR)}});
+    ck:async()=>{const t=($('#spk').value||'').trim();if(!t)return;const n=(t.match(/\p{L}+/gu)||[]).length;const okN=n>=p.min,okR=new RegExp(p.need,'iu').test(t),eng=/\b(the|and|is|my|i|you|have)\b/i.test(t)&&!/\b(ich|du|ist|und)\b/i.test(t);
+      let iss=eng?[]:gcheck(t),ai=null;
+      if(SAMPLE&&!eng){$('#fbx').innerHTML='<p class="muted">Einen Moment – deine Antwort wird geprüft…</p>';
+        try{const pr=`You are a kind, precise German teacher. A learner (level ${level(nKnown())}) answered the question "${p.q}" (${p.en}) with:\n«${t}»\nFind real grammar or word mistakes (verb endings, word order, articles and cases, adjective endings, spelling, capital letters on nouns). Ignore missing punctuation. Return only JSON {"ok":true|false,"corrected":"their answer corrected (same meaning)","mistakes":[{"bad":"wrong words exactly as written","good":"correction","why":"one short English explanation"}]}`;
+          ai=await ask('speak',{q:p.q,en:p.en,t,level:level(nKnown())},pr,{cache:false})}catch(err){if(err&&err.code==='not_granted')SAMPLE=null;ai=null}}
+      if(ai&&Array.isArray(ai.mistakes)){const m=ai.mistakes.filter(x=>x&&typeof x.bad==='string'&&typeof x.good==='string').slice(0,6).map(x=>({bad:x.bad.slice(0,80),good:x.good.slice(0,80),why:String(x.why||'').slice(0,200)}));for(const x of m)if(!iss.some(y=>y.bad===x.bad))iss.push(x)}
+      const good=okN&&okR&&!eng&&!iss.length;if(good){S.sp[i]=(S.sp[i]||0)+1;meta()}
+      const tips=[];if(eng)tips.push('Try to answer in German.');if(!okN)tips.push(`Say a bit more – at least ${p.min} words (you have ${n}).`);if(!okR)tips.push('Use the structure from the question – look at the help: '+p.hint);if(iss.length)tips.push(`${iss.length} grammar ${iss.length===1?'mistake':'mistakes'} – see below. Fix ${iss.length===1?'it':'them'} and press Prüfen again.`);
+      $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Gut gemacht!':'Fast!'}</b>${bil(good?'Gut gemacht!':'Fast!')}${tips.length?'<br><span class="tr" lang="en">'+tips.map(esc).join('<br>')+'</span>':''}${good?'<br><span class="tr" lang="en">No mistakes found – your grammar looks right.</span>':''}${gcHTML(iss,ai&&typeof ai.corrected==='string'&&ai.corrected.trim()?'':t)}${ai&&ai.corrected&&iss.length?`<div><b>Verbessert:</b> ${esc(String(ai.corrected).slice(0,400))}</div>`:''}<br>Beispiel-Antwort: <b>${esc(p.m)}</b> ${say(p.m)}<br><span class="tr" lang="en" style="font-size:14px">${ai?'Checked by the teacher AI and the game’s grammar rules.':'The game’s grammar check knows the most common beginner mistakes (verb endings, word order, articles, cases, capital letters, haben/sein). It can’t catch everything – compare with the model answer too.'}</span></div>`;speak(p.m,NARR)}});
   speak(p.q,NARR)}
 // 5. fast listening
 function fastListen(back){const kn=WORDS.filter(w=>known(w.k)&&w.ex&&w.exEn&&w.ex.split(' ').length>=3);const pool=kn.length>=6?kn:WORDS.filter(w=>w.ex&&w.exEn).slice(0,60);
@@ -1643,6 +1770,94 @@ function gramReview(back){const due=grDue().sort((a,b)=>S.gr[a][1]-S.gr[b][1]).s
     for(const i of due){const b=S.gr[i][0];if(res[i]){const nb=Math.min(IV.length-1,b+1);S.gr[i]=[nb,today()+IV[nb]]}else S.gr[i]=[0,today()+1]}
     S.day.gp=(S.day.gp||0)+1;meta();goalBar();
     openPanel(`<h2>Grammatik wiederholen</h2><p class="big">${ok} / ${n}</p><div class="list">${due.map(i=>`<div class="li" style="display:block">${res[i]?'✓':'↻'} ${esc(GRAM[i].t)} <small class="bil">${res[i]?'next review in '+IV[S.gr[i][0]]+(IV[S.gr[i][0]]===1?' day':' days'):'comes back tomorrow – look at the formula again'}</small></div>`).join('')}</div><div class="acts">${grDue().length?'<button class="btn" data-act="re">Weiter wiederholen</button>':''}${due.some(i=>!res[i])?`<button class="btn alt" data-act="l">Formel ansehen</button>`:''}<button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>gramReview(back),l:()=>gbook('l'+due.find(i=>!res[i]),back),back:back||closePanel})}})}
+// ---------- grammar checker for free speaking & writing (rule-based, works offline) ----------
+let GC=null;
+function gcData(){if(GC)return GC;const NOUN=new Map(),NON=new Set(),INF=new Set(),LOW=new Set(),AMB=new Set();for(const w of WORDS)for(const m of String(w.ex||'').matchAll(/\p{L}+/gu))if(m[0]===m[0].toLowerCase())LOW.add(m[0]);
+  for(const w of WORDS){if(w.art){const k=w.base.toLowerCase();if(NOUN.has(k)&&NOUN.get(k).art!==w.art)AMB.add(k);if(!NOUN.has(k))NOUN.set(k,{art:w.art,base:w.base,pl:String(w.pl||'').replace(/^die\s+/,'').split(',')[0].trim()})}
+    else{const d=w.de.toLowerCase();NON.add(d);if(/^[a-zäöüß]+(en|ern|eln)$/.test(d)&&/^to /.test(w.en))INF.add(d)}}
+  const T={sein:['bin','bist','ist','sind','seid','sind'],haben:['habe','hast','hat','haben','habt','haben'],werden:['werde','wirst','wird','werden','werdet','werden'],wissen:['weiß','weißt','weiß','wissen','wisst','wissen'],
+    können:['kann','kannst','kann','können','könnt','können'],müssen:['muss','musst','muss','müssen','müsst','müssen'],wollen:['will','willst','will','wollen','wollt','wollen'],dürfen:['darf','darfst','darf','dürfen','dürft','dürfen'],
+    sollen:['soll','sollst','soll','sollen','sollt','sollen'],mögen:['mag','magst','mag','mögen','mögt','mögen'],möchten:['möchte','möchtest','möchte','möchten','möchtet','möchten']};
+  const IRR=new Map(IVERB.map(v=>[v[0],v]));const PART=new Map();
+  const conjAll=inf=>{if(T[inf])return T[inf];const st=inf.replace(/(e?n)$/,'');const hard=/(t|d|chn|ffn|tm|gn)$/.test(st),sib=/(s|ß|z|x)$/.test(st);
+    let du=st+(hard?'est':sib?'t':'st'),er=st+(hard?'et':'t');const ir=IRR.get(inf);if(ir){er=ir[2];du=/(s|ß|z|x)t$/.test(er)?er:er.replace(/t$/,'st')}
+    const ich=/(ern|eln)$/.test(inf)?st+'e':st+'e';return [ich,du,er,inf,st+(hard?'et':'t'),inf]};
+  const FORM=new Map();const CJ=new Map();
+  for(const inf of new Set([...INF,...Object.keys(T)])){const c=conjAll(inf);CJ.set(inf,c);c.forEach(f=>{if(!FORM.has(f))FORM.set(f,inf)})}
+  for(const v of IVERB){const [aux,p]=v[4].split(' ');PART.set(p,aux)}
+  for(const inf of INF){if(/^(be|ge|er|ver|zer|ent|emp|miss)/.test(inf)||/ieren$/.test(inf))continue;const st=inf.replace(/(e?n)$/,'');{const g='ge'+st+(/(t|d)$/.test(st)?'et':'t');if(!PART.has(g))PART.set(g,'hat?')}}
+  for(const v of IVERB)FORM.set(v[3],v[0]);
+  ['band','teil','schild','see','leiter','tor','steuer','kiefer','gehalt','erbe','golf','moment','junge','single','kunde','flur','verdienst','bauer','pony','gummi','mangel','marsch','service','virus','laster','weise','leiter'].forEach(x=>AMB.add(x));GC={NOUN,NON,INF,T,CJ,FORM,PART,LOW,AMB};return GC}
+const DETS=new Set(['ein','eine','einen','einem','einer','eines','kein','keine','keinen','keinem','keiner','keines','mein','meine','meinen','meinem','meiner','dein','deine','deinen','deinem','deiner','sein','seine','seinen','seinem','seiner','ihr','ihre','ihren','ihrem','ihrer','unser','unsere','unseren','unserem','euer','eure','euren','diese','dieser','diesen','diesem','dieses','jede','jeder','jeden','jedem','die','der','das','den','dem','des','alle','viele','einige','welche']);
+const PRN={ich:0,du:1,er:2,es:2,wir:3,ihr:4};
+const SUBJ=new Set(['ich','du','er','sie','es','wir','ihr','man']);
+const SUBC=new Set(['weil','dass','wenn','ob','obwohl','als','damit','bevor','nachdem','falls']);
+const TIMEW=new Set(['heute','morgen','gestern','jetzt','dann','danach','später','oft','manchmal','immer','hier','dort','leider','vielleicht','zuerst','deshalb','trotzdem','außerdem','abends','morgens','bald','meistens','nachher','vorher','schon','also']);
+const MODAL=new Set(['kann','kannst','können','könnt','muss','musst','müssen','müsst','will','willst','wollen','wollt','darf','darfst','dürfen','dürft','soll','sollst','sollen','sollt','möchte','möchtest','möchten','möchtet','werde','wirst','wird','werden','werdet']);
+const AUXH=['habe','hast','hat','haben','habt','haben'],AUXS=['bin','bist','ist','sind','seid','sind'];
+const DATP=new Set(['mit','von','zu','bei','aus','nach','seit']),AKKP=new Set(['für','durch','gegen','ohne','um']);
+function gcheck(text){const D=gcData();const out=[];const add=(bad,good,why)=>{if(bad!==good&&!out.some(o=>o.bad===bad))out.push({bad,good,why})};
+  const isFin=(t,first)=>(first||t===t.toLowerCase())&&D.FORM.has(t.toLowerCase());
+  for(const sent of String(text).split(/(?<=[.!?])\s+|\n+/)){const clauses=sent.split(/[,;:]/);let ci=0;
+    for(const cl of clauses){const tk=(cl.match(/[\p{L}ß'-]+/gu)||[]);if(!tk.length){ci++;continue}const lo=tk.map(t=>t.toLowerCase());const first0=ci===0;
+      const sub=SUBC.has(lo[0])&&(lo[0]!=='als'||SUBJ.has(lo[1]||''));const join=i=>tk.slice(i).join(' ');
+      // capital letters on nouns
+      tk.forEach((t,i)=>{if(t.length>=3&&t===lo[i]&&D.NOUN.has(t)&&!D.NON.has(t)&&!D.LOW.has(t)&&!D.FORM.has(t)){const n=D.NOUN.get(t);add(t,n.base,`German nouns always start with a capital letter: ${n.base}.`)}});
+      // nicht ein -> kein
+      for(let i=0;i<lo.length-1;i++)if(lo[i]==='nicht'&&/^ein(e|en|em|er|es)?$/.test(lo[i+1])&&i+2<lo.length)add(tk[i]+' '+tk[i+1],'k'+lo[i+1],'Before a noun, say kein (= not a / no), not "nicht ein".');
+      // articles and gender
+      for(let i=0;i<lo.length-1;i++){let j=i+1;if(j<lo.length-1&&tk[j]===lo[j]&&/(e|en|er|es|em)$/.test(lo[j])&&!D.FORM.has(lo[j])&&!DETS.has(lo[j]))j++;const nt=tk[j];if(!nt||nt[0]!==nt[0].toUpperCase())continue;
+        const n=D.NOUN.get(nt.toLowerCase());if(!n||nt!==n.base||D.AMB.has(nt.toLowerCase()))continue;const a=lo[i],g=n.art,plSame=n.pl===n.base;const p=i>0?lo[i-1]:'';
+        const good={der:{der:'der',die:'die',das:'das'},ein:{der:'ein',die:'eine',das:'ein'}};let fix=null,why='';
+        if(DATP.has(p)&&/^(der|die|das|den|dem)$/.test(a)){const r={der:'dem',das:'dem',die:'der'}[g];if(a!==r&&!(a==='den'&&plSame)){fix=r;why=`After „${p}“ always Dativ: der/das → dem, die → der. ${n.base} is a ${g}-word.`}}
+        else if(DATP.has(p)&&/^(ein|eine|einen)$/.test(a)){const r=g==='die'?'einer':'einem';fix=r;why=`After „${p}“ always Dativ: ein → einem, eine → einer.`}
+        else if(AKKP.has(p)&&/^(der|dem)$/.test(a)&&g!=='die'){fix=g==='der'?'den':'das';why=`After „${p}“ always Akkusativ: der → den. ${n.base} is a ${g}-word.`}
+        else if(a==='das'&&g!=='das'&&!plSame&&!DATP.has(p)){fix=g==='der'?'der/den':'die';why=`${n.base} is a ${g}-word, so it is ${g} ${n.base}, not das.`}
+        else if(a==='eine'&&g!=='die'){fix='ein/einen';why=`${n.base} is a ${g}-word: ein ${n.base} (einen ${n.base} as object if it is a der-word). eine is only for die-words.`}
+        else if(a==='ein'&&g==='die'){fix='eine';why=`${n.base} is a die-word, so it is eine ${n.base}.`}
+        else if(a==='einen'&&g!=='der'){fix=g==='die'?'eine':'ein';why=`einen is only for der-words. ${n.base} is a ${g}-word: ${fix} ${n.base}.`}
+        else if(a==='der'&&g==='das'&&!plSame){fix='das';why=`${n.base} is a das-word: das ${n.base}.`}
+        else if(a==='die'&&g!=='die'&&!plSame&&!DATP.has(p)){fix=g==='der'?'der/den':'das';why=`${n.base} is a ${g}-word, so it is ${g} ${n.base}. (die is for die-words and plurals like „die ${n.pl||n.base}“.)`}
+        else if(a==='dem'&&g==='die'&&!DATP.has(p)){fix='der';why=`${n.base} is a die-word: in the Dativ it is der ${n.base}.`}
+        if(fix){const bad=tk.slice(i,j+1).join(' ');add(bad,fix+' '+tk.slice(i+1,j+1).join(' '),why)}}
+      if(sub){// verb at the end in a weil/dass clause
+        let fi=-1;for(let i=2;i<lo.length;i++)if(isFin(tk[i])&&(D.T[D.FORM.get(lo[i])]||MODAL.has(lo[i])||AUXH.includes(lo[i])||AUXS.includes(lo[i])||!D.INF.has(lo[i])||i===2)){fi=i;break}
+        if(fi>0&&fi<lo.length-1&&!(lo.slice(fi+1).every(t=>D.INF.has(t)||D.PART.has(t)||t==='zu'))){const rest=tk.filter((_,i)=>i!==fi);const vb=rest.filter((t,i)=>i>=fi&&(D.INF.has(t.toLowerCase())||D.PART.has(t.toLowerCase())));const nv=rest.filter(t=>!vb.includes(t));
+          add(tk.join(' '),[...nv,...vb,tk[fi]].join(' '),`After „${lo[0]}“ the verb goes to the very END of the clause.`)}
+        else if(fi>0&&fi<lo.length-1&&lo.slice(fi+1).every(t=>D.INF.has(t)||D.PART.has(t))){const vb=tk.slice(fi+1);add(tk.join(' '),[...tk.slice(0,fi),...vb,tk[fi]].join(' '),`After „${lo[0]}“ the conjugated verb (${tk[fi]}) comes last, after ${vb.join(' ')}.`)}
+        ci++;continue}
+      // main clause: subject-verb agreement
+      const agree=(pi,vi)=>{const p=lo[pi],v=lo[vi];if(!(p in PRN))return;if(pi>0&&tk[pi]!==p)return;if(p==='es'&&(vi<pi||D.FORM.get(v)==='sein'))return;if(PRN[p]===2&&/^(werde|habe|könne|müsse|wolle|dürfe|solle|möge|wisse|gehe|komme|sei)$/.test(v))return;if(!isFin(tk[vi],vi===0))return;const inf=D.FORM.get(v);const c=D.CJ.get(inf);if(!c)return;const want=c[PRN[p]];
+        if(v!==want&&c.includes(v)){const bad=vi<pi?tk[vi]+' '+tk[pi]:tk[pi]+' '+tk[vi];const w2=vi===0?want[0].toUpperCase()+want.slice(1):want;const good=vi<pi?w2+' '+tk[pi]:tk[pi]+' '+want;add(bad,good,`With „${p}“ the verb is „${want}“ (${inf}: ich ${c[0]}, du ${c[1]}, er/sie/es ${c[2]}, wir ${c[3]}, ihr ${c[4]}).`)}};
+      for(let k=0;k<lo.length-1;k++)if(/^(und|aber|oder|denn|sondern)$/.test(lo[k])&&lo[k+1] in PRN&&k+2<lo.length)agree(k+1,k+2);
+      // noun subject + verb: Mein Bruder heißt
+      if(lo.length>2&&DETS.has(lo[0])&&!SUBJ.has(lo[3]||'')&&lo[3]!=='Sie'.toLowerCase()&&!/^(welche|welcher|welches|den|dem|des|einen|einem|meinen|deinen|seinen|ihren|unseren)$/.test(lo[0])&&isFin(tk[2])){const n=D.NOUN.get(lo[1]);if(n&&tk[1]===n.base&&n.pl&&n.pl!==n.base){const inf=D.FORM.get(lo[2]),c=D.CJ.get(inf);if(c&&lo[2]===c[3]&&c[2]!==c[3])add(tk.slice(0,3).join(' '),tk[0]+' '+tk[1]+' '+c[2],`${tk[0]} ${tk[1]} is one person/thing (= er/sie/es), so the verb is „${c[2]}“.`)}}
+      // sein/haben + infinitive (Ich bin gehen)
+      {const ai=lo.findIndex((t,i)=>i<=2&&(AUXS.includes(t)||AUXH.includes(t)));if(ai>=0&&ai+1<lo.length&&D.INF.has(lo[ai+1])&&tk[ai+1]===lo[ai+1]&&!DETS.has(lo[ai+1])&&!D.PART.has(lo[ai+1])&&(!/^(ge|be|ent|er|ver|zer|emp|miss)/.test(lo[ai+1])||/^(gehen|geben|gehören|genießen|gewinnen)$/.test(lo[ai+1]))&&lo[ai+1]!=='haben'&&lo[ai+1]!=='sein'){const pi=lo.findIndex(t=>t in PRN);const inf=lo[ai+1],c=D.CJ.get(inf);const pr=pi>=0?PRN[lo[pi]]:2;const ir=IVERB.find(v=>v[0]===inf);
+        add(tk[ai]+' '+tk[ai+1],c?c[pr]:inf,`Don’t use ${tk[ai]} with an infinitive. Present: „${c?c[pr]:inf}“. Past (Perfekt): ${ir?ir[4].replace(/^(hat|ist)/,m=>m==='hat'?AUXH[pr]:AUXS[pr]):AUXH[pr]+' … ge…t'}.`)}}
+      // object after the verb: Ich sehe den Hund
+      if(lo.length>3&&lo[0] in PRN&&isFin(tk[1])&&!/^(sein|werden|heißen|bleiben)$/.test(D.FORM.get(lo[1])||'')&&!AUXS.includes(lo[1])){for(let i=2;i<lo.length-1;i++){if(DATP.has(lo[i-1])||AKKP.has(lo[i-1])||/^(in|an|auf|über|unter|vor|hinter|neben|zwischen|als|wie)$/.test(lo[i-1]))continue;const n=D.NOUN.get(lo[i+1]);if(!n||tk[i+1]!==n.base||n.art!=='der'||D.AMB.has(lo[i+1]))continue;
+        if(lo[i]==='der')add(tk[i]+' '+tk[i+1],'den '+tk[i+1],`${tk[i+1]} is the object here (the thing the action happens to), so der → den (Akkusativ).`);if(lo[i]==='ein')add(tk[i]+' '+tk[i+1],'einen '+tk[i+1],`${tk[i+1]} is the object (Akkusativ) and a der-word, so ein → einen.`);if(lo[i]==='kein')add(tk[i]+' '+tk[i+1],'keinen '+tk[i+1],`${tk[i+1]} is the object (Akkusativ): kein → keinen.`);break}}
+      // location with wohnen/leben/arbeiten: in einer Stadt
+      if(lo.some(t=>/^(wohn|leb|arbeit)(e|st|t|en|et)$/.test(t)))for(let i=0;i<lo.length-2;i++){if(!/^(in|an|auf)$/.test(lo[i]))continue;const n=D.NOUN.get(lo[i+2]);if(!n||D.AMB.has(lo[i+2]))continue;const a=lo[i+1];const r=n.art==='die'?{eine:'einer',die:'der'}[a]:{einen:'einem',ein:'einem',den:'dem',das:'dem'}[a];
+        if(r)add(tk[i]+' '+tk[i+1]+' '+tk[i+2],tk[i]+' '+r+' '+tk[i+2],`Where? (wohnen, leben, arbeiten) → Dativ after ${lo[i]}: ${n.art==='die'?'eine → einer, die → der':'ein → einem, der/das → dem (in dem = im)'}.`)}
+      if(lo.length>1)agree(0,1);if(lo.length>2){if(!SUBJ.has(lo[0])&&!(tk[0][0]===tk[0][0].toUpperCase()&&D.NOUN.has(lo[0])))agree(2,1);agree(1,0)}
+      // verb in position 2 after a time word
+      let L=TIMEW.has(lo[0])?1:(/^(am|im|um)$/.test(lo[0])&&lo.length>3?2:0);
+      if(L&&first0&&lo.length>L+1&&SUBJ.has(lo[L])&&isFin(tk[L+1])){const sw=[...tk];[sw[L],sw[L+1]]=[sw[L+1],sw[L]];add(tk.slice(0,L+2).join(' '),sw.slice(0,L+2).join(' '),`The verb must be in place 2. You started with „${tk.slice(0,L).join(' ')}“ (place 1), so the verb comes next and the subject after it.`)}
+      // modal / Perfekt bracket
+      const fi=lo.findIndex((t,i)=>i<=2&&(MODAL.has(t)||AUXH.includes(t)||AUXS.includes(t)));
+      if(fi>=0){const md=MODAL.has(lo[fi]);let end=lo.findIndex((t,i)=>i>fi&&/^(und|oder|aber|sondern|denn)$/.test(t));if(end<0)end=lo.length;for(let i=fi+1;i<end-1;i++){const t=lo[i];const isV=md?D.INF.has(t)&&tk[i]===t:D.PART.has(t);if(!isV)continue;const after=lo.slice(i+1,end);if(after.every(x=>D.INF.has(x)||D.PART.has(x)||x==='werden'||x==='worden'))break;
+          const re=[...tk.slice(0,i),...tk.slice(i+1,end),tk[i],...tk.slice(end)];add(tk.slice(0,end).join(' '),re.slice(0,end).join(' '),md?`With ${tk[fi]} the second verb (${tk[i]}) goes to the very end.`:`In the Perfekt the participle (${tk[i]}) goes to the very end.`);break}
+        // haben or sein?
+        const pi=lo.findIndex(t=>t in PRN);if(pi>=0){const pr=PRN[lo[pi]];for(let i=fi+1;i<lo.length;i++){const aux=D.PART.get(lo[i]);if(!aux)continue;
+          if(aux==='ist'&&AUXH.includes(lo[fi]))add(tk[fi],AUXS[pr],`${tk[i]} uses sein in the Perfekt (movement or change): ${lo[pi]} ${AUXS[pr]} … ${tk[i]}.`);
+          if(aux==='hat'&&AUXS.includes(lo[fi])&&pr!==2)add(tk[fi],AUXH[pr],`${tk[i]} uses haben in the Perfekt: ${lo[pi]} ${AUXH[pr]} … ${tk[i]}.`);break}}}
+      ci++}}
+  return out.slice(0,6)}
+const gcFix=(text,iss)=>{let t=String(text);for(const x of iss){if(x.good.includes('/'))continue;const re=new RegExp('(^|[^\\p{L}])'+reEsc(x.bad)+'(?![\\p{L}])','u');t=t.replace(re,(m,a)=>a+x.good)}return t};
+const gcHTML=(iss,text)=>iss.length?`<div class="mist" style="margin-top:6px"><b>Grammatik-Check</b> <small class="bil">(grammar check)</small>${iss.map(x=>`<div style="margin:4px 0"><span class="mx">✗ ${esc(x.bad)}</span> → <span class="my">✓ ${esc(x.good)}</span><br><small lang="en">${esc(x.why)}</small></div>`).join('')}${text&&iss.some(x=>!x.good.includes('/'))?`<div style="margin-top:4px"><b>Verbessert:</b> ${esc(gcFix(text,iss))}</div>`:''}</div>`:'';
+
 // hub
 function trainHub(back){const me=()=>trainHub(back);const gd=grDue().length;
   const B=(a,de,en,main)=>`<button class="btn ${main?'':'alt'} gbi" data-act="${a}">${de} <small class="bil" style="color:#3b3a44;display:block">${en}</small></button>`;

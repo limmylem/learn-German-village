@@ -14,11 +14,11 @@ bitte||please|Ja, bitte!|Yes, please!|||bitte
 danken||to thank|Danke! – Bitte!|Thanks! – You're welcome!|||Danke
 der Mann|die Männer|man; husband|Das ist ein Mann.|That is a man.|👨|platz|Mann
 die Liebe||love|Das ist Liebe.|That is love.|❤️|haus|Liebe
-die Frau||woman / wife|Das ist eine Frau.|That is a woman.|👩|platz|Frau
+die Frau|die Frauen|woman / wife|Das ist eine Frau.|That is a woman.|👩|platz|Frau
 das Haus|die Häuser|house; nach Hause = home|Das ist ein Haus.|That is a house.|🏠|haus|Haus
-das Kind||child|Das ist ein Kind.|That is a child.|🧒|platz|Kind
-der Vater||father|Das ist ein Vater.|That is a father.|👨‍🦳|haus|Vater
-die Mutter||mother|Das ist eine Mutter.|That is a mother.|👩‍🦰|haus|Mutter
+das Kind|die Kinder|child|Das ist ein Kind.|That is a child.|🧒|platz|Kind
+der Vater|die Väter|father|Das ist ein Vater.|That is a father.|👨‍🦳|haus|Vater
+die Mutter|die Mütter|mother|Das ist eine Mutter.|That is a mother.|👩‍🦰|haus|Mutter
 das Geld||money|Das ist Geld.|That is money.|💰|markt|Geld
 die Hand|die Hände|hand|Das ist eine Hand.|That is a hand.|✋|praxis|Hand
 das Auge|die Augen|eye|Das ist ein Auge.|That is an eye.|👁️|praxis|Auge
@@ -136,7 +136,7 @@ am||at the, on the (= an dem)|Wir sehen uns am Abend.|We'll see each other in th
 reden||to talk|Wir müssen reden.|We need to talk.|||reden
 verstehen||to understand|Ich verstehe das nicht.|I don't understand that.|||verstehe
 warten||to wait|Ich warte auf meinen Freund.|I'm waiting for my friend.|||warte
-die Zeit||time|Hast du Zeit?|Do you have time?|⏳|haus|Zeit
+die Zeit|die Zeiten|time|Hast du Zeit?|Do you have time?|⏳|haus|Zeit
 weil||because|Ich bleibe zu Hause, weil es Nacht ist.|I'm staying at home because it's night.|||weil
 schön||beautiful / nice|Das Haus ist schön.|The house is beautiful.|||schön
 jeder||every / each|Jeder Tag ist anders.|Every day is different.|||Jeder
@@ -148,7 +148,7 @@ der Tag|die Tage|day|Ich arbeite jeden Tag.|I work every day.|🌞|natur|Tag
 damit||so that; with it|Ich arbeite, damit ich Geld habe.|I work so that I have money.|||damit
 jemand||someone, somebody|Ist jemand zu Hause?|Is anyone at home?|||jemand
 kennen||to know (be familiar with)|Kennst du Mia?|Do you know Mia?|||Kennst
-das Jahr||year|Ich bin seit einem Jahr hier.|I've been here for a year.|📅|schule|Jahr
+das Jahr|die Jahre|year|Ich bin seit einem Jahr hier.|I've been here for a year.|📅|schule|Jahr
 der Gott|die Götter|God, god|Oh Gott!|Oh God!|||Gott
 nun||now, well|Nun, was machen wir?|Well, what shall we do?|||Nun
 helfen||to help|Kannst du mir helfen?|Can you help me?|||helfen
@@ -187,7 +187,7 @@ fahren||to drive / ride|Ich fahre mit dem Auto.|I'm going by car.|||fahre
 durch||through|Wir gehen durch die Tür.|We go through the door.|||durch
 ob||whether|Weißt du, ob er kommt?|Do you know whether he's coming?|||ob
 raus||out|Raus hier!|Get out of here!|||Raus
-der Mensch||person / human|Jeder Mensch ist anders.|Every person is different.|🧍|platz|Mensch
+der Mensch|die Menschen|person / human|Jeder Mensch ist anders.|Every person is different.|🧍|platz|Mensch
 töten||to kill|Man darf nicht töten.|One must not kill.|||töten
 euer||your (plural)|Ist das euer Auto?|Is that your car?|||euer
 paar||ein paar = a few|Ich habe ein paar Fragen.|I have a few questions.|||paar
@@ -213,9 +213,9 @@ schnell||fast|Das geht schnell.|That's quick.|||schnell
 vorgestern||the day before yesterday|Ich war vorgestern hier.|I was here the day before yesterday.|||vorgestern
 beide||both|Beide sind gut.|Both are good.|||Beide
 natürlich||of course / natural|Natürlich helfe ich dir.|Of course I'll help you.|||Natürlich
-die Nacht||night|Die Nacht ist lang.|The night is long.|🌙|natur|Nacht
+die Nacht|die Nächte|night|Die Nacht ist lang.|The night is long.|🌙|natur|Nacht
 tot||dead|Der Mann ist tot.|The man is dead.|||tot
-der Herr||Mr / gentleman|Guten Tag, Herr Becker.|Hello, Mr Becker.|🎩|platz|Herr
+der Herr|die Herren|Mr / gentleman|Guten Tag, Herr Becker.|Hello, Mr Becker.|🎩|platz|Herr
 später||later|Bis später!|See you later!|||später
 treffen||to meet|Wir treffen uns um drei.|We're meeting at three.|||treffen
 lange||for a long time|Ich warte schon lange.|I've been waiting a long time.|||lange
@@ -224,7 +224,7 @@ spät||late|Es ist schon spät.|It's already late.|||spät
 ach||oh, ah|Ach so! Jetzt verstehe ich.|Oh, I see! Now I understand.|||Ach
 gar||at all; gar nicht = not at all|Das ist gar nicht so schlecht.|That's not bad at all.|||gar
 rufen||to call / shout|Ruf den Hund!|Call the dog!|||Ruf
-die Sache||thing / matter|Das ist eine gute Sache.|That's a good thing.|||Sache
+die Sache|die Sachen|thing / matter|Das ist eine gute Sache.|That's a good thing.|||Sache
 ins||into the (= in das)|Wir gehen ins Haus.|We're going into the house.|||ins
 eins||one|Eins, zwei, drei!|One, two, three!|||Eins
 dort||there|Die Schule ist dort.|The school is there.|||dort
@@ -233,14 +233,14 @@ weiter||further, on|Mach weiter!|Carry on!|||weiter
 niemand||nobody|Niemand ist zu Hause.|Nobody is at home.|||Niemand
 seit||since / for|Ich bin seit zwei Jahren hier.|I've been here for two years.|||seit
 vergessen||to forget|Ich habe es vergessen.|I've forgotten it.|||vergessen
-das Problem||problem|Das ist ein großes Problem.|That's a big problem.|❗|schule|Problem
+das Problem|die Probleme|problem|Das ist ein großes Problem.|That's a big problem.|❗|schule|Problem
 die Ordnung|die Ordnungen|order; in Ordnung = okay|Alles in Ordnung?|Everything okay?|||Ordnung
 vom||from the (= von dem)|Ich komme vom Haus.|I'm coming from the house.|||vom
 davon||of it, from it|Ich möchte mehr davon.|I would like more of it.|||davon
 verdammt||damn|Verdammt, mein Telefon ist weg!|Damn, my phone is gone!|||Verdammt
 dafür||for it|Ich habe keine Zeit dafür.|I have no time for it.|||dafür
 zeigen||to show|Zeig mir das Buch!|Show me the book!|||Zeig
-das Mädchen||girl|Das Mädchen spielt.|The girl is playing.|👧|platz|Mädchen
+das Mädchen|die Mädchen|girl|Das Mädchen spielt.|The girl is playing.|👧|platz|Mädchen
 wegen||because of|Wegen der Arbeit bleiben wir hier.|Because of work we're staying here.|||Wegen
 welcher||which|Welcher Hund ist dein Hund?|Which dog is your dog?|||Welcher
 das Ding|die Dinge|thing|Was ist das für ein Ding?|What kind of thing is that?|||Ding
@@ -248,10 +248,10 @@ sorgen||sich sorgen = to worry|Mach dir keine Sorgen.|Don't worry.|||Sorgen
 hin||there (away from me)|Wo gehst du hin?|Where are you going?|||hin
 meinen||to mean / think|Was meinst du?|What do you think?|||meinst
 rein||in (informal); pure|Komm rein!|Come in!|||rein
-der Abend||evening|Am Abend bin ich zu Hause.|In the evening I'm at home.|🌆|natur|Abend
+der Abend|die Abende|evening|Am Abend bin ich zu Hause.|In the evening I'm at home.|🌆|natur|Abend
 drei||three|Drei Kaffee, bitte.|Three coffees, please.|||Drei
 fühlen||to feel|Ich fühle mich gut.|I feel good.|||fühle
-die Welt||world|Die Welt ist groß.|The world is big.|🌍|schule|Welt
+die Welt|die Welten|world|Die Welt ist groß.|The world is big.|🌍|schule|Welt
 schaffen||to manage, to make it|Du schaffst das!|You can do it!|||schaffst
 weit||wide / loose / far|Die Schule ist weit.|The school is far.|||weit
 unter||under|Der Hund ist unter dem Auto.|The dog is under the car.|||unter
@@ -268,16 +268,16 @@ der Moment|die Momente|moment|Einen Moment, bitte.|One moment, please.|||Moment
 die Ruhe||quiet, peace; in Ruhe lassen = leave alone|Lass mich in Ruhe!|Leave me alone!|||Ruhe
 schauen||to look|Schau mal!|Look!|||Schau
 genug||enough|Ich habe genug Geld.|I have enough money.|||genug
-die Familie||family|Meine Familie ist hier.|My family is here.|👪|haus|Familie
+die Familie|die Familien|family|Meine Familie ist hier.|My family is here.|👪|haus|Familie
 gegen||against / around|Ich komme gegen acht.|I'll come around eight.|||gegen
 setzen||to put; sich setzen = to sit down|Setz dich bitte.|Please sit down.|||Setz
 sonst||otherwise, else|Sonst noch etwas?|Anything else?|||Sonst
-der Bruder||brother|Mein Bruder ist hier.|My brother is here.|👦|haus|Bruder
+der Bruder|die Brüder|brother|Mein Bruder ist hier.|My brother is here.|👦|haus|Bruder
 die Musik||music|Ich höre Musik.|I'm listening to music.|🎵|schule|Musik
 wenig||little / not much|Ich habe wenig Zeit.|I have little time.|||wenig
 dabei||with it, there; at the same time|Ich bin dabei!|I'm in!|||dabei
 erinnern||sich erinnern = to remember|Ich erinnere mich an dich.|I remember you.|||erinnere
-der Sohn||son|Mein Sohn ist acht.|My son is eight.|👦|haus|Sohn
+der Sohn|die Söhne|son|Mein Sohn ist acht.|My son is eight.|👦|haus|Sohn
 anders||different, differently|Heute ist alles anders.|Today everything is different.|||anders
 nah||near|Die Schule ist ganz nah.|The school is very near.|||nah
 die Stunde|die Stunden|hour; lesson|Ich warte eine Stunde.|I'm waiting an hour.|🕐|schule|Stunde
@@ -289,12 +289,12 @@ toll||great|Das sieht toll aus!|That looks great!|||toll
 entschuldigen||to excuse; sich entschuldigen = to apologise|Entschuldigen Sie, wo ist die Schule?|Excuse me, where is the school?|||Entschuldigen
 passen||to fit|Das passt gut.|That fits well.|||passt
 einmal||once|Ich war einmal hier.|I was here once.|||einmal
-die Woche||week|Bis nächste Woche!|See you next week!|🗓️|schule|Woche
+die Woche|die Wochen|week|Bis nächste Woche!|See you next week!|🗓️|schule|Woche
 letzter||last|Das ist der letzte Tag.|That is the last day.|||letzte
 wann||when|Wann kommst du?|When are you coming?|||Wann
 fertig||ready / finished|Ich bin fertig.|I'm finished.|||fertig
 schlecht||bad|Heute geht es mir schlecht.|I feel bad today.|||schlecht
-die Minute||minute|Ich komme in zwei Minuten.|I'm coming in two minutes.|⏱️|schule|Minute
+die Minute|die Minuten|minute|Ich komme in zwei Minuten.|I'm coming in two minutes.|⏱️|schule|Minute
 halt||just (filler); stop!|Das ist halt so.|That's just how it is.|||halt
 allein||alone|Ich bin allein.|I'm alone.|||allein
 beim||at the, while (= bei dem)|Ich bin beim Essen.|I'm having my meal.|||beim
@@ -326,14 +326,14 @@ die Sorge|die Sorgen|worry; keine Sorge = don't worry|Keine Sorge!|Don't worry!|
 schlimm||bad|Das ist nicht so schlimm.|That's not so bad.|||schlimm
 schwer||heavy / difficult|Das Buch ist schwer.|The book is heavy.|||schwer
 das Blut||blood|Er verliert viel Blut.|He's losing a lot of blood.|🩸|praxis|Blut
-der Kopf||head|Mein Kopf ist schwer.|My head is heavy.|🗣️|praxis|Kopf
-der Name||name|Wie ist dein Name?|What is your name?|📛|schule|Name
+der Kopf|die Köpfe|head|Mein Kopf ist schwer.|My head is heavy.|🗣️|praxis|Kopf
+der Name|die Namen|name|Wie ist dein Name?|What is your name?|📛|schule|Name
 der Garten|die Gärten|garden|Wir sind im Garten.|We're in the garden.|||Garten
 landen||to land|Das Schiff landet um zehn.|The ship lands at ten.|||landet
 das Glück||luck; happiness|Viel Glück!|Good luck!|🍀|natur|Glück
 lernen||to learn|Ich lerne jeden Tag.|I learn every day.|||lerne
 retten||to save, to rescue|Er rettet das Kind.|He saves the child.|||rettet
-das Ende||end|Am Ende ist alles gut.|In the end everything is fine.|🔚|schule|Ende
+das Ende|die Enden|end|Am Ende ist alles gut.|In the end everything is fine.|🔚|schule|Ende
 anrufen||to phone|Ich rufe dich morgen an.|I'll call you tomorrow.|||rufe,an
 heiß||hot|Der Kaffee ist heiß!|The coffee is hot!|||heiß
 darauf||on it; for it|Ich freue mich darauf.|I'm looking forward to it.|||darauf
@@ -348,24 +348,24 @@ bisschen||ein bisschen = a little|Ich spreche ein bisschen.|I speak a little.|||
 scheinen||to shine; to seem|Er scheint nett zu sein.|He seems to be nice.|||scheint
 der Kerl|die Kerle|guy, fellow|Er ist ein netter Kerl.|He's a nice guy.|||Kerl
 verrückt||crazy|Bist du verrückt?|Are you crazy?|||verrückt
-die Idee||idea|Gute Idee!|Good idea!|💡|schule|Idee
+die Idee|die Ideen|idea|Gute Idee!|Good idea!|💡|schule|Idee
 bereit||ready|Bist du bereit?|Are you ready?|||bereit
 die Waffe|die Waffen|weapon|Der König hat eine Waffe.|The king has a weapon.|⚔️|platz|Waffe
 der Tod|die Tode|death|Das ist kein Leben und kein Tod.|That is neither life nor death.|||Tod
-die Schwester||sister|Ich habe eine Schwester.|I have a sister.|👧|haus|Schwester
-der Monat||month|Ich bleibe einen Monat.|I'm staying for a month.|||Monat
-die Ahnung||idea / clue|Keine Ahnung!|No idea!|||Ahnung
+die Schwester|die Schwestern|sister|Ich habe eine Schwester.|I have a sister.|👧|haus|Schwester
+der Monat|die Monate|month|Ich bleibe einen Monat.|I'm staying for a month.|||Monat
+die Ahnung|die Ahnungen|idea / clue|Keine Ahnung!|No idea!|||Ahnung
 draußen||outside|Die Kinder spielen draußen.|The children are playing outside.|||draußen
 führen||to lead|Die Straße führt zur Stadt.|The road leads to the town.|||führt
 legen||to lay / put (flat)|Leg das Buch hier hin.|Put the book down here.|||Leg
 ruhen||to rest|Am Abend ruhe ich mich aus.|In the evening I rest.|||ruhe
 ruhig||calm / quiet|Bleib ruhig.|Stay calm.|||ruhig
-der Junge||boy|Der Junge spielt.|The boy is playing.|👦|platz|Junge
+der Junge|die Jungen|boy|Der Junge spielt.|The boy is playing.|👦|platz|Junge
 versprechen||to promise|Ich verspreche es dir.|I promise you.|||verspreche
 der Ruf|die Rufe|reputation; call|Er hat einen guten Ruf.|He has a good reputation.|||Ruf
 die Polizei||police|Ruf die Polizei!|Call the police!|🚓|platz|Polizei
 kümmern||sich kümmern um = to take care of|Ich kümmere mich um den Hund.|I take care of the dog.|||kümmere
-die Tochter||daughter|Ihre Tochter geht zur Schule.|Her daughter goes to school.|👧|haus|Tochter
+die Tochter|die Töchter|daughter|Ihre Tochter geht zur Schule.|Her daughter goes to school.|👧|haus|Tochter
 bestimmt||certainly; definite|Das klappt bestimmt.|That will certainly work.|||bestimmt
 eigen||own|Ich habe ein eigenes Zimmer.|I have my own room.|||eigenes
 fast||almost|Es ist fast acht Uhr.|It's almost eight o'clock.|||fast
@@ -373,14 +373,14 @@ der Plan|die Pläne|plan|Hast du einen Plan?|Do you have a plan?|🗺️|schule|
 fangen||to catch|Der Hund fängt das Spiel.|The dog catches the toy.|||fängt
 runter||down (informal)|Komm runter!|Come down!|||runter
 der Arm|die Arme|arm|Mein Arm ist stark.|My arm is strong.|💪|praxis|Arm
-die Geschichte||story / history|Erzähl mir eine Geschichte!|Tell me a story!|📜|schule|Geschichte
+die Geschichte|die Geschichten|story / history|Erzähl mir eine Geschichte!|Tell me a story!|📜|schule|Geschichte
 hinter||behind|Der Garten ist hinter dem Haus.|The garden is behind the house.|||hinter
 vorbei||over, past|Die Party ist vorbei.|The party is over.|||vorbei
 gerne||gladly, with pleasure|Ich helfe dir gerne.|I am happy to help you.|||gerne
 ziemlich||quite, rather|Es ist ziemlich spät.|It's quite late.|||ziemlich
 dran||on it; du bist dran = it's your turn|Wer ist dran?|Whose turn is it?|||dran
 lachen||to laugh|Wir lachen viel.|We laugh a lot.|||lachen
-der Grund||reason|Aus welchem Grund?|For what reason?|||Grund
+der Grund|die Gründe|reason|Aus welchem Grund?|For what reason?|||Grund
 darum||that's why; around it|Darum bin ich hier.|That's why I'm here.|||Darum
 beten||to pray|Sie betet jeden Abend.|She prays every evening.|||betet
 drin||inside (informal)|Was ist da drin?|What's in there?|||drin
@@ -399,7 +399,7 @@ gewinnen||to win|Wir haben gewonnen!|We won!|||gewonnen
 die Mama|die Mamas|mum|Mama, ich will essen!|Mum, I want to eat!|||Mama
 gefallen||to please (to like)|Die Stadt kann mir gefallen.|I could like the town.|||gefallen
 überhaupt||at all; anyway|Das ist überhaupt nicht schlimm.|That's not bad at all.|||überhaupt
-die Seite||page|Lies Seite zehn.|Read page ten.|||Seite
+die Seite|die Seiten|page|Lies Seite zehn.|Read page ten.|||Seite
 der Ort|die Orte|place|Das ist ein schöner Ort.|This is a lovely place.|||Ort
 frei||free|Ist der Platz frei?|Is this seat free?|||frei
 ernst||serious|Das ist mein Ernst.|I'm serious.|||Ernst
@@ -415,7 +415,7 @@ vermissen||to miss (someone)|Ich vermisse dich.|I miss you.|||vermisse
 endlich||finally|Endlich bist du hier!|Finally you're here!|||Endlich
 etwa||about, roughly|Es dauert etwa eine Stunde.|It takes about an hour.|||etwa
 die Chance|die Chancen|chance|Gib mir noch eine Chance.|Give me another chance.|||Chance
-die Freundin||friend (f)|Mia ist meine Freundin.|Mia is my friend.|||Freundin
+die Freundin|die Freundinnen|friend (f)|Mia ist meine Freundin.|Mia is my friend.|||Freundin
 lügen||to lie (tell lies)|Lüg mich nicht an!|Don't lie to me!|||Lüg
 fünf||five|Fünf Kaffee, bitte.|Five coffees, please.|||Fünf
 bezahlen||to pay|Kann ich mit Geld bezahlen?|Can I pay with cash?|||bezahlen
@@ -440,7 +440,7 @@ oft||often|Ich fahre oft Auto.|I often drive.|||oft
 schicken||to send|Schick mir eine Nachricht!|Send me a message!|||Schick
 das Wort|Wörter|word|Das Wort ist neu.|The word is new.|💬|schule|Wort
 antworten||to answer|Er antwortet nicht.|He's not answering.|||antwortet
-das Gesicht||face|Sie hat ein nettes Gesicht.|She has a nice face.|🙂|praxis|Gesicht
+das Gesicht|die Gesichter|face|Sie hat ein nettes Gesicht.|She has a nice face.|🙂|praxis|Gesicht
 schließen||to close|Schließ die Tür!|Close the door!|||Schließ
 manchmal||sometimes|Manchmal bin ich allein.|Sometimes I'm alone.|||Manchmal
 benutzen||to use|Darf ich das benutzen?|May I use that?|||benutzen
@@ -469,7 +469,7 @@ ehrlich||honest|Sei ehrlich zu mir.|Be honest with me.|||ehrlich
 verstecken||to hide|Das Kind versteckt sich.|The child is hiding.|||versteckt
 aufhören||to stop|Hör auf damit!|Stop it!|||Hör,auf
 bloß||only, just|Ich wollte bloß fragen.|I just wanted to ask.|||bloß
-die Nachricht||message / news|Ich habe eine Nachricht für dich.|I have a message for you.|📩|schule|Nachricht
+die Nachricht|die Nachrichten|message / news|Ich habe eine Nachricht für dich.|I have a message for you.|📩|schule|Nachricht
 gedenken||to commemorate; to intend|Wir gedenken der Opfer.|We remember the victims.|||gedenken
 funktionieren||to work, to function|Das Telefon funktioniert nicht.|The phone isn't working.|||funktioniert
 planen||to plan|Was planst du heute?|What are you planning today?|||planst
@@ -502,12 +502,12 @@ außer||except|Alle außer Tom sind hier.|Everyone except Tom is here.|||außer
 kaum||hardly|Ich kann es kaum glauben.|I can hardly believe it.|||kaum
 irgendwas||something, anything|Sag irgendwas!|Say something!|||irgendwas
 singen||to sing|Sie singt sehr schön.|She sings very beautifully.|||singt
-der Platz||square / place|Wir treffen uns am Platz.|We'll meet at the square.|🏟️|platz|Platz
+der Platz|die Plätze|square / place|Wir treffen uns am Platz.|We'll meet at the square.|🏟️|platz|Platz
 die Antwort|die Antworten|answer|Die Antwort ist richtig.|The answer is correct.|||Antwort
 erfahren||to find out; experienced|Wie hast du das erfahren?|How did you find out?|||erfahren
 der Papa|die Papas|dad|Papa, spielst du mit mir?|Dad, will you play with me?|||Papa
 sondern||but rather|Nicht heute, sondern morgen.|Not today but tomorrow.|||sondern
-der Arzt||doctor (m)|Ich gehe zum Arzt.|I'm going to the doctor.|👨‍⚕️|praxis|Arzt
+der Arzt|die Ärzte|doctor (m)|Ich gehe zum Arzt.|I'm going to the doctor.|👨‍⚕️|praxis|Arzt
 öffnen||to open|Öffne bitte die Tür.|Please open the door.|||Öffne
 früher||earlier; in the past|Früher wohnte ich in Wien.|I used to live in Vienna.|||Früher
 dauern||to last, to take (time)|Wie lange dauert das?|How long does it take?|||dauert
@@ -524,8 +524,8 @@ froh||glad|Ich bin froh, dass du da bist.|I'm glad you're here.|||froh
 die Menge|die Mengen|amount; crowd|Eine Menge Leute warten.|A lot of people are waiting.|||Menge
 Willkommen||welcome|Willkommen in Wortwelt!|Welcome to Wortwelt!|||Willkommen
 der Dollar|die Dollar|dollar|Das ist ein Dollar.|That's a dollar.|||Dollar
-die Straße||street|Die Straße ist lang.|The street is long.|🛣️|platz|Straße
-die Dame||lady|Die Dame wartet.|The lady is waiting.|👵|platz|Dame
+die Straße|die Straßen|street|Die Straße ist lang.|The street is long.|🛣️|platz|Straße
+die Dame|die Damen|lady|Die Dame wartet.|The lady is waiting.|👵|platz|Dame
 tanzen||to dance|Wir tanzen die ganze Nacht.|We dance all night.|||tanzen
 süß||sweet; cute|Das Baby ist sehr süß.|The baby is very sweet.|||süß
 Bescheid||Bescheid sagen = to let know|Sag mir Bescheid!|Let me know!|||Bescheid
@@ -562,7 +562,7 @@ sonnig||sunny|Heute ist es sonnig.|Today it is sunny.|||sonnig
 die Reise|die Reisen|journey, trip|Gute Reise!|Have a good trip!|🧳|platz|Reise
 der Doktor|die Doktoren|doctor|Herr Doktor, mir ist schlecht.|Doctor, I feel sick.|||Doktor
 brechen||to break|Ich habe mir den Arm gebrochen.|I've broken my arm.|||gebrochen
-das Foto||photo|Mach ein Foto!|Take a photo!|📸|laden|Foto
+das Foto|die Fotos|photo|Mach ein Foto!|Take a photo!|📸|laden|Foto
 die Million|die Millionen|million|Die Stadt hat eine Million Leute.|The town has a million people.|||Million
 durstig||thirsty|Ich bin durstig. Hast du Wasser?|I'm thirsty. Do you have water?|||durstig
 ansehen||to look at|Sieh dir das an!|Look at this!|||Sieh,an
@@ -647,7 +647,7 @@ die Wette|die Wetten|bet|Wollen wir wetten?|Want to bet?|||wetten
 drüben||over there|Da drüben ist die Bank.|The bank is over there.|||drüben
 merken||to notice; sich merken = to remember|Merk dir das!|Remember that!|||Merk
 herausfinden||to find out|Ich finde es heraus.|I'll find out.|||finde,heraus
-die Wohnung||flat / apartment|Die Wohnung ist groß und schön.|The flat is big and nice.|🏢|haus|Wohnung
+die Wohnung|die Wohnungen|flat / apartment|Die Wohnung ist groß und schön.|The flat is big and nice.|🏢|haus|Wohnung
 teilen||to share; to divide|Wir teilen das Essen.|We share the food.|||teilen
 beruhigen||to calm; sich beruhigen = to calm down|Beruhige dich!|Calm down!|||Beruhige
 der Schlüssel|die Schlüssel|key|Wo ist mein Schlüssel?|Where is my key?|🔑|haus|Schlüssel
@@ -693,7 +693,7 @@ der Blick|die Blicke|look, glance; view|Der Blick vom Berg ist toll.|The view fr
 die Sicherheit|die Sicherheiten|safety, security|Sicherheit geht vor.|Safety first.|||Sicherheit
 der Besuch|die Besuche|visit|Wir bekommen Besuch.|We're getting visitors.|||Besuch
 verändern||to change|Du hast dich verändert.|You've changed.|||verändert
-das Tier||animal|Das Tier ist groß.|The animal is big.|🐾|hof|Tier
+das Tier|die Tiere|animal|Das Tier ist groß.|The animal is big.|🐾|hof|Tier
 irgendein||some, any|Gib mir irgendein Buch.|Give me any book.|||irgendein
 der Schluss|die Schlüsse|end; conclusion|Schluss für heute!|That's it for today!|||Schluss
 der Boden|die Böden|floor; ground|Das Buch liegt auf dem Boden.|The book is lying on the floor.|🟫|haus|Boden
