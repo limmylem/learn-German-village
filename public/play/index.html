@@ -282,6 +282,57 @@ button.sg:disabled{opacity:.25;cursor:default}
 @media(max-width:600px){.stats b{font-size:19px}.stats span{font-size:10px}.list.wbl{grid-template-columns:1fr}.ring{width:96px;height:96px}.ring .big{font-size:26px}.stars{font-size:30px}}
 .wmeta{margin-top:6px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}.bd.k-der{background:#3b7be8;color:#fff}.bd.k-die{background:#e0475e;color:#fff}.bd.k-das{background:#22a35a;color:#fff}.bd.k-vb{background:#8a4fd0;color:#fff}.bd.k-x{background:#e3a91c}
 .card .wt.big{font-size:44px}
+
+/* conversation & grammar v2 */
+.chead{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;background:linear-gradient(#fffdf6,#f2ead2);border:3px solid #000;box-shadow:3px 3px 0 #0003;padding:6px 10px;margin-right:52px}
+.chead .port{width:64px;height:64px;border:2px solid #000;box-shadow:0 0 0 2px #fff}.chead h2{margin:0}
+.cbadge{border:2px solid #000;background:#ffcc2e;padding:2px 8px;font-size:13px;font-weight:700;transform:rotate(3deg)}
+.chat{background:radial-gradient(circle at 10px 10px,rgba(0,0,0,.05) 1.5px,transparent 2px) 0 0/18px 18px,#f3efe2;border:2px solid #000;border-radius:6px;padding:10px 8px;box-shadow:inset 0 2px 0 rgba(0,0,0,.06)}
+.chat .msg{position:relative;border-radius:12px;box-shadow:2px 2px 0 #0003;line-height:1.4}
+.chat.av .msg,.chat .msg:has(.av){margin-left:42px}
+.chat .msg.me{margin-left:auto;margin-right:42px;background:linear-gradient(#e6f0ff,#cfe0ff)}
+.msg .av{position:absolute;left:-42px;bottom:-2px;width:34px;height:34px;border:2px solid #000;image-rendering:pixelated;background:#efe7cf}
+.msg.me .av{left:auto;right:-42px}
+.chat .msg::after{content:'';position:absolute;bottom:8px;left:-9px;border:7px solid transparent;border-right:9px solid #000;border-left:0}
+.chat .msg.me::after{left:auto;right:-9px;border-right:0;border-left:9px solid #000}
+.msg.cur{background:#fffef8;border-width:3px;animation:pop .25s ease-out}
+.msg .snd,.msg .say{vertical-align:middle}
+.res2{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.verdict{font-size:22px;font-weight:700;letter-spacing:3px;border:4px double currentColor;padding:4px 12px;transform:rotate(-8deg);animation:stampin .5s cubic-bezier(.3,1.6,.5,1) both;--r:-8deg}
+.verdict.ok{color:#1f8a3a}.verdict.no{color:#c43248}
+.ghero{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center;background:linear-gradient(135deg,#2b3a67,#1d2647);color:#fff;border:3px solid #000;box-shadow:3px 3px 0 #0003;padding:8px 12px;margin:6px 52px 4px 0}
+.ghero small{display:block;font-size:12px;color:#c9d3f5;letter-spacing:1px}.ghero b{font-size:21px;color:#ffe27a;text-shadow:2px 2px 0 #000}
+.gnum{width:52px;height:52px;display:grid;place-items:center;font-size:24px;font-weight:700;background:linear-gradient(#ffe27a,#f2b51e);color:#1d1b22;border:3px solid #000;box-shadow:inset -3px -3px 0 rgba(0,0,0,.15)}
+.stepper{display:flex;gap:0;margin:10px 0 2px;flex-wrap:wrap}
+.stepper span{flex:1;min-width:110px;display:flex;align-items:center;gap:6px;font-size:14px;padding:5px 8px;border:2px solid #000;background:#efe9d6;color:#6a6458;margin-right:-2px;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,0 100%,10px 50%)}
+.stepper span:first-child{clip-path:polygon(0 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,0 100%)}
+.stepper i{font-style:normal;width:20px;height:20px;display:grid;place-items:center;border:2px solid #000;background:#fff;font-size:12px;font-weight:700;color:#1d1b22}
+.stepper .on{background:#ffd75a;color:#1d1b22}.stepper .done{background:#bfeac8;color:#1d1b22}.stepper .done i{background:#3fbf55;color:#fff}
+.gwhy{margin:10px 0;font-size:18px;font-weight:600}
+.easy{background:linear-gradient(#f3f6ff,#e6ecff);border-left:8px solid #3b7be8;box-shadow:3px 3px 0 #0002}
+.easy .flag{display:inline-block;transform:translateY(1px)}
+.easy .mx,.easy .my{display:inline}
+h3.gh{display:flex;align-items:center;gap:8px}h3.gh>span{width:30px;height:30px;display:grid;place-items:center;border:2px solid #000;background:#fff;font-size:16px;box-shadow:2px 2px 0 #000}
+.fx{background:linear-gradient(rgba(59,123,232,.07) 1px,transparent 1px) 0 0/12px 12px,linear-gradient(90deg,rgba(59,123,232,.07) 1px,transparent 1px) 0 0/12px 12px,#fff;box-shadow:3px 3px 0 #0002;border-radius:4px}
+.fx .fs .sg:not(.op){box-shadow:2px 2px 0 rgba(0,0,0,.35),inset 0 -3px 0 rgba(0,0,0,.08)}
+.exc{background:#fffdf6;border:2px solid #000;box-shadow:2px 2px 0 #0002;padding:4px 10px 6px;margin:6px 0;border-radius:4px}
+.exc .exl{margin-top:2px}.exc .exe{margin:2px 0 0}
+.tipb{background:#fff4a8;border:2px solid #000;box-shadow:3px 3px 0 #0003;transform:rotate(-.6deg);position:relative;padding:8px 12px 8px 14px}
+.tipb::before{content:'';position:absolute;top:-8px;left:50%;width:46px;height:14px;transform:translateX(-50%) rotate(2deg);background:rgba(255,255,255,.65);border:1px solid rgba(0,0,0,.15)}
+.gdet{margin:10px 0}.gdet>summary{cursor:pointer;display:inline-block;border:2px solid #000;background:linear-gradient(#fffdf6,#efe6c9);box-shadow:2px 2px 0 #000;padding:4px 10px}
+.gtw{overflow-x:auto}
+.gtab{border-radius:4px;box-shadow:3px 3px 0 #0002}.gtab th{background:linear-gradient(#ffe97a,#f5c842)}.gtab tr:nth-child(odd) td{background:#faf6ea}.gtab td:first-child{font-weight:700;background:#f2ecd8}
+.bld{background:repeating-linear-gradient(transparent 0 22px,rgba(29,78,158,.07) 22px 23px),#f7fbff;border-color:#7aa0d8;border-radius:4px}
+#tiles .sg,.bld .sg{box-shadow:2px 2px 0 #000;transition:transform .06s}#tiles .sg:hover:not(:disabled){transform:translateY(-2px)}#tiles .sg:disabled{opacity:.25}
+.gchap{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px}
+.gch{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;align-items:center;text-align:left;border:2px solid #000;box-shadow:3px 3px 0 #000;background:linear-gradient(#fffdf6,#f2ead2);padding:8px 10px;color:#1d1b22}
+.gch:hover,.gls:hover{background:#fffbe9;transform:translate(-1px,-1px)}
+.gch>i,.gls>i{font-style:normal;width:36px;height:36px;display:grid;place-items:center;border:2px solid #000;background:linear-gradient(#ffe27a,#f2b51e);font-weight:700}
+.gch b{display:block;font-size:16px}.gch small{display:block;font-size:12px;color:#4a4752}
+.gbl{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:6px}
+.gls{display:flex;gap:8px;align-items:center;text-align:left;border:2px solid #000;box-shadow:2px 2px 0 #000;background:#fff;padding:5px 8px;color:#1d1b22;font-size:15px}
+.gls>i{width:28px;height:28px;font-size:13px;background:#efe9d6;flex:none}.gls.done>i{background:#3fbf55;color:#fff}.gls.done{background:#f1fbf3}
+@media(max-width:600px){.chead{grid-template-columns:48px minmax(0,1fr);margin-right:44px}.chead .port{width:48px;height:48px}.cbadge{display:none}.ghero{margin-right:44px}.ghero b{font-size:18px}.stepper span{min-width:0;font-size:12px;padding:4px 6px 4px 12px}.chat.av .msg,.chat .msg:has(.av){margin-left:36px}.chat .msg.me{margin-right:36px}.msg .av{width:28px;height:28px;left:-36px}.msg.me .av{right:-36px}}
 </style>
 </head>
 <body>
@@ -1136,11 +1187,11 @@ function exam(n){
     const fin=(sc,tot,gok)=>{
     if(sc>=12&&gok){const first=S.u<=v;S.u=Math.max(S.u,v+1);S.stamps[v]=S.stamps[v]||today();meta();burst(P.x,P.y-12);
       const line=v===9?'Herzlichen Glückwunsch! Fünftausend Wörter! Jetzt kannst du mit Deutschen sprechen.':'Herzlichen Glückwunsch! Der Weg nach '+VILL[v+1].name+' ist offen.';
-      openPanel(`<h2>Bestanden!</h2><div class="stamps" style="grid-template-columns:auto 1fr;align-items:center"><img class="stampin" alt="" src="${stampURL(v,true)}" style="--r:${stampRot(v)}deg"><div><p class="big">${sc} / ${tot}</p><p style="margin:0">${first?'Neuer Stempel im Reisepass!':'Wieder bestanden!'}</p></div></div>
+      openPanel(`<h2>Bestanden!</h2><div class="stamps" style="grid-template-columns:auto 1fr;align-items:center"><img class="stampin" alt="" src="${stampURL(v,true)}" style="--r:${stampRot(v)}deg"><div>${resultHTML(sc,tot)}<p style="margin:0">${first?'Neuer Stempel im Reisepass!':'Wieder bestanden!'}</p></div></div>
       <div class="say">${say(line,n.voice)}<span>${esc(line)}</span></div><div class="acts">${v<9?`<button class="btn" data-act="go">Nach ${esc(VILL[v+1].name)} reisen</button>`:''}<button class="btn alt" data-act="diary">Reisetagebuch lesen</button><button class="btn alt" data-act="close">Noch hierbleiben</button></div>`,{go:()=>{closePanel();travel(v+1,'west')},diary:()=>diary(v)});
       speak(line,n.voice);hud();
     }else{const line=sc>=12?'Die Wörter waren gut, aber bei der Grammatik brauchst du vier von fünf. Übe noch ein bisschen.':'Fast! Du brauchst zwölf richtige Antworten. Übe noch ein bisschen und komm wieder.';
-      openPanel(`<h2>Noch nicht bestanden</h2><p class="big">${sc} / ${tot}</p><div class="say">${say(line,n.voice)}<span>${esc(line)}</span></div><p class="tr">${sc>=12?'Your words were good, but you need 4 of 5 grammar questions right.':'Almost! You need 12 of 15 words right. Practise a bit more and come back.'}</p><div class="acts"><button class="btn" data-act="again">Nochmal versuchen</button>${sc>=12?'<button class="btn alt" data-act="gp">Grammatik üben</button>':''}<button class="btn alt" data-act="close">Erst üben</button></div>`,{again:()=>exam(n),gp:()=>gramPractice()});speak(line,n.voice)}
+      openPanel(`<h2>Noch nicht bestanden</h2>${resultHTML(sc,tot)}<div class="say">${say(line,n.voice)}<span>${esc(line)}</span></div><p class="tr">${sc>=12?'Your words were good, but you need 4 of 5 grammar questions right.':'Almost! You need 12 of 15 words right. Practise a bit more and come back.'}</p><div class="acts"><button class="btn" data-act="again">Nochmal versuchen</button>${sc>=12?'<button class="btn alt" data-act="gp">Grammatik üben</button>':''}<button class="btn alt" data-act="close">Erst üben</button></div>`,{again:()=>exam(n),gp:()=>gramPractice()});speak(line,n.voice)}
     };
     if(sc0<12)return fin(sc0,tot0,false);
     const line='Sehr gut! Jetzt noch fünf Fragen zur Grammatik.';
@@ -1170,7 +1221,7 @@ function chat(n,scenario){
   const msgs=[{r:'npc',de:g[0],en:g[1]}];let busy=false,step=0;const live=!!SAMPLE;const script=n.script||window.ZONES[0].npc.script;
   const voice=scenario&&VG.v>=8?{...n.voice,rate:Math.min(1.25,n.voice.rate+.1)}:n.voice;
   const render=()=>{
-    const list=msgs.map((m,i)=>`<div class="msg ${m.r==='me'?'me':''}">${m.r==='npc'?`<b>${esc(n.name)}:</b> `:''}${esc(m.de)}
+    const list=msgs.map((m,i)=>`<div class="msg ${m.r==='me'?'me':''}"><img class="av" alt="" src="${m.r==='me'?portrait({id:'me',look:LOOK}):portrait(n)}">${m.r==='npc'?`<b>${esc(n.name)}:</b> `:''}${esc(m.de)}
       ${m.r==='npc'?`<div class="t" id="tr${i}" hidden>${esc(m.en||'')}</div><button class="lk" data-act="tr" data-i="${i}">Übersetzung</button> · <button class="lk" data-act="say" data-t="${esc(m.de)}"${vAttr(voice)}>Anhören</button>`:''}
       ${m.fix?`<div class="fix">Besser: <b>${esc(m.fix)}</b>${m.why?'<br>'+esc(m.why):''}</div>`:''}</div>`).join('')+(busy?`<div class="msg"><b>${esc(n.name)}</b> denkt nach…</div>`:'');
     let ctl='';
@@ -1636,12 +1687,12 @@ function convTest(n,back){ROUND++;
   const ex=[...scriptFor(n)];const rv=reviewEx(n.words,v===0?1:2);ex.splice(2,0,...rv.slice(0,1));ex.push(...rv.slice(1));
   const OQ=(window.OPENQ||{})[v];const omin=OMIN[v]||0;if(OQ&&omin)ex.push(...shuffle(OQ).slice(0,2).map(([q,qEn])=>({q,qEn,a:'',aEn:'',open:true})));
   const myR=BY[tkey(n)]?.rank??1e9;const others=shuffle([...new Set(Object.entries(CONV).filter(([k])=>BY[k]&&BY[k].rank<=myR).flatMap(([,e])=>e.map(x=>x.a)))].filter(allKnown));
-  let i=0,ok=0,shown=0;const log=[];const looked=new Set();
-  const head=()=>`<div class="card"><img class="port" alt="" src="${portrait(n)}" style="width:56px;height:56px"><div><h2>Gesprächstest</h2><div class="muted">${esc(n.name)} · ${esc(n.role)}</div></div></div>`;
+  let i=0,ok=0,shown=0;const log=[],res=[];const looked=new Set();
+  const head=()=>`<div class="chead"><img class="port" alt="" src="${portrait(n)}"><div><h2>Gesprächstest</h2><div class="muted">${esc(n.name)} · ${esc(n.role)}</div></div><span class="cbadge" data-en="${esc(MODE_EN[mode]||'')}">${mode==='mc'?'Wählen':mode==='hint'?'Ergänzen':'Frei'}</span></div>`;
   const speed=`<span class="spd" data-notip>${[['0.7','Langsam'],['1','Normal'],['1.2','Schnell']].map(([s,l])=>`<button class="chip ${+s===SPD?'on':''}" data-act="spd" data-s="${s}">${l}</button>`).join('')}</span>`;
   const show=()=>{
     const e=ex[i];const k=e.open?{i:0,s:'',w:null}:e.rw?{i:findWord(e.a,e.rw.base),s:e.a.substr(findWord(e.a,e.rw.base),e.rw.base.length),w:e.rw}:keyOf(e.a,n.words);
-    const hist=log.map(m=>`<div class="msg ${m.me?'me':''}">${m.me?'':`<b>${esc(n.name)}:</b> `}${esc(m.t)}</div>`).join('');
+    const AV=`<img class="av" alt="" src="${portrait(n)}">`,MY=`<img class="av" alt="" src="${portrait({id:'me',look:LOOK})}">`;const hist=log.map(m=>`<div class="msg ${m.me?'me':''}">${m.me?MY:AV}${m.me?'':`<b>${esc(n.name)}:</b> `}${esc(m.t)}</div>`).join('');
     let ctl='';
     if(e.open){ctl=`<p class="tr" style="margin:8px 0 0" data-en="Answer freely in German, at least ${omin} words. Give details and a reason.">Antworte frei, mindestens ${omin} Wörter. Erzähl Details und begründe.</p><form id="cf"><textarea id="ci" rows="3" style="width:100%;font:inherit;padding:8px;border:2px solid #000" spellcheck="false" placeholder="Deine Antwort…"></textarea><div class="acts"><span class="muted" id="wc">0 Wörter</span>${micBtn('Sprechen')}<button class="btn">Antworten</button></div></form><div class="chips">${['ä','ö','ü','ß'].map(c=>`<button class="chip" data-act="ch" data-c="${c}" type="button">${c}</button>`).join('')}</div>`}
     else if(mode==='mc'){const wrong=shuffle(others.filter(o=>o!==e.a&&norm(o)!==norm(e.a))).slice(0,2);if(wrong.length<2)for(const x of shuffle(WORDS.filter(w=>known(w.k)&&w.ex&&allKnown(w.ex)).map(w=>w.ex))){if(wrong.length>=2)break;if(norm(x)!==norm(e.a)&&!wrong.includes(x))wrong.push(x)}shown++;
@@ -1650,7 +1701,7 @@ function convTest(n,back){ROUND++;
       ctl=`<p class="tr" style="margin:8px 0 0">Deine Antwort: <i>${esc(e.aEn)}</i></p><div class="say" style="font-size:18px"><span>${gap}</span></div>
       <form class="inrow" id="cf"><input type="text" id="ci" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Fehlendes Wort…" autofocus><button class="btn">Antworten</button></form><div class="chips">${['ä','ö','ü','ß'].map(c=>`<button class="chip" data-act="ch" data-c="${c}" type="button">${c}</button>`).join('')}<button class="chip" data-act="tip" type="button">Tipp</button></div>`}
     else{const scaf=v===7?e.a.replace(/(\p{L})(\p{L}*)/gu,(m,a,b)=>a+'_'.repeat(b.length)):'';ctl=`<p class="tr" style="margin:8px 0 0">Antworte auf Deutsch: <i>„${esc(e.aEn)}“</i></p>${scaf?`<p class="say" style="font-size:18px;letter-spacing:1px"><span>${esc(scaf)}</span></p>`:''}<form class="inrow" id="cf"><input type="text" id="ci" autocomplete="off" spellcheck="false" placeholder="Deine Antwort auf Deutsch…" autofocus>${micBtn('Sprechen')}<button class="btn">Antworten</button></form><div class="chips">${['ä','ö','ü','ß'].map(c=>`<button class="chip" data-act="ch" data-c="${c}" type="button">${c}</button>`).join('')}<button class="chip" data-act="skip" type="button">Ich weiß es nicht</button></div>`}
-    openPanel(head()+`<div class="qbar"><i style="width:${i/ex.length*100}%"></i></div><div class="chat" id="cl" data-notip>${hist}<div class="msg"><b>${esc(n.name)}:</b> ${esc(e.q)} ${say(e.q,n.voice)}${e.inst?`<div class="t">${esc(e.qEn)}</div>`:v<2&&e.qEn?`<div class="t" id="qtr" hidden>${esc(e.qEn)}</div><button class="lk" data-act="qtr">Übersetzung</button>`:''}</div></div>
+    openPanel(head()+`<div class="qpips" data-notip>${ex.map((_,j)=>`<i class="${j<i?(res[j]?'ok':'no'):j===i?'cur':''}"></i>`).join('')}</div><div class="chat av" id="cl" data-notip>${hist}<div class="msg cur">${AV}<b>${esc(n.name)}:</b> ${esc(e.q)} ${say(e.q,n.voice)}${e.inst?`<div class="t">${esc(e.qEn)}</div>`:v<2&&e.qEn?`<div class="t" id="qtr" hidden>${esc(e.qEn)}</div><button class="lk" data-act="qtr">Übersetzung</button>`:''}</div></div>
       <div class="row2" data-notip>${speed}<span class="muted" style="font-size:13px">Teil ${i+1} von ${ex.length}${v<2?'':' · ohne Übersetzung'}</span></div><div data-notip>${ctl}</div>${lookHTML()}<div id="fbx" data-notip></div>`,{
       look:b=>{const x=$('#lkb');x.hidden=!x.hidden;if(!x.hidden)$('#lkq').focus()},
       pick:b=>answer(b.dataset.x),ch:b=>{const t=$('#ci');t.value+=b.dataset.c;t.focus()},skip:()=>answer(''),qtr:b=>{const t=$('#qtr');if(t){t.hidden=false;b.remove()}},
@@ -1671,7 +1722,7 @@ function convTest(n,back){ROUND++;
         if(SAMPLE){try{const lvl=v>=8?'B2':'B1';const pr=`You are a friendly German teacher checking a learner at level ${lvl}. In a conversation the learner was asked: "${e.q}" (meaning: "${e.qEn}"). The learner answered: "${x}".${e.spoken?' The answer was spoken aloud and written down by speech recognition, so ignore punctuation, capital letters and small recognition slips.':''} Pass it if a native speaker would understand it, it answers the question, and it is mostly German (errors are fine if the meaning is clear). Return only JSON {"ok":true|false,"fix":"the learner's answer corrected into natural German, keeping their ideas","tip":"one short tip in English about their biggest mistake, or empty"}`;
           const r=await ask('open',{lvl,q:e.q,qEn:e.qEn,x,spoken:!!e.spoken},pr,{cache:false});
           if(r){good=r.ok!==false;fix=String(r.fix||'');tip=String(r.tip||'')}}catch(err){if(err&&err.code==='not_granted')SAMPLE=null}}
-        if(good)ok++;log.push({t:e.q},{me:true,t:x.trim()});
+        res[i]=good;if(good)ok++;log.push({t:e.q},{me:true,t:x.trim()});
         $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Gut gesagt!':'Das verstehe ich noch nicht ganz.'}</b>${bil(good?'Gut gesagt!':'Das verstehe ich noch nicht ganz.')}${fix&&norm(fix)!==norm(x)?` Besser: <b>${esc(fix)}</b> ${say(fix,n.voice)}`:''}${tip?`<br><span class="muted">${esc(tip)}</span>`:''}</div>${enLine(e,true)}<div class="acts"><button class="btn" data-act="next" id="nx">${i<ex.length-1?'Weiter':'Ergebnis'}</button></div>`;
         $('#nx').focus({preventScroll:true});if(fix&&norm(fix)!==norm(x))speakSeq([{text:'Besser:',who:n.voice},{text:fix,who:n.voice}]);return}
       answered=true;let good=false;
@@ -1682,7 +1733,7 @@ function convTest(n,back){ROUND++;
           try{const pr=`A German learner is in a conversation. The other person said: "${e.q}". The learner was asked to reply meaning: "${e.aEn}". The learner replied: "${x}". Is this an acceptable, understandable German reply with that meaning (small spelling slips are fine)? Return only JSON {"ok":true|false,"fix":"corrected German reply if not perfect, else empty"}`;
             const r=await ask('free',{q:e.q,aEn:e.aEn,x},pr,{cache:false});
             if(r&&r.ok===true)good=true}catch(err){if(err&&err.code==='not_granted')SAMPLE=null}}}
-      if(good)ok++;if(k.w&&known(k.w.k)){grade(k.w,good);if(!good)miss(k.w)}
+      res[i]=good;if(good)ok++;if(k.w&&known(k.w.k)){grade(k.w,good);if(!good)miss(k.w)}
       log.push({t:e.q},{me:true,t:mode==='mc'||good&&mode!=='free'?e.a:(x.trim()||'…')});
       document.querySelectorAll('.opt').forEach(o=>{o.disabled=true;if(o.dataset.x===e.a)o.classList.add('ok');else if(o.dataset.x===x&&!good)o.classList.add('no')});
       if($('#ci'))$('#ci').disabled=true;
@@ -1694,7 +1745,7 @@ function convTest(n,back){ROUND++;
   const done=()=>{const need=Math.ceil(ex.length*.75);const pass=ok>=need;for(const w of looked)if(known(w.k))miss(w);
     if(pass){const first=!ctDone(n);S.ct[tkey(n)]=today();meta();burst(P.x,P.y-12);daily('t')}
     const line=pass?`Toll! Wir können uns schon richtig unterhalten. ${n.words.length>0?'Danke für das Gespräch!':''}`:'Das war noch nicht ganz. Übe meine Wörter und versuch es nochmal.';
-    openPanel(head()+`<p class="big">${ok} / ${ex.length}</p><div class="say">${say(line,n.voice)}<span>${esc(line)}</span></div>
+    openPanel(head()+`<div class="res2">${resultHTML(ok,ex.length)}<span class="verdict ${pass?'ok':'no'}">${pass?'BESTANDEN':'NOCH NICHT'}</span></div><div class="say">${say(line,n.voice)}<span>${esc(line)}</span></div>
       <p data-en="${pass?'Test passed! This villager now has a tick.':'You need '+need+' right. Practise and try again.'}">${pass?'Bestanden! ✓':'Du brauchst '+need+' richtige Antworten.'}</p>
       <div class="acts">${pass?'<button class="btn" data-act="close">Weiter geht’s</button>':'<button class="btn" data-act="again">Nochmal versuchen</button><button class="btn alt" data-act="prac">Wörter üben</button>'}<button class="btn alt" data-act="back">Zurück</button></div>`,
       {again:()=>convTest(n,back),prac:()=>quiz(pickQuiz(n.words,8),n,()=>openNPC(n)),back:back||closePanel});
@@ -1791,7 +1842,7 @@ function story(v,back,stage=0){const st=STORIES[v];if(!st){back?.();return}const
     <div class="acts"><button class="btn" data-act="q">Fragen beantworten</button><button class="btn alt" data-act="back">Zurück</button></div>`,
     {p:play,spd:b=>{SPD=+b.dataset.s;document.querySelectorAll('[data-act=spd]').forEach(c=>c.classList.toggle('on',c===b));play()},tx:()=>{shown=!shown;hush();view()},tr:b=>{const x=$('#st'+b.dataset.i);if(x)x.hidden=!x.hidden},sh:b=>{hush();shadow(st.lines[+b.dataset.i][0],n.voice)},
      q:()=>{hush();gquiz(shuffle(st.q).map(q=>[q[0],q[2],q[3],q[4],v<2?q[1]:'Hörgeschichte',q[1]]),{title:'Fragen zur Geschichte',who:n.voice,onDone:(ok,tot)=>{const pass=ok>=tot-1;if(pass){if(stage){S.lsr[v]=[stage+1,today()+(stage===1?3:0)];S.rpd=today()}else{S.ls[v]=S.ls[v]||today();if(!S.lsr[v])S.lsr[v]=[1,today()+1]}meta()}
-       openPanel(`<h2>${pass?'Gut zugehört!':'Noch einmal hören?'}</h2><p class="big">${ok} / ${tot}</p><p data-en="${pass?'Story done.':'You need '+(tot-1)+' right. Listen again; you can also show the text.'}">${pass?'Geschichte geschafft ✓':'Du brauchst '+(tot-1)+' richtige Antworten.'}</p><div class="acts">${pass?'<button class="btn" data-act="back">Weiter</button>':'<button class="btn" data-act="again">Nochmal hören</button>'}</div>`,{again:view,back:back||closePanel});hud()}})},
+       openPanel(`<h2>${pass?'Gut zugehört!':'Noch einmal hören?'}</h2>${resultHTML(ok,tot)}<p data-en="${pass?'Story done.':'You need '+(tot-1)+' right. Listen again; you can also show the text.'}">${pass?'Geschichte geschafft ✓':'Du brauchst '+(tot-1)+' richtige Antworten.'}</p><div class="acts">${pass?'<button class="btn" data-act="back">Weiter</button>':'<button class="btn" data-act="again">Nochmal hören</button>'}</div>`,{again:view,back:back||closePanel});hud()}})},
      back:back||closePanel});
   view();play()}
 function writing(v,back){const w=WRITE[v];if(!w){back?.();return}let busy=false;
@@ -1845,7 +1896,7 @@ const gqPool=(from,to)=>GRAM.slice(from,to).flatMap(x=>x.q.map(q=>[...q.slice(0,
 const examGram=v=>shuffle([...shuffle(gqPool(3*v,3*v+3)).slice(0,3),...shuffle(gqPool(0,3*v)).slice(0,v?2:2)]).slice(0,5);
 function gramPractice(back){const done=GRAM.map((_,i)=>i).filter(gDone);const pool=done.length?done:[0];
   const qs=shuffle(pool.flatMap(i=>GRAM[i].q.map(q=>[...q.slice(0,4),GRAM[i].t]))).slice(0,6);
-  gquiz(qs,{title:'Grammatik üben',typed:j=>j%2===1,onDone:(ok,n)=>{S.day.gp=(S.day.gp||0)+1;meta();goalBar();openPanel(`<h2>Grammatik üben</h2><p class="big">${ok} / ${n}</p><div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="bp">Sätze bauen</button><button class="btn alt" data-act="gb">Grammatik-Buch</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>gramPractice(back),bp:()=>buildPractice(back),gb:()=>gbook(null,back),back:back||closePanel})}})}
+  gquiz(qs,{title:'Grammatik üben',typed:j=>j%2===1,onDone:(ok,n)=>{S.day.gp=(S.day.gp||0)+1;meta();goalBar();openPanel(`<h2>Grammatik üben</h2>${resultHTML(ok,n)}<div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="bp">Sätze bauen</button><button class="btn alt" data-act="gb">Grammatik-Buch</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>gramPractice(back),bp:()=>buildPractice(back),gb:()=>gbook(null,back),back:back||closePanel})}})}
 const GRAM=window.GRAMMAR||[];
 const GQEN=new Map();{const E=["I am here.", "You are my friend.", "That is my house.", "We are friends.", "That is a clock.", "I don't have a car.", "He has a dog.", "That is not a clock.", "You do a lot.", "He needs the book.", "We are coming now.", "I hear something.", "I need the coffee.", "Do you see the door?", "He has a brother.", "We take the car.", "Tomorrow I'm going home.", "Today it is good.", "In the evening we eat.", "Now I am here.", "That is my mother.", "Is that your dog?", "Anna is looking for her watch.", "Tom calls his father.", "Where is your car? (polite)", "I have to work today.", "Can you help me?", "He wants to read the book.", "We can come tomorrow.", "I drank coffee.", "We drove to Berlin.", "Have you read the book?", "He worked a lot.", "I go by car.", "He lives with grandma.", "We come out of the house.", "I'm going to the doctor.", "I'll call you tomorrow.", "When do you get up?", "He is going shopping today.", "Are you coming along?", "Please speak slowly!", "Please take a seat!", "Please give me the book!", "Children, be quiet!", "Please close the window!", "Can you help me?", "I'll see you tomorrow.", "The book belongs to him.", "We are visiting him on Sunday.", "How is she?", "I'm learning German because I live in Berlin.", "He says that he has no time today.", "I'll come when I'm finished.", "Do you know if the train is coming?", "We're going to the cinema today.", "The cat is sleeping under the table.", "I put the bottle on the table.", "The picture hangs on the wall.", "He drives into town.", "The train is faster than the car.", "My brother is older than me.", "I like drinking coffee, I prefer drinking tea.", "That is the best food in town.", "Anna is as old as Tom.", "Yesterday I was ill.", "We had no time.", "He couldn't come.", "She went into town.", "Back then the children played in the garden.", "I'm very happy.", "He is interested in sport.", "We meet at eight.", "Have you brushed your teeth yet?", "Please sit down! (to a group)", "That is a new car.", "I'm buying a big table.", "The little dog is sleeping.", "She lives in a beautiful flat.", "I like drinking black coffee.", "I will help you tomorrow.", "Will you come on Saturday?", "It will rain tomorrow.", "In autumn it gets dark earlier.", "We will solve the problem.", "That is the friend who helped me.", "Where is the book that you bought?", "The town I live in is small.", "The man I gave the money to …", "Do you know the woman standing over there?", "I'm waiting for my girlfriend.", "What are you thinking about? – About the holiday.", "He is afraid of the dog.", "Are you looking forward to the trip? – Yes, I'm really looking forward to it.", "She is interested in politics.", "If I had time, I would come along.", "Could you pass me the salt, please?", "I would like to eat an ice cream.", "If the weather were nice, we would go swimming.", "You should go to the doctor.", "The house is being built right now.", "In Switzerland four languages are spoken.", "The letters will be sent tomorrow.", "The food is cooked by my father.", "The patient is being operated on.", "It is hard to learn German.", "I'm saving money to buy a car.", "Don't forget to lock the door!", "He goes home without paying anything.", "I have no time to visit you.", "That is the teacher's house.", "Because of the rain we're staying at home.", "The colour of the door is red.", "Despite the cold we go for a walk.", "During the film you mustn't talk.", "When we arrived, the film had already started.", "After she had eaten, she went for a walk.", "When I was a child, I had a dog.", "The train had already left.", "Whenever it rains, I stay at home.", "The book was written in 1950.", "The bill must be paid by Friday.", "The letter has already been sent.", "Smoking is not allowed here.", "The children were picked up by their father.", "The doctor says the patient is healthy.", "She claims she didn't know that.", "According to the police, nobody was hurt.", "He says he will come tomorrow.", "The speaker explains that the problem can be solved.", "If I had had time, I would have helped you.", "We would have liked to come, but we were ill.", "You shouldn't have said that.", "If the train had been on time, I wouldn't have been late.", "If only I had known that sooner!", "Although he is tired, he keeps working.", "I'm ill. I'm going to work anyway.", "The longer I wait, the more nervous I get.", "I have neither time nor money.", "The food was not only cheap but also good."];let n=0;for(const g of GRAM)for(const q of g.q)GQEN.set(q[0],E[n++]||'')}
 const GX=window.GX||[],GBOOK=window.GBOOK||[],SLOTS=window.SLOTS||{};
@@ -1855,17 +1906,17 @@ const isEasy=gi=>gi!=null&&gi<GEASY.length;
 const pgl=(gi,t)=>(PGLOSS2[gi]||{})[t]||PGLOSS[t]||'';
 const glossP=(gi,e)=>isEasy(gi)?{...e,p:e.p.map(([t,c])=>[t,c,pgl(gi,t)])}:e;
 const roleF=(gi,f)=>isEasy(gi)?{...f,s:f.s.map(([t,c])=>c?[t,c,SLOTS[c][1]]:[t,c])}:f;
-const easyH=gi=>{const e=GEASY[gi];if(!e)return '';return `<div class="easy" lang="en"><h4>🇬🇧 In plain English</h4><p style="margin:0 0 6px">${esc(e.why)}</p><b>How to build it, step by step:</b><ol>${e.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><div class="mist"><b>Common mistake:</b> <span class="mx">✗ ${esc(e.bad[0])}</span> &nbsp; <span class="my">✓ ${esc(e.bad[1])}</span><br><small>${esc(e.bad[2])}</small></div><p style="margin:6px 0 0;font-size:13px;color:#555">Small grey words under the coloured boxes show what each piece means in English.</p></div>`};
+const easyH=gi=>{const e=GEASY[gi];if(!e)return '';return `<div class="easy" lang="en"><h4><span class="flag">🇬🇧</span> In plain English</h4><p style="margin:0 0 6px">${esc(e.why)}</p><b>How to build it, step by step:</b><ol>${e.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><div class="mist"><b>Common mistake:</b> <span class="mx">✗ ${esc(e.bad[0])}</span> &nbsp; <span class="my">✓ ${esc(e.bad[1])}</span><br><small>${esc(e.bad[2])}</small></div><p style="margin:6px 0 0;font-size:13px;color:#555">Small grey words under the coloured boxes show what each piece means in English.</p></div>`};
 const fcard=f=>`<div class="fx"><div class="fn">${esc(f.n)}</div><div class="fs">${f.s.map(sgH).join('')}</div><div class="fe" lang="en">${esc(f.en)}</div></div>`;
 const exTxt=e=>e.p.map(x=>x[0]).join(' ');
 const exH=e=>`<div class="exl">${say(exTxt(e))}${e.p.map(sgH).join('')}</div><div class="exe" lang="en">${esc(e.en)}</div>`;
 const legH=list=>{const used=[...new Set(list.flatMap(x=>(x.s||x.p).map(y=>y[1])).filter(Boolean))];return `<div class="leg">${used.map(c=>`<span class="sg ${c}" data-en="${esc(SLOTS[c][1])}">${esc(SLOTS[c][0])}</span>`).join('')}</div>`};
 const tabH=t=>t?`<div class="gtw"><table class="gtab">${t.map((r,i)=>`<tr>${r.map(c=>i?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div>`:'';
 function lessonBody(gi){const g=GRAM[gi],x=GX[gi]||{f:[],ex:[],b:[]};
-  return `<p style="margin:8px 0">${esc(g.en)}</p>${easyH(gi)}<h3>Die Formel <small class="bil">(the formula)</small></h3>${legH(x.f)}${x.f.map(f=>fcard(roleF(gi,f))).join('')}
-   <h3>Beispiele <small class="bil">(examples – same colours as the formula)</small></h3>${x.ex.map(e=>exH(glossP(gi,e))).join('')}
+  return `<p class="gwhy">${esc(g.en)}</p>${easyH(gi)}<h3 class="gh"><span>📐</span>Die Formel <small class="bil">(the formula)</small></h3>${legH(x.f)}${x.f.map(f=>fcard(roleF(gi,f))).join('')}
+   <h3 class="gh"><span>💬</span>Beispiele <small class="bil">(examples – same colours as the formula)</small></h3>${x.ex.map(e=>`<div class="exc">${exH(glossP(gi,e))}</div>`).join('')}
    ${x.tip?`<div class="tipb">💡 ${esc(x.tip)}</div>`:''}
-   <details><summary><b>Formen-Tabelle</b> <small class="bil">(all the forms)</small></summary><div class="list">${g.rows.map(r=>`<div class="li gram"><span>${say(!r[1]?r[0]:r[1].includes(' ')||/^[A-ZÄÖÜ]/.test(r[1])?r[1]:r[0]+' '+r[1])}</span><span>${r[1]?`<b>${esc(r[0])}</b> → <b class="hl">${esc(r[1])}</b>`:`<b class="hl">${esc(r[0])}</b>`}</span><span class="en">${esc(r[2])}</span></div>`).join('')}</div></details>`}
+   <details class="gdet"><summary><b>📋 Formen-Tabelle</b> <small class="bil">(all the forms)</small></summary><div class="list">${g.rows.map(r=>`<div class="li gram"><span>${say(!r[1]?r[0]:r[1].includes(' ')||/^[A-ZÄÖÜ]/.test(r[1])?r[1]:r[0]+' '+r[1])}</span><span>${r[1]?`<b>${esc(r[0])}</b> → <b class="hl">${esc(r[1])}</b>`:`<b class="hl">${esc(r[0])}</b>`}</span><span class="en">${esc(r[2])}</span></div>`).join('')}</div></details>`}
 // sentence builder: tap the coloured pieces into the right order
 function builder(tasks,o){let i=0,ok=0;
   const sh=()=>{const t=tasks[i];const tgt=exTxt(t);let order;do{order=shuffle(t.p.map((_,j)=>j))}while(t.p.length>1&&order.every((v,j)=>t.p[v][0]===t.p[j][0]));const placed=[];
@@ -1886,36 +1937,37 @@ function builder(tasks,o){let i=0,ok=0;
 const bTasks=gi=>{const x=GX[gi];return x?x.b.map(b=>({...glossP(gi,b),f:x.f.map(f=>roleF(gi,f)),tt:GRAM[gi].t,easy:isEasy(gi)})):[]};
 function buildPractice(back,list){const done=list||GRAM.map((_,i)=>i).filter(gDone);const pool=done.length?done:[0];
   const ts=shuffle(pool.flatMap(bTasks)).slice(0,5);
-  builder(ts,{title:'Sätze bauen',onDone:(ok,n)=>{openPanel(`<h2>Sätze bauen</h2><p class="big">${ok} / ${n}</p><div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>buildPractice(back,list),back:back||closePanel})}})}
+  builder(ts,{title:'Sätze bauen',onDone:(ok,n)=>{openPanel(`<h2>Sätze bauen</h2>${resultHTML(ok,n)}<div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>buildPractice(back,list),back:back||closePanel})}})}
 function grammar(gi,back){
   const g=GRAM[gi];if(!g){back?.();return}const v=Math.floor(gi/3);
   const n=findNpc('elder').n;const me=()=>grammar(gi,back);
-  openPanel(`<h2>Grammatik-Moment</h2><p class="muted" style="margin:0">${esc(VILL[v].name)} · Lektion ${gi%3+1} von 3 · <b>${esc(g.t)}</b></p>
-   <p class="muted" style="margin:6px 0 0;font-size:14px">1. Formel lernen → 2. Sätze bauen → 3. Kurzer Test <small class="bil">(1. learn the formula → 2. build sentences → 3. short test)</small></p>
+  const dn=gDone(gi);
+  openPanel(`<h2>Grammatik-Moment</h2><div class="ghero"><span class="gnum">${gi+1}</span><div><small>${esc(VILL[v].name)} · Lektion ${gi%3+1} von 3${dn?' · ✓':''}</small><b>${esc(g.t)}</b></div></div>
+   <div class="stepper" data-en="1. learn the formula → 2. build sentences → 3. short test"><span class="${dn?'done':'on'}"><i>1</i>Formel lernen</span><span class="${dn?'done':''}"><i>2</i>Sätze bauen</span><span class="${dn?'done':''}"><i>3</i>Kurzer Test</span></div>
    ${lessonBody(gi)}
    <div class="acts"><button class="btn" data-act="b">Sätze bauen (${(GX[gi]||{b:[]}).b.length})</button><button class="btn alt" data-act="t">Kurzer Test (${g.q.length+Math.min(2,gi)} Fragen)</button><button class="btn alt" data-act="gb">Grammatik-Buch</button><button class="btn alt" data-act="back">Zurück</button></div>`,
-   {b:()=>builder(bTasks(gi),{title:'Sätze bauen',who:n.voice,onDone:(ok,tot)=>openPanel(`<h2>Sätze gebaut!</h2><p class="big">${ok} / ${tot}</p><p>Jetzt der kurze Test. <small class="bil">(Now the short test.)</small></p><div class="acts"><button class="btn" data-act="t">Kurzer Test</button><button class="btn alt" data-act="l">Formel ansehen</button></div>`,{t:()=>gtest(),l:me})}),
+   {b:()=>builder(bTasks(gi),{title:'Sätze bauen',who:n.voice,onDone:(ok,tot)=>openPanel(`<h2>Sätze gebaut!</h2>${resultHTML(ok,tot)}<p>Jetzt der kurze Test. <small class="bil">(Now the short test.)</small></p><div class="acts"><button class="btn" data-act="t">Kurzer Test</button><button class="btn alt" data-act="l">Formel ansehen</button></div>`,{t:()=>gtest(),l:me})}),
     t:()=>gtest(),gb:()=>gbook(null,me),back:back||closePanel});
   const gtest=()=>{const own=shuffle(g.q).map(q=>[...q.slice(0,4),g.t]);const qs=[...own,...shuffle(GRAM.slice(0,gi).flatMap(x=>x.q.map(q=>[...q.slice(0,4),'Wiederholung: '+x.t]))).slice(0,2)];
     gquiz(qs,{title:'Grammatik',who:n.voice,enFirst:isEasy(gi),typed:j=>j>=2&&j<own.length,onDone:(ok,tot)=>{const pass=ok>=tot-1;if(pass){S.gm['g'+gi]=today();S.gr=S.gr||{};S.gr[gi]=[0,today()+1];meta()}const nx=pass&&gl(v).find(j=>j>gi&&!gDone(j));
-         openPanel(`<h2>${pass?'Grammatik geschafft!':'Noch einmal?'}</h2><p class="big">${ok} / ${tot}</p>${pass?'':'<p>Schau dir die Formel noch einmal an. <small class="bil">(Look at the formula again.)</small></p>'}<div class="acts">${pass?(nx!=null?'<button class="btn" data-act="nxl">Nächste Lektion</button>':'<button class="btn" data-act="back">Weiter</button>'):'<button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="l">Formel ansehen</button>'}${pass&&nx==null?'':'<button class="btn alt" data-act="back">Zurück</button>'}</div>`,{re:gtest,l:me,nxl:()=>grammar(nx,back),back:back||closePanel});hud()}})};
+         openPanel(`<h2>${pass?'Grammatik geschafft!':'Noch einmal?'}</h2>${resultHTML(ok,tot)}${pass?'':'<p>Schau dir die Formel noch einmal an. <small class="bil">(Look at the formula again.)</small></p>'}<div class="acts">${pass?(nx!=null?'<button class="btn" data-act="nxl">Nächste Lektion</button>':'<button class="btn" data-act="back">Weiter</button>'):'<button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="l">Formel ansehen</button>'}${pass&&nx==null?'':'<button class="btn alt" data-act="back">Zurück</button>'}</div>`,{re:gtest,l:me,nxl:()=>grammar(nx,back),back:back||closePanel});hud()}})};
 }
 // Grammar book: every formula and table, any time
 function gbook(sec,back){const home=()=>gbook(null,back);
-  if(sec==null){const vl=VILL.map((V,v)=>`<h3>${esc(V.name)} <small class="bil">(village ${v+1})</small></h3>`+gl(v).map(i=>`<button class="btn alt gbi" data-act="l" data-i="${i}">${gDone(i)?'✓ ':''}${esc(GRAM[i].t)}</button>`).join('')).join('');
+  if(sec==null){const vl=VILL.map((V,v)=>`<h3>${esc(V.name)} <small class="bil">(village ${v+1})</small></h3>`+`<div class="gbl">${gl(v).map(i=>`<button class="gbi gls ${gDone(i)?'done':''}" data-act="l" data-i="${i}"><i>${gDone(i)?'✓':i+1}</i>${esc(GRAM[i].t)}</button>`).join('')}</div>`).join('');
     openPanel(`<h2>Grammatik-Buch</h2><p class="muted" style="margin:0" lang="en">Every grammar formula in one place. Each coloured box is one part of the sentence – the colours are the same everywhere.</p>${legH([{s:Object.keys(SLOTS).map(k=>['',k])}])}
-     <div class="acts" style="margin:6px 0"><button class="btn" data-act="tz">Trainingszentrum</button></div><h3>Die Grundlagen <small class="bil">(the basics)</small></h3>${GBOOK.map((c,i)=>`<button class="btn gbi" data-act="c" data-i="${i}">${esc(c.t)} <small class="bil" style="color:#3b3a44">· ${esc(c.en)}</small></button>`).join('')}
+     <div class="acts" style="margin:6px 0"><button class="btn" data-act="tz">Trainingszentrum</button></div><h3>Die Grundlagen <small class="bil">(the basics)</small></h3><div class="gchap">${GBOOK.map((c,i)=>`<button class="gbi gch" data-act="c" data-i="${i}"><i>${i+1}</i><span><b>${esc(c.t)}</b><small class="bil">${esc(c.en)}</small></span></button>`).join('')}</div>
      <h3>Alle Lektionen <small class="bil">(all lessons)</small></h3>${vl}
      <div class="acts">${GRAM.some((_,i)=>gDone(i))?'<button class="btn" data-act="bp">Sätze bauen üben</button>':''}<button class="btn alt" data-act="back">Zurück</button></div>`,
      {tz:()=>trainHub(home),c:b=>gbook('c'+b.dataset.i,back),l:b=>gbook('l'+b.dataset.i,back),bp:()=>buildPractice(home),back:back||closePanel});return}
   const i=+sec.slice(1);
   if(sec[0]==='c'){const c=GBOOK[i];
-    openPanel(`<h2>${esc(c.t)}</h2><p class="muted" style="margin:0" lang="en">${esc(c.en)}</p>${c.f?c.f.map(fcard).join(''):''}${tabH(c.tab)}${tabH(c.tab2)}${tabH(c.tab3)}${c.ex?'<h3>Beispiele</h3>'+c.ex.map(exH).join(''):''}${c.irreg?irregTab():''}${c.pron?`<div class="list">${PRON.map(p=>`<div class="li" style="display:block;padding:6px"><b>${esc(p.s)}</b> <span lang="en" style="font-size:14px">– ${esc(p.h)}</span><div class="exl">${p.ex.map(w=>say(w)+`<span class="sg r">${esc(w)}</span>`).join(' ')}</div></div>`).join('')}</div>`:''}${c.note?`<div class="tipb">💡 ${esc(c.note)}</div>`:''}
+    openPanel(`<div class="ghero"><span class="gnum">📖</span><div><small>Grammatik-Buch · Kapitel ${i+1}</small><b>${esc(c.t)}</b></div></div><h2 hidden>${esc(c.t)}</h2><p class="muted" style="margin:0" lang="en">${esc(c.en)}</p>${c.f?c.f.map(fcard).join(''):''}${tabH(c.tab)}${tabH(c.tab2)}${tabH(c.tab3)}${c.ex?'<h3 class="gh"><span>💬</span>Beispiele</h3>'+c.ex.map(e=>`<div class="exc">${exH(e)}</div>`).join(''):''}${c.irreg?irregTab():''}${c.pron?`<div class="list">${PRON.map(p=>`<div class="li" style="display:block;padding:6px"><b>${esc(p.s)}</b> <span lang="en" style="font-size:14px">– ${esc(p.h)}</span><div class="exl">${p.ex.map(w=>say(w)+`<span class="sg r">${esc(w)}</span>`).join(' ')}</div></div>`).join('')}</div>`:''}${c.note?`<div class="tipb">💡 ${esc(c.note)}</div>`:''}
      <div class="acts">${c.irreg?'<button class="btn" data-act="dr">Verben üben</button>':''}${c.pron?'<button class="btn" data-act="pq">Hörtest</button>':''}${c.t.startsWith('Du oder Sie')?'<button class="btn" data-act="cq">Kultur-Quiz</button>':''}${i+1<GBOOK.length?'<button class="btn alt" data-act="n">Weiter</button>':''}<button class="btn alt" data-act="h">Inhalt</button></div>`,{n:()=>gbook('c'+(i+1),back),h:home,dr:()=>irregDrill(()=>gbook(sec,back)),pq:()=>pronQuiz(()=>gbook(sec,back)),cq:()=>cultureQuiz(()=>gbook(sec,back))});return}
   const g=GRAM[i],v=Math.floor(i/3);
   openPanel(`<h2>${esc(g.t)}</h2><p class="muted" style="margin:0">${esc(VILL[v].name)} · Lektion ${i%3+1} von 3${gDone(i)?' · ✓':''}</p>${lessonBody(i)}
    <div class="acts"><button class="btn" data-act="b">Sätze bauen</button><button class="btn alt" data-act="h">Inhalt</button></div>`,
-   {b:()=>builder(bTasks(i),{title:'Sätze bauen',onDone:(ok,n)=>openPanel(`<h2>Sätze bauen</h2><p class="big">${ok} / ${n}</p><div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="h">Zurück</button></div>`,{re:()=>gbook(sec,back),h:()=>gbook(sec,back)})}),h:home})}
+   {b:()=>builder(bTasks(i),{title:'Sätze bauen',onDone:(ok,n)=>openPanel(`<h2>Sätze bauen</h2>${resultHTML(ok,n)}<div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="h">Zurück</button></div>`,{re:()=>gbook(sec,back),h:()=>gbook(sec,back)})}),h:home})}
 /* ================= training centre: pronunciation, irregular verbs, plurals, speaking, fast listening, culture, grammar review ================= */
 const PRON=window.PRON||[],PRONPAIRS=window.PRONPAIRS||[],IVERB=window.IVERBS||[],SPEAK=window.SPEAK||[],CULT=window.CULT||[];
 GBOOK.push(...(window.GBOOK2||[]));
@@ -1934,7 +1986,7 @@ function mcq(items,o){let i=0,ok=0;
         if(it.after)speak(it.after,NARR);$('#nx').focus()},
       nx:()=>{i++;if(i<items.length)sh();else done()}});
     if(it.play&&!o.noAuto)setTimeout(()=>play(it),250)};
-  const done=()=>{o.onDone?.(ok,items.length);openPanel(`<h2>${esc(o.title)}</h2><p class="big">${ok} / ${items.length}</p><div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:o.again,back:o.back||closePanel})};
+  const done=()=>{o.onDone?.(ok,items.length);openPanel(`<h2>${esc(o.title)}</h2>${resultHTML(ok,items.length)}<div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:o.again,back:o.back||closePanel})};
   sh()}
 const pick3=(right,pool)=>{const w=shuffle([...new Set(pool.filter(x=>x&&x!==right))]).slice(0,2);return [right,...w]};
 // 1. pronunciation
@@ -1995,7 +2047,7 @@ function gramReview(back){const due=grDue().sort((a,b)=>S.gr[a][1]-S.gr[b][1]).s
   gquiz(qs,{title:'Grammatik wiederholen',typed:j=>j%2===1,onAns:(q,good)=>{const i=q[5];res[i]=(res[i]??true)&&good},onDone:(ok,n)=>{
     for(const i of due){const b=S.gr[i][0];if(res[i]){const nb=Math.min(IV.length-1,b+1);S.gr[i]=[nb,today()+IV[nb]]}else S.gr[i]=[0,today()+1]}
     S.day.gp=(S.day.gp||0)+1;meta();goalBar();
-    openPanel(`<h2>Grammatik wiederholen</h2><p class="big">${ok} / ${n}</p><div class="list">${due.map(i=>`<div class="li" style="display:block">${res[i]?'✓':'↻'} ${esc(GRAM[i].t)} <small class="bil">${res[i]?'next review in '+IV[S.gr[i][0]]+(IV[S.gr[i][0]]===1?' day':' days'):'comes back tomorrow – look at the formula again'}</small></div>`).join('')}</div><div class="acts">${grDue().length?'<button class="btn" data-act="re">Weiter wiederholen</button>':''}${due.some(i=>!res[i])?`<button class="btn alt" data-act="l">Formel ansehen</button>`:''}<button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>gramReview(back),l:()=>gbook('l'+due.find(i=>!res[i]),back),back:back||closePanel})}})}
+    openPanel(`<h2>Grammatik wiederholen</h2>${resultHTML(ok,n)}<div class="list">${due.map(i=>`<div class="li" style="display:block">${res[i]?'✓':'↻'} ${esc(GRAM[i].t)} <small class="bil">${res[i]?'next review in '+IV[S.gr[i][0]]+(IV[S.gr[i][0]]===1?' day':' days'):'comes back tomorrow – look at the formula again'}</small></div>`).join('')}</div><div class="acts">${grDue().length?'<button class="btn" data-act="re">Weiter wiederholen</button>':''}${due.some(i=>!res[i])?`<button class="btn alt" data-act="l">Formel ansehen</button>`:''}<button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>gramReview(back),l:()=>gbook('l'+due.find(i=>!res[i]),back),back:back||closePanel})}})}
 // ---------- grammar checker for free speaking & writing (rule-based, works offline) ----------
 let GC=null;
 function gcData(){if(GC)return GC;const NOUN=new Map(),NON=new Set(),INF=new Set(),LOW=new Set(),AMB=new Set();for(const w of WORDS)for(const m of String(w.ex||'').matchAll(/\p{L}+/gu))if(m[0]===m[0].toLowerCase())LOW.add(m[0]);
@@ -2201,7 +2253,7 @@ function quickfire(v,back){const n=findNpc('coach')?.n;const who=n?n.voice:COACH
   const lim=v<2?5000:4000;let q=shuffle(ws.map(w=>({w,dir:Math.random()<.5?'de':'en'}))),done=0,tries=0,tmr=0;const tot=q.length;
   const pool=VW[v].filter(w=>known(w.k));
   const show=()=>{clearTimeout(tmr);if(!q.length){S.mp[v]=today();meta();hud();
-      openPanel(`<h2>Meisterprüfung bestanden! ⚡</h2><p class="big">${tot} / ${tot}</p><p data-en="All the most important words of this village came quickly. That's mastery. (${tries} answers in total)">Alle wichtigen Wörter kamen schnell. Das ist Meisterschaft! (${tries} Antworten insgesamt)</p><div class="acts"><button class="btn" data-act="back">Weiter</button></div>`,{back:back||closePanel});speak('Meisterhaft!',who);return}
+      openPanel(`<h2>Meisterprüfung bestanden! ⚡</h2>${resultHTML(tot,tot)}<p data-en="All the most important words of this village came quickly. That's mastery. (${tries} answers in total)">Alle wichtigen Wörter kamen schnell. Das ist Meisterschaft! (${tries} Antworten insgesamt)</p><div class="acts"><button class="btn" data-act="back">Weiter</button></div>`,{back:back||closePanel});speak('Meisterhaft!',who);return}
     const it=q[0],w=it.w;const opts=shuffle([w,...shuffle(pool.filter(x=>x!==w&&x.en!==w.en&&x.de!==w.de)).slice(0,3)]);
     const lab=x=>it.dir==='de'?x.en:x.de;
     openPanel(`<h2>Meisterprüfung</h2><p class="muted" style="margin:0" data-en="Quick-fire: answer within ${lim/1000} seconds. Slow or wrong ones come back.">Schnell antworten (${lim/1000} Sek.) · ${done} / ${tot} sitzen</p><div class="qbar"><i style="width:${done/tot*100}%"></i></div>
@@ -2309,7 +2361,7 @@ function warmUp(after){
   const d=due().sort((a,b)=>S.L[a.k][0]-S.L[b.k][0]).slice(0,10);const v=VG.v;
   if(!d.length){S.warm[v]=today();meta();after?.();return}
   quiz(d.map(w=>makeQ(w)),{name:'Postbote Pit',voice:{voice:'airy',rate:.9,pitch:1}},()=>{after?after():closePanel()},{title:'Aufwärmen',onDone:(sc,tot)=>{S.warm[v]=today();meta();
-    openPanel(`<h2>Aufgewärmt!</h2><p class="big">${sc} / ${tot}</p><p data-en="Old words stay fresh. Now on to new things!">Alte Wörter bleiben frisch. Jetzt geht’s weiter!</p><div class="acts"><button class="btn" data-act="close">Weiter</button></div>`);hud()}});
+    openPanel(`<h2>Aufgewärmt!</h2>${resultHTML(sc,tot)}<p data-en="Old words stay fresh. Now on to new things!">Alte Wörter bleiben frisch. Jetzt geht’s weiter!</p><div class="acts"><button class="btn" data-act="close">Weiter</button></div>`);hud()}});
 }
 function recall(e){const w=e.w;
   quiz([makeQ(w,rnd(['en','de','hear']))],{name:'Erinnerung',voice:NARR},closePanel,{title:'Kennst du das noch?',onDone:sc=>{
