@@ -333,6 +333,36 @@ h3.gh{display:flex;align-items:center;gap:8px}h3.gh>span{width:30px;height:30px;
 .gls{display:flex;gap:8px;align-items:center;text-align:left;border:2px solid #000;box-shadow:2px 2px 0 #000;background:#fff;padding:5px 8px;color:#1d1b22;font-size:15px}
 .gls>i{width:28px;height:28px;font-size:13px;background:#efe9d6;flex:none}.gls.done>i{background:#3fbf55;color:#fff}.gls.done{background:#f1fbf3}
 @media(max-width:600px){.chead{grid-template-columns:48px minmax(0,1fr);margin-right:44px}.chead .port{width:48px;height:48px}.cbadge{display:none}.ghero{margin-right:44px}.ghero b{font-size:18px}.stepper span{min-width:0;font-size:12px;padding:4px 6px 4px 12px}.chat.av .msg,.chat .msg:has(.av){margin-left:36px}.chat .msg.me{margin-right:36px}.msg .av{width:28px;height:28px;left:-36px}.msg.me .av{right:-36px}}
+
+/* story, writing, diary, news v2 */
+.fb:not(.ok):not(.no){padding-left:12px}.fb:not(.ok):not(.no)::before{display:none}
+.player{display:grid;grid-template-columns:84px minmax(0,1fr) 64px;gap:14px;align-items:center;background:linear-gradient(135deg,#3a2a5a,#1d2647);color:#fff;border:3px solid #000;box-shadow:4px 4px 0 #0003;padding:10px 12px;margin:8px 0}
+.cover{width:84px;height:84px;image-rendering:pixelated;background:radial-gradient(circle,#fff6d6,#e9c84a);border:3px solid #000;padding:8px;box-sizing:border-box;box-shadow:inset -4px -4px 0 rgba(0,0,0,.15)}
+.pinfo small{display:block;font-size:12px;color:#c9d3f5;letter-spacing:1px}.pinfo b{display:block;font-size:21px;color:#ffe27a;text-shadow:2px 2px 0 #000;line-height:1.2}.pinfo span{font-size:13px;color:#dfe5ff}
+.eq{display:flex;gap:3px;align-items:flex-end;height:20px;margin-top:6px}.eq i{width:5px;height:4px;background:#7fe08a;border:1px solid #000}
+.eq.on i{animation:eq .6s ease-in-out infinite alternate}.eq i:nth-child(3n){animation-delay:.2s}.eq i:nth-child(3n+1){animation-delay:.35s}.eq i:nth-child(4n){animation-delay:.1s;animation-duration:.45s}.eq i:nth-child(5n){animation-duration:.8s}
+@keyframes eq{0%{height:4px}100%{height:20px;background:#ffe27a}}
+.pbtn{width:64px;height:64px;border-radius:50%;border:3px solid #000;background:radial-gradient(circle at 35% 30%,#fff1a8,#ffcc2e 60%,#e09a00);font-size:26px;color:#1d1b22;box-shadow:3px 3px 0 #000;padding-left:6px}
+.pbtn:hover{transform:scale(1.06)}.pbtn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
+.diary.book{background:linear-gradient(90deg,rgba(0,0,0,.06),transparent 18px),#fffdf3;border:2px solid #000;box-shadow:4px 4px 0 #0002,inset 4px 0 0 #c9b48a;padding:8px 12px 8px 18px;border-radius:2px 8px 8px 2px;margin-top:8px}
+.diary.book .line{border-bottom:1px dashed #e0d6b8;padding:6px 0}.diary.book .line:last-child{border-bottom:0}
+.ln{flex:none;width:22px;height:22px;display:grid;place-items:center;font-size:11px;border:1px solid #b9ab84;color:#7a6a4a;border-radius:50%;margin-top:6px}
+.dhead{display:flex;align-items:center;gap:10px;border-bottom:2px dashed #c9b48a;padding-bottom:6px;margin-bottom:4px}.dhead img{width:52px;height:52px;transform:rotate(-10deg)}.dhead span{font-weight:700;font-size:18px}.dhead small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+.diary.hand p{font-style:italic}
+.mast{text-align:center;border-top:4px double #000;border-bottom:4px double #000;padding:4px 0;margin:4px 52px 6px 0;background:#f4efe1}
+.mast b{display:block;font-size:34px;letter-spacing:4px;font-family:Georgia,"Times New Roman",serif;line-height:1.05}.mast small{font-size:11px;letter-spacing:2px;color:#4a4752;text-transform:uppercase}
+#sheet h2.nh{text-shadow:none!important;font-family:Georgia,"Times New Roman",serif;text-align:center;font-size:24px;background:none;-webkit-text-fill-color:currentColor;text-shadow:none;color:#1d1b22}
+.news{column-width:240px;column-gap:20px;column-rule:1px solid #b9ab84;background:#f9f6ec;border:2px solid #000;padding:8px 12px;margin-top:8px;box-shadow:3px 3px 0 #0002}
+.news .line{break-inside:avoid;border-bottom:1px dotted #b9ab84}
+.wtask{position:relative;background:linear-gradient(#fffef6,#f6efd9);border:2px solid #000;box-shadow:4px 4px 0 #0002;padding:10px 90px 10px 14px;margin:8px 0;border-left:8px solid #b5121b}
+.wtask small{font-size:12px;color:var(--muted);letter-spacing:1px;text-transform:uppercase}.wtask>p{margin:4px 0;font-size:19px;font-weight:600}
+.wst{position:absolute;right:10px;top:10px;width:64px;height:72px;background:#fff;border:2px dashed #b5121b;display:grid;place-items:center;transform:rotate(4deg);box-shadow:2px 2px 0 #0002}.wst img{width:44px;height:44px;image-rendering:pixelated}
+textarea.nb{width:100%;font:inherit;font-size:18px;line-height:28px;padding:4px 10px 4px 46px;border:2px solid #000;box-shadow:3px 3px 0 #0002;background:linear-gradient(90deg,transparent 34px,#e8a0a8 34px,#e8a0a8 36px,transparent 36px),repeating-linear-gradient(transparent 0 27px,#b9cbe8 27px 28px),#fffef8;background-attachment:local;resize:vertical;color:#1d1b22;box-sizing:border-box}
+textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
+.wcbar{height:10px;border:2px solid #000;background:#e9e2cc;margin:6px 0}.wcbar i{display:block;height:100%;width:0;background:linear-gradient(#ffe27a,#f2b51e);transition:width .2s}.wcbar i.full{background:linear-gradient(#7fe08a,#2a9a3b)}
+.wmod{background:#fffdf3;border:2px solid #000;border-left:8px solid #3b7be8;padding:8px 12px;margin-top:8px;box-shadow:3px 3px 0 #0002}.wmod p{margin:4px 0 0}
+.redpen{background:repeating-linear-gradient(transparent 0 27px,rgba(181,18,27,.1) 27px 28px),#fffef8;border:2px solid #000;border-left:8px solid #b5121b;padding:8px 12px;margin-top:8px;box-shadow:3px 3px 0 #0002}.redpen b{color:#b5121b}.redpen p{margin:4px 0 0;line-height:28px}
+@media(max-width:600px){.player{grid-template-columns:60px minmax(0,1fr) 52px;gap:10px}.cover{width:60px;height:60px;padding:5px}.pinfo b{font-size:17px}.pbtn{width:52px;height:52px;font-size:20px}.wtask{padding-right:14px}.wst{display:none}.mast{margin-right:44px}.mast b{font-size:26px}}
 </style>
 </head>
 <body>
@@ -1272,7 +1302,7 @@ async function news(){
   const v=VG.v;const kn=VW.slice(0,v+1).flat().filter(w=>known(w.k));
   if(kn.length<8){openPanel(`<h2>Dorfzeitung</h2><p data-en="The newspaper is still empty. Learn at least 8 words, then the editors will write for you.">Die Zeitung ist noch leer. Lerne mindestens 8 Wörter, dann schreibt die Redaktion für dich.</p><div class="acts"><button class="btn" data-act="close">OK</button></div>`);return}
   const cache=S.news[v];
-  const show=(title,ls,live)=>{openPanel(`<h2>${esc(title)}</h2><p class="muted" style="margin:0">Dorfzeitung von ${esc(VILL[v].name)} · nur mit Wörtern, die du kennst</p><div class="acts"><button class="btn" data-act="all">Alles vorlesen</button>${live?'<button class="btn alt" data-act="new">Neue Ausgabe</button>':''}</div>
+  const show=(title,ls,live)=>{openPanel(`<div class="mast"><small>Nr. ${kn.length} · ${esc(VILL[v].name)} · ${new Date(today()*864e5).toLocaleDateString('de-DE')}</small><b>Dorfzeitung</b></div><h2 class="nh">${esc(title)}</h2><p class="muted" style="margin:0">Dorfzeitung von ${esc(VILL[v].name)} · nur mit Wörtern, die du kennst</p><div class="acts"><button class="btn" data-act="all">Alles vorlesen</button>${live?'<button class="btn alt" data-act="new">Neue Ausgabe</button>':''}</div>
     <div class="news">${ls.map((l,i)=>`<div class="line">${say(l.de)}<p data-en="${esc(l.en)}">${esc(l.de)}<br><button class="lk" data-act="tr" data-i="${i}">Übersetzung</button><span class="muted" id="nt${i}" hidden> ${esc(l.en)}</span></p></div>`).join('')}</div>`,
     {all:()=>speakSeq(ls.map(l=>({text:l.de}))),tr:b=>{const t=$('#nt'+b.dataset.i);if(t)t.hidden=!t.hidden},new:()=>{delete S.news[v];news()}})};
   if(!SAMPLE){show('Sätze aus dem Dorf',shuffle(kn.filter(w=>w.ex)).slice(0,8).map(w=>({de:w.ex,en:w.exEn})),false);return}
@@ -1463,7 +1493,7 @@ function passport(){
 function diary(v,back){
   const d=(window.DIARY||[])[v];if(!d)return;
   openPanel(`<h2>Reisetagebuch</h2><p class="muted" style="margin:0">${esc(VILL[v].name)} · ${esc(VILL[v].kind)}</p><div class="acts"><button class="btn" data-act="all">Vorlesen</button></div>
-  <div class="diary">${d.map((l,i)=>`<div class="line">${say(l[0])}<p data-en="${esc(l[1])}">${esc(l[0])}<br><button class="lk" data-act="tr" data-i="${i}">Übersetzung</button><span class="muted" id="dt${i}" hidden> ${esc(l[1])}</span></p></div>`).join('')}</div>
+  <div class="diary book hand"><div class="dhead"><img alt="" src="${stampURL(v,true)}"><span>${esc(VILL[v].name)}<small>${S.stamps[v]?fmtDay(S.stamps[v]):''}</small></span></div>${d.map((l,i)=>`<div class="line">${say(l[0])}<p data-en="${esc(l[1])}">${esc(l[0])}<br><button class="lk" data-act="tr" data-i="${i}">Übersetzung</button><span class="muted" id="dt${i}" hidden> ${esc(l[1])}</span></p></div>`).join('')}</div>
   <div class="acts"><button class="btn alt" data-act="back">Zurück</button></div>`,{all:()=>speakSeq(d.map(l=>({text:l[0]}))),tr:b=>{const x=$('#dt'+b.dataset.i);if(x)x.hidden=!x.hidden},back:back||closePanel});
   speakSeq(d.map(l=>({text:l[0]})));
 }
@@ -1834,11 +1864,13 @@ const STORIES=window.STORIES||[],WRITE=window.WRITE||[];
 const LISTEN={A1:'Nicos Weg (Deutsche Welle, A1) · Super Easy German (YouTube) · Slow German (Podcast)',A2:'Nicos Weg (Deutsche Welle, A2) · Coffee Break German (Podcast) · Easy German (YouTube, Straßeninterviews)',B1:'Langsam gesprochene Nachrichten (Deutsche Welle) · Easy German Podcast · logo! – Nachrichten für Kinder (ZDF)',B2:'Tagesschau in 100 Sekunden · Podcasts von Deutschlandfunk Nova · deutsche Serien mit deutschen Untertiteln, z. B. „Dark“'};
 const CEFR=v=>v<2?'A1':v<4?'A2':v<7?'B1':'B2';
 function story(v,back,stage=0){const st=STORIES[v];if(!st){back?.();return}const n=(stage&&findNpc('coach')||findNpc('elder')).n;let shown=false;
-  const play=()=>{const o=SPD;if(stage)SPD=stage===1?1:1.2;speakSeq(st.lines.map(l=>({text:l[0],who:n.voice})));SPD=o};
-  const view=()=>openPanel(`<h2>${stage?'Wiederhören':'Hörgeschichte'}</h2>${stage?`<p class="tr" style="margin:0" data-en="A story you know, again – now ${stage===1?'at normal speed':'fast'}, without the text.">Eine Geschichte, die du kennst – jetzt ${STAGE[stage]}.</p>`:''}<p class="muted" style="margin:0">${esc(VILL[v].name)} · „${esc(st.t)}“ · ${st.lines.length} Sätze · ${CEFR(v)}</p>
+  let eqT=0;const play=()=>{const o=SPD;if(stage)SPD=stage===1?1:1.2;speakSeq(st.lines.map(l=>({text:l[0],who:n.voice})));const ms=st.lines.reduce((a,l)=>a+l[0].length,0)*75/SPD/(S.slow?.78:1);SPD=o;
+    const eq=$('#eq');if(eq){eq.classList.add('on');clearTimeout(eqT);eqT=setTimeout(()=>{const e2=$('#eq');if(e2)e2.classList.remove('on')},ms)}};
+  const view=()=>openPanel(`<h2>${stage?'Wiederhören':'Hörgeschichte'}</h2>${stage?`<p class="tr" style="margin:0" data-en="A story you know, again – now ${stage===1?'at normal speed':'fast'}, without the text.">Eine Geschichte, die du kennst – jetzt ${STAGE[stage]}.</p>`:''}<div class="player"><img class="cover" alt="" src="${iconURL(v,4)}"><div class="pinfo"><small>${esc(VILL[v].name)} · ${CEFR(v)} · ${st.lines.length} Sätze</small><b>„${esc(st.t)}“</b><span>${esc(n.name)} liest vor</span><div class="eq" id="eq" aria-hidden="true">${'<i></i>'.repeat(14)}</div></div><button class="pbtn" data-act="p" aria-label="Anhören" title="Anhören">▶</button></div>
+    <div class="stepper" data-en="1. listen → 2. text (optional) → 3. questions"><span class="on"><i>1</i>Anhören</span><span class="${shown?'on':''}"><i>2</i>Text (optional)</span><span><i>3</i>Fragen</span></div>
     <p data-en="Listen first without reading. You can change the speed and listen as often as you like. Then answer ${st.q.length} questions.">Hör zuerst nur zu, ohne zu lesen. Du kannst so oft hören, wie du willst. Dann beantwortest du ${st.q.length} Fragen.</p>
-    <div class="acts"><button class="btn" data-act="p">▶ Anhören</button><span class="spd" data-notip>${(stage?[]:[['0.7','Langsam'],['1','Normal']]).map(([x,l])=>`<button class="chip ${+x===SPD?'on':''}" data-act="spd" data-s="${x}">${l}</button>`).join('')}</span>${stage?'':`<button class="btn alt" data-act="tx">${shown?'Text verstecken':'Text zeigen'}</button>`}</div>
-    ${shown?`${DICT?'<p class="muted" id="shp" style="margin:4px 0" data-en="Tap Nachsprechen to hear a line and repeat it. You get a score.">Tipp: „Nachsprechen“ – hör den Satz und sprich ihn nach.</p>':''}<div class="diary">${st.lines.map((l,i)=>`<div class="line">${say(l[0],n.voice)}<p data-en="${esc(l[1])}">${esc(l[0])}<br><button class="lk" data-act="tr" data-i="${i}">Übersetzung</button>${DICT?` <button class="lk" data-act="sh" data-i="${i}">Nachsprechen</button>`:''}<span class="muted" id="st${i}" hidden> ${esc(l[1])}</span></p></div>`).join('')}</div>`:''}
+    <div class="acts"><button class="btn" data-act="p">▶ Nochmal</button><span class="spd" data-notip>${(stage?[]:[['0.7','Langsam'],['1','Normal']]).map(([x,l])=>`<button class="chip ${+x===SPD?'on':''}" data-act="spd" data-s="${x}">${l}</button>`).join('')}</span>${stage?'':`<button class="btn alt" data-act="tx">${shown?'Text verstecken':'Text zeigen'}</button>`}</div>
+    ${shown?`${DICT?'<p class="muted" id="shp" style="margin:4px 0" data-en="Tap Nachsprechen to hear a line and repeat it. You get a score.">Tipp: „Nachsprechen“ – hör den Satz und sprich ihn nach.</p>':''}<div class="diary book">${st.lines.map((l,i)=>`<div class="line"><span class="ln">${i+1}</span>${say(l[0],n.voice)}<p data-en="${esc(l[1])}">${esc(l[0])}<br><button class="lk" data-act="tr" data-i="${i}">Übersetzung</button>${DICT?` <button class="lk" data-act="sh" data-i="${i}">Nachsprechen</button>`:''}<span class="muted" id="st${i}" hidden> ${esc(l[1])}</span></p></div>`).join('')}</div>`:''}
     <div class="acts"><button class="btn" data-act="q">Fragen beantworten</button><button class="btn alt" data-act="back">Zurück</button></div>`,
     {p:play,spd:b=>{SPD=+b.dataset.s;document.querySelectorAll('[data-act=spd]').forEach(c=>c.classList.toggle('on',c===b));play()},tx:()=>{shown=!shown;hush();view()},tr:b=>{const x=$('#st'+b.dataset.i);if(x)x.hidden=!x.hidden},sh:b=>{hush();shadow(st.lines[+b.dataset.i][0],n.voice)},
      q:()=>{hush();gquiz(shuffle(st.q).map(q=>[q[0],q[2],q[3],q[4],v<2?q[1]:'Hörgeschichte',q[1]]),{title:'Fragen zur Geschichte',who:n.voice,onDone:(ok,tot)=>{const pass=ok>=tot-1;if(pass){if(stage){S.lsr[v]=[stage+1,today()+(stage===1?3:0)];S.rpd=today()}else{S.ls[v]=S.ls[v]||today();if(!S.lsr[v])S.lsr[v]=[1,today()+1]}meta()}
@@ -1847,15 +1879,14 @@ function story(v,back,stage=0){const st=STORIES[v];if(!st){back?.();return}const
   view();play()}
 function writing(v,back){const w=WRITE[v];if(!w){back?.();return}let busy=false;
   const cnt=t=>t.trim().split(/\s+/).filter(Boolean).length;
-  openPanel(`<h2>Schreibaufgabe</h2><p class="muted" style="margin:0">${esc(VILL[v].name)} · Niveau ${CEFR(v)} · mindestens ${w.min} Wörter</p>
-    <div class="say"><span>${esc(w.de)}</span></div>${v<3?`<p class="tr">${esc(w.en)}</p>`:`<button class="lk" data-act="wtr">Übersetzung</button><p class="tr" id="wtrx" hidden>${esc(w.en)}</p>`}
-    <textarea id="wt" rows="${Math.min(12,3+Math.ceil(w.min/15))}" style="width:100%;font:inherit;padding:8px;border:2px solid #000" spellcheck="false" placeholder="Schreib hier auf Deutsch…">${esc(S.wrt?.[v]||'')}</textarea>
-    <div class="chips">${['ä','ö','ü','ß','Ä','Ö','Ü'].map(c=>`<button class="chip" data-act="ch" data-c="${c}" type="button">${c}</button>`).join('')}<span class="muted" id="wwc" style="margin-left:8px">0 / ${w.min} Wörter</span></div>
+  openPanel(`<h2>Schreibaufgabe</h2><div class="wtask"><div class="wst"><img alt="" src="${iconURL(v,3)}"></div><small>Aufgabe · ${esc(VILL[v].name)} · Niveau ${CEFR(v)} · mindestens ${w.min} Wörter</small><p>${esc(w.de)}</p>${v<3?`<p class="tr">${esc(w.en)}</p>`:`<button class="lk" data-act="wtr">Übersetzung</button><p class="tr" id="wtrx" hidden>${esc(w.en)}</p>`}</div>
+    <textarea id="wt" class="nb" rows="${Math.min(12,3+Math.ceil(w.min/15))}" spellcheck="false" placeholder="Schreib hier auf Deutsch…">${esc(S.wrt?.[v]||'')}</textarea>
+    <div class="chips">${['ä','ö','ü','ß','Ä','Ö','Ü'].map(c=>`<button class="chip" data-act="ch" data-c="${c}" type="button">${c}</button>`).join('')}<span class="muted" id="wwc" style="margin-left:8px">0 / ${w.min} Wörter</span></div><div class="wcbar" data-notip><i id="wcb"></i></div>
     <div id="wfb"></div><div class="acts"><button class="btn" data-act="go">Abgeben</button><button class="btn alt" data-act="mod">Beispieltext</button><button class="btn alt" data-act="back">Zurück</button></div>`,
    {ch:b=>{const t=$('#wt');t.value+=b.dataset.c;t.focus();t.dispatchEvent(new Event('input'))},
     sok:b=>{S.wrt=S.wrt||{};S.wrt[v]=$('#wt').value;S.wr[v]=S.wr[v]||today();meta();b.remove();$('#wfb').insertAdjacentHTML('beforeend','<div class="acts"><button class="btn" data-act="back">Weiter</button></div>');hud()},
     wtr:b=>{const x=$('#wtrx');if(x){x.hidden=false;b.remove()}},
-    mod:()=>{$('#wfb').innerHTML=`<div class="fb"><b>Beispiel:</b> ${esc(w.model)} ${say(w.model)}</div>`},
+    mod:()=>{$('#wfb').innerHTML=`<div class="wmod"><b>Beispieltext</b> ${say(w.model)}<p>${esc(w.model)}</p></div>`},
     go:async()=>{if(busy)return;const t=$('#wt').value;const nw=cnt(t);if(nw<w.min){$('#wfb').innerHTML=`<p class="muted" data-en="Write at least ${w.min} words (you have ${nw}).">Bitte mindestens ${w.min} Wörter (du hast ${nw}).</p>`;return}
       {const bc=basicCheck(t,w.model);if(!bc.ok){$('#wfb').innerHTML=`<p class="muted" data-en="${esc(bc.en)}">${esc(bc.why)}</p>`;return}}
       S.wrt=S.wrt||{};S.wrt[v]=t;busy=true;$('#wfb').innerHTML='<p class="muted">Bürgermeisterin Alma liest deinen Text…</p>';let r=null;
@@ -1863,12 +1894,12 @@ function writing(v,back){const w=WRITE[v];if(!w){back?.();return}let busy=false;
         r=await ask('write',{cefr:CEFR(v),de:w.de,en:w.en,t},pr,{cache:false})}catch(err){if(err&&err.code==='not_granted')SAMPLE=null;r=null}}
       busy=false;const pass=r?(r.ok!==false&&(+r.score||70)>=50):false;
       if(pass){S.wr[v]=S.wr[v]||today();meta()}
-      $('#wfb').innerHTML=r?`<div class="fb ${pass?'ok':'no'}"><b>${pass?'Gut geschrieben!':'Noch nicht ganz.'}</b> ${r.score!=null?esc(r.score)+' / 100':''}<br><span>${esc(r.feedback||'')}</span>${r.corrected?`<br><b>Korrigiert:</b> ${esc(r.corrected)} ${say(r.corrected)}`:''}</div>`
+      $('#wfb').innerHTML=r?`${r.score!=null&&isFinite(+r.score)?`<div class="res2">${resultHTML(Math.max(0,Math.min(100,Math.round(+r.score))),100)}<span class="verdict ${pass?'ok':'no'}">${pass?'GUT':'NOCHMAL'}</span></div>`:''}<div class="fb ${pass?'ok':'no'}"><b>${pass?'Gut geschrieben!':'Noch nicht ganz.'}</b><br><span>${esc(r.feedback||'')}</span></div>${r.corrected?`<div class="redpen"><b>✎ Korrigiert</b> ${say(r.corrected)}<p>${esc(r.corrected)}</p></div>`:''}`
         :`<div class="fb"><b>Selbst prüfen</b> <span data-en="No automatic correction is available right now. Compare your text with the example, fix what you can, then tick it off.">Gerade gibt es keine automatische Korrektur. Vergleiche deinen Text mit dem Beispiel und verbessere ihn.</span><br><b>Beispiel:</b> ${esc(w.model)}
           ${gcHTML(gcheck(t),t)}<ul style="margin:6px 0 0 18px;padding:0" data-en="Check: did you answer every part of the task? Is the verb in position 2 (at the end after weil/dass)? Nouns with a capital letter? Right article and endings?"><li>Hast du alle Teile der Aufgabe beantwortet?</li><li>Steht das Verb an Position 2 (nach weil/dass am Ende)?</li><li>Schreibst du Nomen groß?</li><li>Stimmen Artikel und Endungen?</li></ul></div><div class="acts"><button class="btn" data-act="sok">Geprüft und verbessert</button></div>`;
       if(pass)$('#wfb').insertAdjacentHTML('beforeend','<div class="acts"><button class="btn" data-act="back">Weiter</button></div>');hud()},
     back:back||closePanel});
-  const ta=$('#wt');const up=()=>{$('#wwc').textContent=cnt(ta.value)+' / '+w.min+' Wörter'};ta.addEventListener('input',up);up();ta.focus()}
+  const ta=$('#wt');const up=()=>{const c=cnt(ta.value);$('#wwc').textContent=c+' / '+w.min+' Wörter';const b=$('#wcb');if(b){b.style.width=Math.min(100,c/w.min*100)+'%';b.classList.toggle('full',c>=w.min)}};ta.addEventListener('input',up);up();ta.focus()}
 
 let DEW=null;
 const deSet=()=>{if(DEW)return DEW;DEW=new Set();const add=t=>{for(const m of String(t||'').toLowerCase().matchAll(/\p{L}+/gu))DEW.add(m[0])};
