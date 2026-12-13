@@ -82,7 +82,7 @@ window.GIDEA=[
 "obwohl = although (verb goes to the end). trotzdem = still / anyway, deshalb = that's why (verb comes right after). je … desto = the more … the more."];
 window.GCHEAT=[
 [["ich","bin"],["du","bist"],["er · sie · es · das","ist"],["wir","sind"],["ihr","seid"],["sie · Sie","sind"],["Anna · Tom · Max","one name = er / sie → ist"],["Anna und Tom","two people = sie → sind"]],
-[["der Hund","ein · kein Hund"],["das Buch","ein · kein Buch"],["die Uhr","eine · keine Uhr"]],
+[["der-word","ein · kein (ein Hund)"],["das-word","ein · kein (ein Buch)"],["die-word","eine · keine (eine Uhr)"],["ein · eine","= a"],["kein · keine","= not a · no"]],
 [["ich","-e (mache)"],["du","-st (machst)"],["er · sie · es","-t (macht)"],["wir","-en (machen)"],["ihr","-t (macht)"],["sie · Sie","-en (machen)"],["Anna · Tom · Max","one name = er / sie → -t (macht)"],["Anna und Tom","two people = sie → -en (machen)"]],
 [["der Hund","den / einen Hund"],["die Uhr","die / eine Uhr"],["das Buch","das / ein Buch"]],
 [["Jetzt · Dann · Heute · Morgen · Hier · Da · Immer · Am Abend","VERB comes next (2nd place)"],["after the verb","the person: Jetzt komme ich. Am Abend essen wir."],["normal order","Ich komme jetzt."]],
