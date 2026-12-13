@@ -494,7 +494,7 @@ textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
 .a-der{color:#2456c9}.a-die{color:#c4234a}.a-das{color:#1d8a4a}.gnote{margin:4px 0;font-size:14px;color:#444}
 .focus{margin:6px 0;padding:6px 8px;background:#fff;border:2px solid #000}.fws{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.fw{display:inline-flex;align-items:center;gap:4px;border:2px solid #000;background:#fffdf3;padding:1px 6px;font-size:14px}.fw .ticks i{font-size:10px}
 .gtl .ticks i{font-size:10px}.gbi .ticks{margin-left:auto}
-.cr.nn{background:#fffbe6;border-style:dashed}.cr.nn.hit{border-style:solid}
+.cr.nn{background:#fffbe6;border-style:dashed}.gsteps{margin:4px 0}.gsteps .cr.gst{display:flex;align-items:flex-start;gap:7px;margin:4px 0;font-size:14px;line-height:1.35}.gst>b{flex:none;background:#000;color:#fff;min-width:18px;text-align:center}.gst small{color:#666}.gtw{overflow-x:auto;margin:6px 0 2px}.gtab{border-collapse:collapse;background:#fff;font-size:14px;width:100%}.gtab th,.gtab td{border:2px solid #000;padding:3px 5px;text-align:center;background:#fff;color:#000}.gtab th{font-size:14px}.gtab .hit{background:#c9f2d2!important}.gtab th small{display:block;font-weight:400;color:#666;font-size:11px}.gtab tr>th:first-child{text-align:left;background:#f4f1e8;white-space:nowrap}.gtab td{font-weight:700;font-size:15px}.gtab .hit{background:#c9f2d2}.cr.nn.hit{border-style:solid}
 </style>
 </head>
 <body>
@@ -2175,7 +2175,12 @@ const whoNote=(q,li)=>{if(li!==0&&li!==2)return '';const s=q[0].split(' ___')[0]
 const GEN_L=[1,3,5,8,13,17,24];
 const qNoun=q=>{const post=(q[0].split('___')[1]||'').replace(/\([^)]*\)/g,'');for(const m of post.matchAll(/[A-ZÄÖÜ][\p{L}]+/gu)){const a=nounArt(m[0]);if(a)return [m[0],a]}return null};
 const cheatH=(li,open,q)=>{const c=GCHEAT[li];if(!c)return '';const nn=q&&GEN_L.includes(li)&&qNoun(q);
-  return `<details class="chs"${open?' open':''}><summary>📌 Spickzettel <small class="bil">(cheat sheet)</small></summary>${nn?`<div class="crs"><span class="cr nn" data-art="${nn[1]}"><b>${esc(nn[0])}</b><i>=</i><span><b class="a-${nn[1]}">${nn[1]}</b>-word (${nn[1]} ${esc(nn[0])})</span></span></div>${/^(das|dies) (ist|sind|war)\b/i.test(q[0])?`<p class="wn dasw" lang="en">⚠️ <b>„${esc(q[0].split(' ').slice(0,2).join(' '))}“</b> = That is. This <b>Das</b> is <u>not</u> the article of <b>${esc(nn[0])}</b> – only look at the noun after the gap.</p>`:''}`:''}<div class="crs">${c.map(r=>`<span class="cr"${r[2]?` data-m="${esc(r[2])}"`:''}><b>${esc(r[0])}</b><i>→</i>${esc(r[1])}</span>`).join('')}</div></details>`};
+  return `<details class="chs"${open?' open':''}><summary>📌 Spickzettel <small class="bil">(cheat sheet)</small></summary>${nn?`<div class="crs"><span class="cr nn" data-art="${nn[1]}"><b>${esc(nn[0])}</b><i>=</i><span><b class="a-${nn[1]}">${nn[1]}</b>-word (${nn[1]} ${esc(nn[0])})</span></span></div>${/^(das|dies) (ist|sind|war)\b/i.test(q[0])?`<p class="wn dasw" lang="en">⚠️ <b>„${esc(q[0].split(' ').slice(0,2).join(' '))}“</b> = That is. This <b>Das</b> is <u>not</u> the article of <b>${esc(nn[0])}</b> – only look at the noun after the gap.</p>`:''}`:''}${c[0][0]==='TABLE'?artTable():`<div class="crs">${c.map(r=>`<span class="cr"${r[2]?` data-m="${esc(r[2])}"`:''}><b>${esc(r[0])}</b><i>→</i>${esc(r[1])}</span>`).join('')}</div>`}</details>`};
+// one table for every ein / kein / der question: 3 steps, then read the answer off the grid
+const artTable=()=>{const C=[['der','der','doer'],['dero','der','object'],['das','das',''],['die','die',''],['pl','plural','']];
+  const R=[['a','a',['ein','einen','ein','eine','–']],['k','not a · no',['kein','keinen','kein','keine','keine']],['t','the',['der','den','das','die','die']]];
+  return `<div class="gsteps" lang="en"><p class="cr gst" data-st="1"><b>1</b> <span><b>a</b> → ein… · <b>not a / no</b> → kein… <small>(kein = k + ein: same endings)</small> · <b>the</b> → der / das / die</span></p><p class="cr gst" data-st="2"><b>2</b> <span>Is the noun a <b class="a-der">der</b>-, <b class="a-das">das</b>- or <b class="a-die">die</b>-word? (yellow box ↑) → use that column. More than one (Kinder, Bücher) → plural.</span></p><p class="cr gst" data-st="3"><b>3</b> <span>Only <b class="a-der">der</b>-words change. <b>Doer</b> or after <b>ist / sind</b> (Das ist <u>ein</u> Hund) → ein · kein · der. <b>Object</b> = the thing someone has, sees, needs… (Er hat <u>einen</u> Hund) → <b>+en</b>: einen · keinen · den.</span></p></div>
+  <div class="gtw"><table class="gtab"><tr><th></th>${C.map(c=>`<th data-a="${c[0]}"><b class="a-${c[0].slice(0,3)==='der'?'der':c[0]}">${c[1]}</b>${c[2]?`<small>${c[2]}</small>`:''}</th>`).join('')}</tr>${R.map(r=>`<tr data-r="${r[0]}"><th lang="en">${r[1]}</th>${r[2].map((x,i)=>`<td data-a="${C[i][0]}">${x}</td>`).join('')}</tr>`).join('')}</table></div>`};
 const cheatHit=q=>{const cs=[...document.querySelectorAll('.chs .cr')];if(!cs.length)return;const [pre,post]=q[0].replace(/\([^)]*\)/g,'').split('___');
   const items=c=>c.querySelector('b').textContent.toLowerCase().split('·').map(x=>x.trim());
   const mark=h=>{if(h.length&&h.length<cs.length){h.forEach(c=>c.classList.add('hit'));return true}return false};
@@ -2185,6 +2190,9 @@ const cheatHit=q=>{const cs=[...document.querySelectorAll('.chs .cr')];if(!cs.le
   const atEnd=!/[\p{L}]/u.test(post||''),ql=q[0].toLowerCase(),al=String(q[1]).toLowerCase();
   const cond=m=>m==='END'?atEnd:m[0]==='~'?ql.includes(m.slice(1)):m[0]==='/'?new RegExp(m.slice(1,-1),'u').test(al):m[0]==='?'?new RegExp(m.slice(1),'u').test(ql):false;
   const mm=cs.filter(c=>{const m=c.dataset.m;return !!m&&m.split('&&').every(cond)});
+  if(document.querySelector('.chs .gtab')){const nn=document.querySelector('.chs .cr.nn');const a=nn?.dataset.art;
+    if(a){nn.classList.add('hit');document.querySelectorAll(`.gtab [data-a^="${a==='der'?'der':a}"]`).forEach(c=>c.classList.add('hit'));document.querySelector(`.gst[data-st="${a==='der'?3:2}"]`)?.classList.add('hit')}
+    else document.querySelector('.gst[data-st="1"]')?.classList.add('hit');return}
   if(mm.length){mm.forEach(c=>c.classList.add('hit'));document.querySelector('.chs .cr.nn')?.classList.add('hit');return}
   // 0. a der/die/das noun in the sentence: light up its gender and the matching row
   const nn=document.querySelector('.chs .cr.nn');if(nn){const a=nn.dataset.art;nn.classList.add('hit');const left=c=>c.querySelector('b').textContent.toLowerCase();
