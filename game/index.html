@@ -466,7 +466,7 @@ textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
 .chero{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;margin-right:52px}
 .chero img{width:64px;height:64px;image-rendering:pixelated;filter:drop-shadow(2px 2px 0 #000)}
 .chero h2{margin:0}.chero small{color:#5a5866;font-size:13px}.chero span{font-size:14px}
-.chero .ring{width:64px;height:64px}
+.chero .ring{width:76px;height:76px;border-width:3px}.chero .ring::before{inset:9px;border-width:2px}.chero .ring .big{font-size:16px;line-height:1;letter-spacing:-.5px}
 .nowg{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:10px;align-items:center;margin:10px 0;padding:8px 10px;background:linear-gradient(#ffe066,#ffcc2e 60%,#f0b400);border:3px solid #000;box-shadow:3px 3px 0 #000}
 .nowg .tgt{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle,#d92b45 0 3px,#fff 3px 7px,#d92b45 7px 10px,#fff 10px 13px,#d92b45 13px 16px);box-shadow:0 0 0 2px #000}
 .nowg small{display:block;font-size:12px;text-transform:uppercase;letter-spacing:1px}.nowg b{font-size:16px}
@@ -483,7 +483,7 @@ textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
 .lotc small{font-size:13px;color:#5a5866}.lotc.done{background:#e6f9ea}.lotc.vlk{opacity:.65}
 @media(max-width:600px){.exhead{grid-template-columns:40px minmax(0,1fr) auto;margin-right:44px;gap:8px}.exhead img{width:40px;height:40px}.exhead b{font-size:18px}
  .ticket{grid-template-columns:1fr}.tk1{border-right:0;border-bottom:3px dashed #000;grid-auto-flow:column;gap:10px}.cert{margin-right:0;margin-top:40px}.cert h2{font-size:28px}
- .exbars>div{grid-template-columns:1fr auto}.exbars .xb{grid-column:1/-1;grid-row:2}.chero{grid-template-columns:48px minmax(0,1fr) auto;margin-right:44px}.chero img{width:48px;height:48px}.chero .ring{width:54px;height:54px}}
+ .exbars>div{grid-template-columns:1fr auto}.exbars .xb{grid-column:1/-1;grid-row:2}.chero{grid-template-columns:48px minmax(0,1fr) auto;margin-right:44px}.chero img{width:48px;height:48px}.chero .ring{width:62px;height:62px}.chero .ring::before{inset:7px}.chero .ring .big{font-size:13px}}
 @media(prefers-reduced-motion:reduce){.confetti{display:none}.route li.cur i{animation:none}}
 .stepper.gst span{min-width:0;font-size:12.5px;padding:5px 4px 5px 12px}.stepper.gst span i{flex:none}
 @media(max-width:560px){.stepper.gst span:not(.on){font-size:0;gap:0}.stepper.gst span:not(.on) i{font-size:12px}}
@@ -2018,7 +2018,7 @@ function checklist(){
   const lotRows=Object.entries(lots).map(([k,[a,b]])=>{const lk=a<b&&!lotOpen(VG.lots.find(L=>L.ty===k));return `<div class="lotc ${a===b?'done':lk?'vlk':''}"><b>${lk?'🔒 ':''}${esc(LOTNAME[k]||k)}</b><span class="mb"><i style="width:${b?a/b*100:0}%"></i></span><small>${a} / ${b} graue Dinge${a===b?' ✓':''}</small></div>`}).join('');
   const g=GOAL_;
   const R=examRoad(v),pc=Math.round(R.n/R.tot*100);
-  openPanel(`<div class="chero"><img alt="" src="${iconURL(v,4)}"><div><small>${esc(VILL[v].kind)} · ${CEFR(v)}</small><h2>Ziele in ${esc(VILL[v].name)}</h2><span>${vKnown(v)} Wörter · ${TEACH.filter(ctDone).length} / ${TEACH.length} Gespräche</span></div><div class="ring" style="--p:${pc}"><span class="big" style="font-size:17px">${pc}%</span></div></div>
+  openPanel(`<div class="chero"><img alt="" src="${iconURL(v,4)}"><div><small>${esc(VILL[v].kind)} · ${CEFR(v)}</small><h2>Ziele in ${esc(VILL[v].name)}</h2><span>${vKnown(v)} Wörter · ${TEACH.filter(ctDone).length} / ${TEACH.length} Gespräche</span></div><div class="ring" style="--p:${pc}"><span class="big">${pc}%</span></div></div>
   ${g?`<div class="nowg" data-en="Now: ${esc(g.en)}"><span class="tgt"></span><div><small>Jetzt</small><b>${esc(g.de)}</b></div>${goalTarget()?'<button class="btn" data-act="go">Dorthin</button>':''}</div>`:''}
   <h3 class="gh">👥 Dorfbewohner</h3><p class="muted" style="margin:0;font-size:14px" data-en="Places open one after another, so you always learn the simplest words first. 🔒 = later.">Die Orte öffnen sich nacheinander – so lernst du immer zuerst das Einfachste. 🔒 = später.</p><p class="muted" style="margin:0;font-size:14px" data-en="! = new words to learn · 💬 = conversation test ready · ✓ = done. Click a person to walk there.">! = neue Wörter · 💬 = Gesprächstest · ✓ = fertig</p><div class="vgrid">${rows}</div>
   <h3 class="gh">📦 Dinge im Dorf</h3><div class="lotg">${lotRows||'<p class="muted">Keine Dinge hier.</p>'}</div>
