@@ -81,9 +81,9 @@ window.GIDEA=[
 "What would have happened: hätte / wäre + ge… at the end. Moving verbs use wäre.",
 "obwohl = although (verb goes to the end). trotzdem = still / anyway, deshalb = that's why (verb comes right after). je … desto = the more … the more."];
 window.GCHEAT=[
-[["ich","bin"],["du","bist"],["er · sie · es · das","ist"],["wir","sind"],["ihr","seid"],["sie · Sie","sind"]],
+[["ich","bin"],["du","bist"],["er · sie · es · das","ist"],["wir","sind"],["ihr","seid"],["sie · Sie","sind"],["Anna · Tom · Max","one name = er / sie → ist"],["Anna und Tom","two people = sie → sind"]],
 [["der Hund","ein · kein Hund"],["das Buch","ein · kein Buch"],["die Uhr","eine · keine Uhr"]],
-[["ich","-e (mache)"],["du","-st (machst)"],["er · sie · es","-t (macht)"],["wir","-en (machen)"],["ihr","-t (macht)"],["sie · Sie","-en (machen)"]],
+[["ich","-e (mache)"],["du","-st (machst)"],["er · sie · es","-t (macht)"],["wir","-en (machen)"],["ihr","-t (macht)"],["sie · Sie","-en (machen)"],["Anna · Tom · Max","one name = er / sie → -t (macht)"],["Anna und Tom","two people = sie → -en (machen)"]],
 [["der Hund","den / einen Hund"],["die Uhr","die / eine Uhr"],["das Buch","das / ein Buch"]],
 [["1st part","ich · jetzt · dann · heute"],["2nd part","VERB"],["after that","the rest"]],
 [["der/das-word","mein · dein · sein · ihr · unser"],["die-word","meine · deine · seine · ihre · unsere"],["der-word as object","meinen · deinen · seinen"]],
@@ -97,9 +97,9 @@ window.GCHEAT=[
 [["Wo? (staying)","im · in dem · in der · auf dem"],["Wohin? (moving)","in den · in die · ins · auf den"]],
 [["more","-er + als: schneller als"],["the same","so … wie"],["the most","am …-sten: am schnellsten"],["special","gut → besser → am besten"]],
 [["sein","war · waren"],["haben","hatte · hatten"],["können · müssen","konnte · musste"],["spielen","spielte"]],
-[["ich","mich"],["du","dich"],["er · sie · es · Sie","sich"],["wir","uns"],["ihr","euch"]],
+[["ich","mich"],["du","dich"],["er · sie · es · Sie","sich"],["wir","uns"],["ihr","euch"],["Anna · Tom · Max","one name = er / sie → sich"],["Anna und Tom","two people = sie → sich"]],
 [["der / die / das + …","-e"],["ein + der-word","-er"],["ein + das-word","-es"],["eine + die-word","-e"],["den · dem · einen","-en"]],
-[["ich","werde"],["du","wirst"],["er · sie · es","wird"],["wir · sie · Sie","werden"],["at the END","the basic verb (machen)"]],
+[["ich","werde"],["du","wirst"],["er · sie · es","wird"],["wir · sie · Sie","werden"],["Anna · Tom · Max","one name = er / sie → wird"],["Anna und Tom","two people = sie → werden"],["at the END","the basic verb (machen)"]],
 [["der Mann,","der … (who)"],["die Frau,","die …"],["das Kind,","das …"],["der-word as object","den …"]],
 [["warten · sich freuen","auf"],["denken","an"],["sprechen","über"],["question","worauf? woran?"],["answer","darauf · daran"]],
 [["would","würde … machen"],["would have","hätte"],["would be","wäre"],["could","könnte"],["should","sollte"]],

@@ -2154,8 +2154,16 @@ let NART=null;const nounArt=b=>{if(!NART){NART=new Map();for(const w of WORDS)if
 const gNote=(q,li)=>{if(![1,3,5,8,13,17,19,24].includes(li))return '';const m=(q[0].split('___')[1]||'').match(/[A-ZÄÖÜ][\p{L}]+/u);const a=m&&nounArt(m[0]);return a?`<p class="wn">📗 <b>${esc(m[0])}</b> is a <b class="a-${a}">${a}</b>-word: ${a} ${esc(m[0])}</p>`:''};
 const whoNote=(q,li)=>{if(li!==0&&li!==2)return '';const s=q[0].split(' ___')[0];const al=/ und /.test(s)?' (= sie, they)':s==='Anna'?' (= sie, she)':s==='Das'?' (= es, it)':'';return s&&s.length<14?`<p class="wn">👤 Who? <b>${esc(s)}</b>${al} → <b>${esc(q[1])}</b></p>`:''};
 const cheatH=(li,open)=>{const c=GCHEAT[li];if(!c)return '';return `<details class="chs"${open?' open':''} data-notip><summary>📌 Spickzettel <small class="bil">(cheat sheet)</small></summary><div class="crs">${c.map(r=>`<span class="cr"><b>${esc(r[0])}</b><i>→</i>${esc(r[1])}</span>`).join('')}</div></details>`};
-const cheatHit=q=>{const cs=[...document.querySelectorAll('.chs .cr')];const [pre,post]=q[0].replace(/\([^)]*\)/g,'').split('___');
-  for(const w of [q[1],...(pre.match(/[\p{L}]+/gu)||[]).reverse(),...((post||'').match(/[\p{L}]+/gu)||[]).slice(0,2)]){const re=new RegExp('(^|[^\\p{L}])'+String(w).toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^\\p{L}]|$)','u');const h=cs.filter(c=>re.test(c.textContent.toLowerCase()));if(h.length&&h.length<cs.length){h.forEach(c=>c.classList.add('hit'));return}}};
+const cheatHit=q=>{const cs=[...document.querySelectorAll('.chs .cr')];if(!cs.length)return;const [pre,post]=q[0].replace(/\([^)]*\)/g,'').split('___');
+  const items=c=>c.querySelector('b').textContent.toLowerCase().split('·').map(x=>x.trim());
+  const mark=h=>{if(h.length&&h.length<cs.length){h.forEach(c=>c.classList.add('hit'));return true}return false};
+  const toks=[...(pre.match(/[\p{L}]+/gu)||[]).reverse(),...((post||'').match(/[\p{L}]+/gu)||[]).slice(0,2)].map(t=>t.toLowerCase());
+  const phrase=pre.trim().toLowerCase();
+  // 1. who is it? the person before the gap (also names like "Anna" or "Anna und Tom")
+  if(mark(cs.filter(c=>items(c).includes(phrase))))return;
+  for(const t of toks)if(mark(cs.filter(c=>items(c).includes(t))))return;
+  // 2. otherwise the right answer or a word near the gap anywhere on the card
+  for(const w of [q[1],...toks]){const re=new RegExp('(^|[^\\p{L}])'+String(w).toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^\\p{L}]|$)','u');if(mark(cs.filter(c=>re.test(c.textContent.toLowerCase()))))return}};
 const moreH=gi=>{const g=GRAM[gi],x=GX[gi]||{f:[]},e=GEASY[gi];
   return `${x.f.slice(1).map(f=>fcard(roleF(gi,f))).join('')}${e?`<div class="easy" lang="en"><b>Step by step:</b><ol>${e.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`:''}${x.tip?`<div class="tipb">💡 ${esc(x.tip)}</div>`:''}
    <div class="list">${g.rows.map(r=>`<div class="li gram"><span>${say(!r[1]?r[0]:r[1].includes(' ')||/^[A-ZÄÖÜ]/.test(r[1])?r[1]:r[0]+' '+r[1])}</span><span>${r[1]?`<b>${esc(r[0])}</b> → <b class="hl">${esc(r[1])}</b>`:`<b class="hl">${esc(r[0])}</b>`}</span><span class="en">${esc(r[2])}</span></div>`).join('')}</div>`};
