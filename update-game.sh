@@ -3,7 +3,7 @@
 # Usage: ./update-game.sh /path/to/folder-with-index.html-data.js-etc
 set -e
 SRC="${1:-game}"
-cp "$SRC"/{data.js,data2.js,words.js,convo.js,gram.js,extra.js} public/play/
+cp "$SRC"/{data.js,data2.js,words.js,convo.js,gram.js,gram3.js,extra.js} public/play/
 python3 - "$SRC/index.html" public/play/index.html <<'PY'
 import re, sys
 s = open(sys.argv[1], encoding="utf-8").read()

@@ -485,6 +485,15 @@ textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
  .ticket{grid-template-columns:1fr}.tk1{border-right:0;border-bottom:3px dashed #000;grid-auto-flow:column;gap:10px}.cert{margin-right:0;margin-top:40px}.cert h2{font-size:28px}
  .exbars>div{grid-template-columns:1fr auto}.exbars .xb{grid-column:1/-1;grid-row:2}.chero{grid-template-columns:48px minmax(0,1fr) auto;margin-right:44px}.chero img{width:48px;height:48px}.chero .ring{width:54px;height:54px}}
 @media(prefers-reduced-motion:reduce){.confetti{display:none}.route li.cur i{animation:none}}
+.stepper.gst span{min-width:0;font-size:12.5px;padding:5px 4px 5px 12px}.stepper.gst span i{flex:none}
+@media(max-width:560px){.stepper.gst span:not(.on){font-size:0;gap:0}.stepper.gst span:not(.on) i{font-size:12px}}
+.gidea{margin:10px 0;padding:10px 14px;background:#fff7d6;border:2px solid #000;box-shadow:3px 3px 0 #0002;font-size:16px}.gidea p{margin:4px 0 0;line-height:1.45}
+.chs{margin:8px 0;border:2px solid #000;background:#eef6ff;padding:4px 8px}.chs summary{cursor:pointer;font-weight:700;font-size:14px;padding:2px 0}
+.crs{display:flex;flex-wrap:wrap;gap:5px;margin:4px 0 2px}.cr{display:inline-flex;gap:5px;align-items:baseline;background:#fff;border:2px solid #000;padding:2px 8px;font-size:14px}.cr i{font-style:normal;color:#888}.cr.hit{background:#c9f2d2;box-shadow:0 0 0 2px #16924a}
+.whyb{margin:6px 0;padding:6px 10px;background:#fff;border:2px solid #000;border-left:8px solid #3b6fd8;font-size:15px}.whyb p{margin:3px 0}.whyb .wx{color:#9a1520}.whyb .wr{color:#14632f}.whyb .wn{color:#333;font-size:14px}
+.a-der{color:#2456c9}.a-die{color:#c4234a}.a-das{color:#1d8a4a}.gnote{margin:4px 0;font-size:14px;color:#444}
+.focus{margin:6px 0;padding:6px 8px;background:#fff;border:2px solid #000}.fws{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}.fw{display:inline-flex;align-items:center;gap:4px;border:2px solid #000;background:#fffdf3;padding:1px 6px;font-size:14px}.fw .ticks i{font-size:10px}
+.gtl .ticks i{font-size:10px}.gbi .ticks{margin-left:auto}
 </style>
 </head>
 <body>
@@ -519,6 +528,7 @@ textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
 <script src="words.js"></script>
 <script src="convo.js"></script>
 <script src="gram.js"></script>
+<script src="gram3.js"></script>
 <script src="extra.js"></script>
 <script>
 {
@@ -559,7 +569,7 @@ const quota=v=>VW[v].length;
 const ANIMALS=['🐄','🐖','🐑','🐐','🐔','🐓','🦆','🪿','🐇','🐰','🐁','🐀','🐎','🐴','🫏','🐂','🦃','🐕','🐷','🐶','🐈','🐱','🐾'];
 
 /* ================= state & saving ================= */
-let S={L:{},u:0,cur:0,stamps:{},st:{last:0,n:0},news:{},q:null,clock:480,px:0,py:0,slow:false,ct:{},gm:{},warm:{},cal:{},miss:{},T:{},day:{d:0,n:0,r:0}};
+let S={L:{},u:0,cur:0,stamps:{},st:{last:0,n:0},news:{},q:null,clock:480,px:0,py:0,slow:false,ct:{},gm:{},gmc:{},GT:{},warm:{},cal:{},miss:{},T:{},day:{d:0,n:0,r:0}};
 const LS='wortwelt.v2';const S0=JSON.stringify(S);
 let COL=null,dbReady=false;const dirtyC=new Set(),inflight=new Set();let metaDirty=false;
 const hash=s=>{let h=0;for(const c of s)h=(h*31+c.codePointAt(0))|0;return Math.abs(h)%8};
@@ -571,7 +581,7 @@ const ser=c=>Object.entries(S.L).filter(([k])=>hash(k)===c).map(([k,v])=>k+'\t'+
 function flush(){
   if(!dbReady||!COL)return;
   for(const c of [...dirtyC]){if(inflight.has(c))continue;dirtyC.delete(c);inflight.add(c);COL.doc('w'+c).set({d:ser(c)}).catch(()=>dirtyC.add(c)).finally(()=>inflight.delete(c))}
-  if(metaDirty&&!inflight.has('m')){metaDirty=false;inflight.add('m');COL.doc('meta').set({u:S.u,cur:S.cur,stamps:S.stamps,st:S.st,slow:S.slow,ct:S.ct,gm:S.gm,gr:S.gr||{},sp:S.sp||{},ls:S.ls,wr:S.wr,pace:S.pace,pt:S.pt,mp:S.mp,lsr:S.lsr,gd:S.gd,rpd:S.rpd,seen:S.seen,warm:S.warm,cal:S.cal,day:S.day,miss:Object.fromEntries(Object.entries(S.miss).sort((a,b)=>b[1]-a[1]).slice(0,300))}).catch(()=>{metaDirty=true}).finally(()=>inflight.delete('m'))}
+  if(metaDirty&&!inflight.has('m')){metaDirty=false;inflight.add('m');COL.doc('meta').set({u:S.u,cur:S.cur,stamps:S.stamps,st:S.st,slow:S.slow,ct:S.ct,gm:S.gm,gmc:S.gmc||{},GT:S.GT||{},gr:S.gr||{},sp:S.sp||{},ls:S.ls,wr:S.wr,pace:S.pace,pt:S.pt,mp:S.mp,lsr:S.lsr,gd:S.gd,rpd:S.rpd,seen:S.seen,warm:S.warm,cal:S.cal,day:S.day,miss:Object.fromEntries(Object.entries(S.miss).sort((a,b)=>b[1]-a[1]).slice(0,300))}).catch(()=>{metaDirty=true}).finally(()=>inflight.delete('m'))}
 }
 setInterval(flush,3000);
 async function initDB(){
@@ -600,7 +610,10 @@ function learn(w){if(known(w.k))return false;S.L[w.k]=[0,today()+1];dirty(w.k);d
 let ROUND=0;const TK={};
 const tk=w=>(S.T&&S.T[w.k])||0;
 function tick(w,ok){if(!S.T)S.T={};const t=S.T[w.k]||0;if(!ok){S.T[w.k]=Math.max(0,t-2);return}if(TK[w.k]===ROUND)return;TK[w.k]=ROUND;S.T[w.k]=Math.min(5,t+1)}
-const masterList=()=>WORDS.filter(w=>known(w.k)&&tk(w)<5);const masteredAll=()=>!WORDS.some(w=>known(w.k)&&tk(w)<5);
+const masterList=()=>WORDS.filter(w=>known(w.k)&&tk(w)<5);
+// practice focus: the 10 most common known words that still need ticks – drilled again and again until all have 5, then the next 10
+const focusSet=()=>masterList().sort((a,b)=>a.rank-b.rank).slice(0,10);
+const focusH=()=>{const f=focusSet();return f.length?`<div class="focus" data-notip><b>🎯 Fokus: deine ${f.length} häufigsten Wörter</b><small class="bil" style="display:block">We practise these again and again until each has 5 ✓ – then the next ${f.length} come.</small><div class="fws">${f.map(w=>`<span class="fw">${esc(w.de)} ${ticksHTML(w)}</span>`).join('')}</div></div>`:''};const masteredAll=()=>!WORDS.some(w=>known(w.k)&&tk(w)<5);
 const ticksHTML=w=>`<span class="ticks" title="${tk(w)} / 5">${[1,2,3,4,5].map(i=>`<i class="${tk(w)>=i?'on':''}">✓</i>`).join('')}</span>`;
 function grade(w,ok){tick(w,ok);const b=S.L[w.k]?.[0]??0;const nb=ok?Math.min(IV.length-1,b+1):0;S.L[w.k]=[nb,today()+IV[nb]];dirty(w.k);daily('r');hud()}
 const due=()=>WORDS.filter(w=>S.L[w.k]&&S.L[w.k][1]<=today());
@@ -625,8 +638,8 @@ function fbSpeak(ls,sl){try{speechSynthesis.cancel();const vs=speechSynthesis.ge
   for(const l of ls){const u=new SpeechSynthesisUtterance(l.text);u.lang='de-DE';u.rate=l.who.rate*sl;u.pitch=l.who.pitch||1;if(vs.length)u.voice=vs[VOICES.indexOf(l.who.voice)%vs.length]||vs[0];speechSynthesis.speak(u)}}catch(e){}}
 let micCb=null,listening=false;
 function wireDict(){if(!DICT||DICT._w)return;DICT._w=1;
-  DICT.onPartial(({text})=>{const i=$('#ci');if(i&&micCb===chatMic)i.placeholder=text||'…';const p=$('#micp');if(p)p.textContent=text||'…'});
-  DICT.onFinal(({text})=>{const t=deAlias(text);if(!t)return;heardBuf=(heardBuf+' '+t).trim();micCb&&micCb(t,heardBuf)});
+  DICT.onPartial(({text})=>{text=deAlias(text);const i=$('#ci');if(i&&micCb===chatMic)i.placeholder=text||'…';const p=$('#micp');if(p)p.textContent=text||'…'});
+  DICT.onFinal(({text})=>{const t=deAlias(text);if(!t)return;heardBuf=(heardBuf+' '+t).trim();const p=$('#micp');if(p)p.textContent=heardBuf;micCb&&micCb(t,heardBuf)});
   DICT.onState(({state})=>{listening=state==='listening';document.querySelectorAll('.mic').forEach(m=>{m.textContent=listening?'⏹ Stopp':m.dataset.l||'Mikro';m.classList.toggle('rec',listening)})});}
 // German speech recognition: always ask for German, fall back if the viewer's account can't do it
 let dictLang='de-DE',heardBuf='';
@@ -637,7 +650,7 @@ function micToggle(cb){if(!DICT)return;if(listening){DICT.stop().catch(()=>{});r
 const micStop=()=>{if(DICT&&listening)DICT.stop().catch(()=>{})};
 // common mis-hearings when the recogniser falls back to English
 const EN2DE={yeah:'ja',yah:'ja',ya:'ja',yep:'ja',yes:'ja',yaa:'ja',nine:'nein',nain:'nein',nope:'nein',dunker:'danke',donker:'danke',bitter:'bitte',ish:'ich',ick:'ich',dew:'du',doo:'du',zee:'sie',zie:'sie',dear:'dir',vas:'was',vee:'wie',voh:'wo',voo:'wo',goot:'gut',gooten:'guten',hound:'hund',hows:'haus',mouse:'maus',fish:'fisch',shoe:'schuh',vine:'wein',dust:'du bist'};
-const deAlias=t=>String(t||'').trim().split(/\s+/).map(x=>{const k=x.toLowerCase().replace(/[.!?,]/g,'');return EN2DE[k]&&dictLang!=='de-DE'||EN2DE[k]&&/^(yeah|yah|yep|yes|nine|nope)$/.test(k)?EN2DE[k]:x}).join(' ');
+const deAlias=t=>String(t||'').trim().split(/\s+/).map(x=>{const k=x.toLowerCase().replace(/[.!?,]/g,'');if(EN2DE[k]&&dictLang!=='de-DE'||EN2DE[k]&&/^(yeah|yah|yep|yes|nine|nope)$/.test(k)){const d=EN2DE[k];return (/^[A-Z]/.test(x)?d[0].toUpperCase()+d.slice(1):d)+(x.match(/[.!?,]+$/)||[''])[0]}return x}).join(' ');
 let chatMic=null;
 const norm=s=>String(s).toLowerCase().replace(/[.!?,…„“"'–-]/g,' ').replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/\s+/g,' ').trim();
 // sound-alike key: spellings that sound the same in German collapse to the same key
@@ -1324,6 +1337,8 @@ function openElder(n){
     openPanel(npcHead(n,line,v===9?"You made it! You're ready for the real world.":'The road to '+VILL[v+1].name+' is open. Have a good trip!')+`<div class="acts">${v<9?`<button class="btn" data-act="go">Nach ${esc(VILL[v+1].name)} reisen</button>`:''}<button class="btn alt" data-act="exam">Prüfung wiederholen</button></div>`,{go:()=>{closePanel();travel(v+1,'west')},exam:()=>exam(n)});speak(line,n.voice);return}
   if(vDone(v)&&TEACH.every(ctDone)&&!gmV(v)){const line='Fast geschafft! Zuerst ein kleiner Grammatik-Moment.';
     openPanel(npcHead(n,line,'Almost there! First, a little grammar moment.')+`<p><b>${esc(GRAM[nextG(v)].t)}</b> <span class="muted">(${gl(v).filter(gDone).length+1}/3)</span></p><div class="acts"><button class="btn" data-act="g">Grammatik-Moment</button></div>`,{g:()=>grammar(nextG(v),()=>openElder(n))});speak(line,n.voice);return}
+  if(vDone(v)&&TEACH.every(ctDone)&&gmV(v)&&!gcV(v)){const line='Jetzt der Grammatik-Check: acht kurze Fragen.';
+    openPanel(npcHead(n,line,"Now the grammar check: eight quick questions on this village's three grammar lessons. You need seven right – the cheat sheet helps you.")+`<div class="acts"><button class="btn" data-act="g">Grammatik-Check</button></div>`,{g:()=>gramCheck(v,()=>openElder(n))});speak(line,n.voice);return}
   if(vDone(v)&&TEACH.every(ctDone)&&gmV(v)&&!lsDone(v)){const line='Bevor du gehst, erzähle ich dir eine Geschichte. Hör gut zu!';
     openPanel(npcHead(n,line,'Before you go, I will tell you a story. Listen carefully!')+`<div class="acts"><button class="btn" data-act="s">Hörgeschichte</button></div>`,{s:()=>story(v,()=>openElder(n))});speak(line,n.voice);return}
   if(vDone(v)&&TEACH.every(ctDone)&&gmV(v)&&!wrDone(v)){const line='Jetzt möchte ich etwas von dir lesen. Schreib mir bitte einen kleinen Text.';
@@ -1339,14 +1354,14 @@ function openElder(n){
   <div class="qbar"><i style="width:${kn/Math.max(q,tot)*100}%"></i></div>
   <p style="display:none" data-en="${tests} of ${TEACH.length} conversation tests passed">Gesprächstests: <b>${tests} / ${TEACH.length}</b></p>
   <h3 class="gh">🏁 Weg zur Prüfung <small class="muted">${examRoad(v).n} / ${examRoad(v).tot}</small></h3>${examRoad(v).html}
-  ${grey?`<p>${grey} graue Dinge warten noch im Dorf.</p>`:''}${left?'<h3>Wer hat noch Wörter für dich?</h3><div class="list">'+left+'</div>':''}<div class="acts"><button class="btn" data-act="ck">Alle Ziele ansehen</button>${gmV(v)?'':'<button class="btn alt" data-act="g">Grammatik-Moment</button>'}<button class="btn alt" data-act="s">Hörgeschichte</button><button class="btn alt" data-act="w">Schreiben</button></div>`,{ck:checklist,g:()=>grammar(nextG(v),()=>openElder(n)),s:()=>story(v,()=>openElder(n)),w:()=>writing(v,()=>openElder(n))});
+  ${grey?`<p>${grey} graue Dinge warten noch im Dorf.</p>`:''}${left?'<h3>Wer hat noch Wörter für dich?</h3><div class="list">'+left+'</div>':''}<div class="acts"><button class="btn" data-act="ck">Alle Ziele ansehen</button>${gmV(v)?(gcV(v)?'':'<button class="btn alt" data-act="gc">Grammatik-Check</button>'):'<button class="btn alt" data-act="g">Grammatik-Moment</button>'}<button class="btn alt" data-act="s">Hörgeschichte</button><button class="btn alt" data-act="w">Schreiben</button></div>`,{ck:checklist,gc:()=>gramCheck(v,()=>openElder(n)),g:()=>grammar(nextG(v),()=>openElder(n)),s:()=>story(v,()=>openElder(n)),w:()=>writing(v,()=>openElder(n))});
   speak(line,n.voice);
 }
 function exHead(e,i,n,ok,bad){const left=Math.max(0,e.need-ok),lost=n-e.need-bad;
   return `<div class="exhead" data-notip><img alt="" src="${stampURL(e.v,false)}"><div><small>Prüfung von ${esc(VILL[e.v].name)} · Teil ${e.part} von 2</small><b>${esc(e.t)}</b><span>Frage ${i+1} von ${n} · ${e.need} richtig nötig</span></div><div class="extally ${left?'':'ok'}${lost<0?' no':''}"><b>${ok}</b><small>✓ von ${e.need}</small></div></div>`}
 function examRoad(v){const tests=TEACH.filter(ctDone).length,pt=(PATTERNS[v]||[]).filter((_,i)=>S.pt[ptKey(v,i)]).length,q=Math.max(quota(v),VW[v].length);
   const st=[['Wörter lernen','Learn the words',vDone(v),`${vKnown(v)} / ${q}`],['Gesprächstests','Conversation tests',TEACH.every(ctDone),`${tests} / ${TEACH.length}`],
-   ['Grammatik-Momente','Grammar moments',gmV(v),`${gl(v).filter(gDone).length} / ${gl(v).length}`],['Hörgeschichte','Listening story',lsDone(v),esc(STORIES[v]?.t||'')],
+   ['Grammatik-Momente','Grammar moments',gmV(v),`${gl(v).filter(gDone).length} / ${gl(v).length}`],['Grammatik-Check','Grammar check (mayor Alma)',gcV(v),'8 Fragen · 7 richtig'],['Grammatik 5 ✓','Every grammar lesson has 5 ticks',gtV(v),gl(v).map(i=>gTk(i)+'/5').join(' · ')],['Hörgeschichte','Listening story',lsDone(v),esc(STORIES[v]?.t||'')],
    ['Schreibaufgabe','Writing task',wrDone(v),`mind. ${WRITE[v]?.min||0} Wörter`],['Satzmuster','Sentence patterns (coach Sara)',ptDone(v),`${pt} / ${(PATTERNS[v]||[]).length} · bei Trainerin Sara`],
    ['Meisterprüfung','Master test (coach Sara)',mpDone(v),'die wichtigsten Wörter, schnell'],['Alle Wörter 5 ✓','Every word has 5 ticks',solidV(v)&&masteredAll(),masterList().length?masterList().length+' Wörter brauchen noch Übung':'alles sitzt'],
    ['Prüfung','Exam with the mayor',S.u>v,'15 Wörter + 5 Grammatikfragen']];
@@ -1372,7 +1387,7 @@ function exam(n){
     };
     if(sc0<12)return fin(sc0,tot0,false);
     const line='Sehr gut! Jetzt noch fünf Fragen zur Grammatik.';
-    openPanel(`<h2>Teil 2: Grammatik</h2><div class="stepper"><span class="done"><i>1</i>Wörter ${sc0} / ${tot0} ✓</span><span class="on"><i>2</i>Grammatik</span><span><i>★</i>Stempel</span></div>${resultHTML(sc0,tot0)}<div class="say">${say(line,n.voice)}<span>${esc(line)}</span></div><p class="tr">Very good! Now five grammar questions. You need 4 right.</p><div class="acts"><button class="btn" data-act="go">Weiter</button></div>`,{go:()=>gquiz(examGram(v),{title:'Prüfung: Grammatik',exam:{v,part:2,need:4,t:'Grammatik'},who:n.voice,typed:j=>j>=3,onDone:(g,gt)=>fin(sc0+g,tot0+gt,g>=gt-1)})});speak(line,n.voice);
+    openPanel(`<h2>Teil 2: Grammatik</h2><div class="stepper"><span class="done"><i>1</i>Wörter ${sc0} / ${tot0} ✓</span><span class="on"><i>2</i>Grammatik</span><span><i>★</i>Stempel</span></div>${resultHTML(sc0,tot0)}<div class="say">${say(line,n.voice)}<span>${esc(line)}</span></div><p class="tr">Very good! Now five grammar questions. You need 4 right.</p><div class="acts"><button class="btn" data-act="go">Weiter</button></div>`,{go:()=>gquiz(examGram(v),{title:'Prüfung: Grammatik',exam:{v,part:2,need:4,t:'Grammatik'},who:n.voice,typed:(j,q)=>j>=3&&q[6]>=12,onDone:(g,gt)=>fin(sc0+g,tot0+gt,g>=gt-1)})});speak(line,n.voice);
   }});
 }
 function openPost(n){
@@ -1601,7 +1616,7 @@ function resetAsk(){
 }
 function resetGame(){
   const keep={pace:S.pace,slow:S.slow};hush();
-  S=Object.assign(JSON.parse(S0),keep,{ls:{},wr:{},pt:{},mp:{},lsr:{},seen:{},gd:0,rpd:0});
+  S=Object.assign(JSON.parse(S0),keep,{ls:{},wr:{},pt:{},mp:{},gmc:{},GT:{},lsr:{},seen:{},gd:0,rpd:0});
   S.day=newDay(today());S.st={last:today(),n:1};
   for(let c=0;c<8;c++)dirtyC.add(c);meta();flush();
   try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}
@@ -1635,7 +1650,7 @@ function passport(){
   $('#impf').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());const x=j&&j.S;
     if(!x||typeof x.L!=='object'||j.app!=='wortwelt')throw 0;
     const L={};for(const [k,v] of Object.entries(x.L))if(BY[k]&&Array.isArray(v))L[k]=[Math.max(0,Math.min(IV.length-1,+v[0]||0)),+v[1]||today()];
-    S=Object.assign(S,x,{L});for(const f2 of ['ct','gm','gr','sp','warm','cal','miss','stamps','news','ls','wr','pt','mp','lsr','seen'])if(!S[f2]||typeof S[f2]!=='object')S[f2]={};if(!S.day||typeof S.day!=='object')S.day={d:0,n:0,r:0};
+    S=Object.assign(S,x,{L});for(const f2 of ['ct','gm','gr','sp','warm','cal','miss','stamps','news','ls','wr','pt','mp','gmc','GT','lsr','seen'])if(!S[f2]||typeof S[f2]!=='object')S[f2]={};if(!S.day||typeof S.day!=='object')S.day={d:0,n:0,r:0};
     S.u=Math.max(0,Math.min(9,+S.u||0));S.cur=curCap(Math.min(+S.cur||0,S.u));for(let c=0;c<8;c++)dirtyC.add(c);meta();saveSoon();loadVillage(S.cur,false);closePanel();toast(nKnown()+' Wörter geladen!')}
     catch(err){$('#impm').textContent='Diese Datei ist kein Wortwelt-Spielstand.'}});
 }
@@ -1948,7 +1963,7 @@ const entOf=n=>ENTS.find(e=>e.t==='npc'&&e.n===n);
 const nearestGrey=()=>{let b=null,bd=1e9;for(const e of itemsOf())if(!known(e.w.k)){const d=Math.hypot(e.x-P.x,e.y-P.y);if(d<bd){bd=d;b=e}}return b};
 const gl=v=>[3*v,3*v+1,3*v+2].filter(i=>GRAM[i]);const GOLD={0:0,1:1,2:2,3:3,4:4,6:5,7:6,8:7,9:8,12:9};const gDone=i=>!!(S.gm['g'+i]||(GOLD[i]!=null&&S.gm[GOLD[i]]));const gmV=v=>gl(v).every(gDone);const nextG=v=>gl(v).find(i=>!gDone(i))??3*v;
 const lsDone=v=>!STORIES[v]||!!S.ls[v];const wrDone=v=>!WRITE[v]||!!S.wr[v];
-const vReady=v=>vDone(v)&&TEACH.every(ctDone)&&gmV(v)&&lsDone(v)&&wrDone(v)&&ptDone(v)&&mpDone(v)&&solidV(v)&&masteredAll();
+const vReady=v=>vDone(v)&&TEACH.every(ctDone)&&gmV(v)&&gcV(v)&&gtV(v)&&lsDone(v)&&wrDone(v)&&ptDone(v)&&mpDone(v)&&solidV(v)&&masteredAll();
 function nextGoal(){const g=nextGoal0();if(g&&!newLeft()&&/^(Entdecke|Lerne )|graue Dinge/.test(g.de))return practiceGoal();return g}
 function nextGoal0(){
   if(!VG)return null;const v=VG.v;const post=findNpc('post'),elder=findNpc('elder'),coach=findNpc('coach');refreshLocks();
@@ -1965,6 +1980,8 @@ function nextGoal0(){
   {const sg=stationGoal();if(sg)return sg}
   if(!vDone(v))return {de:'Lerne die letzten Wörter des Dorfes',en:'Learn the last words of this village',ent:elder};
   if(!gmV(v)){const gi=nextG(v);return {de:`Grammatik ${gi%3+1}/3 bei Bürgermeisterin Alma: ${GRAM[gi].t}`,en:`Grammar lesson ${gi%3+1} of 3 with Mayor Alma: ${GRAM[gi].en}`,ent:elder}}
+  if(!gcV(v))return {de:'Grammatik-Check bei Bürgermeisterin Alma: 8 Fragen',en:"Grammar check with Mayor Alma: 8 quick questions on this village's 3 grammar lessons. You need 7 right.",ent:elder};
+  if(!gtV(v)){const i=gl(v).find(i=>gTk(i)<5);return {de:`Grammatik-Punkte bei Bürgermeisterin Alma: „${GRAM[i].t}“ hat ${gTk(i)}/5 ✓`,en:'Grammar points with Mayor Alma: every grammar lesson of this village needs 5 ticks. Each practice round gives a lesson one tick for right answers; a wrong answer takes one away.',ent:elder,gp:1}}
   if(!lsDone(v))return {de:`Hörgeschichte bei Bürgermeisterin Alma: „${STORIES[v].t}“`,en:'Listening story with Mayor Alma: listen, then answer questions',ent:elder};
   if(!wrDone(v))return {de:'Schreibaufgabe bei Bürgermeisterin Alma ✍️',en:'Writing task with Mayor Alma: write a short text in German',ent:elder};
   if(!ptDone(v)){const i=nextPt(v);return {de:`Satzmuster ${i+1}/${PATTERNS[v].length} bei Trainerin Sara: ${PATTERNS[v][i].t}`,en:`Sentence pattern ${i+1} of ${PATTERNS[v].length} with coach Sara: drill it until it comes quickly`,ent:coach}}
@@ -2063,23 +2080,23 @@ function basicCheck(t,avoid){const tk=[...String(t).toLowerCase().matchAll(/\p{L
   if(tk.length>=6&&uniq<.45)return{ok:false,why:'Bitte nicht immer dieselben Wörter wiederholen.',en:'Please don\'t keep repeating the same words.'};
   if(avoid&&sim(t,avoid)>.75)return{ok:false,why:'Bitte nicht abschreiben – schreib eigene Sätze.',en:'Please don\'t copy – write your own sentences.'};
   return{ok:true}}
-function gquiz(qs,o){let i=0,ok=0;const who=o.who||NARR;const res=[];
+function gquiz(qs,o){let i=0,ok=0;const who=o.who||NARR;const res=[];const seen=new Set();let gd=0;
   const typed=j=>!!(o.typed&&o.typed(j,qs[j])&&!/\s/.test(qs[j][1]));
-  const fb=(good,q,x)=>{const full=q[0].replace('___',q[1]);$('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Richtig!':'Fast!'}</b>${bil(good?'Richtig!':'Fast!')} ${!good&&x!=null?`Richtig ist: <b>${esc(q[1])}</b> · `:''}${esc(full)}${(GQEN.get(q[0])||q[5])?`<br><span class="tr" lang="en" style="font-size:15px">English: ${esc(GQEN.get(q[0])||q[5])}${!good?` · the answer is <b>${esc(q[1])}</b>`:''}</span>`:''}</div><div class="acts"><button class="btn" data-act="nx" id="nx">${i<qs.length-1?'Weiter':'Ergebnis'}</button></div>`;speak(full.replace(/\(.*?\)/g,''),who);$('#nx').focus()};
+  const fb=(good,q,x)=>{const full=q[0].replace('___',q[1]).replace(/\s*\([^)]*\)/g,'');const en=GQEN.get(q[0])||q[5]||'';const li=q[6];const wr=whyOf(li,q[1])||GIDEA[li]||'';const wx=!good&&x!=null?whyOf(li,x):'';
+    $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Richtig!':'Fast!'}</b>${bil(good?'Richtig!':'Fast!')} ${esc(full)}${en?`<br><span class="tr" lang="en" style="font-size:15px">English: ${esc(en)}</span>`:''}</div>${li!=null?`<div class="whyb" lang="en">${!good&&x!=null?`<p class="wx">✗ You picked <b>${esc(x)}</b>${wx&&wx!==wr?' – '+esc(wx):''}</p>`:''}<p class="wr">✓ <b>${esc(q[1])}</b>${wr?' – '+esc(wr):''}</p>${whoNote(q,li)}${gNote(q,li)}${gTickLine(li,gd)}</div>`:''}<div class="acts"><button class="btn" data-act="nx" id="nx">${i<qs.length-1?'Weiter':'Ergebnis'}</button></div>`;if(li!=null)cheatHit(q);speak(full.replace(/\(.*?\)/g,''),who);$('#nx').focus()};
   const sh=()=>{const q=qs[i];const ty=typed(i);const hint=ty?q[1][0]+' '+'_ '.repeat(q[1].length-1).trim():'';
-    openPanel(`${o.exam?exHead(o.exam,i,qs.length,ok,i-ok):`<h2>${esc(o.title)}</h2><p class="muted" style="margin:0">${esc(q[4]||'')} · Frage ${i+1} von ${qs.length}</p>`}${qs.length<=30?`<div class="qpips" data-notip>${qs.map((_,j)=>`<i class="${j<i?(res[j]?'ok':'no'):j===i?'cur':''}"></i>`).join('')}</div>`:`<div class="qbar"><i style="width:${i/qs.length*100}%"></i></div>`}
-    <div class="say"><span>${esc(q[0])}</span></div>${o.enFirst&&GQEN.get(q[0])?`<p class="tr" lang="en" style="margin:2px 0 6px;font-size:15px">Meaning: ${esc(GQEN.get(q[0]))}</p>`:''}${ty?`<p class="tr" style="margin:4px 0" data-en="Type the missing word. Hint: first letter and number of letters.">Schreib das fehlende Wort: <b style="letter-spacing:2px">${esc(hint)}</b>${nKnown()<300?'<br><small class="bil">Type the missing word (first letter and number of letters shown).</small>':''}</p><form class="inrow" id="gf" data-notip><input type="text" id="gi" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Fehlendes Wort…"><button class="btn">OK</button></form><div class="chips" data-notip>${['ä','ö','ü','ß'].map(c=>`<button class="chip" data-act="ch" data-c="${c}" type="button">${c}</button>`).join('')}</div>`
+    openPanel(`${o.exam?exHead(o.exam,i,qs.length,ok,i-ok):`<h2>${esc(o.title)}</h2><p class="muted" style="margin:0">${esc(q[4]||'')} · Frage ${i+1} von ${qs.length}</p>${o.note&&i===0?`<p class="tr gnote" lang="en">${esc(o.note)}</p>`:''}`}${qs.length<=30?`<div class="qpips" data-notip>${qs.map((_,j)=>`<i class="${j<i?(res[j]?'ok':'no'):j===i?'cur':''}"></i>`).join('')}</div>`:`<div class="qbar"><i style="width:${i/qs.length*100}%"></i></div>`}
+    ${q[6]!=null?cheatH(q[6],!o.exam):''}<div class="say"><span>${esc(q[0])}</span></div>${o.enFirst&&GQEN.get(q[0])?`<p class="tr" lang="en" style="margin:2px 0 6px;font-size:15px">Meaning: ${esc(GQEN.get(q[0]))}</p>`:''}${ty?`<p class="tr" style="margin:4px 0" data-en="Type the missing word. Hint: first letter and number of letters.">Schreib das fehlende Wort: <b style="letter-spacing:2px">${esc(hint)}</b>${nKnown()<300?'<br><small class="bil">Type the missing word (first letter and number of letters shown).</small>':''}</p><form class="inrow" id="gf" data-notip><input type="text" id="gi" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Fehlendes Wort…"><button class="btn">OK</button></form><div class="chips" data-notip>${['ä','ö','ü','ß'].map(c=>`<button class="chip" data-act="ch" data-c="${c}" type="button">${c}</button>`).join('')}</div>`
       :`<div class="opts" data-notip>${shuffle(q.slice(1,4)).map(x=>`<button class="opt" data-act="a" data-x="${esc(x)}">${esc(x)}</button>`).join('')}</div>`}<div id="fbx"></div>`,
-    {a:b=>{if(b.disabled)return;const good=b.dataset.x===q[1];res[i]=good;if(good)ok++;o.onAns?.(q,good);document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.dataset.x===q[1])x.classList.add('ok');else if(x===b)x.classList.add('no')});fb(good,q)},
+    {a:b=>{if(b.disabled)return;const good=b.dataset.x===q[1];res[i]=good;if(good)ok++;gd=good||!o.soft?gTick(q[6],good,seen):0;o.onAns?.(q,good);document.querySelectorAll('.opt').forEach(x=>{x.disabled=true;if(x.dataset.x===q[1])x.classList.add('ok');else if(x===b)x.classList.add('no')});fb(good,q,b.dataset.x)},
      ch:b=>{const t=$('#gi');if(t&&!t.disabled){t.value+=b.dataset.c;t.focus()}},
      nx:()=>{i++;if(i<qs.length)sh();else o.onDone(ok,qs.length)}});
-    if(ty){const inp=$('#gi');inp.focus();$('#gf').addEventListener('submit',ev=>{ev.preventDefault();if(inp.disabled||!inp.value.trim())return;inp.disabled=true;const x=inp.value.trim().replace(/\s+/g,' ');const good=x.toLowerCase()===q[1].toLowerCase()||norm(x)===norm(q[1])&&!/[äöü]/i.test(q[1]);res[i]=good;if(good)ok++;o.onAns?.(q,good);fb(good,q,x)})}};
+    if(ty){const inp=$('#gi');inp.focus();$('#gf').addEventListener('submit',ev=>{ev.preventDefault();if(inp.disabled||!inp.value.trim())return;inp.disabled=true;const x=inp.value.trim().replace(/\s+/g,' ');const good=x.toLowerCase()===q[1].toLowerCase()||norm(x)===norm(q[1])&&!/[äöü]/i.test(q[1]);res[i]=good;if(good)ok++;gd=good||!o.soft?gTick(q[6],good,seen):0;o.onAns?.(q,good);fb(good,q,x)})}};
   sh()}
-const gqPool=(from,to)=>GRAM.slice(from,to).flatMap(x=>x.q.map(q=>[...q.slice(0,4),x.t]));
-const examGram=v=>shuffle([...shuffle(gqPool(3*v,3*v+3)).slice(0,3),...shuffle(gqPool(0,3*v)).slice(0,v?2:2)]).slice(0,5);
-function gramPractice(back){const done=GRAM.map((_,i)=>i).filter(gDone);const pool=done.length?done:[0];
-  const qs=shuffle(pool.flatMap(i=>GRAM[i].q.map(q=>[...q.slice(0,4),GRAM[i].t]))).slice(0,6);
-  gquiz(qs,{title:'Grammatik üben',typed:j=>j%2===1,onDone:(ok,n)=>{S.day.gp=(S.day.gp||0)+1;meta();goalBar();openPanel(`<h2>Grammatik üben</h2>${resultHTML(ok,n)}<div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="bp">Sätze bauen</button><button class="btn alt" data-act="gb">Grammatik-Buch</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>gramPractice(back),bp:()=>buildPractice(back),gb:()=>gbook(null,back),back:back||closePanel})}})}
+const examGram=v=>{const own=gl(v).flatMap(i=>pickQ(i,v?1:2)).slice(0,v?3:5);const prev=GRAM.map((_,i)=>i).filter(i=>i<3*v);const rev=prev.length?shuffle(kPick(prev.flatMap(lessonQs),qSent,30)).slice(0,2).map(q=>gqOf(q,GRAM[q[6]].t)):[];return shuffle([...own,...rev]).slice(0,5)};
+function gramPractice(back){const done=GRAM.map((_,i)=>i).filter(gDone);const weak=done.filter(i=>gTk(i)<5);const pool=weak.length?weak.sort((a,b)=>a-b).slice(0,3):done.length?done:[0];
+  const qs=shuffle(pool.flatMap(i=>pickQ(i,Math.ceil(6/pool.length)))).slice(0,6);
+  gquiz(qs,{title:'Grammatik üben',typed:(j,q)=>j%2===1&&q[6]>=12,onDone:(ok,n)=>{S.day.gp=(S.day.gp||0)+1;meta();goalBar();openPanel(`<h2>Grammatik üben</h2>${resultHTML(ok,n)}<div class="list">${pool.map(i=>`<div class="li" style="display:flex;justify-content:space-between"><span>${esc(GRAM[i].t)}</span>${gTicksH(i)}</div>`).join('')}</div><div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="bp">Sätze bauen</button><button class="btn alt" data-act="gb">Grammatik-Buch</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>gramPractice(back),bp:()=>buildPractice(back),gb:()=>gbook(null,back),back:back||closePanel})}})}
 const GRAM=window.GRAMMAR||[];
 const GQEN=new Map();{const E=["I am here.", "You are my friend.", "That is my house.", "We are friends.", "That is a clock.", "I don't have a car.", "He has a dog.", "That is not a clock.", "You do a lot.", "He needs the book.", "We are coming now.", "I hear something.", "I need the coffee.", "Do you see the door?", "He has a brother.", "We take the car.", "Tomorrow I'm going home.", "Today it is good.", "In the evening we eat.", "Now I am here.", "That is my mother.", "Is that your dog?", "Anna is looking for her watch.", "Tom calls his father.", "Where is your car? (polite)", "I have to work today.", "Can you help me?", "He wants to read the book.", "We can come tomorrow.", "I drank coffee.", "We drove to Berlin.", "Have you read the book?", "He worked a lot.", "I go by car.", "He lives with grandma.", "We come out of the house.", "I'm going to the doctor.", "I'll call you tomorrow.", "When do you get up?", "He is going shopping today.", "Are you coming along?", "Please speak slowly!", "Please take a seat!", "Please give me the book!", "Children, be quiet!", "Please close the window!", "Can you help me?", "I'll see you tomorrow.", "The book belongs to him.", "We are visiting him on Sunday.", "How is she?", "I'm learning German because I live in Berlin.", "He says that he has no time today.", "I'll come when I'm finished.", "Do you know if the train is coming?", "We're going to the cinema today.", "The cat is sleeping under the table.", "I put the bottle on the table.", "The picture hangs on the wall.", "He drives into town.", "The train is faster than the car.", "My brother is older than me.", "I like drinking coffee, I prefer drinking tea.", "That is the best food in town.", "Anna is as old as Tom.", "Yesterday I was ill.", "We had no time.", "He couldn't come.", "She went into town.", "Back then the children played in the garden.", "I'm very happy.", "He is interested in sport.", "We meet at eight.", "Have you brushed your teeth yet?", "Please sit down! (to a group)", "That is a new car.", "I'm buying a big table.", "The little dog is sleeping.", "She lives in a beautiful flat.", "I like drinking black coffee.", "I will help you tomorrow.", "Will you come on Saturday?", "It will rain tomorrow.", "In autumn it gets dark earlier.", "We will solve the problem.", "That is the friend who helped me.", "Where is the book that you bought?", "The town I live in is small.", "The man I gave the money to …", "Do you know the woman standing over there?", "I'm waiting for my girlfriend.", "What are you thinking about? – About the holiday.", "He is afraid of the dog.", "Are you looking forward to the trip? – Yes, I'm really looking forward to it.", "She is interested in politics.", "If I had time, I would come along.", "Could you pass me the salt, please?", "I would like to eat an ice cream.", "If the weather were nice, we would go swimming.", "You should go to the doctor.", "The house is being built right now.", "In Switzerland four languages are spoken.", "The letters will be sent tomorrow.", "The food is cooked by my father.", "The patient is being operated on.", "It is hard to learn German.", "I'm saving money to buy a car.", "Don't forget to lock the door!", "He goes home without paying anything.", "I have no time to visit you.", "That is the teacher's house.", "Because of the rain we're staying at home.", "The colour of the door is red.", "Despite the cold we go for a walk.", "During the film you mustn't talk.", "When we arrived, the film had already started.", "After she had eaten, she went for a walk.", "When I was a child, I had a dog.", "The train had already left.", "Whenever it rains, I stay at home.", "The book was written in 1950.", "The bill must be paid by Friday.", "The letter has already been sent.", "Smoking is not allowed here.", "The children were picked up by their father.", "The doctor says the patient is healthy.", "She claims she didn't know that.", "According to the police, nobody was hurt.", "He says he will come tomorrow.", "The speaker explains that the problem can be solved.", "If I had had time, I would have helped you.", "We would have liked to come, but we were ill.", "You shouldn't have said that.", "If the train had been on time, I wouldn't have been late.", "If only I had known that sooner!", "Although he is tired, he keeps working.", "I'm ill. I'm going to work anyway.", "The longer I wait, the more nervous I get.", "I have neither time nor money.", "The food was not only cheap but also good."];let n=0;for(const g of GRAM)for(const q of g.q)GQEN.set(q[0],E[n++]||'')}
 const GX=window.GX||[],GBOOK=window.GBOOK||[],SLOTS=window.SLOTS||{};
@@ -2095,13 +2112,72 @@ const exTxt=e=>e.p.map(x=>x[0]).join(' ');
 const exH=e=>`<div class="exl">${say(exTxt(e))}${e.p.map(sgH).join('')}</div><div class="exe" lang="en">${esc(e.en)}</div>`;
 const legH=list=>{const used=[...new Set(list.flatMap(x=>(x.s||x.p).map(y=>y[1])).filter(Boolean))];return `<div class="leg">${used.map(c=>`<span class="sg ${c}" data-en="${esc(SLOTS[c][1])}">${esc(SLOTS[c][0])}</span>`).join('')}</div>`};
 const tabH=t=>t?`<div class="gtw"><table class="gtab">${t.map((r,i)=>`<tr>${r.map(c=>i?`<td>${esc(c)}</td>`:`<th>${esc(c)}</th>`).join('')}</tr>`).join('')}</table></div>`:'';
+/* ===== simple grammar: only words the player knows, a plain-English idea, a cheat sheet on screen and a "why" after every answer ===== */
+const GPLUS=window.GPLUS||{},GIDEA=window.GIDEA||[],GCHEAT=window.GCHEAT||[],GWHY=window.GWHY||[],GMO=window.GMORPH;
+GRAM.forEach((g,i)=>{for(const q of g.q){q[5]=q[5]||GQEN.get(q[0])||'';q[6]=i}const p=GPLUS[i];if(p)for(const q of p.q)if(!g.q.some(y=>y[0]===q[0])){q[6]=i;g.q.push(q)}});
+let KF=null,KFn=-1;
+const kForms=()=>{const n=nKnown();if(!KF||n!==KFn){KFn=n;KF=GMO?GMO.build(Object.keys(S.L).map(k=>BY[k]).filter(Boolean),window.IVERBS||[]):new Set()}return KF};
+const unk=s=>GMO?GMO.unknownToks(String(s).replace(/\([^)]*\)/g,''),kForms()).length:0;
+// items made only of known words come first (in random order); then the ones with the fewest unknown words
+const kPick=(items,txt,n)=>shuffle(items).map(x=>[x,unk(txt(x))]).sort((a,b)=>a[1]-b[1]).slice(0,n).map(x=>x[0]);
+const qSent=q=>q[0].replace('___',q[1]);
+const exSent=e=>exTxt(e);
+// lessons 1–3 are built from the player's own words
+const aEn=e=>(/^[aeiou]/i.test(e)?'an ':'a ')+e;
+const nEn=w=>String(w.en).split(/[;,(]/)[0].trim().replace(/^(the|a|an|to) /,'');
+const kNouns=()=>{const ns=Object.keys(S.L).map(k=>BY[k]).filter(w=>w&&w.art&&!/\s/.test(w.base)&&!/\b(pl|plural)\b/.test(w.en)&&w.base.length>2);const c=ns.filter(w=>w.emo);return c.length>=4?c:ns};
+const SEIN=[['Ich','I','bin','am'],['Du','You','bist','are'],['Er','He','ist','is'],['Anna','Anna','ist','is'],['Wir','We','sind','are'],['Ihr','You all','seid','are'],['Anna und Tom','Anna and Tom','sind','are']];
+const SEINC=[['hier','here'],['da','there'],['müde','tired'],['krank','ill'],['nett','nice'],['groß','tall'],['jung','young'],['alt','old'],['fertig','ready'],['zu Hause','at home'],['gut','good'],['klein','small'],['froh','glad']];
+const VREG=[['kommen','jetzt','come','comes','now'],['gehen','nach Hause','go','goes','home'],['wohnen','hier','live','lives','here'],['arbeiten','heute','work','works','today'],['spielen','gern','like','likes','to play'],['lernen','Deutsch','learn','learns','German'],['machen','das','do','does','that'],['trinken','Kaffee','drink','drinks','coffee'],['kaufen','Brot','buy','buys','bread'],['hören','Musik','listen','listens','to music'],['kochen','heute','cook','cooks','today'],['sagen','ja','say','says','yes'],['warten','hier','wait','waits','here'],['singen','gern','like','likes','to sing'],['schwimmen','gern','like','likes','to swim'],['schreiben','viel','write','writes','a lot'],['bleiben','hier','stay','stays','here'],['brauchen','Hilfe','need','needs','help'],['suchen','Arbeit','look','looks','for work'],['lachen','viel','laugh','laughs','a lot'],['kennen','Anna','know','knows','Anna'],['glauben','das','believe','believes','that'],['fragen','viel','ask','asks','a lot'],['zeigen','das','show','shows','that'],['bringen','Wasser','bring','brings','water']];
+const VSUB=[['Ich','I',0],['Du','You',1],['Er','He',2],['Anna','Anna',2],['Wir','We',3],['Ihr','You all',4],['Anna und Tom','Anna and Tom',3]];
+const vForms=inf=>{const st=inf.slice(0,-2),e=/[td]$/.test(st)?'e':'';return [st+'e',st+e+'st',st+e+'t',inf,st+e+'t']};
+const two=(right,all)=>shuffle([...new Set(all)].filter(x=>x!==right)).slice(0,2);
+const GENC={};
+function genL(gi){const n=nKnown();if(GENC[gi]&&GENC[gi].n===n)return GENC[gi];const q=[],ex=[];const T=GRAM[gi].t;
+  if(gi===0){for(const [s,se,f,be] of SEIN)for(const [c,ce] of SEINC){q.push([`${s} ___ ${c}. (sein)`,f,...two(f,['bin','bist','ist','sind','seid']),T,`${se} ${be} ${ce}.`,0]);ex.push({p:[[s,'s'],[f,'v'],[c+'.','r']],en:`${se} ${be} ${ce}.`})}
+    for(const w of kNouns()){q.push([`Das ___ ${w.art} ${w.base}. (sein)`,'ist','bin','sind',T,`That is the ${nEn(w)}.`,0]);ex.push({p:[['Das','s'],['ist','v'],[w.art+' '+w.base+'.','r']],en:`That is the ${nEn(w)}.`})}}
+  if(gi===1)for(const w of kNouns()){const f=w.art==='die';const a=f?'eine':'ein',k=f?'keine':'kein',e=nEn(w);
+    q.push([`Das ist ___ ${w.base}.`,a,f?'ein':'eine',f?'kein':'keine',T,`That is ${aEn(e)}.`,1]);q.push([`Hier ist ___ ${w.base}.`,a,f?'ein':'eine',f?'kein':'keine',T,`Here is ${aEn(e)}.`,1]);
+    q.push([`Das ist ___ ${w.base}. (not a)`,k,f?'kein':'keine',a,T,`That is not ${aEn(e)}.`,1]);
+    ex.push({p:[['Das','s'],['ist','v'],[a+' '+w.base+'.','o']],en:`That is ${aEn(e)}.`});ex.push({p:[['Das','s'],['ist','v'],[k+' '+w.base+'.','o']],en:`That is not ${aEn(e)}.`})}
+  if(gi===2)for(const [inf,c,e1,e3,ce] of VREG){const F=vForms(inf);for(const [s,se,i] of VSUB){const f=F[i];const ve=i===2?e3:e1;
+    q.push([`${s} ___ ${c}. (${inf})`,f,...two(f,F),T,`${se} ${ve} ${ce}.`,2]);ex.push({p:[[s,'s'],[f,'v'],[c+'.','o']],en:`${se} ${ve} ${ce}.`})}}
+  return GENC[gi]={n,q,ex}}
+const lessonQs=gi=>[...(gi<3?genL(gi).q:[]),...GRAM[gi].q];
+const lessonEx=gi=>{const x=GX[gi]||{};return [...(gi<3?genL(gi).ex:[]),...(x.ex||[]),...(GPLUS[gi]?.ex||[]),...(x.b||[])]};
+const gqOf=(q,t)=>[q[0],q[1],q[2],q[3],t,q[5]||GQEN.get(q[0])||'',q[6]];
+const pickQ=(gi,n,t)=>kPick(lessonQs(gi),qSent,n).map(q=>gqOf(q,t??GRAM[gi].t));
+const pickEx=(gi,n)=>kPick(lessonEx(gi),exSent,n);
+// explanations
+const whyOf=(li,x)=>{if(li==null)return '';const l=String(x).toLowerCase();for(const r of (GWHY[li]||[]).flatMap(r=>r==='@2'?GWHY[2]:[r]))if(new RegExp(r[0],'u').test(l))return r[1];return ''};
+let NART=null;const nounArt=b=>{if(!NART){NART=new Map();for(const w of WORDS)if(w.art&&!NART.has(w.base))NART.set(w.base,w.art)}return NART.get(b)};
+const gNote=(q,li)=>{if(![1,3,5,8,13,17,19,24].includes(li))return '';const m=(q[0].split('___')[1]||'').match(/[A-ZÄÖÜ][\p{L}]+/u);const a=m&&nounArt(m[0]);return a?`<p class="wn">📗 <b>${esc(m[0])}</b> is a <b class="a-${a}">${a}</b>-word: ${a} ${esc(m[0])}</p>`:''};
+const whoNote=(q,li)=>{if(li!==0&&li!==2)return '';const s=q[0].split(' ___')[0];const al=/ und /.test(s)?' (= sie, they)':s==='Anna'?' (= sie, she)':s==='Das'?' (= es, it)':'';return s&&s.length<14?`<p class="wn">👤 Who? <b>${esc(s)}</b>${al} → <b>${esc(q[1])}</b></p>`:''};
+const cheatH=(li,open)=>{const c=GCHEAT[li];if(!c)return '';return `<details class="chs"${open?' open':''} data-notip><summary>📌 Spickzettel <small class="bil">(cheat sheet)</small></summary><div class="crs">${c.map(r=>`<span class="cr"><b>${esc(r[0])}</b><i>→</i>${esc(r[1])}</span>`).join('')}</div></details>`};
+const cheatHit=q=>{const cs=[...document.querySelectorAll('.chs .cr')];const [pre,post]=q[0].replace(/\([^)]*\)/g,'').split('___');
+  for(const w of [q[1],...(pre.match(/[\p{L}]+/gu)||[]).reverse(),...((post||'').match(/[\p{L}]+/gu)||[]).slice(0,2)]){const re=new RegExp('(^|[^\\p{L}])'+String(w).toLowerCase().replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^\\p{L}]|$)','u');const h=cs.filter(c=>re.test(c.textContent.toLowerCase()));if(h.length&&h.length<cs.length){h.forEach(c=>c.classList.add('hit'));return}}};
+const moreH=gi=>{const g=GRAM[gi],x=GX[gi]||{f:[]},e=GEASY[gi];
+  return `${x.f.slice(1).map(f=>fcard(roleF(gi,f))).join('')}${e?`<div class="easy" lang="en"><b>Step by step:</b><ol>${e.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`:''}${x.tip?`<div class="tipb">💡 ${esc(x.tip)}</div>`:''}
+   <div class="list">${g.rows.map(r=>`<div class="li gram"><span>${say(!r[1]?r[0]:r[1].includes(' ')||/^[A-ZÄÖÜ]/.test(r[1])?r[1]:r[0]+' '+r[1])}</span><span>${r[1]?`<b>${esc(r[0])}</b> → <b class="hl">${esc(r[1])}</b>`:`<b class="hl">${esc(r[0])}</b>`}</span><span class="en">${esc(r[2])}</span></div>`).join('')}</div>`};
+// grammar check: the last step of a village's grammar
+const gcV=v=>!!(S.gmc&&S.gmc[v]);
+// grammar ticks, like word ticks: a right answer or a correct sentence gives the lesson one tick per round, a wrong answer takes one away; 5 ticks = mastered
+const gTk=i=>(S.GT&&S.GT[i])||0;
+const gTick=(i,good,seen)=>{if(i==null)return 0;S.GT=S.GT||{};const b=gTk(i);if(good){if(seen.has(i)||b>=5)return 0;seen.add(i);S.GT[i]=b+1}else S.GT[i]=Math.max(0,b-1);meta();return gTk(i)-b};
+const gTicksH=i=>`<span class="ticks" title="${gTk(i)} / 5">${[1,2,3,4,5].map(k=>`<i class="${gTk(i)>=k?'on':''}">✓</i>`).join('')}</span>`;
+const gtV=v=>gl(v).every(i=>gTk(i)>=5);
+const gTickLine=(i,d)=>d?`<p class="wn gtl">${d>0?'⭐ +1 Grammatik-Punkt':'↓ −1 Grammatik-Punkt'} · ${esc(GRAM[i].t)} ${gTicksH(i)}</p>`:'';
+function gramCheck(v,back){const ls=gl(v);const qs=shuffle(ls.flatMap((i,j)=>pickQ(i,j===0?2:3)));const n=findNpc('elder')?.n;
+  gquiz(qs,{title:'Grammatik-Check · '+VILL[v].name,who:n?.voice,note:`All ${ls.length} grammar lessons of this village, mixed. You need ${qs.length-1} of ${qs.length}. The cheat sheet is always there to help.`,onDone:(ok,tot)=>{const pass=ok>=tot-1;
+    if(pass){S.gmc=S.gmc||{};S.gmc[v]=today();meta();hud()}
+    openPanel(`<h2>${pass?'Grammatik-Check bestanden!':'Noch nicht ganz'}</h2>${resultHTML(ok,tot)}<p class="tr" lang="en">${pass?'You have mastered the grammar of this village. ✓':`You need ${tot-1} of ${tot}. Read the explanations, look at the lessons again, then try once more.`}</p><div class="acts">${pass?'<button class="btn" data-act="back">Weiter</button>':'<button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="l">Lektionen ansehen</button><button class="btn alt" data-act="back">Zurück</button>'}</div>`,{re:()=>gramCheck(v,back),l:()=>grammar(gl(v)[0],back),back:back||closePanel})}})}
 function lessonBody(gi){const g=GRAM[gi],x=GX[gi]||{f:[],ex:[],b:[]};
   return `<p class="gwhy">${esc(g.en)}</p>${easyH(gi)}<h3 class="gh"><span>📐</span>Die Formel <small class="bil">(the formula)</small></h3>${legH(x.f)}${x.f.map(f=>fcard(roleF(gi,f))).join('')}
    <h3 class="gh"><span>💬</span>Beispiele <small class="bil">(examples – same colours as the formula)</small></h3>${x.ex.map(e=>`<div class="exc">${exH(glossP(gi,e))}</div>`).join('')}
    ${x.tip?`<div class="tipb">💡 ${esc(x.tip)}</div>`:''}
    <details class="gdet"><summary><b>📋 Formen-Tabelle</b> <small class="bil">(all the forms)</small></summary><div class="list">${g.rows.map(r=>`<div class="li gram"><span>${say(!r[1]?r[0]:r[1].includes(' ')||/^[A-ZÄÖÜ]/.test(r[1])?r[1]:r[0]+' '+r[1])}</span><span>${r[1]?`<b>${esc(r[0])}</b> → <b class="hl">${esc(r[1])}</b>`:`<b class="hl">${esc(r[0])}</b>`}</span><span class="en">${esc(r[2])}</span></div>`).join('')}</div></details>`}
 // sentence builder: tap the coloured pieces into the right order
-function builder(tasks,o){let i=0,ok=0;
+function builder(tasks,o){let i=0,ok=0;const seen=new Set();
   const sh=()=>{const t=tasks[i];const tgt=exTxt(t);let order;do{order=shuffle(t.p.map((_,j)=>j))}while(t.p.length>1&&order.every((v,j)=>t.p[v][0]===t.p[j][0]));const placed=[];
     const draw=()=>{$('#bld').innerHTML=placed.length?placed.map((j,k)=>`<button class="sg ${t.p[j][1]}" data-act="un" data-k="${k}">${esc(t.p[j][0])}${t.p[j][2]?`<small lang="en">${esc(t.p[j][2])}</small>`:''}</button>`).join(''):'<span class="muted">Tippe die Teile in der richtigen Reihenfolge an. <small class="bil">(Tap the pieces in the right order.)</small></span>';
       document.querySelectorAll('#tiles .sg').forEach(b=>b.disabled=placed.includes(+b.dataset.j))};
@@ -2113,31 +2189,40 @@ function builder(tasks,o){let i=0,ok=0;
       un:b=>{if($('#fbx').innerHTML)return;placed.splice(+b.dataset.k,1);draw()},
       nx:()=>{i++;if(i<tasks.length)sh();else o.onDone(ok,tasks.length)}});
     draw();
-    const check=()=>{const got=placed.map(j=>t.p[j][0]).join(' ');const good=got===tgt;if(good)ok++;
-      $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Richtig!':'Fast!'}</b>${bil(good?'Richtig!':'Fast!')} ${good?'':'Richtig ist:'}<div class="exl">${t.p.map(sgH).join('')}</div><span class="tr" lang="en" style="font-size:15px">English: ${esc(t.en)}</span></div><div class="acts"><button class="btn" data-act="nx" id="nx">${i<tasks.length-1?'Weiter':'Ergebnis'}</button></div>`;
+    const check=()=>{const got=placed.map(j=>t.p[j][0]).join(' ');const good=got===tgt;if(good)ok++;const gd=gTick(t.li,good,seen);
+      $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Richtig!':'Fast!'}</b>${bil(good?'Richtig!':'Fast!')} ${good?'':'Richtig ist:'}<div class="exl">${t.p.map(sgH).join('')}</div><span class="tr" lang="en" style="font-size:15px">English: ${esc(t.en)}</span>${t.li!=null?gTickLine(t.li,gd):''}</div><div class="acts"><button class="btn" data-act="nx" id="nx">${i<tasks.length-1?'Weiter':'Ergebnis'}</button></div>`;
       document.querySelectorAll('#tiles .sg,#bld .sg').forEach(b=>b.disabled=true);speak(tgt,o.who||NARR);$('#nx').focus()}};
   sh()}
-const bTasks=gi=>{const x=GX[gi];return x?x.b.map(b=>({...glossP(gi,b),f:x.f.map(f=>roleF(gi,f)),tt:GRAM[gi].t,easy:isEasy(gi)})):[]};
+const bTasks=gi=>{const x=GX[gi];return x?x.b.map(b=>({...glossP(gi,b),li:gi,f:x.f.map(f=>roleF(gi,f)),tt:GRAM[gi].t,easy:isEasy(gi)})):[]};
 function buildPractice(back,list){const done=list||GRAM.map((_,i)=>i).filter(gDone);const pool=done.length?done:[0];
-  const ts=shuffle(pool.flatMap(bTasks)).slice(0,5);
+  const ts=shuffle(kPick(pool.flatMap(bTasks),exSent,12)).slice(0,5);
   builder(ts,{title:'Sätze bauen',onDone:(ok,n)=>{openPanel(`<h2>Sätze bauen</h2>${resultHTML(ok,n)}<div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>buildPractice(back,list),back:back||closePanel})}})}
-function grammar(gi,back){
+function grammar(gi,back,step=0){
   const g=GRAM[gi];if(!g){back?.();return}const v=Math.floor(gi/3);
-  const n=findNpc('elder').n;const me=()=>grammar(gi,back);
-  const dn=gDone(gi);
-  openPanel(`<h2>Grammatik-Moment</h2><div class="ghero"><span class="gnum">${gi+1}</span><div><small>${esc(VILL[v].name)} · Lektion ${gi%3+1} von 3${dn?' · ✓':''}</small><b>${esc(g.t)}</b></div></div>
-   <div class="stepper" data-en="1. learn the formula → 2. build sentences → 3. short test"><span class="${dn?'done':'on'}"><i>1</i>Formel lernen</span><span class="${dn?'done':''}"><i>2</i>Sätze bauen</span><span class="${dn?'done':''}"><i>3</i>Kurzer Test</span></div>
-   ${lessonBody(gi)}
-   <div class="acts"><button class="btn" data-act="b">Sätze bauen (${(GX[gi]||{b:[]}).b.length})</button><button class="btn alt" data-act="t">Kurzer Test (${g.q.length+Math.min(2,gi)} Fragen)</button><button class="btn alt" data-act="gb">Grammatik-Buch</button><button class="btn alt" data-act="back">Zurück</button></div>`,
-   {b:()=>builder(bTasks(gi),{title:'Sätze bauen',who:n.voice,onDone:(ok,tot)=>openPanel(`<h2>Sätze gebaut!</h2>${resultHTML(ok,tot)}<p>Jetzt der kurze Test. <small class="bil">(Now the short test.)</small></p><div class="acts"><button class="btn" data-act="t">Kurzer Test</button><button class="btn alt" data-act="l">Formel ansehen</button></div>`,{t:()=>gtest(),l:me})}),
-    t:()=>gtest(),gb:()=>gbook(null,me),back:back||closePanel});
-  const gtest=()=>{const own=shuffle(g.q).map(q=>[...q.slice(0,4),g.t]);const qs=[...own,...shuffle(GRAM.slice(0,gi).flatMap(x=>x.q.map(q=>[...q.slice(0,4),'Wiederholung: '+x.t]))).slice(0,2)];
-    gquiz(qs,{title:'Grammatik',who:n.voice,enFirst:isEasy(gi),typed:j=>j>=2&&j<own.length,onDone:(ok,tot)=>{const pass=ok>=tot-1;if(pass){S.gm['g'+gi]=today();S.gr=S.gr||{};S.gr[gi]=[0,today()+1];meta()}const nx=pass&&gl(v).find(j=>j>gi&&!gDone(j));
-         openPanel(`<h2>${pass?'Grammatik geschafft!':'Noch einmal?'}</h2>${resultHTML(ok,tot)}${pass?'':'<p>Schau dir die Formel noch einmal an. <small class="bil">(Look at the formula again.)</small></p>'}<div class="acts">${pass?(nx!=null?'<button class="btn" data-act="nxl">Nächste Lektion</button>':'<button class="btn" data-act="back">Weiter</button>'):'<button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="l">Formel ansehen</button>'}${pass&&nx==null?'':'<button class="btn alt" data-act="back">Zurück</button>'}</div>`,{re:gtest,l:me,nxl:()=>grammar(nx,back),back:back||closePanel});hud()}})};
-}
+  const n=findNpc('elder').n;const go=s=>grammar(gi,back,s);const me=()=>go(0);
+  const dn=gDone(gi),x=GX[gi]||{f:[],ex:[],b:[]};const NS=['Die Idee','Beispiele','Probier mal','Bauen','Test'];
+  const head=`<h2>Grammatik-Moment</h2><div class="ghero"><span class="gnum">${gi+1}</span><div><small>${esc(VILL[v].name)} · Lektion ${gi%3+1} von 3 · Punkte ${gTicksH(gi)}</small><b>${esc(g.t)}</b></div></div>
+   <div class="stepper gst" data-en="5 small steps: the idea → examples → try it → build sentences → test">${NS.map((s,j)=>`<span class="${j===step?'on':j<step||dn?'done':''}"><i>${j+1}</i>${s}</span>`).join('')}</div>`;
+  const gtest=()=>{const prev=GRAM.map((_,i)=>i).filter(i=>i<gi&&gDone(i));const own=pickQ(gi,prev.length?5:6);
+    const rev=prev.length?kPick(prev.flatMap(lessonQs),qSent,1).map(q=>gqOf(q,'Wiederholung: '+GRAM[q[6]].t)):[];const qs=[...own,...rev];
+    gquiz(qs,{title:'Grammatik-Test',who:n.voice,enFirst:true,note:`You need ${qs.length-2} of ${qs.length}. Use the cheat sheet!`,typed:j=>gi>=12&&(j===2||j===3),onDone:(ok,tot)=>{const pass=ok>=tot-2;if(pass){S.gm['g'+gi]=today();S.gr=S.gr||{};S.gr[gi]=[0,today()+1];meta()}const nx=pass&&gl(v).find(j=>j>gi&&!gDone(j));
+      openPanel(`<h2>${pass?'Grammatik geschafft!':'Noch einmal?'}</h2>${resultHTML(ok,tot)}${pass?'':`<p class="tr" lang="en">You need ${tot-2} of ${tot}. Tip: before you answer, look at the cheat sheet and find WHO or WHICH word it is about.</p>`}<div class="acts">${pass?(nx!=null?'<button class="btn" data-act="nxl">Nächste Lektion</button>':'<button class="btn" data-act="back">Weiter</button>'):'<button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="l">Idee ansehen</button>'}${pass&&nx==null?'':'<button class="btn alt" data-act="back">Zurück</button>'}</div>`,{re:gtest,l:me,nxl:()=>grammar(nx,back),back:back||closePanel});hud()}})};
+  if(step===0){const ex=pickEx(gi,1)[0];
+    openPanel(head+`<div class="gidea" lang="en"><b>💡 The idea</b><p>${esc(GIDEA[gi]||g.en)}</p></div>${cheatH(gi,true)}${ex?`<h3 class="gh"><span>💬</span>Ein Beispiel <small class="bil">(one example)</small></h3><div class="exc">${exH(glossP(gi,ex))}</div>`:''}
+     <div class="acts"><button class="btn" data-act="n">Weiter</button><button class="btn alt" data-act="t">Direkt zum Test</button><button class="btn alt" data-act="gb">Grammatik-Buch</button><button class="btn alt" data-act="back">Zurück</button></div>`,{n:()=>go(1),t:gtest,gb:()=>gbook(null,me),back:back||closePanel});return}
+  if(step===1){const exs=pickEx(gi,3);const mq=pickQ(gi,1)[0];const e=GEASY[gi];
+    const mist=mq?`<div class="mist" lang="en"><b>Common mistake:</b> <span class="mx">✗ ${esc(mq[0].replace(/\([^)]*\)/g,'').replace('___',mq[2]))}</span> &nbsp; <span class="my">✓ ${esc(mq[0].replace(/\([^)]*\)/g,'').replace('___',mq[1]))}</span>${whyOf(gi,mq[2])?`<br><small>${esc(whyOf(gi,mq[2]))}</small>`:''}</div>`:e?`<div class="mist" lang="en"><b>Common mistake:</b> <span class="mx">✗ ${esc(e.bad[0])}</span> <span class="my">✓ ${esc(e.bad[1])}</span><br><small>${esc(e.bad[2])}</small></div>`:'';
+    openPanel(head+`${cheatH(gi,false)}<h3 class="gh"><span>📐</span>Die Formel <small class="bil">(the pattern)</small></h3>${x.f[0]?legH(x.f.slice(0,1))+fcard(roleF(gi,x.f[0])):''}
+     <h3 class="gh"><span>💬</span>Beispiele <small class="bil">(same colours as the pattern)</small></h3>${exs.map(e=>`<div class="exc">${exH(glossP(gi,e))}</div>`).join('')}${mist}
+     <details class="gdet"><summary><b>➕ Mehr wissen</b> <small class="bil">(more details – only if you want)</small></summary>${moreH(gi)}</details>
+     <div class="acts"><button class="btn" data-act="n">Probier mal</button><button class="btn alt" data-act="p">Zurück</button></div>`,{n:()=>go(2),p:()=>go(0)});return}
+  if(step===2){gquiz(pickQ(gi,3,'Probier mal'),{title:'Probier mal',who:n.voice,enFirst:true,soft:true,note:'Just practice – a wrong answer costs no points here. After each answer you see why.',onDone:()=>go(3)});return}
+  if(step===3){const ts=pickEx(gi,3).map(b=>({...glossP(gi,b),li:gi,f:x.f.map(f=>roleF(gi,f)),tt:g.t,easy:isEasy(gi)}));if(!ts.length){go(4);return}
+    builder(ts,{title:'Sätze bauen',who:n.voice,onDone:()=>go(4)});return}
+  openPanel(head+`<p>Super! Jetzt der kurze Test. <small class="bil">(Now the short test: 6 questions. The cheat sheet stays on screen and you see why after each answer.)</small></p>${cheatH(gi,true)}<div class="acts"><button class="btn" data-act="s">Test starten</button><button class="btn alt" data-act="l">Idee nochmal</button></div>`,{s:gtest,l:me})}
 // Grammar book: every formula and table, any time
 function gbook(sec,back){const home=()=>gbook(null,back);
-  if(sec==null){const vl=VILL.map((V,v)=>`<h3>${esc(V.name)} <small class="bil">(village ${v+1})</small></h3>`+`<div class="gbl">${gl(v).map(i=>`<button class="gbi gls ${gDone(i)?'done':''}" data-act="l" data-i="${i}"><i>${gDone(i)?'✓':i+1}</i>${esc(GRAM[i].t)}</button>`).join('')}</div>`).join('');
+  if(sec==null){const vl=VILL.map((V,v)=>`<h3>${esc(V.name)} <small class="bil">(village ${v+1})</small></h3>`+`<div class="gbl">${gl(v).map(i=>`<button class="gbi gls ${gDone(i)?'done':''}" data-act="l" data-i="${i}"><i>${gDone(i)?'✓':i+1}</i>${esc(GRAM[i].t)} ${gDone(i)?gTicksH(i):''}</button>`).join('')}</div>`).join('');
     openPanel(`<h2>Grammatik-Buch</h2><p class="muted" style="margin:0" lang="en">Every grammar formula in one place. Each coloured box is one part of the sentence – the colours are the same everywhere.</p>${legH([{s:Object.keys(SLOTS).map(k=>['',k])}])}
      <div class="acts" style="margin:6px 0"><button class="btn" data-act="tz">Trainingszentrum</button></div><h3>Die Grundlagen <small class="bil">(the basics)</small></h3><div class="gchap">${GBOOK.map((c,i)=>`<button class="gbi gch" data-act="c" data-i="${i}"><i>${i+1}</i><span><b>${esc(c.t)}</b><small class="bil">${esc(c.en)}</small></span></button>`).join('')}</div>
      <h3>Alle Lektionen <small class="bil">(all lessons)</small></h3>${vl}
@@ -2227,8 +2312,8 @@ function cultureQuiz(back){const items=shuffle(CULT).slice(0,8).map(c=>({en:c[0]
 function grInit(){S.gr=S.gr||{};for(let i=0;i<GRAM.length;i++)if(gDone(i)&&!S.gr[i]){const d=typeof S.gm['g'+i]==='number'?S.gm['g'+i]:today();S.gr[i]=[0,Math.max(today(),d+1)+(i%3)]}}
 const grDue=()=>{grInit();return GRAM.map((_,i)=>i).filter(i=>gDone(i)&&S.gr[i]&&S.gr[i][1]<=today())};
 function gramReview(back){const due=grDue().sort((a,b)=>S.gr[a][1]-S.gr[b][1]).slice(0,3);if(!due.length){gramPractice(back);return}
-  const qs=due.flatMap(i=>shuffle(GRAM[i].q).slice(0,2).map(q=>[...q.slice(0,4),'Wiederholung: '+GRAM[i].t,i]));const res={};
-  gquiz(qs,{title:'Grammatik wiederholen',typed:j=>j%2===1,onAns:(q,good)=>{const i=q[5];res[i]=(res[i]??true)&&good},onDone:(ok,n)=>{
+  const qs=due.flatMap(i=>pickQ(i,2,'Wiederholung: '+GRAM[i].t));const res={};
+  gquiz(qs,{title:'Grammatik wiederholen',typed:(j,q)=>j%2===1&&q[6]>=12,onAns:(q,good)=>{const i=q[6];res[i]=(res[i]??true)&&good},onDone:(ok,n)=>{
     for(const i of due){const b=S.gr[i][0];if(res[i]){const nb=Math.min(IV.length-1,b+1);S.gr[i]=[nb,today()+IV[nb]]}else S.gr[i]=[0,today()+1]}
     S.day.gp=(S.day.gp||0)+1;meta();goalBar();
     openPanel(`<h2>Grammatik wiederholen</h2>${resultHTML(ok,n)}<div class="list">${due.map(i=>`<div class="li" style="display:block">${res[i]?'✓':'↻'} ${esc(GRAM[i].t)} <small class="bil">${res[i]?'next review in '+IV[S.gr[i][0]]+(IV[S.gr[i][0]]===1?' day':' days'):'comes back tomorrow – look at the formula again'}</small></div>`).join('')}</div><div class="acts">${grDue().length?'<button class="btn" data-act="re">Weiter wiederholen</button>':''}${due.some(i=>!res[i])?`<button class="btn alt" data-act="l">Formel ansehen</button>`:''}<button class="btn alt" data-act="back">Zurück</button></div>`,{re:()=>gramReview(back),l:()=>gbook('l'+due.find(i=>!res[i]),back),back:back||closePanel})}})}
@@ -2455,12 +2540,12 @@ function quickfire(v,back){const n=findNpc('coach')?.n;const who=n?n.voice:COACH
     <div class="acts"><button class="btn" data-act="go">Los!</button><button class="btn alt" data-act="back">Zurück</button></div>`,{go:show,back:back||closePanel})}
 
 const wpDone=back=>()=>{S.day.wp=(S.day.wp||0)+1;meta();goalBar();back()};
-function masterDrill(n,back){const ws=masterList().sort((a,b)=>tk(a)-tk(b)||a.rank-b.rank).slice(0,10);if(!ws.length){back();return}
+function masterDrill(n,back){const ws=focusSet();if(!ws.length){back();return}
   quiz(shuffle(ws).map(w=>makeQ(w)),{name:n.name,voice:n.voice},wpDone(back),{title:'Wörter meistern'})}
 function openCoach(n){const v=VG.v;const ps=PATTERNS[v]||[];const rp=replayDue();const bp=basicsPool();const back=()=>openCoach(n);
   const line=`${greetNow()}! Ich bin ${n.name}. Bei mir übst du die einfachen Sachen so lange, bis sie ganz automatisch kommen.`;
   openPanel(npcHead(n,line,'With me you practise the simple things until they come automatically.')+`
-    ${nKnown()?`<div class="fnote" style="margin:8px 0">${masteredAll()?'Alle deine Wörter haben 5 ✓!':'Wörter meistern: noch <b>'+masterList().length+'</b> '+(masterList().length===1?'Wort braucht':'Wörter brauchen')+' 5 ✓'}<small class="bil" style="display:block">${masteredAll()?'All your words have 5 ticks!':'Every right answer gives a word a tick (once per round), a wrong answer takes 2 away. You need 5 ticks on every word to move on to the next village.'}</small><div class="acts" style="margin-top:6px">${masteredAll()?'<button class="btn alt" data-act="xt">Extra-Training</button>':'<button class="btn" data-act="ms">Wörter meistern</button>'}${GRAM.some((_,i)=>gDone(i))?'<button class="btn alt" data-act="gpr">Grammatik üben</button><button class="btn alt" data-act="gbp">Sätze bauen</button>':''}<button class="btn alt" data-act="tz">Trainingszentrum${grDue().length?' ('+grDue().length+')':''}</button></div></div>`:''}
+    ${nKnown()?`<div class="fnote" style="margin:8px 0">${masteredAll()?'Alle deine Wörter haben 5 ✓!':'Wörter meistern: noch <b>'+masterList().length+'</b> '+(masterList().length===1?'Wort braucht':'Wörter brauchen')+' 5 ✓'}<small class="bil" style="display:block">${masteredAll()?'All your words have 5 ticks!':'Every right answer gives a word a tick (once per round), a wrong answer takes 2 away. You need 5 ticks on every word to move on to the next village.'}</small>${masteredAll()?'':focusH()}<div class="acts" style="margin-top:6px">${masteredAll()?'<button class="btn alt" data-act="xt">Extra-Training</button>':'<button class="btn" data-act="ms">Wörter meistern</button>'}${GRAM.some((_,i)=>gDone(i))?'<button class="btn alt" data-act="gpr">Grammatik üben</button><button class="btn alt" data-act="gbp">Sätze bauen</button>':''}<button class="btn alt" data-act="tz">Trainingszentrum${grDue().length?' ('+grDue().length+')':''}</button></div></div>`:''}
     <h3>Satzmuster in ${esc(VILL[v].name)}</h3><div class="list">${ps.map((p,i)=>`<button class="li" data-act="pt" data-i="${i}"><span></span><span><b>${esc(p.t)}</b><br><span class="en">${esc(p.en)}</span></span><span>${S.pt[ptKey(v,i)]?'✓':vDone(v)?'!':'–'}</span></button>`).join('')}</div>
     ${vDone(v)?'':`<p class="muted" style="margin:4px 0 0;font-size:14px" data-en="Patterns use all the words of this village: learn them all first (you can still look and practise).">Die Muster brauchen alle Wörter des Dorfes – lern sie zuerst (anschauen geht schon).</p>`}
     <div class="acts" style="flex-wrap:wrap">
@@ -2520,7 +2605,7 @@ function practiceGoal(){const post=findNpc('post'),coach=findNpc('coach');const 
   const hasG=GRAM.some((_,i)=>gDone(i));const elder=findNpc('elder');const gd=hasG?grDue().length:0;
   if(gd&&elder)return {de:`Grammatik wiederholen bei Bürgermeisterin Alma: ${gd} ${gd===1?'Lektion ist':'Lektionen sind'} fällig`,en:`Grammar review with Mayor Alma: ${gd} grammar lesson${gd===1?' is':'s are'} due today, so you don't forget them.`,ent:elder,prac:1,gp:1,grv:1};
   if(hasG&&elder&&(S.day.gp||0)<(S.day.wp||0))return {de:'Grammatik üben bei Bürgermeisterin Alma: 6 Fragen zu deinen Lektionen',en:'Grammar practice with Mayor Alma: 6 questions from the grammar lessons you have done. Words and grammar take turns for the rest of your study time.',ent:elder,prac:1,gp:1};
-  if(m)return {de:`Neue Wörter für heute geschafft! Jetzt üben: ${m} ${m===1?'Wort braucht':'Wörter brauchen'} noch 5 ✓ – bei Trainerin Sara`,en:`You've had all your new words for today! Now train the words you know: ${m} still need all 5 ticks. Go to coach Sara.`,ent:coach,prac:1};
+  if(m)return {de:`Neue Wörter für heute geschafft! Jetzt üben: ${m} ${m===1?'Wort braucht':'Wörter brauchen'} noch 5 ✓ – bei Trainerin Sara`,en:`You've had all your new words for today! Now train with coach Sara: she drills your 10 most common words again and again until each has 5 ticks, then the next 10 (${m} still need ticks).`,ent:coach,prac:1};
   return {de:'Tagesziel geschafft! Extra-Training bei Trainerin Sara – neue Wörter gibt es morgen',en:'Daily goal done and every word has 5 ticks! Keep training with coach Sara if you like – new words come tomorrow.',ent:coach,prac:1}}
 function dayFull(){const g=practiceGoal();openPanel(`<h2 data-en="Enough new words for today">Genug neue Wörter für heute!</h2><p class="tr" lang="en">You chose ${S.pace||10} new words a day and you've had them all. For the rest of today you train the words you already know – until they're really solid. New words come tomorrow (you can change the pace in your passport).</p><div class="fnote">${esc(g.de)}<small class="bil" style="display:block">${esc(g.en)}</small></div><div class="acts"><button class="btn" data-act="go">Zum Üben</button><button class="btn alt" data-act="close">OK</button></div>`,{go:()=>{const c=findNpc('coach');if(due().length)review();else if(g.grv)gramReview(closePanel);else if(g.gp)gramPractice(closePanel);else if(c&&masterList().length)masterDrill(c.n,closePanel);else if(c)extraDrill(c.n,closePanel);else closePanel()}})}
 function extraDrill(n,back){const ws=WORDS.filter(w=>known(w.k)).sort((a,b)=>((S.miss[b.k]||0)-(S.miss[a.k]||0))||(S.L[a.k][0]-S.L[b.k][0])||(Math.random()-.5)).slice(0,10);if(!ws.length){back();return}
@@ -2564,10 +2649,10 @@ function greetTick(dt){
 /* ================= boot ================= */
 function start(data){
   try{const raw=data&&data.L?data:JSON.parse(localStorage.getItem(LS)||'null');if(raw&&raw.L)S=Object.assign(S,raw)}catch(e){}
-  S.pace=[10,20,40].includes(+S.pace)?+S.pace:10;S.stamps=S.stamps||{};S.news=S.news||{};S.st=S.st||{last:0,n:0};for(const f of ['ct','gm','gr','sp','warm','cal','miss','ls','wr','pt','mp','lsr','seen'])if(!S[f]||typeof S[f]!=='object')S[f]={};if(!S.day||typeof S.day!=='object')S.day={d:0,n:0,r:0};if(S.day.d!==today())S.day=newDay(today());if(!S.T||typeof S.T!=='object')S.T={};if(!S.Tinit){for(const [k,x] of Object.entries(S.L))S.T[k]=Math.max(S.T[k]||0,Math.min(5,x[0]||0));S.Tinit=1};
+  S.pace=[10,20,40].includes(+S.pace)?+S.pace:10;S.stamps=S.stamps||{};S.news=S.news||{};S.st=S.st||{last:0,n:0};for(const f of ['ct','gm','gr','sp','warm','cal','miss','ls','wr','pt','mp','gmc','GT','lsr','seen'])if(!S[f]||typeof S[f]!=='object')S[f]={};if(!S.day||typeof S.day!=='object')S.day={d:0,n:0,r:0};if(S.day.d!==today())S.day=newDay(today());if(!S.T||typeof S.T!=='object')S.T={};if(!S.Tinit){for(const [k,x] of Object.entries(S.L))S.T[k]=Math.max(S.T[k]||0,Math.min(5,x[0]||0));S.Tinit=1};
   // players from before conversation tests: villages already passed count as done
   {const OLD=[0,1,2,3,4,6,7,8,9,12];for(const [k,x] of Object.entries(S.gm))if(/^\d+$/.test(k)){if(OLD[+k]!=null)S.gm['g'+OLD[+k]]=S.gm['g'+OLD[+k]]||x;delete S.gm[k]}}
-  for(let v=0;v<S.u;v++){for(const i of gl(v))S.gm['g'+i]=S.gm['g'+i]||1;S.ls[v]=S.ls[v]||1;S.wr[v]=S.wr[v]||1;(PATTERNS[v]||[]).forEach((_,i)=>{S.pt[ptKey(v,i)]=S.pt[ptKey(v,i)]||1});S.mp[v]=S.mp[v]||1}
+  for(let v=0;v<S.u;v++){for(const i of gl(v))S.gm['g'+i]=S.gm['g'+i]||1;S.ls[v]=S.ls[v]||1;S.wr[v]=S.wr[v]||1;(PATTERNS[v]||[]).forEach((_,i)=>{S.pt[ptKey(v,i)]=S.pt[ptKey(v,i)]||1});S.mp[v]=S.mp[v]||1;S.gmc=S.gmc||{};S.gmc[v]=S.gmc[v]||1;S.GT=S.GT||{};for(const i of gl(v))S.GT[i]=Math.max(S.GT[i]||0,5)}
   delete S.gen;if(nKnown()>0)S.seen.welcome=S.seen.welcome||1;
   const d=today();if(S.st.last!==d){S.st.n=S.st.last===d-1?S.st.n+1:1;S.st.last=d;meta()}
   S.cur=curCap(Math.min(S.cur||0,S.u));resize();loadVillage(S.cur,true);
