@@ -1088,7 +1088,7 @@ q:[['Warum wurde der Turm repariert?','Why was the tower repaired?','Eine Wand w
 ['Die Arbeitslosigkeit ist gesunken, und es gibt mehr Angebote für junge Leute.','Unemployment has fallen and there is more on offer for young people.'],
 ['Die Stadt ist internationaler geworden: In Neustadt leben heute Menschen aus über 150 Ländern.','The city has become more international: people from over 150 countries live in Neustadt today.'],
 ['Für die meisten ist das etwas Positives, auch wenn das Leben miteinander nicht immer einfach ist.','For most this is something positive, even if living together isn\'t always easy.'],
-['Experten sind sich einig, dass die Zukunft der Städte von einer klugen Planung abhängt.','Experts agree that the future of cities depends on clever planning.'],
+['Experten glauben, dass die Zukunft der Städte von einer klugen Planung abhängt.','Experts believe that the future of cities depends on clever planning.'],
 ['Wenn es gelingt, genug günstige Wohnungen zu schaffen, könnte Neustadt ein Vorbild für andere Städte werden.','If it succeeds in creating enough affordable flats, Neustadt could become a model for other cities.'],
 ['Wenn nicht, werden sich bald nur noch reiche Menschen das Leben im Zentrum leisten können.','If not, soon only rich people will be able to afford to live in the centre.'],
 ['Die Bürger können ihre Meinung übrigens nächsten Monat bei einer öffentlichen Diskussion im Rathaus sagen.','By the way, citizens can give their opinion next month at a public discussion in the town hall.'],
