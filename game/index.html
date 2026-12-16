@@ -888,9 +888,19 @@ const curCap=c=>{const p=PAY();return p?Math.min(c,p.free-1):c};
 const NARR={voice:'rounded',rate:.92,pitch:1};
 function lines(arr){return arr.filter(l=>l&&l.text).map(l=>({text:String(l.text).replace(/…/g,'').replace(/\s*(\/|→|=)\s*/g,', ').replace(/_{2,}/g,' '),who:l.who||NARR}))}
 function speak(text,who){speakSeq([{text,who}])}
-function hush(){try{if(TTS)TTS.stop().catch(()=>{});else speechSynthesis.cancel()}catch(e){}}
+/* speech belongs to the page that started it: a new page stops what the old page was saying (and its microphone),
+   and speech that arrives late (an AI answer, a timer) is dropped once its page is gone */
+let SPG=0,stopT=0,spokeNow=false,TTS_ON=false;
+const stopAll=()=>{try{if(TTS)TTS.stop().catch(()=>{});speechSynthesis.cancel()}catch(e){}};
+// a new page: speech started in this same step belongs to the new page; anything older is stopped
+function newView(){SPG++;micCb=null;micStop();if(spokeNow||stopT)return;stopT=setTimeout(()=>{stopT=0;stopAll()},0)}
+function hush(){SPG++;clearTimeout(stopT);stopT=0;stopAll()}
+// run f later only if the page is still the same one
+const later=(f,ms)=>{const g=SPG;return setTimeout(()=>{if(g===SPG)f()},ms)};
+const talking=()=>TTS?TTS_ON:!!(window.speechSynthesis&&speechSynthesis.speaking);
 function speakSeq(arr){arr=arr.map(x=>x&&EASY.has(x.text)?{...x,text:EASY.get(x.text)}:x);
   const ls=lines(arr);if(!ls.length)return;const sl=(S.slow?.78:1)*SPD;
+  clearTimeout(stopT);stopT=0;if(!spokeNow){spokeNow=true;queueMicrotask(()=>{spokeNow=false})}
   if(TTS){try{speechSynthesis.cancel()}catch(e){}TTS.speak(ls.map(l=>({text:l.text,voice:l.who.voice,rate:Math.max(.7,Math.min(1.5,l.who.rate*sl)),language:'de'}))).catch(e=>{if(e&&e.code==='unavailable'){TTS=null;fbSpeak(ls,sl)}});return}
   fbSpeak(ls,sl);
 }
@@ -1424,12 +1434,12 @@ function huntHit(w){
 
 /* ================= panel ================= */
 let ON={};
-function openPanel(html,on){ON=on||{};$('#sheet').innerHTML='<button class="x" data-act="close" aria-label="Schließen">×</button>'+html;$('#panel').classList.add('on');panelOpen=true;keys.clear();P.path=null;tipify($('#sheet'));
+function openPanel(html,on){newView();ON=on||{};$('#sheet').innerHTML='<button class="x" data-act="close" aria-label="Schließen">×</button>'+html;$('#panel').classList.add('on');panelOpen=true;keys.clear();P.path=null;tipify($('#sheet'));
   const f=$('#sheet').querySelector('[autofocus]');(f||$('#sheet').querySelector('.btn,.opt'))?.focus({preventScroll:true})}
-function closePanel(){$('#panel').classList.remove('on');panelOpen=false;hint();hud();if(listening)try{DICT.stop()}catch(e){}}
+function closePanel(){newView();$('#panel').classList.remove('on');panelOpen=false;hint();hud();if(listening)try{DICT.stop()}catch(e){}}
 {let tq=0;new MutationObserver(()=>{if(tq)return;tq=requestAnimationFrame(()=>{tq=0;tipify($('#sheet'))})}).observe($('#sheet'),{childList:true,subtree:true})}
 $('#sheet').addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;if(a==='close'){hush();return closePanel()}if(a==='say')return speak(b.dataset.t,b.dataset.v?JSON.parse(b.dataset.v):NARR);ON[a]?.(b)});
-$('#panel').addEventListener('pointerdown',e=>{if(e.target.id==='panel')closePanel()});
+$('#panel').addEventListener('pointerdown',e=>{if(e.target.id==='panel'){hush();closePanel()}});
 const wordHTML=w=>w.art?`<span class="a-${w.art}">${w.art}</span> ${esc(w.base)}`:esc(w.de);
 const vAttr=who=>who?` data-v="${esc(JSON.stringify(who))}"`:'';
 const say=(t,who)=>`<button class="spk" data-act="say" data-t="${esc(t)}"${vAttr(who)} aria-label="Anhören">${SPK}</button>`;
@@ -1694,7 +1704,7 @@ function chat(n,scenario){
     if(x===s[2][0]){msgs.push({r:'me',de:x});step++;const nx=script[step];const l=nx?nx:['Super! Du sprichst schon richtig gut Deutsch.','Great! You already speak German really well.'];msgs.push({r:'npc',de:l[0],en:l[1]});speak(l[0],voice);render()}
     else{document.querySelectorAll('.opt').forEach(o=>{if(o.dataset.x===x){o.classList.add('no');o.disabled=true}});speak('Hmm, nicht ganz. Nochmal!',voice)}}
   async function send(text){
-    text=String(text||'').trim();if(!text||busy)return;msgs.push({r:'me',de:text});busy=true;render();
+    text=String(text||'').trim();if(!text||busy)return;msgs.push({r:'me',de:text});busy=true;render();const sg=SPG;
     const kn=shuffle(WORDS.filter(w=>known(w.k))).slice(0,150).map(w=>w.de).join(', ');
     const tr=msgs.map(m=>(m.r==='me'?'Learner: ':n.name+': ')+m.de).join('\n');
     const city=scenario&&VG.v>=8;
@@ -1707,11 +1717,12 @@ Return only JSON: {"reply":"German reply","en":"English translation","fix":"","w
 Conversation so far:
 ${tr}`;
     try{
-      const r=await ask('chat',{name:n.name,persona:n.persona||'',vname:VILL[VG.v].name,vkind:VILL[VG.v].kind,known:nKnown(),level:level(nKnown()),words:kn,scenario:!!scenario,topic:n.topic||'',city,msgs:msgs.map(m=>({me:m.r==='me',de:m.de}))},prompt,{cache:false});
+      const r0=await ask('chat',{name:n.name,persona:n.persona||'',vname:VILL[VG.v].name,vkind:VILL[VG.v].kind,known:nKnown(),level:level(nKnown()),words:kn,scenario:!!scenario,topic:n.topic||'',city,msgs:msgs.map(m=>({me:m.r==='me',de:m.de}))},prompt,{cache:false});
+      if(sg!==SPG)return;const r=r0;
       const lm=msgs[msgs.length-1];if(r&&typeof r.fix==='string'&&r.fix.trim()){lm.fix=r.fix.trim();lm.why=typeof r.why==='string'?r.why:''}
       const rep=r&&typeof r.reply==='string'?r.reply:'Wie bitte? Kannst du das wiederholen?';
       msgs.push({r:'npc',de:rep,en:r&&typeof r.en==='string'?r.en:''});busy=false;render();speak(rep,voice);
-    }catch(e){busy=false;
+    }catch(e){busy=false;if(sg!==SPG)return;
       if(e&&e.code==='not_granted'){SAMPLE=null;chat(n,scenario);return}
       const rl=e&&e.code==='rate_limited';msgs.push({r:'npc',de:rl?'Moment, ich brauche eine kleine Pause. Versuch es gleich nochmal.':'Entschuldigung, ich habe dich nicht verstanden. Nochmal, bitte?',en:rl?'One moment, I need a little break.':"Sorry, I didn't catch that. Again, please?"});render()}
   }
@@ -1733,7 +1744,7 @@ async function news(){
     {all:()=>speakSeq(ls.map(l=>({text:l.de}))),tr:b=>{const t=$('#nt'+b.dataset.i);if(t)t.hidden=!t.hidden},new:()=>{delete S.news[v];news()}})};
   if(!SAMPLE){show('Sätze aus dem Dorf',shuffle(kn.filter(w=>w.ex)).slice(0,8).map(w=>({de:w.ex,en:w.exEn})),false);return}
   if(cache&&cache.n>kn.length-20&&Array.isArray(cache.lines)){show(cache.title,cache.lines,true);return}
-  openPanel(`<h2>Dorfzeitung</h2><p>Die Redaktion schreibt eine neue Ausgabe…</p>`);
+  openPanel(`<h2>Dorfzeitung</h2><p>Die Redaktion schreibt eine neue Ausgabe…</p>`);const g=SPG;
   try{
     const words=shuffle(kn).slice(0,220).map(w=>w.de).join(', ');
     const prompt=`Write a very short, charming local newspaper story (6–8 sentences) for the village "${VILL[v].name}" (${VILL[v].kind}) in a German-learning game. The reader knows ONLY these German words (plus obvious forms of them): ${words}. Use almost only these words; keep sentences short and simple; present tense mostly. Mention village life (people, animals, market, weather).
@@ -1741,8 +1752,8 @@ Return only JSON: {"title":"German headline (max 5 words)","lines":[{"de":"Germa
     const r=await ask('news',{vname:VILL[v].name,vkind:VILL[v].kind,words},prompt);
     const ls=(r&&Array.isArray(r.lines)?r.lines:[]).filter(l=>l&&typeof l.de==='string').slice(0,10).map(l=>({de:l.de.slice(0,200),en:String(l.en||'').slice(0,200)}));
     if(!ls.length)throw 0;const title=typeof r.title==='string'?r.title.slice(0,60):'Neues aus dem Dorf';
-    S.news[v]={n:kn.length,title,lines:ls};saveSoon();if(panelOpen)show(title,ls,true);
-  }catch(e){if(e&&e.code==='not_granted')SAMPLE=null;show('Sätze aus dem Dorf',shuffle(kn.filter(w=>w.ex)).slice(0,8).map(w=>({de:w.ex,en:w.exEn})),false)}
+    S.news[v]={n:kn.length,title,lines:ls};saveSoon();if(panelOpen&&g===SPG)show(title,ls,true);
+  }catch(e){if(e&&e.code==='not_granted')SAMPLE=null;if(g===SPG)show('Sätze aus dem Dorf',shuffle(kn.filter(w=>w.ex)).slice(0,8).map(w=>({de:w.ex,en:w.exEn})),false)}
 }
 
 /* ================= travel, map, passport, bank, review ================= */
@@ -2217,7 +2228,7 @@ function convTest(n,back){ROUND++;
         {const bc=basicCheck(x,e.q);if(!bc.ok){$('#fbx').innerHTML=`<p class="muted" data-en="${esc(bc.en)}">${esc(bc.why)}</p>`;return}}
         answered=true;$('#ci').disabled=true;$('#fbx').innerHTML='<p class="muted">Ich höre genau hin…</p>';let good=true,fix='',tip=SAMPLE?'':'Einfache Prüfung ohne KI: Wörter und Länge passen.';
         if(SAMPLE){try{const lvl=v>=8?'B2':'B1';const pr=`You are a friendly German teacher checking a learner at level ${lvl}. In a conversation the learner was asked: "${e.q}" (meaning: "${e.qEn}"). The learner answered: "${x}".${e.spoken?' The answer was spoken aloud and written down by speech recognition, so ignore punctuation, capital letters and small recognition slips.':''} Pass it if a native speaker would understand it, it answers the question, and it is mostly German (errors are fine if the meaning is clear). Return only JSON {"ok":true|false,"fix":"the learner's answer corrected into natural German, keeping their ideas","tip":"one short tip in English about their biggest mistake, or empty"}`;
-          const r=await ask('open',{lvl,q:e.q,qEn:e.qEn,x,spoken:!!e.spoken},pr,{cache:false});
+          const g=SPG;const r=await ask('open',{lvl,q:e.q,qEn:e.qEn,x,spoken:!!e.spoken},pr,{cache:false});if(g!==SPG)return;
           if(r){good=r.ok!==false;fix=String(r.fix||'');tip=String(r.tip||'')}}catch(err){if(err&&err.code==='not_granted')SAMPLE=null}}
         res[i]=good;if(good)ok++;log.push({t:e.q},{me:true,t:x.trim()});
         $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Gut gesagt!':'Das verstehe ich noch nicht ganz.'}</b>${bil(good?'Gut gesagt!':'Das verstehe ich noch nicht ganz.')}${fix&&norm(fix)!==norm(x)?` Besser: <b>${esc(fix)}</b> ${say(fix,n.voice)}`:''}${tip?`<br><span class="muted">${esc(tip)}</span>`:''}</div>${enLine(e,true)}<div class="acts"><button class="btn" data-act="next" id="nx">${i<ex.length-1?'Weiter':'Ergebnis'}</button></div>`;
@@ -2228,7 +2239,7 @@ function convTest(n,back){ROUND++;
       else{const sc=sim(x,e.a);good=sc>=.7;
         if(!good&&x.trim()&&SAMPLE&&sc>=.25){$('#fbx').innerHTML='<p class="muted">Ich höre genau hin…</p>';
           try{const pr=`A German learner is in a conversation. The other person said: "${e.q}". The learner was asked to reply meaning: "${e.aEn}". The learner replied: "${x}". Is this an acceptable, understandable German reply with that meaning (small spelling slips are fine)? Return only JSON {"ok":true|false,"fix":"corrected German reply if not perfect, else empty"}`;
-            const r=await ask('free',{q:e.q,aEn:e.aEn,x},pr,{cache:false});
+            const g=SPG;const r=await ask('free',{q:e.q,aEn:e.aEn,x},pr,{cache:false});if(g!==SPG)return;
             if(r&&r.ok===true)good=true}catch(err){if(err&&err.code==='not_granted')SAMPLE=null}}}
       res[i]=good;if(good)ok++;if(k.w&&known(k.w.k)){grade(k.w,good,'c');if(!good)miss(k.w)}
       log.push({t:e.q},{me:true,t:mode==='mc'||good&&mode!=='free'?e.a:(x.trim()||'…')});
@@ -2364,7 +2375,7 @@ function writing(v,back){const w=WRITE[v];if(!w){back?.();return}let busy=false;
       {const bc=basicCheck(t,w.model);if(!bc.ok){$('#wfb').innerHTML=`<p class="muted" data-en="${esc(bc.en)}">${esc(bc.why)}</p>`;return}}
       S.wrt=S.wrt||{};S.wrt[v]=t;busy=true;$('#wfb').innerHTML='<p class="muted">Bürgermeisterin Alma liest deinen Text…</p>';let r=null;
       if(SAMPLE){try{const pr=`You are a kind, precise German teacher. A learner at CEFR level ${CEFR(v)} was given this writing task: "${w.de}" (${w.en}). They wrote:\n«${t}»\nJudge it for level ${CEFR(v)}: does it complete the task, is it understandable, and is the grammar mostly right for that level? Return only JSON {"ok":true|false,"score":0-100,"corrected":"their full text corrected into natural German, keeping their ideas","feedback":"2-3 short sentences in English: what was good, the most important mistakes and how to fix them"}`;
-        r=await ask('write',{cefr:CEFR(v),de:w.de,en:w.en,t},pr,{cache:false})}catch(err){if(err&&err.code==='not_granted')SAMPLE=null;r=null}}
+        const g=SPG;r=await ask('write',{cefr:CEFR(v),de:w.de,en:w.en,t},pr,{cache:false});if(g!==SPG){busy=false;return}}catch(err){if(err&&err.code==='not_granted')SAMPLE=null;r=null}}
       busy=false;const pass=r?(r.ok!==false&&(+r.score||70)>=50):false;
       if(pass){S.wr[v]=S.wr[v]||today();meta()}
       $('#wfb').innerHTML=r?`${r.score!=null&&isFinite(+r.score)?`<div class="res2">${resultHTML(Math.max(0,Math.min(100,Math.round(+r.score))),100)}<span class="verdict ${pass?'ok':'no'}">${pass?'GUT':'NOCHMAL'}</span></div>`:''}<div class="fb ${pass?'ok':'no'}"><b>${pass?'Gut geschrieben!':'Noch nicht ganz.'}</b><br><span>${esc(r.feedback||'')}</span></div>${r.corrected?`<div class="redpen"><b>✎ Korrigiert</b> ${say(r.corrected)}<p>${esc(r.corrected)}</p></div>`:''}`
@@ -2629,7 +2640,7 @@ function mcq(items,o){let i=0,ok=0;const res=[];
         $('#fbx').innerHTML=`<div class="fb ${good?'ok':'no'}"><b>${good?'Richtig!':'Fast!'}</b>${bil(good?'Richtig!':'Fast!')} ${good?'':'Richtig ist: <b>'+esc(it.opts[it.ans])+'</b>'}${it.why?`<br><span class="tr" lang="en" style="font-size:15px">${esc(it.why)}</span>`:''}</div><div class="acts"><button class="btn" data-act="nx" id="nx">${i<items.length-1?'Weiter':'Ergebnis'}</button></div>`;
         if(it.after)speak(it.after,NARR);$('#nx').focus()},
       nx:()=>{i++;if(i<items.length)sh();else done()}});
-    if(it.play&&!o.noAuto)setTimeout(()=>play(it),250)};
+    if(it.play&&!o.noAuto)later(()=>play(it),250)};
   const done=()=>{o.onDone?.(ok,items.length);openPanel(`<div class="thead"><span class="tci">${o.icon||'🎯'}</span><div><h2>${esc(o.title)}</h2><p class="muted" style="margin:0">${esc(o.sub||'')}</p></div></div>${resultHTML(ok,items.length)}<div class="acts"><button class="btn" data-act="re">Nochmal</button><button class="btn alt" data-act="back">Zurück</button></div>`,{re:o.again,back:o.back||closePanel})};
   sh()}
 const pick3=(right,pool)=>{const w=shuffle([...new Set(pool.filter(x=>x&&x!==right))]).slice(0,2);return [right,...w]};
@@ -2670,7 +2681,7 @@ function speakTask(back,idx){S.sp=S.sp||{};const av=SPEAK.map((p,i)=>i).filter(i
       let iss=eng?[]:gcheck(t),ai=null;
       if(SAMPLE&&!eng){$('#fbx').innerHTML='<p class="muted">Einen Moment – deine Antwort wird geprüft…</p>';
         try{const pr=`You are a kind, precise German teacher. A learner (level ${level(nKnown())}) answered the question "${p.q}" (${p.en}) with:\n«${t}»\nFind real grammar or word mistakes (verb endings, word order, articles and cases, adjective endings, spelling, capital letters on nouns). Ignore missing punctuation. Return only JSON {"ok":true|false,"corrected":"their answer corrected (same meaning)","mistakes":[{"bad":"wrong words exactly as written","good":"correction","why":"one short English explanation"}]}`;
-          ai=await ask('speak',{q:p.q,en:p.en,t,level:level(nKnown())},pr,{cache:false})}catch(err){if(err&&err.code==='not_granted')SAMPLE=null;ai=null}}
+          const g=SPG;ai=await ask('speak',{q:p.q,en:p.en,t,level:level(nKnown())},pr,{cache:false});if(g!==SPG)return}catch(err){if(err&&err.code==='not_granted')SAMPLE=null;ai=null}}
       if(ai&&Array.isArray(ai.mistakes)){const m=ai.mistakes.filter(x=>x&&typeof x.bad==='string'&&typeof x.good==='string').slice(0,6).map(x=>({bad:x.bad.slice(0,80),good:x.good.slice(0,80),why:String(x.why||'').slice(0,200)}));for(const x of m)if(!iss.some(y=>y.bad===x.bad))iss.push(x)}
       const good=okN&&okR&&!eng&&!iss.length;if(good){S.sp[i]=(S.sp[i]||0)+1;meta()}
       const tips=[];if(eng)tips.push('Try to answer in German.');if(!okN)tips.push(`Say a bit more – at least ${p.min} words (you have ${n}).`);if(!okR)tips.push('Use the structure from the question – look at the help: '+p.hint);if(iss.length)tips.push(`${iss.length} grammar ${iss.length===1?'mistake':'mistakes'} – see below. Fix ${iss.length===1?'it':'them'} and press Prüfen again.`);
@@ -2906,12 +2917,12 @@ function quickfire(v,back){const n=findNpc('coach')?.n;const who=n?n.voice:COACH
       <div class="opts" data-notip>${opts.map((x,j)=>`<button class="opt" data-act="a" data-j="${j}">${esc(lab(x))}</button>`).join('')}</div><div id="fbx" data-notip></div>`,
       {a:b=>ans(opts[+b.dataset.j],b),back:()=>{clearTimeout(tmr);(back||closePanel)()}});
     if(it.dir==='de')speak(w.de,who);const t0=performance.now();const tb=$('#tb');requestAnimationFrame(()=>{tb.style.transition=`width ${lim}ms linear`;tb.style.width='0%'});
-    tmr=setTimeout(()=>ans(null,null),lim+50);
+    tmr=later(()=>ans(null,null),lim+50);
     function ans(x,b){if(it.done)return;it.done=1;clearTimeout(tmr);tries++;const ok=x===w&&performance.now()-t0<=lim+50;
       document.querySelectorAll('.opt').forEach((o,j)=>{o.disabled=true;if(opts[j]===w)o.classList.add('ok');else if(o===b)o.classList.add('no')});
       q.shift();if(ok)done++;else q.push({w,dir:it.dir});
       $('#fbx').innerHTML=`<div class="fb ${ok?'ok':'no'}"><b>${ok?'Schnell!':x?'Nicht ganz.':'Zu langsam!'}</b>${bil(ok?'Schnell!':x?'Nicht ganz.':'Zu langsam!')} ${esc(w.de)} = ${esc(w.en)}</div>`;
-      tmr=setTimeout(show,ok?600:1600)}};
+      tmr=later(show,ok?600:1600)}};
   openPanel(`<h2>Meisterprüfung ⚡</h2><p class="muted" style="margin:0">${esc(VILL[v].name)}</p><p data-en="The ${tot} most important words of this village, quick-fire: answer each within ${lim/1000} seconds. Wrong or slow answers come back until every word comes quickly.">Die ${tot} wichtigsten Wörter des Dorfes – schnell hintereinander. Jede Antwort in ${lim/1000} Sekunden. Falsche oder langsame kommen wieder, bis alles schnell sitzt.</p>
     <div class="acts"><button class="btn" data-act="go">Los!</button><button class="btn alt" data-act="back">Zurück</button></div>`,{go:show,back:back||closePanel})}
 
@@ -2994,7 +3005,7 @@ setInterval(()=>{if(document.visibilityState!=='visible'||Date.now()-lastAct>120
 // (some days there are no new words left until the next village, so the time goal alone is enough)
 const dayOk=()=>(S.day.s||0)>=+PACE[S.pace||10][0]*60||S.day.n>=(S.pace||10)&&(S.day.r>=rgoal()||due().length===0);
 function daily(kind){const d=today();if(S.day.d!==d)S.day=newDay(d);if(kind==='n')S.day.n++;else if(kind==='r')S.day.r++;
-  if(dayOk()&&!S.cal[d]){S.cal[d]=1;meta();setTimeout(()=>{toast('Tagesziel geschafft! 🔥'+(nKnown()<300?' – Daily goal done!':''));speak('Tagesziel geschafft!')},700)}meta()}
+  if(dayOk()&&!S.cal[d]){S.cal[d]=1;meta();setTimeout(()=>{toast('Tagesziel geschafft! 🔥'+(nKnown()<300?' – Daily goal done!':''));if(!talking())speak('Tagesziel geschafft!')},700)}meta()}
 const goalStreak=()=>{let n=0,d=today();if(!S.cal[d])d--;while(S.cal[d]){n++;d--}return n};
 const weakList=()=>WORDS.filter(w=>known(w.k)&&(S.miss[w.k]||0)>0).sort((a,b)=>(S.miss[b.k]-S.miss[a.k])||(S.L[a.k][0]-S.L[b.k][0]));
 function weakDrill(){const ws=weakList().slice(0,10);if(!ws.length){openPanel('<h2>Keine schwachen Wörter</h2><p data-en="You have no weak words right now. Words you get wrong land here.">Du hast gerade keine schwachen Wörter. Falsche Antworten landen hier.</p><div class="acts"><button class="btn" data-act="close">OK</button></div>');return}
@@ -3019,7 +3030,7 @@ const isDue=w=>S.L[w.k]&&S.L[w.k][1]<=today();
 let BUB=null,bubT=8;
 function greetTick(dt){
   if(BUB){BUB.t-=dt;if(BUB.t<=0)BUB=null}
-  bubT-=dt;if(bubT>0||panelOpen||BUB)return;bubT=18+Math.random()*10;
+  bubT-=dt;if(bubT>0||panelOpen||BUB||H_||talking())return;bubT=18+Math.random()*10;
   const near=ENTS.filter(e=>e.t==='npc'&&e.n.kind==='teach'&&Math.hypot(e.x-P.x,e.y-P.y)<90);if(!near.length)return;
   const pool=due();const old=pool.length?pool:WORDS.filter(w=>known(w.k));if(!old.length)return;const w=rnd(old.slice(0,40));const e=rnd(near);
   const txt=rnd([`${greetNow()}! ${w.de}?`,`Weißt du noch: ${w.de}?`,`Hallo! ${w.de}!`].filter(t=>allKnown(t.replace(w.de,'')))||`Hallo! ${w.de}!`);BUB={e,txt,en:w.de+' = '+w.en,t:5};speak(txt,e.n.voice);
@@ -3041,7 +3052,7 @@ function start(data){
   setInterval(()=>{if(Math.abs(S.px-P.x)+Math.abs(S.py-P.y)>8){S.px=Math.round(P.x);S.py=Math.round(P.y);saveSoon()}},5000);
   window.claude?.hot?.snapshot?.(()=>S);
   const cl=window.claude;if(cl?.use){
-    cl.use('tts').then(t=>{TTS=t}).catch(()=>{});
+    cl.use('tts').then(t=>{TTS=t;try{t.onState(({state})=>{TTS_ON=state==='speaking'||state==='paused'})}catch(e){}}).catch(()=>{});
     cl.use('dictation').then(x=>{DICT=x;wireDict()}).catch(()=>{});
     cl.use('sample').then(s=>{SAMPLE=s}).catch(()=>{});
     initDB();
