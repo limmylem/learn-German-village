@@ -2106,6 +2106,9 @@ Steigst du hier um?|Are you changing here?
 Wir steigen hier um.|We change here.
 Ich brauche Luft!|I need air!
 Wer greift an?|Who's attacking?
+Anna hört um fünf Uhr mit der Arbeit auf. | Anna stops work at five o'clock.
+Theo sieht sich das Haus an. | Theo looks at the house.
+Sieh mal, was Anna macht! Sieh es dir an! | Look what Anna is doing! Look at it!
 #3
 Das ist zwar schwer, aber gut.|It's hard, it's true, but good.
 Er ist zwar jung, aber sehr stark.|He's young, it's true, but very strong.
@@ -3031,6 +3034,333 @@ Ich habe keine Hoffnung mehr.|I have no hope left.
 Ich habe große Hoffnung.|I have great hope.
 Derjenige, der lügt, muss gehen.|Whoever lies has to go.
 Wie ist er an das Geld geraten?|How did he get hold of the money?
+Kannst du meine Arbeit übernehmen?|Can you take over my work?
+Das Telefon hat geläutet.|The phone rang.
+Das war eine blöde Idee.|That was a stupid idea.
+Darf ich kurz stören?|May I disturb you for a moment?
+Er tritt gegen die Tür.|He kicks the door.
+Sie ist mir auf den Fuß getreten.|She stepped on my foot.
+Das Essen war wunderbar.|The food was wonderful.
+Nachdem wir gegessen hatten, gingen wir nach Hause.|After we had eaten, we went home.
+Irgendwo muss mein Schlüssel sein.|My key must be somewhere.
+Ich sehe das genauso.|I see it exactly the same way.
+Er liegt seit einer Woche im Krankenhaus.|He's been in hospital for a week.
+Wir gucken heute Abend einen Film.|We're watching a film tonight.
+Das Pferd ist sehr schnell.|The horse is very fast.
+Beruhige dich bitte!|Please calm down!
+Ich habe meinen Schlüssel verloren.|I've lost my key.
+Das ist wirklich seltsam.|That's really strange.
+Es ist spät, und außerdem bin ich müde.|It's late, and besides, I'm tired.
+Sie hat eine kleine Rolle im Film.|She has a small part in the film.
+Das Fenster ist offen.|The window is open.
+Sie reden nicht gern über Sex.|They don't like talking about sex.
+Im Film gibt es keinen Sex.|There's no sex in the film.
+Sie hat das Kleid selbst genäht.|She sewed the dress herself.
+Du musst dich jetzt entscheiden.|You have to decide now.
+Das ist ein guter Gedanke.|That's a good thought.
+Sicherheit ist sehr wichtig.|Safety is very important.
+Jetzt ist Schluss!|That's enough now!
+Das Buch liegt auf dem Boden.|The book is on the floor.
+Du kannst bleiben, solange du willst.|You can stay as long as you like.
+Ich habe absolut keine Ahnung.|I have absolutely no idea.
+Der Mann ist sehr bekannt.|The man is very well known.
+Ich schwöre, ich war es nicht.|I swear it wasn't me.
+Ich brauche einen Anwalt.|I need a lawyer.
+Mein Anwalt ruft dich morgen an.|My lawyer will call you tomorrow.
+Die Kirche ist ein heiliger Ort.|The church is a holy place.
+Lass mich kurz überlegen.|Let me think for a moment.
+Da irrst du dich.|You're wrong there.
+Er will sie küssen.|He wants to kiss her.
+Er verlangt zu viel.|He's asking too much.
+Niemand kann ihn aufhalten.|No one can stop him.
+Das ist gewiss nicht leicht.|That's certainly not easy.
+Kannst du bis zehn zählen?|Can you count to ten?
+Wo bist du, Liebling?|Where are you, darling?
+Der Abend war wunderschön.|The evening was beautiful.
+Er greift nach meiner Hand.|He reaches for my hand.
+Sie greift in ihre Tasche.|She reaches into her bag.
+Er kommt aus dem Haus heraus.|He comes out of the house.
+Ich spüre den Wind.|I feel the wind.
+Der Meister zeigt den Schülern die Arbeit.|The master shows the pupils the work.
+Er hat eine gute Seele.|He has a good soul.
+Musik ist gut für die Seele.|Music is good for the soul.
+Ich will sie überraschen.|I want to surprise her.
+Warst du jemals in Paris?|Have you ever been to Paris?
+Die Polizei verfolgt den Wagen.|The police are chasing the car.
+Bewegung ist gesund.|Exercise is healthy.
+Die Kinder springen ins Wasser.|The children jump into the water.
+Bitte überprüfe die Zahlen.|Please check the figures.
+Die Polizei will ihn verhaften.|The police want to arrest him.
+Stopp! Nicht weiter!|Stop! No further!
+Wie konntest du mir das antun?|How could you do that to me?
+In diesem Augenblick klingelte das Telefon.|At that moment the phone rang.
+Das war eine weise Entscheidung.|That was a wise decision.
+Sie sind seit zehn Jahren verheiratet.|They've been married for ten years.
+Er bindet sich die Schuhe.|He ties his shoes.
+Ich will mich noch nicht binden.|I don't want to commit myself yet.
+Die Sprechstunde beginnt um acht.|Office hours start at eight.
+Der Arzt hat heute keine Sprechstunde.|The doctor has no surgery today.
+Es gibt keine andere Möglichkeit.|There's no other way.
+Der Arzt behandelt den Patienten.|The doctor treats the patient.
+Er behandelt mich wie ein Kind.|He treats me like a child.
+Niemand kann dich zwingen.|No one can force you.
+Meine Eltern erlauben das nicht.|My parents don't allow that.
+Das dauert ja ewig!|That takes forever!
+Ich muss den Bericht schreiben.|I have to write the report.
+Der Polizist hilft der alten Frau.|The policeman helps the old woman.
+Mein Bruder ist Polizist.|My brother is a policeman.
+Mein Partner kommt auch mit.|My partner is coming too.
+Was stehst du hier so rum?|Why are you standing around here?
+Mein Chef ist heute nicht da.|My boss isn't in today.
+Es gab einen Unfall auf der Straße.|There was an accident on the road.
+Er zeigt mit dem Finger auf mich.|He points his finger at me.
+Kannst du ein bisschen rücken?|Can you move over a bit?
+Das ist fürs Leben.|That's for life.
+Danke fürs Essen!|Thanks for the meal!
+Die Daten sind weg.|The data is gone.
+Er dreht sich herum.|He turns around.
+Ehe du gehst, ruf mich an.|Call me before you go.
+Heute ist es sehr windig.|It's very windy today.
+Schreib es auf die Liste!|Put it on the list!
+Mein Schuh ist kaputt.|My shoe is broken.
+Ich bin heute Abend zuhause.|I'm at home this evening.
+Das Bild hängt an der Wand.|The picture hangs on the wall.
+Irgendwann verstehst du das.|Some day you'll understand.
+Ich komme irgendwann wieder.|I'll come back some time.
+Ich jedenfalls gehe jetzt.|I'm going now, anyway.
+Der Angriff kam in der Nacht.|The attack came at night.
+Er hat viel geleistet.|He achieved a lot.
+Das ist doch Quatsch.|That's nonsense.
+Ich will irgendetwas essen.|I want to eat something.
+Die Schuhe drücken.|The shoes pinch.
+Wofür ist das gut?|What's that good for?
+Er hat die Kontrolle verloren.|He lost control.
+Kannst du mir ein Beispiel geben?|Can you give me an example?
+Die beiden wollen sich trennen.|The two want to split up.
+Ich gehe morgen dahin.|I'm going there tomorrow.
+Darin liegt das Problem.|That's where the problem lies.
+Zumindest ist es nicht kalt.|At least it's not cold.
+Du könntest zumindest anrufen.|You could at least call.
+Du musst gut aufpassen.|You have to pay close attention.
+Kannst du auf die Kinder aufpassen?|Can you look after the children?
+Ich wollte sowieso gehen.|I wanted to go anyway.
+Das Schloss ist sehr alt.|The castle is very old.
+Das riecht übel.|That smells bad.
+Meine Tante wohnt in Berlin.|My aunt lives in Berlin.
+Kannst du den Tisch decken?|Can you set the table?
+Ich habe den Tisch schon gedeckt.|I've already set the table.
+Trau dich!|Go on, dare!
+Alle wollen Frieden.|Everyone wants peace.
+Sie ist in ihn verliebt.|She's in love with him.
+Er hat den Unfall überlebt.|He survived the accident.
+Wir müssen überleben.|We have to survive.
+Er windet sich vor Schmerzen.|He writhes in pain.
+Es schneit seit Stunden.|It's been snowing for hours.
+Gestern hat es geschneit.|It snowed yesterday.
+Er ist derjenige, der mir geholfen hat.|He's the one who helped me.
+Er kommt vermutlich später.|He'll probably come later.
+Das Auto startet nicht.|The car won't start.
+Er ist offensichtlich müde.|He's obviously tired.
+Der Patient wartet schon lange.|The patient has been waiting a long time.
+Das ergibt keinen Sinn.|That makes no sense.
+Geh hier links!|Go left here!
+Das Haus ist links.|The house is on the left.
+Der Professor erklärt alles genau.|The professor explains everything exactly.
+Er sitzt unschuldig im Gefängnis.|He's in prison though he's innocent.
+Die Kinder wachsen schnell.|The children grow fast.
+Fehler sind menschlich.|Mistakes are human.
+Das ist ganz menschlich.|That's only human.
+Ich suche die Straße auf dem Stadtplan.|I'm looking for the street on the map.
+Meine Nase ist rot.|My nose is red.
+Die Regierung hat entschieden.|The government has decided.
+Die neue Regierung ist jung.|The new government is young.
+Das Pferd ist wild.|The horse is wild.
+Die Kinder sind heute sehr wild.|The children are very wild today.
+Meine Güte, ist das spät!|My goodness, it's late!
+Diesmal klappt es.|This time it'll work.
+Diesmal bezahle ich.|This time I'm paying.
+Schade, dass du nicht kommst.|Shame you're not coming.
+Mein Computer ist zu langsam.|My computer is too slow.
+Ich arbeite den ganzen Tag am Computer.|I work at the computer all day.
+Er will die Welt entdecken.|He wants to discover the world.
+Kann ich dein Handy verwenden?|Can I use your phone?
+Wir verwenden nur gutes Obst.|We only use good fruit.
+Ich nehme ein heißes Bad.|I'm taking a hot bath.
+Ich kann nicht kommen, ich bin nämlich krank.|I can't come, you see I'm ill.
+Er ist nämlich mein Bruder.|He's my brother, you see.
+In diesem Gebäude arbeite ich.|I work in this building.
+Anna ist zwar klein, aber sehr stark.|Anna may be small, but she's very strong.
+Theo erzählt beim Essen einen lustigen Witz.|Theo tells a funny joke during the meal.
+Leo tritt vorsichtig in das dunkle Zimmer.|Leo steps carefully into the dark room.
+Nele hat rote Haare.|Nele has red hair.
+Der Chef will dich persönlich sprechen.|The boss wants to speak to you personally.
+Lena hat ihr Heft zu Hause vergessen.|Lena left her exercise book at home.
+Wir trinken den Rest vom Wein.|We drink the rest of the wine.
+Ole ist genauso groß wie sein Vater.|Ole is just as tall as his father.
+Gustav muss heute ins Krankenhaus.|Gustav has to go to hospital today.
+Der Kerl gehört ins Gefängnis.|That guy belongs in prison.
+Der König gibt einen Befehl.|The king gives an order.
+Anna guckt aus dem Fenster.|Anna looks out of the window.
+Der Hund hat ein verletztes Bein.|The dog has an injured leg.
+Theo steht nur auf einem Bein.|Theo is standing on just one leg.
+Leo hat sein Geheimnis verraten.|Leo gave away his secret.
+Lass mich eine Nacht darüber nachdenken.|Let me sleep on it.
+Was für ein Mist, der Zug ist weg!|What a pain, the train has gone!
+Emil redet nur Mist.|Emil only talks rubbish.
+Das Hotel ist schön und außerdem ruhig.|The hotel is nice and quiet too.
+Geld spielt für Gustav keine große Rolle.|Money doesn't matter much to Gustav.
+Ist das wirklich nötig, Lena?|Is that really necessary, Lena?
+Wovon träumst du in der Nacht?|What do you dream about at night?
+Helga näht ein Kleid für ihre Tochter.|Helga is sewing a dress for her daughter.
+Sara ist die Beste in der Klasse.|Sara is the best in the class.
+Der Gedanke an morgen macht mir Angst.|The thought of tomorrow scares me.
+Das Baby schläft auf dem Boden.|The baby is sleeping on the floor.
+Das Wasser ist absolut sauber.|The water is absolutely clean.
+Der Plan besteht aus drei Teilen.|The plan consists of three parts.
+Das Kind hat Eis um den Mund.|The child has ice cream round its mouth.
+Wir haben keine neuen Informationen.|We have no new information.
+Für Gustav ist sein Garten heilig.|For Gustav his garden is sacred.
+Ich habe den Zug gerade noch erwischt.|I just caught the train.
+Die Soldaten sind gefangen.|The soldiers are captured.
+Es ist unmöglich, alles zu wissen.|It's impossible to know everything.
+Der Zug stoppt in Lindenau.|The train stops in Lindenau.
+Nichts kann Anna aufhalten.|Nothing can stop Anna.
+Er bittet seine Mutter um Verzeihung.|He asks his mother for forgiveness.
+Das Haus ist klein und bescheiden.|The house is small and modest.
+Wir treffen uns Punkt acht.|We'll meet at eight on the dot.
+Die Mutter schützt ihr Baby.|The mother protects her baby.
+Vorher war hier ein Park.|There used to be a park here.
+Die Polizei hat den Kerl geschnappt.|The police nabbed the guy.
+Das Baby greift nach dem Handy.|The baby grabs for the phone.
+Er greift zur Waffe.|He reaches for his weapon.
+Jeder Soldat hat eine Waffe.|Every soldier has a weapon.
+Wir haben eine Nachricht erhalten.|We've received a message.
+Die Beziehung zu ihrem Vater ist schwierig.|Her relationship with her father is difficult.
+Ole will Meister werden.|Ole wants to become a master craftsman.
+Die Seele braucht Ruhe.|The soul needs rest.
+Der Präsident besucht die Stadt.|The president is visiting the town.
+Wir beenden die Arbeit um fünf.|We finish work at five.
+Bist du jemals mit dem Schiff gefahren?|Have you ever travelled by ship?
+Der Wind treibt das Boot.|The wind drives the boat.
+Was treibt ihr am Abend?|What do you get up to in the evening?
+Stopp, da kommt ein Auto!|Stop, there's a car coming!
+Das kannst du deiner Mutter nicht antun.|You can't do that to your mother.
+Was hat er dir angetan?|What did he do to you?
+Die neue Idee wirkt gut.|The new idea works well.
+Warte einen Augenblick!|Wait a moment!
+Gustav ist alt und weise.|Gustav is old and wise.
+Anna ist mit Theo verheiratet.|Anna is married to Theo.
+Die Sprechstunde ist am Morgen.|Office hours are in the morning.
+Bitte behandle das Buch vorsichtig.|Please treat the book carefully.
+Die Woche ist schnell rum.|The week is soon over.
+Es gibt eine schnelle Verbindung nach Neustadt.|There's a fast connection to Neustadt.
+Das werde ich dir nie verzeihen.|I'll never forgive you for that.
+Manche Kinder haben Angst vor Hunden.|Some children are afraid of dogs.
+Das Baby hält meinen Finger.|The baby holds my finger.
+Danke fürs Warten!|Thanks for waiting!
+Jeder muss das Gesetz kennen.|Everyone has to know the law.
+Das Gesetz schützt die Kinder.|The law protects the children.
+Die Kinder laufen um den Tisch herum.|The children run around the table.
+Auf dem Berg ist es kalt und windig.|It's cold and windy on the mountain.
+Zur Hochzeit kommt die ganze Familie.|The whole family is coming to the wedding.
+Wozu lernst du Deutsch?|Why are you learning German?
+Wozu brauchst du so viel Geld?|What do you need so much money for?
+Ole hat ein kleines Boot.|Ole has a small boat.
+Das Boot ist voll Wasser.|The boat is full of water.
+Der Hund beschützt das Haus.|The dog guards the house.
+Das Schwein liegt in der Sonne.|The pig is lying in the sun.
+Es gibt einen großen Unterschied.|There's a big difference.
+Der Angriff kam plötzlich.|The attack came suddenly.
+Wir leisten gute Arbeit.|We do good work.
+Tschüss, Mama!|Bye, Mum!
+Mach keinen Quatsch!|Don't do anything silly!
+Ist irgendetwas passiert?|Has anything happened?
+Bisher hat niemand angerufen.|No one has called so far.
+Ich will das unbedingt sehen.|I really want to see that.
+Sie drückt ihr Kind ans Herz.|She hugs her child to her heart.
+Wofür bist du hier?|What are you here for?
+Die Kamera ist im Auto.|The camera is in the car.
+Vor Wut schreit er laut.|He shouts loudly with rage.
+Hat Anna etwas erwähnt?|Did Anna mention anything?
+Die Polizei beobachtet das Haus.|The police are watching the house.
+Wir beobachten die Sonne am Morgen.|We watch the sun in the morning.
+Das Volk wählt den Präsidenten.|The people elect the president.
+Wie lange fährt man dahin?|How long does it take to drive there?
+Das Zimmer ist klein, aber darin ist alles.|The room is small, but everything is in it.
+Zumindest hast du es versucht.|At least you tried.
+Ihr müsst auf der Straße aufpassen.|You have to be careful on the road.
+Das Hotel hat eine gute Lage.|The hotel is in a good location.
+Er hat viel Kraft in den Armen.|He has a lot of strength in his arms.
+Der König wohnt im Schloss.|The king lives in the castle.
+Der Fall kommt vor Gericht.|The case is going to court.
+Das ist ein Gericht mit Fisch.|That's a fish dish.
+Nach dem Essen ist mir übel.|I feel sick after eating.
+Theo kauft einen Ring für Anna.|Theo buys a ring for Anna.
+An der Haltestelle warten viele Leute.|Many people are waiting at the stop.
+Ich traue meinen Augen nicht.|I can't believe my eyes.
+Ich habe keine Erinnerung an die Nacht.|I have no memory of the night.
+Die Hochzeit ist in der Kirche.|The wedding is in the church.
+Wir leben in Frieden.|We live in peace.
+Ich bin derjenige, der das Fenster kaputt gemacht hat.|I'm the one who broke the window.
+Die Polizei warnt vor dem Kerl.|The police are warning about the guy.
+Auf der Rückfahrt schläft Lena im Zug.|On the way back Lena sleeps on the train.
+Er hat offensichtlich gelogen.|He obviously lied.
+Offensichtlich ist niemand zu Hause.|Obviously no one is home.
+Die Soldaten haben sich ergeben.|The soldiers have surrendered.
+Das ergibt eine gute Chance.|That gives us a good chance.
+Der Professor hat viele Bücher.|The professor has lots of books.
+Das Kind ist unschuldig.|The child is innocent.
+Im Garten wächst alles schnell.|Everything grows fast in the garden.
+Unser Sohn ist dieses Jahr sehr gewachsen.|Our son has grown a lot this year.
+Der Hund ist fast menschlich.|The dog is almost human.
+Mit dem Stadtplan finden wir das Hotel.|We'll find the hotel with the map.
+Ich fühle mich schuldig.|I feel guilty.
+Mein Bruder nervt mich jeden Tag.|My brother annoys me every day.
+In Steinalm erlebt man viel.|You experience a lot in Steinalm.
+Die Regierung will neue Straßen bauen.|The government wants to build new roads.
+Die Show war super.|The show was great.
+Ach du meine Güte, das Baby!|Oh my goodness, the baby!
+Du meine Güte, was ist passiert?|Good heavens, what happened?
+Die Straße verbindet Lindenau und Kleefeld.|The road connects Lindenau and Kleefeld.
+Uns verbindet viel.|We have a lot in common.
+Leo hat im Wald ein Haus entdeckt.|Leo discovered a house in the forest.
+Das Hotel hat ein großes Bad.|The hotel has a big bathroom.
+Das alte Gebäude ist eine Schule.|The old building is a school.
+Mach die Heizung an, es ist kalt!|Turn the heating on, it's cold!
+Pit tritt mit dem Fuß gegen das Auto.|Pit kicks the car with his foot.
+Irgendein Typ hat nach dir gefragt.|Some guy asked about you.
+Frieda sagt leise: Verzeihung.|Frieda says quietly: sorry.
+Ole greift nach dem letzten Brötchen.|Ole reaches for the last roll.
+Nele greift nach ihrer Tasche und geht.|Nele grabs her bag and leaves.
+Der Plan ist gut, aber Gustav ist dagegen.|The plan is good, but Gustav is against it.
+Der Doktor hat Emil gut behandelt.|The doctor treated Emil well.
+Bleib doch noch eine Weile, Sara!|Do stay a while longer, Sara!
+Zwischen Theo und Leo gibt es keinen Unterschied.|There's no difference between Theo and Leo.
+An der Wand hängt ein Foto von Anna.|There's a photo of Anna on the wall.
+Emil drückt seine Mutter ganz fest.|Emil hugs his mother very tightly.
+Heute ist es den ganzen Tag bewölkt.|It's cloudy all day today.
+Das Schloss steht auf einem Berg.|The castle stands on a mountain.
+Leo hat nie eine Droge genommen.|Leo has never taken a drug.
+Die Kinder nerven heute sehr.|The children are very annoying today.
+Tritt bitte nicht auf meinen Fuß! | Please don't step on my foot!
+Pit tritt ins Wasser und lacht. | Pit steps into the water and laughs.
+Das ganze Volk feiert den König. | The whole people celebrate the king.
+Ich finde heraus, wer das war. | I'll find out who that was.
+Nele will herausfinden, wo Emil wohnt. | Nele wants to find out where Emil lives.
+Wir finden es schon heraus. | We'll find it out.
+Frieda nimmt das Geschenk gern an. | Frieda gladly accepts the present.
+Nimmst du das Geld an? | Do you accept the money?
+Das Krankenhaus nimmt keine Leute mehr auf. | The hospital is not taking in any more people.
+Wir nehmen den Hund bei uns auf. | We are taking the dog in.
+Gehst du heute Abend aus? | Are you going out tonight?
+Ole geht nie aus, er bleibt immer zu Hause. | Ole never goes out, he always stays at home.
+Wir gehen nicht oft aus. | We don't go out often.
+Wir nehmen das Kind bei uns auf. | We are taking the child in.
+Die Schule nimmt jedes Jahr neue Kinder auf. | The school takes in new children every year.
+Kannst du das für mich aufnehmen? | Can you record that for me?
+Gehen wir heute Abend aus? | Shall we go out tonight?
+Frieda traut dem neuen Hund nicht. | Frieda does not trust the new dog.
+Traust du dich? | Do you dare?
 #4
 Es klopft an der Tür.|Someone is knocking at the door.
 Bitte klopfen Sie, bevor Sie reinkommen.|Please knock before you come in.
@@ -3866,6 +4196,825 @@ Wir können morgen weitermachen.|We can carry on tomorrow.
 Das ist eine mächtige Frau.|That is a powerful woman.
 Das ist mein erster Tag hier.|This is my first day here.
 Wir müssen in Köln umsteigen.|We have to change trains in Cologne.
+Wir bereiten das Essen für das Fest vor. | We are preparing the food for the party.
+Anna muss sich auf die Arbeit vorbereiten. | Anna has to prepare for work.
+Zu Weihnachten fahren wir zu meiner Mutter. | At Christmas we go to my mother's.
+Kannst du die zwei Hunde unterscheiden? | Can you tell the two dogs apart?
+Ich kann die Kinder nicht unterscheiden. | I can't tell the children apart.
+Die Situation ist schwer für alle. | The situation is hard for everyone.
+Theo versteht die Situation nicht. | Theo doesn't understand the situation.
+Lena lächelt, als sie Leo sieht. | Lena smiles when she sees Leo.
+Warum lächelst du so? | Why are you smiling like that?
+Das Geld befindet sich in der Tasche. | The money is in the bag.
+Naja, das war nicht so gut. | Well, that wasn't so good.
+Naja, vielleicht morgen. | Well, maybe tomorrow.
+Er hat seiner Frau ein Haus hinterlassen. | He left his wife a house.
+Wer hat diese Nachricht hinterlassen? | Who left this message?
+Sein Vater war lange in der Armee. | His father was in the army for a long time.
+Gustav liest jeden Morgen die Zeitung. | Gustav reads the newspaper every morning.
+Steht das schon in der Zeitung? | Is that in the newspaper already?
+Meine Kinder sind schon erwachsen. | My children are already grown up.
+Du bist jetzt erwachsen, Ole. | You are grown up now, Ole.
+Ich schreibe eine Bewerbung für die neue Stelle. | I'm writing an application for the new job.
+Hast du deine Bewerbung schon geschickt? | Have you sent your application yet?
+Bitte gehen Sie zuerst zur Anmeldung. | Please go to reception first.
+Ich habe keinen Kontakt mehr zu ihm. | I'm no longer in contact with him.
+Bleib mit uns in Kontakt! | Stay in contact with us!
+Der Zustand des Hauses ist schlecht. | The condition of the house is bad.
+Sein Zustand ist heute besser. | His condition is better today.
+Sie haben das Gold nie gefunden. | They never found the gold.
+Die Polizei hat eine Akte über ihn. | The police have a file on him.
+Gib mir bitte die Akte von Herrn Weber. | Please give me Mr Weber's file.
+Alma ist ein kluges Mädchen. | Alma is a clever girl.
+Das war nicht sehr klug von dir. | That wasn't very clever of you.
+Reiß dich zusammen! | Pull yourself together!
+Das Haus ist aus Stein. | The house is made of stone.
+Er sitzt auf einem großen Stein. | He is sitting on a big stone.
+Kannst du die Maschine reparieren? | Can you repair the machine?
+Das Essen war fantastisch! | The food was fantastic!
+Du siehst fantastisch aus, Helga. | You look fantastic, Helga.
+Das ist mein Schicksal. | That is my fate.
+Man kann sein Schicksal nicht ändern. | You can't change your fate.
+Die Bank ist gegenüber vom Hotel. | The bank is opposite the hotel.
+Sara wohnt gegenüber. | Sara lives opposite.
+Warum bist du so nervös? | Why are you so nervous?
+Übrigens, Anna hat angerufen. | By the way, Anna called.
+Ich habe übrigens ein neues Auto. | By the way, I have a new car.
+Es ist nichts mehr übrig. | There's nothing left.
+Wir gehen jetzt heim. | We're going home now.
+Ole will heim zu seiner Mutter. | Ole wants to go home to his mother.
+Wer ist dafür verantwortlich? | Who is responsible for that?
+Ich bin für die Kinder verantwortlich. | I am responsible for the children.
+Er verhält sich wie ein Kind. | He's behaving like a child.
+Verhalte dich bitte ruhig! | Please behave quietly!
+Ein Mann namens Gustav hat angerufen. | A man called Gustav called.
+Sie hat einen Hund namens Pit. | She has a dog called Pit.
+Das Gespräch war sehr lang. | The conversation was very long.
+Nach dem Gespräch war ich müde. | After the conversation I was tired.
+Sein Vater hat die Firma gegründet. | His father founded the company.
+Das war doch nur ein Scherz! | That was only a joke!
+Er macht immer einen Scherz. | He's always making a joke.
+Ihr Bruder lebt in Amerika. | Her brother lives in America.
+Wir fliegen im Sommer nach Amerika. | We're flying to America in the summer.
+Wir müssen etwas unternehmen. | We have to do something.
+Was unternehmt ihr am Wochenende? | What are you doing at the weekend?
+Die Hose ist zu kurz. | The trousers are too short.
+Theo trägt eine blaue Hose. | Theo is wearing blue trousers.
+Das ist ein Geheimnis, es ist geheim. | That's a secret, it's secret.
+Der Plan ist geheim. | The plan is secret.
+Ich habe ihm vergeben. | I have forgiven him.
+Kannst du mir vergeben? | Can you forgive me?
+Geh an der Kirche nach rechts. | Go right at the church.
+Das Hotel ist rechts. | The hotel is on the right.
+Die Kinder spielen schön miteinander. | The children play nicely with each other.
+Wir müssen miteinander reden. | We need to talk to each other.
+Das Lied gefällt mir. | I like the song.
+Sing uns ein Lied, Frieda! | Sing us a song, Frieda!
+Man lernt, indem man viel spricht. | You learn by speaking a lot.
+Er hilft mir, indem er kocht. | He helps me by cooking.
+Der Richter glaubt ihm nicht. | The judge doesn't believe him.
+Der Richter hat lange gesprochen. | The judge spoke for a long time.
+Weder Anna noch Theo war da. | Neither Anna nor Theo was there.
+Er hat irgendwelche Probleme. | He has some problems or other.
+Das ist mein Ehemann, Gustav. | This is my husband, Gustav.
+Danke für die nette Gesellschaft! | Thanks for the nice company!
+Er spricht nie über seine Vergangenheit. | He never talks about his past.
+Wir haben uns lange unterhalten. | We chatted for a long time.
+Worüber unterhaltet ihr euch? | What are you talking about?
+Vor Freude hat sie geweint. | She cried with joy.
+Das macht mir viel Freude. | That gives me a lot of joy.
+Er muss vor dem Richter aussagen. | He has to testify before the judge.
+Entweder du kommst mit, oder du bleibst hier. | Either you come along or you stay here.
+Die Gruppe wartet vor dem Hotel. | The group is waiting in front of the hotel.
+Das Mädel ist sehr nett. | The girl is very nice.
+Na, Mädel, wie geht's? | Well, girl, how are you?
+Mir tut der Hals weh. | My throat hurts.
+Die Katze hat einen weißen Hals. | The cat has a white neck.
+Die Tür ist grün. | The door is green.
+Die Königin lebt in einem Schloss. | The queen lives in a castle.
+Glückwunsch, Lena, du hast es geschafft! | Congratulations, Lena, you did it!
+Die Mutter ist sehr besorgt. | The mother is very worried.
+Halt den Griff fest! | Hold the handle tight!
+Eine Flasche Wasser, bitte. | A bottle of water, please.
+Die Flasche ist leer. | The bottle is empty.
+Bitte unterschreiben Sie hier. | Please sign here.
+Hast du den Brief schon unterschrieben? | Have you signed the letter yet?
+Die Küche ist klein, aber schön. | The kitchen is small but nice.
+Mama ist in der Küche. | Mum is in the kitchen.
+Helga ist schwanger. | Helga is pregnant.
+Sind alle an Bord? | Is everyone on board?
+Die Blume ist rot. | The flower is red.
+Er gibt ihr eine Blume. | He gives her a flower.
+Die Kugel ist aus Glas. | The ball is made of glass.
+Die Kugel hat ihn nicht getroffen. | The bullet didn't hit him.
+Die Leute fliehen aus der Stadt. | The people are fleeing the town.
+Er ist vor der Polizei geflohen. | He fled from the police.
+Die Wache steht vor der Tür. | The guard stands at the door.
+Bring ihn auf die Wache! | Take him to the police station!
+Es ist dringend, bitte komm schnell! | It's urgent, please come quickly!
+Ich habe eine dringende Frage. | I have an urgent question.
+Da ist eine Bombe im Auto! | There is a bomb in the car!
+Ich habe die Adresse vergessen. | I've forgotten the address.
+Ich kenne die Gegend nicht. | I don't know the area.
+Die Gegend ist sehr schön. | The area is very beautiful.
+Niemand kann mir entkommen. | Nobody can escape me.
+Der Hund ist uns entkommen. | The dog escaped from us.
+Die zwei Brüder vertragen sich gut. | The two brothers get along well.
+Er behauptet, er war nicht da. | He claims he wasn't there.
+Sie behauptet, sie hat nichts gesehen. | She claims she saw nothing.
+Das ist allerdings ein Problem. | That is, however, a problem.
+Er ist nett, allerdings oft zu spät. | He's nice, though often late.
+Bist du soweit? Wir gehen. | Are you ready? We're going.
+Die Regel gilt für alle. | The rule applies to everyone.
+Die Kinder sehen sich ähnlich. | The children look alike.
+Dein Auto ist meinem ähnlich. | Your car is similar to mine.
+Konzentrier dich, Theo! | Concentrate, Theo!
+Unsere Mission ist geheim. | Our mission is secret.
+Die Mission war ein Erfolg. | The mission was a success.
+Der alte Mann flucht laut. | The old man swears loudly.
+Das Dorf ist sehr klein. | The village is very small.
+Er hat die Briefe verbrannt. | He burned the letters.
+Achtung, das Auto! | Watch out, the car!
+Achtung, bitte! | Attention, please!
+Der Arzt untersucht das Kind. | The doctor examines the child.
+Statt Tee trinke ich Kaffee. | Instead of tea I drink coffee.
+Er kommt statt seiner Frau. | He's coming instead of his wife.
+Der Staat hat kein Geld. | The state has no money.
+Ich scherze nicht! | I'm not joking!
+Du scherzt wohl! | You must be joking!
+Der Sieg ist unser! | The victory is ours!
+Kannst du das für mich drucken? | Can you print that for me?
+Das ist doch lächerlich! | That's ridiculous!
+Mach dich nicht lächerlich! | Don't make a fool of yourself!
+Sei vorsichtig mit dem Messer. | Be careful with the knife.
+Er war gestern sehr betrunken. | He was very drunk yesterday.
+Fahr nicht, du bist betrunken! | Don't drive, you're drunk!
+Hast du etwas bemerkt? | Did you notice anything?
+Das System funktioniert nicht. | The system isn't working.
+Wir brauchen ein neues System. | We need a new system.
+Herein! Die Tür ist offen. | Come in! The door is open.
+Ich kann das nicht akzeptieren. | I can't accept that.
+Wir akzeptieren keine Karten. | We don't accept cards.
+Der Kunde wartet schon. | The customer is already waiting.
+Jawohl, Herr Doktor! | Yes indeed, doctor!
+Sie haben die Leute befreit. | They freed the people.
+Unsere Katze heißt Pit. | Our cat is called Pit.
+Hilfst du mir beim Umzug? | Will you help me with the move?
+Wir wohnen nahe am Wasser. | We live near the water.
+Komm mir nicht zu nahe! | Don't come too close to me!
+Das ist eine schwere Aufgabe. | That's a hard task.
+Die Aufgabe ist einfach. | The task is easy.
+Ist jemand drinnen? | Is anyone inside?
+Zuvor hat er in Berlin gelebt. | Before that he lived in Berlin.
+Ich habe ihn nie zuvor gesehen. | I have never seen him before.
+Darf ich Sie begleiten? | May I accompany you?
+Emil begleitet seine Mutter zum Arzt. | Emil goes with his mother to the doctor.
+Ich habe nur die Hälfte verstanden. | I only understood half.
+Sie leben auf einer Insel. | They live on an island.
+Die Insel ist sehr klein. | The island is very small.
+Das ist hier verboten. | That's forbidden here.
+Mein Vater verbietet es mir. | My father forbids me to.
+Wirf mir den Ball! | Throw me the ball!
+Der Ball ist rot. | The ball is red.
+Die Polizei kontrolliert jedes Auto. | The police check every car.
+Willst du hingehen? | Do you want to go there?
+Wir gehen morgen hin. | We're going there tomorrow.
+Ich gehe nicht hin. | I'm not going there.
+Er bestätigt die Nachricht. | He confirms the news.
+Wir haben keine Schwierigkeiten. | We have no difficulties.
+Das ist keine Schwierigkeit für mich. | That's no difficulty for me.
+Er hat keinen Respekt vor mir. | He has no respect for me.
+Ich kenne die Antwort, ganz entschieden. | I know the answer, firmly.
+Heb das Messer auf! | Pick up the knife!
+Er hebt die Hand. | He raises his hand.
+Er hat einen guten Posten. | He has a good position.
+Bleib auf deinem Posten! | Stay at your post!
+Komm raus, wir sehen dich! | Come out, we can see you!
+Wann kommst du raus? | When are you coming out?
+Er kommt nicht raus. | He's not coming out.
+Wir sitzen vorne. | We're sitting at the front.
+Das ist Unsinn! | That's nonsense!
+Red keinen Unsinn, Ole! | Don't talk nonsense, Ole!
+Seine Aussage ist wichtig. | His statement is important.
+Die Aussage war falsch. | The statement was wrong.
+Davor habe ich Angst. | I'm afraid of that.
+Das Auto steht davor. | The car is parked in front of it.
+Er ist ernsthaft krank. | He is seriously ill.
+Sie reitet jeden Tag. | She rides every day.
+Hör mir bitte zu! | Please listen to me!
+Wirf den Brief in den Briefkasten. | Put the letter in the postbox.
+Der Briefkasten ist leer. | The letterbox is empty.
+Wer leitet die Firma? | Who manages the company?
+Sie leitet die Gruppe. | She leads the group.
+Ich bin sehr zufrieden. | I'm very satisfied.
+Bist du jetzt zufrieden? | Are you satisfied now?
+Wir leben auf diesem Planeten. | We live on this planet.
+Der Planet ist sehr weit weg. | The planet is very far away.
+Wer klopft da so spät? | Who's knocking so late?
+Wir befinden uns jetzt in Steinalm. | We are now in Steinalm.
+Die Armee hat die Stadt verlassen. | The army has left the town.
+Die Anmeldung ist heute geschlossen. | Reception is closed today.
+Gold ist sehr teuer. | Gold is very expensive.
+Pass auf, das Papier reißt! | Careful, the paper is tearing!
+Die alte Maschine läuft noch. | The old machine still runs.
+Ich werde immer nervös, wenn er kommt. | I always get nervous when he comes.
+Er macht mich nervös. | He makes me nervous.
+Ist noch etwas Geld übrig? | Is there any money left?
+Wer ist für diesen Fehler verantwortlich? | Who is responsible for this mistake?
+Anna will eine eigene Firma gründen. | Anna wants to start her own company.
+Jemand hat meine Tasche geklaut! | Someone has nicked my bag!
+Klau nicht, Pit! | Don't steal, Pit!
+Sie lernt Deutsch, indem sie Filme sieht. | She learns German by watching films.
+Er hat weder Bruder noch Schwester. | He has neither a brother nor a sister.
+Ihr Ehemann arbeitet in Berlin. | Her husband works in Berlin.
+Die Gesellschaft muss sich ändern. | Society has to change.
+Lass die Vergangenheit ruhen. | Let the past rest.
+Entweder er oder ich! | Either him or me!
+Die Bäume sind wieder grün. | The trees are green again.
+Die Königin spricht heute im Fernsehen. | The queen is speaking on TV today.
+Glückwunsch zum neuen Job! | Congratulations on the new job!
+Die Grenze ist nicht weit. | The border is not far.
+Hier ist die Grenze zwischen den zwei Ländern. | Here is the border between the two countries.
+Wir sind sehr besorgt um dich. | We are very worried about you.
+Der Griff an der Tür ist neu. | The handle on the door is new.
+Er hat einen festen Griff. | He has a firm grip.
+Bring eine Flasche Wein mit. | Bring a bottle of wine.
+Bist du schwanger? | Are you pregnant?
+Das Kind ist schon an Bord. | The child is already on board.
+Die Blume riecht gut. | The flower smells good.
+Die Bombe war unter dem Auto. | The bomb was under the car.
+Ich habe mir das Knie verletzt. | I hurt my knee.
+Ich warte auf ein Zeichen. | I'm waiting for a sign.
+Brennt das Feuer noch? | Is the fire still burning?
+Mir brennen die Augen. | My eyes are burning.
+Gilt das auch für mich? | Does that apply to me too?
+Ich muss mich auf die Arbeit konzentrieren. | I have to concentrate on work.
+Worauf sitzt du? | What are you sitting on?
+Lass dich vom Arzt untersuchen. | Have the doctor examine you.
+Er hat großes Interesse an Musik. | He's very interested in music.
+Hast du Interesse an dem Auto? | Are you interested in the car?
+Der Staat muss mehr tun. | The state must do more.
+Ich drucke dir den Brief. | I'll print the letter for you.
+Das Timing ist sehr wichtig. | Timing is very important.
+Schlechtes Timing, mein Freund. | Bad timing, my friend.
+Hast du bemerkt, dass er weg ist? | Did you notice that he's gone?
+Er bemerkt nichts. | He doesn't notice anything.
+Herein mit dir, es ist kalt! | In you come, it's cold!
+Der Kunde will mit dem Chef sprechen. | The customer wants to talk to the boss.
+Wir haben den Hund befreit. | We freed the dog.
+Kommst du zum Abendessen? | Are you coming to dinner?
+Nach dem Abendessen gehen wir spazieren. | After dinner we go for a walk.
+Danke für deine Mühe! | Thanks for your trouble!
+Gib dir mehr Mühe! | Make more of an effort!
+Ich nehme die Hälfte. | I'll take half.
+Der Ball ist im Wasser. | The ball is in the water.
+Kontrollier bitte die Tür! | Please check the door!
+Das Angebot gilt nur heute. | The offer is only valid today.
+Das ist ein tolles Angebot. | That's a great offer.
+Ich kann das nicht bestätigen. | I can't confirm that.
+Warte, die Ampel ist noch rot! | Wait, the light is still red!
+Ich meine es ernsthaft. | I mean it seriously.
+Sara reitet gern. | Sara likes riding.
+Er kehrt nach Hause zurück. | He is returning home.
+Ich begreife das nicht. | I don't understand that.
+Hast du es endlich begriffen? | Have you finally grasped it?
+Herzlich willkommen in Steinalm! | A warm welcome to Steinalm!
+Sie hat ein herzliches Lachen. | She has a warm laugh.
+Wir sehen heute Abend fern. | We're watching TV tonight.
+Tut das weh? | Does that hurt?
+Die zwei Brüder sind sehr verschieden. | The two brothers are very different.
+Wir haben verschiedene Meinungen. | We have different opinions.
+Mein Kollege ist heute krank. | My colleague is ill today.
+Das ist mein neuer Kollege, Theo. | This is my new colleague, Theo.
+Bist du zufällig Anna? | Are you Anna, by any chance?
+Das besprechen wir morgen. | We'll discuss that tomorrow.
+Er stammt aus einem kleinen Dorf. | He comes from a small village.
+Plötzlich erscheint ein Mann an der Tür. | Suddenly a man appears at the door.
+Ich habe tolle Neuigkeiten! | I have great news!
+Was für ein wundervoller Tag! | What a wonderful day!
+Das ist wundervoll, Helga! | That's wonderful, Helga!
+Welche Farbe hat dein Auto? | What colour is your car?
+Die Firma entwickelt ein neues Auto. | The company is developing a new car.
+Er hat viel Erfahrung. | He has a lot of experience.
+Das war eine gute Erfahrung. | That was a good experience.
+Er betrügt seine Frau. | He is cheating on his wife.
+Du hast mich betrogen! | You cheated me!
+Das Gehirn braucht Schlaf. | The brain needs sleep.
+Nachts schläft die Stadt. | At night the town sleeps.
+Er arbeitet nachts. | He works at night.
+Bleib in deiner Position! | Stay in your position!
+Das ist keine gute Position. | That's not a good position.
+Der Baum ist zehn Meter hoch. | The tree is ten metres tall.
+Er hat einen riesigen Hund. | He has a huge dog.
+Er ist schließlich mein Bruder. | He is my brother, after all.
+Unser Vermieter ist sehr nett. | Our landlord is very nice.
+Er erfüllt mir jeden Wunsch. | He fulfils my every wish.
+Am Ende siegt die Liebe. | In the end love wins.
+Gibt es Geister wirklich? Existieren sie? | Do ghosts really exist? Do they exist?
+Ich esse jeden Morgen ein Ei. | I eat an egg every morning.
+Das Ei ist noch warm. | The egg is still warm.
+Der Mieter zahlt jeden Monat. | The tenant pays every month.
+Der neue Mieter heißt Emil. | The new tenant is called Emil.
+Der Mieter hat ein Problem mit der Tür. | The tenant has a problem with the door.
+Der Mieter ist laut. | The tenant is loud.
+Wir haben einen neuen Auftrag. | We have a new assignment.
+Darf ich Ihnen einen Kaffee anbieten? | May I offer you a coffee?
+Er bietet mir Hilfe an. | He offers me help.
+Ich bin krank, daher bleibe ich zu Hause. | I'm ill, so I'm staying at home.
+Das Haus steht an der Ecke. | The house is on the corner.
+Wir treffen uns an der Ecke. | We'll meet on the corner.
+Du spinnst wohl! | You must be crazy!
+Der spinnt doch! | He's crazy!
+Wir liefern das Essen nach Hause. | We deliver the food to your home.
+Wann wird das geliefert? | When will that be delivered?
+Der Hund ist zu fett. | The dog is too fat.
+Das Essen ist sehr fett. | The food is very fatty.
+Er ist ein amerikanischer Arzt. | He's an American doctor.
+Ich esse viel Obst. | I eat a lot of fruit.
+Die Operation war ein Erfolg. | The operation was a success.
+Die Operation dauert zwei Stunden. | The operation lasts two hours.
+Mitten in der Nacht klingelt das Telefon. | In the middle of the night the phone rings.
+Betrachte das Bild genau! | Look at the picture closely!
+Er ist unser Feind. | He is our enemy.
+Ich habe keine Feinde. | I have no enemies.
+Kannst du schwimmen? | Can you swim?
+Sei ein Gentleman, Theo! | Be a gentleman, Theo!
+Ich bin nicht einverstanden. | I don't agree.
+Das Taxi wartet vor dem Haus. | The taxi is waiting in front of the house.
+Das Essen ist zu scharf. | The food is too spicy.
+Er schweigt und sieht weg. | He's silent and looks away.
+Warum schweigst du? | Why are you silent?
+Die Kinder haben viel Energie. | The children have lots of energy.
+Die Wohnung ist möbliert. | The flat is furnished.
+Ich suche ein möbliertes Zimmer. | I'm looking for a furnished room.
+Das müssen wir noch klären. | We still have to sort that out.
+Ich überlasse dir die Wahl. | I leave the choice to you.
+Die Brücke ist sehr alt. | The bridge is very old.
+Bist du ledig oder verheiratet? | Are you single or married?
+Er ist noch ledig. | He's still single.
+Sprichst du eine Fremdsprache? | Do you speak a foreign language?
+Bei der nächsten Gelegenheit rufe ich an. | I'll call at the next opportunity.
+Aha, jetzt weiß ich es. | Aha, now I know.
+Das ist mir gut gelungen. | I did that well.
+Der Kuchen ist mir nicht gelungen. | My cake didn't turn out well.
+Die gesamte Stadt war da. | The whole town was there.
+Das gesamte Geld ist weg. | All the money is gone.
+Das Fleisch ist gut. | The meat is good.
+Das ist nicht fair! | That's not fair!
+Sei fair, Ole! | Be fair, Ole!
+Wir haben einen Schuss gehört. | We heard a shot.
+Der Schuss kam aus dem Wald. | The shot came from the forest.
+Ich habe es komplett vergessen. | I completely forgot it.
+Das geht dich nichts an! | That's none of your business!
+Was geht dich das an? | What's it to you?
+Wir gehen das Problem jetzt an. | We're tackling the problem now.
+Es gibt immer eine Lösung. | There is always a solution.
+Das ist keine Lösung. | That's no solution.
+Das Feuer hat alles vernichtet. | The fire destroyed everything.
+Das ist fein, danke. | That's fine, thanks.
+Der Kaffee ist sehr fein. | The coffee is very fine.
+Sag nicht sowas! | Don't say something like that!
+Er ist sehr schlau. | He is very clever.
+Du bist ein schlauer Junge. | You're a clever boy.
+Was ist das Thema heute? | What's the topic today?
+Das kostet tausend Euro. | That costs a thousand euros.
+Er konnte den Unfall nicht verhindern. | He couldn't prevent the accident.
+Der Bus kommt zu spät. | The bus is late.
+Wir fahren mit dem Bus. | We're going by bus.
+Er ist ein merkwürdiger Mann. | He's a strange man.
+Hast du einen Kugelschreiber für mich? | Do you have a pen for me?
+Der Kugelschreiber schreibt nicht. | The pen doesn't write.
+Da ist ein Loch in der Wand. | There's a hole in the wall.
+Meine Hose hat ein Loch. | My trousers have a hole.
+Bist du wahnsinnig? | Are you insane?
+Das ist wahnsinnig teuer. | That's incredibly expensive.
+Wir gehen heute ins Restaurant. | We're going to a restaurant today.
+Das Restaurant ist voll. | The restaurant is full.
+Der Film ist langweilig. | The film is boring.
+Mir ist langweilig. | I'm bored.
+Bist du blind? Da ist die Tür! | Are you blind? There's the door!
+Ich bin oft einsam. | I'm often lonely.
+Der alte Mann lebt einsam. | The old man lives alone.
+Meine Mutter bringt mir Kochen bei. | My mother is teaching me to cook.
+Wer hat dir das beigebracht? | Who taught you that?
+Ich bringe dir Schwimmen bei. | I'll teach you to swim.
+Kannst du mir Deutsch beibringen? | Can you teach me German?
+Bitte beantworten Sie die Frage. | Please answer the question.
+Er beantwortet keine Fragen. | He doesn't answer any questions.
+Wie kannst du das zulassen? | How can you allow that?
+Lass das nicht zu! | Don't allow that!
+Lena studiert in Berlin. | Lena is studying in Berlin.
+Helga unterrichtet Deutsch. | Helga teaches German.
+Ich mag französisches Essen. | I like French food.
+Die Leute hier sind sehr freundlich. | The people here are very friendly.
+Sei freundlich zu ihm! | Be friendly to him!
+Das ist kein guter Zeitpunkt. | It's not a good time.
+Zu diesem Zeitpunkt war ich zu Hause. | At that point I was at home.
+Mein Arm ist schnell geheilt. | My arm healed quickly.
+Unser Nachbar ist sehr laut. | Our neighbour is very loud.
+Da liegt ein Haufen Geld! | There's a pile of money there!
+Was für ein Haufen Arbeit! | What a pile of work!
+Ich muss mich an die Stadt gewöhnen. | I have to get used to the town.
+Du gewöhnst dich daran. | You'll get used to it.
+Sei brav, Pit! | Be good, Pit!
+Die Kinder waren heute sehr brav. | The children were very good today.
+Deine Aussprache ist sehr gut. | Your pronunciation is very good.
+Das ist deine Verantwortung. | That's your responsibility.
+Ich trage die Verantwortung. | I bear the responsibility.
+Er ist ein mächtiger Mann. | He is a powerful man.
+Der König ist sehr mächtig. | The king is very powerful.
+Mein Großvater erzählt gern. | My grandfather likes telling stories.
+Er sieht zum Fenster hinaus. | He looks out of the window.
+Was ist dein Beruf? | What's your job?
+Ich liebe meinen Beruf. | I love my job.
+Sie ist unser Gast. | She is our guest.
+Das Gebiet ist sehr groß. | The area is very big.
+Das ist ein gefährliches Gebiet. | That is a dangerous area.
+Ich habe mich an der Tür gestoßen. | I bumped myself on the door.
+Bitte informieren Sie uns. | Please inform us.
+Ich informiere dich morgen. | I'll inform you tomorrow.
+Der Flug war lang. | The flight was long.
+Wann geht dein Flug? | When is your flight?
+Ihm fehlt der Mut. | He lacks the courage.
+Sei dankbar für das Essen! | Be grateful for the food!
+Ich spare für ein Auto. | I'm saving for a car.
+Wir duzen uns. | We call each other du.
+Darf ich dich duzen? | May I call you du?
+Wir sitzen in der ersten Reihe. | We are sitting in the first row.
+Atme tief! | Breathe deeply!
+Sie verwandelt sich in eine Katze. | She turns into a cat.
+Sie siezen sich noch. | They still call each other Sie.
+Hast du das Video gesehen? | Have you seen the video?
+Wir machen ein Video. | We're making a video.
+Das ist eine schöne Szene. | That's a nice scene.
+Ich bin ihm gestern begegnet. | I met him yesterday.
+Ich brauche noch eine Decke. | I need another blanket.
+Er kehrt die Straße. | He sweeps the street.
+Kehr bitte die Küche! | Please sweep the kitchen!
+Das ist nicht offiziell. | That's not official.
+Er hört gern Rock. | He likes listening to rock.
+Er bleibt plötzlich stehen. | He suddenly stops.
+Bleib bitte nicht stehen! | Please don't stop!
+Die Uhr ist stehen geblieben. | The clock has stopped.
+Warum bleibst du stehen? | Why are you stopping?
+Wir sind stehen geblieben. | We stopped.
+Er schenkt ihr eine Rose. | He gives her a rose.
+Die Einheit ist wichtig. | Unity is important.
+Es gibt einen langen Stau. | There's a long traffic jam.
+Das Haus hat eine schöne Form. | The house has a nice shape.
+Was betrifft das? | What does that concern?
+Die Presse ist schon da. | The press is already here.
+Wir fahren dorthin. | We're going there.
+Wie kommt man dorthin? | How do you get there?
+Das ist zu kompliziert. | That's too complicated.
+Es ist kompliziert. | It's complicated.
+Wir kommen nicht vorwärts. | We're not making progress.
+Anscheinend hat sie recht. | Apparently she's right.
+Wir schließen das Projekt heute ab. | We're completing the project today.
+Wir streichen das Zimmer. | We're painting the room.
+Das Geld steht dir zu. | The money is yours by right.
+Was steht mir zu? | What am I entitled to?
+Dir steht eine Pause zu. | You're entitled to a break.
+Ihm steht nichts zu. | He isn't entitled to anything.
+Weck mich um sieben! | Wake me at seven!
+Pfeif nicht so laut! | Don't whistle so loudly!
+Wir sehen uns nur selten. | We rarely see each other.
+Das ist sehr selten. | That's very rare.
+Der Zug kommt am Hauptbahnhof an. | The train arrives at the main station.
+Das ist vollkommen richtig. | That's completely right.
+Wir fahren nach England. | We're going to England.
+Wir verteidigen unser Dorf. | We defend our village.
+Er verteidigt seinen Bruder. | He defends his brother.
+Das Labor ist geschlossen. | The lab is closed.
+Die Rechnung ist zu hoch. | The bill is too high.
+Danke, Fräulein! | Thank you, miss!
+Das Fräulein am Telefon war nett. | The young lady on the phone was nice.
+Was für ein Zufall! | What a coincidence!
+Das war kein Zufall. | That was no coincidence.
+Prima, das machen wir! | Great, let's do that!
+Das ist ja prima! | That's great!
+Wir warten auf dem Bahnsteig. | We wait on the platform.
+Er ist ein Amerikaner. | He's an American.
+Die Amerikaner sind schon da. | The Americans are already here.
+Hast du die Durchsage gehört? | Did you hear the announcement?
+Die Durchsage war zu leise. | The announcement was too quiet.
+Diese Runde zahle ich. | I'll pay for this round.
+Das Hotel ist sehr preiswert. | The hotel is very good value.
+Er gesteht alles. | He confesses everything.
+Ich muss dir etwas gestehen. | I have to confess something to you.
+Der Einsatz war gefährlich. | The mission was dangerous.
+Kannst du das gebrauchen? | Can you use that?
+Ich kann Hilfe gebrauchen. | I could use some help.
+Er ist ein großer Star. | He is a big star.
+Sie will ein Star werden. | She wants to become a star.
+Das College ist in Amerika. | The college is in America.
+Endlich können wir aufatmen. | At last we can breathe a sigh of relief.
+Alle atmen auf. | Everyone breathes a sigh of relief.
+Das Baby ist nackt. | The baby is naked.
+Er läuft nackt durch das Haus. | He walks naked through the house.
+In jener Nacht war es kalt. | That night it was cold.
+Das Ende ist nicht abzusehen. | The end is not in sight.
+Das war nicht abzusehen. | Nobody could have foreseen that.
+Das ist ein Sonderangebot. | That is a special offer.
+Heute gibt es viele Sonderangebote. | There are lots of special offers today.
+Das hat mich sehr gerührt. | That really moved me.
+Das ist eine private Frage. | That's a private question.
+Ich schäme mich so. | I'm so ashamed.
+Wer hat das Telefon erfunden? | Who invented the telephone?
+Er erfindet immer neue Geschichten. | He's always inventing new stories.
+Wer steuert das Schiff? | Who is steering the ship?
+Was ist in der Kiste? | What's in the box?
+Die Kiste ist schwer. | The crate is heavy.
+Wir räumen die Küche auf. | We're tidying the kitchen.
+Der Bürgermeister kommt heute. | The mayor is coming today.
+Der Bürgermeister hält eine Rede. | The mayor is giving a speech.
+Ich brauche eine Erklärung. | I need an explanation.
+Gibt es dafür eine Erklärung? | Is there an explanation for that?
+Das weiß ich schon längst. | I've known that for ages.
+Wende dich an den Chef. | Turn to the boss.
+Die Hose ist zu eng. | The trousers are too tight.
+Die Straße ist sehr eng. | The street is very narrow.
+Der Fisch ist noch lebendig. | The fish is still alive.
+Normalerweise stehe ich früh auf. | Normally I get up early.
+Er trägt einen schwarzen Anzug. | He's wearing a black suit.
+Wir gehen rauf. | We're going up.
+Er hat seinen Feind besiegt. | He defeated his enemy.
+Mein Koffer ist zu schwer. | My suitcase is too heavy.
+Wo ist dein Koffer? | Where is your suitcase?
+Mir tut ein Zahn weh. | A tooth hurts.
+Schieb das Auto! | Push the car!
+Wir schieben den Tisch an die Wand. | We push the table to the wall.
+Morgens ist es noch kalt. | It's still cold in the mornings.
+Der Direktor will dich sehen. | The director wants to see you.
+Der Direktor ist nicht da. | The head isn't here.
+Seine Stimme versagt. | His voice fails.
+Ich mag diesen Song. | I like this song.
+Ich brauche mindestens eine Stunde. | I need at least an hour.
+Die Probe beginnt um acht. | The rehearsal starts at eight.
+Die Zeit vergeht so schnell. | Time passes so fast.
+Die Schmerzen vergehen bald. | The pain will pass soon.
+Sei nicht so gemein! | Don't be so mean!
+Das war gemein von dir. | That was mean of you.
+Sie haben ihn aus dem Krankenhaus entlassen. | They discharged him from the hospital.
+Ich habe keine Fähigkeiten. | I have no skills.
+Ich werde ihn nicht los. | I can't get rid of him.
+Wir müssen das Auto loswerden. | We have to get rid of the car.
+Wie werde ich das los? | How do I get rid of that?
+Ich will ihn loswerden. | I want to get rid of him.
+Er ist von der Leiter gestürzt. | He fell off the ladder.
+Sie stürzt aus dem Zimmer. | She rushes out of the room.
+Seitdem habe ich ihn nicht gesehen. | I haven't seen him since then.
+Wo ist meine Angel? | Where is my fishing rod?
+Die Angel ist im Auto. | The fishing rod is in the car.
+Die Firma stellt neue Leute ein. | The company is hiring new people.
+Wir stellen ihn ein. | We're hiring him.
+Der Mond ist heute voll. | The moon is full today.
+Sieh mal, der Mond! | Look, the moon!
+Das Haus ist hässlich. | The house is ugly.
+Was für ein hässlicher Hund! | What an ugly dog!
+Der Richter verurteilt ihn. | The judge sentences him.
+Verurteile ihn nicht! | Don't condemn him!
+Wir angeln am Fluss. | We fish by the river.
+Kannst du mir Geld leihen? | Can you lend me money?
+Das Haus ist ein Jahrhundert alt. | The house is a century old.
+Was ist im Programm? | What's on the programme?
+Das Programm beginnt um acht. | The programme starts at eight.
+Seine Karriere ist vorbei. | His career is over.
+Sie macht Karriere. | She's making a career.
+Bewahre die Ruhe! | Keep calm!
+Wir bewahren das Geheimnis. | We keep the secret.
+Haltet den Dieb! | Stop the thief!
+Womit schreibst du? | What are you writing with?
+Meine Großmutter kocht gut. | My grandmother cooks well.
+Ich kapiere nichts. | I don't get anything.
+Nachher gehen wir essen. | Afterwards we'll go and eat.
+Bis nachher! | See you later!
+Er sitzt in seiner Zelle. | He's sitting in his cell.
+Die Zelle ist klein. | The cell is small.
+Er ist überzeugt, dass er recht hat. | He's convinced he's right.
+Wir machen eine schwere Zeit durch. | We're going through a hard time.
+Das Projekt ist fertig. | The project is finished.
+Rauchst du eine Zigarette? | Are you smoking a cigarette?
+Er raucht keine Zigaretten mehr. | He doesn't smoke cigarettes any more.
+Der Gang ist lang und dunkel. | The corridor is long and dark.
+Er wartet im Gang. | He's waiting in the corridor.
+Der Kaffee von Alma schmeckt immer gut. | Alma's coffee always tastes good.
+Hat Theo irgendwelche Freunde in Steinalm? | Does Theo have any friends in Steinalm?
+Gustav macht Nele ein Zeichen mit der Hand. | Gustav makes a sign to Nele with his hand.
+Die Adresse von Frieda steht auf dem Brief. | Frieda's address is on the letter.
+Soweit ich weiß, wohnt Ole noch in Lindenau. | As far as I know, Ole still lives in Lindenau.
+Worauf wartet ihr denn noch, Kinder? | What are you still waiting for, children?
+Leo hat die alten Briefe von Sara verbrannt. | Leo burned Sara's old letters.
+Jawohl, Frau Bürgermeisterin! | Yes indeed, Madam Mayor!
+Der Umzug nach Steinalm dauert zwei Tage. | The move to Steinalm takes two days.
+Drinnen sitzen Anna und Theo am Feuer. | Inside, Anna and Theo sit by the fire.
+Emil hat großen Respekt vor seinem Vater. | Emil has great respect for his father.
+Helga kehrt nach zehn Jahren nach Lindenau zurück. | Helga returns to Lindenau after ten years.
+Pit begreift die Aufgabe sofort. | Pit grasps the task immediately.
+Meine Füße tun nach dem Weg weh. | My feet hurt after the walk.
+Wo tut es dir weh, Alma? | Where does it hurt, Alma?
+Gustav und Helga besprechen den Plan. | Gustav and Helga discuss the plan.
+Gibt es Neuigkeiten von Emil? | Is there any news from Emil?
+Die Berge in Steinalm sind wundervoll. | The mountains in Steinalm are wonderful.
+Frieda entwickelt eine neue Idee. | Frieda is developing a new idea.
+Worüber sprecht ihr, Leo und Sara? | What are you talking about, Leo and Sara?
+Das Verbrechen ist in der Nacht passiert. | The crime happened in the night.
+Ole hat ein kluges Gehirn. | Ole has a clever brain.
+Das Gehirn arbeitet auch in der Nacht. | The brain works at night too.
+Bis zum Hotel sind es nur fünf Meter. | It's only five metres to the hotel.
+Der Berg hinter Steinalm ist riesig. | The mountain behind Steinalm is huge.
+Schließlich hat Theo die Tür gefunden. | Finally Theo found the door.
+Der Vermieter von Anna kommt morgen. | Anna's landlord is coming tomorrow.
+Die Katze hat Pit in die Hand gestochen. | The cat scratched Pit's hand.
+Pass auf, die Rose sticht! | Careful, the rose pricks!
+Die Freiheit ist für Gustav das Wichtigste. | For Gustav freedom is the most important thing.
+Die Leute in Steinalm lieben ihre Freiheit. | The people in Steinalm love their freedom.
+Über Steinalm sieht man viele Sterne. | Above Steinalm you can see many stars.
+Das Risiko ist für Anna zu groß. | The risk is too big for Anna.
+Emil hat einen wichtigen Auftrag für uns. | Emil has an important assignment for us.
+Es ist spät, daher gehen wir jetzt. | It's late, so we're going now.
+Leo ist ein echter Gentleman zu Alma. | Leo is a real gentleman to Alma.
+Ist Frieda mit dem Plan einverstanden? | Does Frieda agree with the plan?
+Theo ruft ein Taxi für seine Mutter. | Theo calls a taxi for his mother.
+Gustav hat ein scharfes Messer. | Gustav has a sharp knife.
+Sara hat heute viel Energie. | Sara has a lot of energy today.
+Berühr bitte nicht das Bild, Pit! | Please don't touch the picture, Pit!
+Helga will das Problem schnell klären. | Helga wants to sort out the problem quickly.
+Anna überlässt Theo das letzte Stück. | Anna leaves the last piece to Theo.
+Wir laufen am Fluss entlang nach Mühlenfurt. | We walk along the river to Mühlenfurt.
+Die Brücke in Mühlenfurt ist neu. | The bridge in Mühlenfurt is new.
+Die Muttersprache von Sara ist Englisch. | Sara's mother tongue is English.
+Emil spricht seine Muttersprache zu Hause. | Emil speaks his mother tongue at home.
+Für Gustav ist Deutsch eine Fremdsprache. | For Gustav German is a foreign language.
+Nutze die Gelegenheit, Lena! | Use the opportunity, Lena!
+Aha, du bist also der neue Lehrer! | Aha, so you're the new teacher!
+Frieda kauft Fleisch auf dem Markt. | Frieda buys meat at the market.
+Das Spiel war nicht fair, Theo. | The game wasn't fair, Theo.
+Alma singt wie ein kleiner Engel. | Alma sings like a little angel.
+Pit ist kein Engel. | Pit is no angel.
+Die Wohnung ist jetzt komplett leer. | The flat is now completely empty.
+Ich habe den Termin komplett vergessen. | I completely forgot the appointment.
+Das geht Ole nichts an. | That's none of Ole's business.
+Die ganze Familie unterstützt Lena. | The whole family supports Lena.
+Die Stadt unterstützt das neue Projekt. | The town supports the new project.
+Worum geht es in dem Brief? | What is the letter about?
+Worum bittest du mich, Emil? | What are you asking me for, Emil?
+Das Wasser hat die Brücke vernichtet. | The water destroyed the bridge.
+Sowas sagt man nicht, Pit! | You don't say something like that, Pit!
+Meine Oma wohnt in Kleefeld. | My grandma lives in Kleefeld.
+Das Thema ist für die Kinder schwer. | The topic is hard for the children.
+Der neue Koffer kostet tausend Euro. | The new suitcase costs a thousand euros.
+In Steinalm wohnen fast tausend Leute. | Almost a thousand people live in Steinalm.
+Nur du kannst den Krieg verhindern. | Only you can prevent the war.
+Helga hat einen merkwürdigen Brief bekommen. | Helga received a strange letter.
+Leo schreibt mit einem blauen Kugelschreiber. | Leo writes with a blue ballpoint pen.
+Der Berg ist wahnsinnig hoch. | The mountain is incredibly high.
+Ohne Theo ist die Party langweilig. | Without Theo the party is boring.
+Der alte Hund von Gustav ist fast blind. | Gustav's old dog is almost blind.
+Diesmal lasse ich das nicht zu, Ole! | This time I won't allow it, Ole!
+Frieda ist offenbar nicht zu Hause. | Frieda is apparently not at home.
+Alma kann das Warten nicht ertragen. | Alma can't bear the waiting.
+Das ertrage ich nicht mehr! | I can't bear it any more!
+Gustav kocht heute französisch. | Gustav is cooking French food today.
+Der Zeitpunkt für die Reise ist perfekt. | The timing for the trip is perfect.
+Der Arm von Pit heilt langsam. | Pit's arm is healing slowly.
+Die Aussprache von Sara ist sehr gut. | Sara's pronunciation is very good.
+Der Großvater von Emil war Bauer. | Emil's grandfather was a farmer.
+Der Hund läuft in den Garten hinaus. | The dog runs out into the garden.
+Das ist doch Wahnsinn, Leo! | That's madness, Leo!
+Der Wahnsinn hat kein Ende. | The madness has no end.
+Welchen Beruf hat dein Vater? | What job does your father have?
+Anna hat vorhin angerufen. | Anna called a moment ago.
+Kannst du deinen Namen buchstabieren, Sara? | Can you spell your name, Sara?
+Emil buchstabiert das Wort langsam. | Emil spells the word slowly.
+Die Bürgermeisterin informiert das ganze Dorf. | The mayor informs the whole village.
+Alma hat viel Mut für ein kleines Mädchen. | Alma has a lot of courage for a little girl.
+Frieda ist ihrer Mutter sehr dankbar. | Frieda is very grateful to her mother.
+Das Essen in dem Hotel war mies. | The food in that hotel was lousy.
+Heute ist ein mieser Tag. | Today is a lousy day.
+Pit sammelt bunte Steine am Fluss. | Pit collects colourful stones by the river.
+Jetzt ist Lena an der Reihe. | Now it's Lena's turn.
+Wie reagiert Theo auf die Nachricht? | How does Theo react to the news?
+Sara reagiert immer sehr schnell. | Sara always reacts very quickly.
+Im Büro siezen wir uns alle. | In the office we all call each other Sie.
+Die letzte Szene im Film ist traurig. | The last scene in the film is sad.
+Gestern bin ich Gustav im Park begegnet. | Yesterday I ran into Gustav in the park.
+Ich vermute, Leo hat das Geld. | I suspect Leo has the money.
+Die Nachricht ist jetzt offiziell. | The news is official now.
+Alma trägt heute einen langen Rock. | Alma is wearing a long skirt today.
+Leo schenkt Alma eine rote Rose. | Leo gives Alma a red rose.
+Die Einheit der Familie ist ihm wichtig. | The unity of the family is important to him.
+Vor Mühlenfurt gibt es oft einen Stau. | There's often a traffic jam outside Mühlenfurt.
+Der Tisch hat eine runde Form. | The table has a round shape.
+Die neue Regel betrifft alle Kinder. | The new rule concerns all the children.
+Die Presse schreibt nur Unsinn. | The press writes nothing but nonsense.
+Im Urlaub fahren wir nach Steinalm. | On holiday we're going to Steinalm.
+Langsam geht es vorwärts. | Slowly things are moving forward.
+Anscheinend hat Ole den Zug verpasst. | Apparently Ole missed the train.
+Gustav schließt jeden Abend die Tür ab. | Gustav locks the door every evening.
+Jedem Kind steht ein Geschenk zu. | Every child is entitled to a present.
+Weck mich bitte nicht so früh, Mama! | Please don't wake me so early, Mum!
+Kurz vor Kleefeld hatten wir eine Panne. | Just before Kleefeld we had a breakdown.
+Die Panne hat zwei Stunden gedauert. | The breakdown took two hours.
+Wer hat diesen Fehler begangen? | Who made this mistake?
+Der Polizist pfeift laut. | The policeman blows his whistle loudly.
+Der Zug nach Neustadt fährt vom Hauptbahnhof. | The train to Neustadt leaves from the main station.
+Was lernen wir daraus? | What do we learn from that?
+Die Nacht war vollkommen ruhig. | The night was completely quiet.
+Im Labor arbeitet Frieda bis spät. | Frieda works late in the lab.
+Gustav zahlt die Rechnung für alle. | Gustav pays the bill for everyone.
+Es war reiner Zufall, dass wir uns trafen. | It was pure chance that we met.
+Alma wartet am Bahnsteig auf ihren Vater. | Alma waits on the platform for her father.
+Gewalt ist nie eine gute Antwort. | Violence is never a good answer.
+Er hat die Tür mit Gewalt geöffnet. | He opened the door by force.
+Die Krankheit von Gustav ist nicht schlimm. | Gustav's illness is not serious.
+Gegen diese Krankheit gibt es nichts. | There is nothing against this illness.
+Noch eine Runde, dann gehen wir. | One more round, then we'll go.
+Pit gesteht, dass er den Kuchen gegessen hat. | Pit confesses that he ate the cake.
+Für den Einsatz bekommt Emil ein Geschenk. | Emil gets a present for his effort.
+Das ist eine traurige Tatsache. | That's a sad fact.
+Ich nenne nur Tatsachen. | I'm only stating facts.
+Der Weg nach Steinalm ist mir vertraut. | The way to Steinalm is familiar to me.
+Leo ist mit dem Land vertraut. | Leo is familiar with the country.
+Sara geht in Amerika aufs College. | Sara goes to college in America.
+Nach dem Arzt kann Helga endlich aufatmen. | After the doctor Helga can finally breathe again.
+Das war nicht meine Absicht, Lena. | That wasn't my intention, Lena.
+Theo hat die Absicht, Arzt zu werden. | Theo intends to become a doctor.
+Das kleine Kind läuft nackt im Garten. | The little child runs naked in the garden.
+Jener Tag war der schönste Tag. | That day was the most beautiful day.
+Jene Leute kenne ich nicht. | I don't know those people.
+Wann ist ein Ende abzusehen? | When will there be an end in sight?
+Bekomme ich einen Rabatt für zwei Zimmer? | Do I get a discount for two rooms?
+Die vielen Fragen verwirren Ole. | The many questions confuse Ole.
+Die Karte verwirrt mich total. | The map totally confuses me.
+Gustav rührt im Kaffee. | Gustav stirs his coffee.
+Mein Leben ist privat. | My life is private.
+Pit schämt sich für seinen Fehler. | Pit is ashamed of his mistake.
+Frieda erfindet eine Geschichte für Alma. | Frieda makes up a story for Alma.
+In Steinalm ist die Natur sehr schön. | In Steinalm nature is very beautiful.
+Lena liebt die Natur und die Berge. | Lena loves nature and the mountains.
+Der Bürgermeister von Steinalm ist sehr alt. | The mayor of Steinalm is very old.
+Das hat Theo längst vergessen. | Theo forgot that long ago.
+Der Weg durch den Wald ist sehr eng. | The path through the forest is very narrow.
+Das Dorf ist im Sommer sehr lebendig. | The village is very lively in summer.
+Normalerweise fährt Alma mit dem Bus. | Alma normally goes by bus.
+Emil trägt zur Hochzeit einen Anzug. | Emil is wearing a suit to the wedding.
+Komm rauf, Pit, das Essen ist fertig! | Come up, Pit, the food is ready!
+Leo hat seinen Bruder im Spiel besiegt. | Leo beat his brother in the game.
+Hol bitte noch einen Stuhl für Oma! | Please get another chair for Grandma!
+Gustav sitzt auf seinem alten Stuhl. | Gustav sits on his old chair.
+Der Fehler war Theo sehr peinlich. | The mistake was very embarrassing for Theo.
+Sei nicht so peinlich, Papa! | Don't be so embarrassing, Dad!
+Morgens geht Frieda mit dem Hund raus. | In the morning Frieda takes the dog out.
+Die Übernachtung im Hotel war teuer. | The overnight stay at the hotel was expensive.
+Die Probe für das Fest ist heute Abend. | The rehearsal for the party is tonight.
+Sara hat die Fähigkeit, gut zuzuhören. | Sara has the ability to listen well.
+Das Buch über Steinalm ist sehr spannend. | The book about Steinalm is very exciting.
+Das Spiel war spannend bis zum Ende. | The game was exciting until the end.
+Seitdem wohnt Helga allein. | Since then Helga has lived alone.
+Kannst du die Uhr richtig einstellen? | Can you set the clock correctly?
+Im Radio läuft ein schönes Lied. | A nice song is playing on the radio.
+Kannst du mir dein Auto leihen, Leo? | Can you lend me your car, Leo?
+Frieda übersetzt das Buch ins Deutsche. | Frieda is translating the book into German.
+Emil übersetzt für seine Mutter. | Emil translates for his mother.
+Die Kirche ist aus dem letzten Jahrhundert. | The church is from the last century.
+Die Toilette im Zug ist kaputt. | The toilet on the train is broken.
+Wo ist hier eine Toilette? | Where is there a toilet here?
+Der Dieb ist durch das Fenster gekommen. | The thief came through the window.
+Womit fährst du nach Steinalm? | What are you going to Steinalm in?
+Kapiert, Pit? | Got it, Pit?
+Wir sehen uns nachher, Anna! | See you later, Anna!
+Leo ist überzeugt, dass Alma ihn liebt. | Leo is convinced that Alma loves him.
+Ist irgendjemand zu Hause? | Is anybody at home?
+Irgendjemand hat die Tür offen gelassen. | Somebody left the door open.
+Die Familie hat im Krieg viel durchgemacht. | The family went through a lot in the war.
+Hat Alma dir wehgetan? | Did Alma hurt you?
+Der Rücken tut Gustav seit Tagen weh. | Gustav's back has been hurting for days.
+Frieda wohnt zufällig auch in Steinalm. | Frieda happens to live in Steinalm too.
+Theo liebt das Risiko. | Theo loves risk.
+Leo steht mitten im Zimmer und lacht. | Leo stands in the middle of the room and laughs.
+Der Arzt berührt vorsichtig das Knie von Pit. | The doctor carefully touches Pit's knee.
+Die Kinder laufen den Weg entlang zur Schule. | The children walk along the path to school.
+Im Keller von Gustav ist es dunkel. | It's dark in Gustav's cellar.
+Helga spart ihr Geld für eine Reise. | Helga is saving her money for a trip.
+Ich vermute, dass Frieda schon schläft. | I assume that Frieda is already asleep.
+Die Presse fragt den Bürgermeister nach dem Geld. | The press asks the mayor about the money.
+Hast du das Auto abgeschlossen, Theo? | Did you lock the car, Theo?
+Was machen wir daraus, Anna? | What shall we make of it, Anna?
+Alma ist das jüngste Mitglied der Gruppe. | Alma is the youngest member of the group.
+Wir räumen den Tisch ab. | We clear the table.
+Wir brauchen mindestens drei Stunden bis Steinalm. | We need at least three hours to Steinalm.
+Das Krankenhaus hat Gustav heute entlassen. | The hospital discharged Gustav today.
+Die Jugendherberge liegt direkt am See. | The youth hostel is right by the lake.
+Lena denkt nur an ihre Karriere. | Lena only thinks about her career.
+Die Großmutter von Leo erzählt gern Geschichten. | Leo's grandmother likes telling stories.
+Für Pit existiert nur sein Hund. | For Pit only his dog exists.
+Steinalm ist für seine Berge berühmt. | Steinalm is famous for its mountains.
+In der Geschichte verwandelt sich der Hund in einen König. | In the story the dog turns into a king.
+Leider müssen wir das Fest streichen. | Unfortunately we have to cancel the party.
+Wer steuert heute das Boot, Ole? | Who's steering the boat today, Ole?
+Ich habe als Vater versagt. | I have failed as a father.
+Der Garten von Gustav ist zehn Meter lang. | Gustav's garden is ten metres long.
 #5
 Du darfst dich nicht mit anderen vergleichen.|You mustn't compare yourself with others.
 Welche Sehenswürdigkeit willst du sehen?|Which sight do you want to see?
@@ -4853,6 +6002,1097 @@ Sie spendet jedes Jahr für die Kinder.|She donates to the children every year.
 Seine Reaktion hat mich überrascht.|His reaction surprised me.
 Der Löwe schläft im Schatten.|The lion is sleeping in the shade.
 Mit dem Hammer kann man nicht schreiben.|You can't write with a hammer.
+Vergleich nicht immer Theo mit seinem Bruder! | Don't always compare Theo with his brother!
+Man kann Möwenhafen nicht mit Berlin vergleichen. | You can't compare Möwenhafen with Berlin.
+Welche Sehenswürdigkeiten gibt es hier? | What sights are there here?
+Anna hat ihre Zahnbürste vergessen. | Anna has forgotten her toothbrush.
+Ich brauche eine neue Zahnbürste. | I need a new toothbrush.
+Lena fährt im Sommer nach Frankreich. | Lena is going to France in the summer.
+Emil hat drei Jahre in Frankreich gelebt. | Emil lived in France for three years.
+Morgen besichtigen wir die alte Kirche. | Tomorrow we're visiting the old church.
+Kann man das Schiff besichtigen? | Can you visit the ship?
+Gustav übergibt Nele den Schlüssel. | Gustav hands Nele the key.
+Der Arzt prüft das Herz von Helga. | The doctor checks Helga's heart.
+Woran denkst du gerade, Alma? | What are you thinking about right now, Alma?
+Zieh die nassen Schuhe aus, Pit! | Take off your wet shoes, Pit!
+Frieda zieht nächste Woche aus. | Frieda is moving out next week.
+Theo zieht seine Jacke aus. | Theo takes off his jacket.
+Wann ziehst du aus, Leo? | When are you moving out, Leo?
+Sara telefoniert jeden Abend mit ihrer Mutter. | Sara phones her mother every evening.
+Mit wem telefonierst du so lange? | Who are you on the phone with for so long?
+Im Zimmer von Pit ist alles durcheinander. | Everything in Pit's room is in a mess.
+Ich bin heute ganz durcheinander. | I'm all confused today.
+Jedes Detail ist wichtig, Emil. | Every detail is important, Emil.
+Erzähl mir alle Details! | Tell me all the details!
+Die Untersuchung beim Arzt dauert nicht lange. | The examination at the doctor's doesn't take long.
+Die Polizei macht eine Untersuchung. | The police are carrying out an investigation.
+Was empfindest du für Theo? | What do you feel for Theo?
+Ich empfinde nichts mehr für ihn. | I don't feel anything for him any more.
+Das Haus ist im Besitz der Familie. | The house is owned by the family.
+Alles in diesem Zimmer ist mein Besitz. | Everything in this room is my property.
+Sie haben den Dieb eingesperrt. | They locked up the thief.
+Sperr den Hund nicht ein, Pit! | Don't lock the dog in, Pit!
+Das Radio sendet die Nachrichten um acht. | The radio broadcasts the news at eight.
+Der Sturm hat viel Schaden verursacht. | The storm caused a lot of damage.
+Wer hat den Unfall verursacht? | Who caused the accident?
+Das ist das Signal zum Start. | That's the signal to start.
+Ich habe kein Signal hier oben. | I have no signal up here.
+Wir buchen die Reise im Reisebüro. | We book the trip at the travel agency.
+Das Reisebüro ist am Markt. | The travel agency is on the market square.
+Was hast du heute Abend vor, Sara? | What are you planning tonight, Sara?
+Wir haben vor, nach Möwenhafen zu fahren. | We're planning to go to Möwenhafen.
+Ich habe keinen Zweifel daran. | I have no doubt about it.
+Welche Sprache sprichst du zu Hause? | What language do you speak at home?
+Deutsch ist eine schöne Sprache. | German is a beautiful language.
+Der Hund von Gustav bellt die ganze Nacht. | Gustav's dog barks all night.
+Warum bellt der Hund? | Why is the dog barking?
+Sei doch vernünftig, Ole! | Be sensible, Ole!
+Das ist eine vernünftige Idee. | That's a sensible idea.
+Lies das Schild, Theo! | Read the sign, Theo!
+Ich habe Anna zweimal angerufen. | I called Anna twice.
+Wir essen zweimal am Tag. | We eat twice a day.
+Die Ampel schaltet auf Grün. | The traffic light switches to green.
+Die Polizei durchsucht das Haus. | The police search the house.
+Wir haben das ganze Zimmer durchsucht. | We searched the whole room.
+Ich sehe den Kindern beim Spielen zu. | I watch the children playing.
+Sieh mir genau zu! | Watch me closely!
+Wir haben zugesehen, wie das Schiff ankam. | We watched the ship arrive.
+Die Vorstellung beginnt um acht Uhr. | The performance starts at eight o'clock.
+Ich habe keine Vorstellung, wo er ist. | I have no idea where he is.
+In Möwenhafen braut man gutes Bier. | In Möwenhafen they brew good beer.
+Gustav braut sein Bier selbst. | Gustav brews his own beer.
+Lena gibt zu viel Geld für Kleider aus. | Lena spends too much money on clothes.
+Wie viel hast du ausgegeben? | How much did you spend?
+Der Park ist öffentlich. | The park is public.
+Das ist ein öffentliches Gespräch. | This is a public conversation.
+Die Kinder kommen einzeln herein. | The children come in one by one.
+Jedes einzelne Wort ist wichtig. | Every single word is important.
+Ich habe eine Reservierung für zwei Personen. | I have a reservation for two people.
+Haben Sie eine Reservierung? | Do you have a reservation?
+Ich höre ein merkwürdiges Geräusch. | I hear a strange sound.
+Es ist meine Pflicht, dir zu helfen. | It's my duty to help you.
+Die Pflicht kommt zuerst. | Duty comes first.
+Seine Augen sind matt. | His eyes are dull.
+Neulich war ich in Möwenhafen. | I was in Möwenhafen recently.
+Der Vater bestraft Pit nicht. | Pit's father doesn't punish him.
+Sie wurden hart bestraft. | They were punished hard.
+Kunst ist sehr wichtig für Helga. | Art is very important to Helga.
+Das ist keine Kunst! | That's no great skill!
+Die Firma von Anna ist sehr erfolgreich. | Anna's company is very successful.
+Er ist ein erfolgreicher Mann. | He's a successful man.
+Nimm dein Medikament, Gustav! | Take your medicine, Gustav!
+Das Medikament hilft gegen Schmerzen. | The medicine helps against pain.
+Früher hat man mit Kohle geheizt. | In the past people heated with coal.
+Wir buchen das Hotel mit Halbpension. | We're booking the hotel with half board.
+Weshalb bist du so traurig? | Why are you so sad?
+Weshalb kommt er nicht? | Why isn't he coming?
+Kann jemand den Mann identifizieren? | Can anyone identify the man?
+Die Polizei hat den Dieb identifiziert. | The police have identified the thief.
+Wann bekommen wir das Ergebnis? | When will we get the result?
+Das ist schon das dritte Mal! | That's the third time already!
+Wir wohnen im dritten Stock. | We live on the third floor.
+Der Kapitän steht auf dem Schiff. | The captain stands on the ship.
+Wann tritt sie auf? | When is she performing?
+Das Problem tritt oft auf. | The problem occurs often.
+Theo ist noch nie aufgetreten. | Theo has never performed.
+Lass uns woanders essen. | Let's eat somewhere else.
+Ole wohnt jetzt woanders. | Ole lives somewhere else now.
+Der Hund ist ein treuer Freund. | The dog is a loyal friend.
+Sie bleibt ihm treu. | She stays faithful to him.
+Leo ist eifersüchtig auf Theo. | Leo is jealous of Theo.
+Sei nicht eifersüchtig! | Don't be jealous!
+Das kostet das Doppelte. | That costs double.
+Ich habe alles doppelt. | I have everything twice.
+Das Hotel liegt außerhalb der Stadt. | The hotel is outside the town.
+Wir wohnen außerhalb. | We live outside town.
+Wir haben beschlossen, nach Frankreich zu fahren. | We've decided to go to France.
+Das Dorf beschließt einen neuen Plan. | The village decides on a new plan.
+Helga hat bei der Arbeit viel Stress. | Helga has a lot of stress at work.
+Er ist nicht sehr romantisch. | He's not very romantic.
+Pit trinkt jeden Morgen Milch. | Pit drinks milk every morning.
+Wir setzen alles ein, was wir haben. | We use everything we have.
+Sie setzt sich für die Kinder ein. | She stands up for the children.
+Ignorier ihn einfach! | Just ignore him!
+Sie ignoriert mich seit Tagen. | She's been ignoring me for days.
+Er geht in das Haus hinein. | He goes into the house.
+Füll die Flasche mit Wasser! | Fill the bottle with water!
+Der Richter spricht das Urteil. | The judge pronounces the verdict.
+Sei doch mal locker! | Relax a bit!
+Ein Pfund kostet zwei Euro. | A pound costs two euros.
+Er hat zehn Pfund verloren. | He lost ten pounds.
+Ich muss das Angebot leider ablehnen. | Unfortunately I have to decline the offer.
+Sie hat ihn abgelehnt. | She turned him down.
+Brauche ich ein Visum für Amerika? | Do I need a visa for America?
+Wir kaufen ein gebrauchtes Auto. | We're buying a used car.
+Das Kleid ist gebraucht, aber schön. | The dress is second-hand, but nice.
+Wir fahren zum Flughafen. | We're driving to the airport.
+Der Flughafen ist weit weg. | The airport is far away.
+Das ist ein russisches Lied. | That's a Russian song.
+Das ist sehr ungewöhnlich für ihn. | That is very unusual for him.
+Er hat einen ungewöhnlichen Namen. | He has an unusual name.
+Frieda trägt einen warmen Pullover. | Frieda is wearing a warm jumper.
+Urteile nicht so schnell! | Don't judge so quickly!
+Danke für Ihre Aufmerksamkeit! | Thank you for your attention!
+Das Kind braucht viel Aufmerksamkeit. | The child needs a lot of attention.
+Das Essen ist umsonst. | The food is free.
+Alles war umsonst. | It was all in vain.
+Theo trainiert jeden Tag. | Theo trains every day.
+Wir trainieren für das Spiel. | We're training for the game.
+Er steht unter Anklage. | He is on trial.
+Der Offizier gibt einen Befehl. | The officer gives an order.
+Der Offizier ist sehr streng. | The officer is very strict.
+Die Reise war sehr aufregend. | The trip was very exciting.
+Das ist nicht sehr aufregend. | That's not very exciting.
+Ich finde meine Brille nirgendwo. | I can't find my glasses anywhere.
+Er ist nirgendwo zu Hause. | He's at home nowhere.
+Das ist ein guter Vorschlag, Anna. | That's a good suggestion, Anna.
+Der Hund begräbt den Knochen im Garten. | The dog buries the bone in the garden.
+Er wurde in Möwenhafen begraben. | He was buried in Möwenhafen.
+Ich möchte den Pullover umtauschen. | I'd like to exchange the jumper.
+Ich bin satt, danke. | I'm full, thanks.
+Ich habe es satt! | I'm fed up with it!
+Red keinen Blödsinn, Pit! | Don't talk nonsense, Pit!
+Geh nicht weg, Alma! | Don't go away, Alma!
+Er will einfach weggehen. | He just wants to go away.
+Ich versichere dir, er kommt. | I assure you he's coming.
+Er macht die Übersetzung für uns. | He's doing the translation for us.
+Gewöhnlich stehe ich um sieben auf. | I usually get up at seven.
+Das ist ein ganz gewöhnlicher Tag. | That's an entirely ordinary day.
+Je mehr ich lerne, desto mehr weiß ich. | The more I learn, the more I know.
+Je früher, desto besser. | The sooner the better.
+Unser Lehrer ist sehr streng. | Our teacher is very strict.
+Sei nicht so streng mit ihm! | Don't be so strict with him!
+Wir haben den Zug knapp erreicht. | We just caught the train.
+Das macht mir nichts aus. | I don't mind.
+Du übertreibst, Ole! | You're exaggerating, Ole!
+Übertreib nicht! | Don't exaggerate!
+Das Zimmer ist hell und schön. | The room is bright and nice.
+Deine Hände sind schmutzig. | Your hands are dirty.
+Die Küche ist schmutzig. | The kitchen is dirty.
+Die Truppe zieht weiter. | The troop moves on.
+Die Truppen sind in der Stadt. | The troops are in the town.
+Lüg mich nicht an! | Don't lie to me!
+Du hast mich angelogen! | You lied to me!
+Er droht mir. | He's threatening me.
+Droh mir nicht! | Don't threaten me!
+Ich bin sehr enttäuscht von dir. | I'm very disappointed in you.
+Sie ist enttäuscht. | She is disappointed.
+Das Theater ist sehr alt. | The theatre is very old.
+Die Kinder spielen im Dreck. | The children are playing in the dirt.
+Mach nicht so viel Dreck! | Don't make such a mess!
+Er legt die Hand auf ihre Schulter. | He puts his hand on her shoulder.
+Der Hund hat einen Knochen. | The dog has a bone.
+Er hat sich einen Knochen gebrochen. | He broke a bone.
+Er ist ebenso klug wie seine Schwester. | He's just as clever as his sister.
+Der Motor ist kaputt. | The engine is broken.
+Mach den Motor aus! | Turn the engine off!
+Wir amüsieren uns sehr. | We're having a lot of fun.
+Er fordert mehr Geld. | He demands more money.
+Die Leute fordern Freiheit. | The people demand freedom.
+Er ist müde, dennoch arbeitet er. | He's tired; nevertheless he works.
+Sie hat viel Talent. | She has a lot of talent.
+Trotz des Wetters fahren wir. | Despite the weather we're going.
+Trotz allem liebe ich ihn. | Despite everything I love him.
+Das stärkt die Familie. | That strengthens the family.
+Er stärkt sich mit einem Kaffee. | He fortifies himself with a coffee.
+Was verbirgst du vor mir? | What are you hiding from me?
+Er verbirgt sein Gesicht. | He hides his face.
+Wir bauen ein neues Haus auf. | We're building a new house.
+Sie baut ihre Firma auf. | She is building up her company.
+Wer baut die Bühne auf? | Who's setting up the stage?
+Er hat Selbstmord begangen. | He committed suicide.
+Ist es Selbstmord? | Is it suicide?
+Meine Eltern sind geschieden. | My parents are divorced.
+Die Uhr ist kaputtgegangen. | The watch broke.
+Deine Schuhe sind dreckig. | Your shoes are dirty.
+Die Kinder spielen auf dem Hof. | The children play in the yard.
+Sprich deutlich, bitte! | Speak clearly, please!
+Das ist deutlich besser. | That's clearly better.
+Mach das nicht kaputt! | Don't break that!
+Beschreib mir den Weg! | Describe the way to me!
+Welche Größe haben Sie? | What size are you?
+Ich zeige ihn bei der Polizei an. | I'm reporting him to the police.
+Sie hat den Dieb angezeigt. | She reported the thief.
+Die Uhr zeigt die Zeit an. | The clock shows the time.
+Ich muss mich verabschieden. | I have to say goodbye.
+Schmeiß das weg! | Chuck that out!
+Er schmeißt den Ball. | He chucks the ball.
+In der Theorie ist es einfach. | In theory it's easy.
+Ich bin in der Krankenkasse. | I'm with a health insurance fund.
+Die Krankenkasse zahlt das. | The health insurance pays for it.
+Er ist noch nicht reif. | He isn't mature yet.
+Die Polizei sperrt die Straße. | The police close the road.
+Er hat das bewusst gemacht. | He did that deliberately.
+Danke im Voraus! | Thanks in advance!
+Wir gehen heute ins Kino. | We're going to the cinema today.
+Er hilft freiwillig. | He helps voluntarily.
+Das ist freiwillig. | That's voluntary.
+Er muss eine Strafe zahlen. | He has to pay a fine.
+Ich wünsche Ihnen weiterhin viel Erfolg. | I continue to wish you much success.
+Er arbeitet weiterhin hier. | He still works here.
+Das ist sehr angenehm. | That's very pleasant.
+Angenehm! | Pleased to meet you!
+Hast du den Artikel gelesen? | Did you read the article?
+Er schreibt einen Artikel. | He's writing an article.
+Gib deine Arbeit ab! | Hand in your work!
+Wann muss ich das abgeben? | When do I have to hand that in?
+Gib mir etwas davon ab! | Give me some of that!
+Er ist ein fröhlicher Mensch. | He's a cheerful person.
+Die Kinder sind fröhlich. | The children are cheerful.
+Das war ein großer Schock. | That was a big shock.
+Ich stehe unter Schock. | I'm in shock.
+Erhebt euch! | Rise!
+Sie erheben die Gläser. | They raise their glasses.
+Der Empfang ist im Hotel. | The reception is at the hotel.
+Ich habe keinen Empfang. | I have no reception.
+Er trinkt keinen Alkohol. | He doesn't drink alcohol.
+Sie wurde für ihre Arbeit ausgezeichnet. | She was given an award for her work.
+Bitte zeigen Sie Ihre Versichertenkarte. | Please show your health insurance card.
+Es ist zwölf Uhr. | It's twelve o'clock.
+Pit ist zwölf Jahre alt. | Pit is twelve years old.
+Lösch das Feuer! | Put out the fire!
+Benötigen Sie Hilfe? | Do you need help?
+Er hat einen schlimmen Schnupfen. | He has a bad cold.
+Der Priester spricht mit den Leuten. | The priest talks to the people.
+Such dir etwas aus! | Choose something!
+Kannst du das rechnen? | Can you calculate that?
+Das ist das Gegenteil. | That's the opposite.
+Ganz im Gegenteil! | Quite the opposite!
+Das ist eine ernste Angelegenheit. | That's a serious matter.
+Erkälte dich nicht! | Don't catch a cold!
+Respektiere deine Eltern! | Respect your parents!
+Er ist immerhin dein Vater. | He is your father, after all.
+Die alte Kirche ist eine Sehenswürdigkeit in Möwenhafen. | The old church is a sight in Möwenhafen.
+Alma schluckt schwer und sagt nichts. | Alma swallows hard and says nothing.
+Nach dem Essen hat sich Pit übergeben. | After the meal Pit was sick.
+Woran erinnerst du dich, Gustav? | What do you remember, Gustav?
+Die Rundfahrt um Möwenhafen kostet zehn Euro. | The tour around Möwenhafen costs ten euros.
+Wir machen morgen eine Rundfahrt mit dem Schiff. | Tomorrow we'll take a boat tour.
+Theo hat viel trainiert, dadurch ist er schneller. | Theo trained a lot, so he's faster.
+Dadurch hat Anna den Zug verpasst. | Because of that Anna missed the train.
+Frieda duscht jeden Morgen kalt. | Frieda has a cold shower every morning.
+Die Kuh von Gustav gibt viel Milch. | Gustav's cow gives a lot of milk.
+Nach dem langen Weg sind meine Füße wund. | After the long walk my feet are sore.
+Leo hat Zweifel an dem Plan. | Leo has doubts about the plan.
+Sara spricht vier Sprachen. | Sara speaks four languages.
+Der Hund von Nele bellt jeden Fremden an. | Nele's dog barks at every stranger.
+Die Polizei durchsucht das Auto von Ole. | The police search Ole's car.
+Emil sieht Lena beim Kochen zu. | Emil watches Lena cooking.
+In der Nacht hört Alma ein Geräusch. | In the night Alma hears a noise.
+Nach der Krankheit fühlt sich Helga matt. | After the illness Helga feels weak.
+Neulich hat Theo mir einen Brief geschrieben. | Recently Theo wrote me a letter.
+Für so eine Reise braucht man viel Kohle. | For a trip like that you need a lot of money.
+Halbpension heißt Frühstück und Abendessen. | Half board means breakfast and dinner.
+Das Ergebnis der Wahl kommt morgen. | The result of the election comes tomorrow.
+Das ist mein dritter Kaffee heute. | This is my third coffee today.
+Der Kapitän von Möwenhafen ist sehr alt. | The captain of Möwenhafen is very old.
+Ole tritt heute Abend zum ersten Mal auf. | Ole performs for the first time tonight.
+Die Kinder treten beim Fest auf. | The children perform at the party.
+Darf ich mitkommen? – Selbstverständlich! | May I come along? – Of course!
+Selbstverständlich zahlt Gustav das Essen. | Of course Gustav pays for the meal.
+Leo findet den Abend am Wasser romantisch. | Leo finds the evening by the water romantic.
+Wir setzen den neuen Kollegen in Möwenhafen ein. | We're putting the new colleague in Möwenhafen.
+Helga setzt sich für die alten Leute ein. | Helga stands up for the old people.
+Theo ignoriert die Fragen von Pit. | Theo ignores Pit's questions.
+Wir gehen in den Laden hinein. | We go into the shop.
+Gustav füllt die Gläser mit Wein. | Gustav fills the glasses with wine.
+Sara braucht ein Visum für die Reise. | Sara needs a visa for the trip.
+Wir holen Leo vom Flughafen ab. | We're picking Leo up from the airport.
+Emil liest ein russisches Buch. | Emil is reading a Russian book.
+Pit will die Aufmerksamkeit von Alma. | Pit wants Alma's attention.
+Die Anklage gegen Ole ist schwer. | The charge against Ole is serious.
+Hat jemand einen Vorschlag für das Fest? | Does anyone have a suggestion for the party?
+Es ist eine Schande, wie er seinen Hund behandelt. | It's a disgrace how he treats his dog.
+Pit erzählt nur Blödsinn. | Pit talks nothing but nonsense.
+Frieda versichert ihr Haus gegen Feuer. | Frieda insures her house against fire.
+Die Übersetzung von Sara ist perfekt. | Sara's translation is perfect.
+Warum lügst du mich an, Leo? | Why are you lying to me, Leo?
+Am Samstag gehen Lena und Emil ins Theater. | On Saturday Lena and Emil are going to the theatre.
+Die Schuhe von Pit sind voller Dreck. | Pit's shoes are full of dirt.
+Das Kind sitzt auf der Schulter von Gustav. | The child sits on Gustav's shoulder.
+Der Prozess gegen den Dieb dauert lange. | The trial against the thief takes a long time.
+Sara ist ebenso müde wie ich. | Sara is just as tired as me.
+Die Kinder amüsieren sich auf dem Fest. | The children are having fun at the party.
+Theo ist krank, dennoch geht er zur Arbeit. | Theo is ill; nevertheless he goes to work.
+Die Gebrauchsanweisung ist auf Deutsch. | The instructions are in German.
+Ohne Gebrauchsanweisung geht es nicht. | It doesn't work without instructions.
+Lena hat viel Talent für Musik. | Lena has a lot of talent for music.
+Nach dem Sturm bauen wir das Dorf wieder auf. | After the storm we'll rebuild the village.
+Nele und Ole lassen sich scheiden. | Nele and Ole are getting divorced.
+Die Kühe stehen auf dem Hof von Gustav. | The cows are in Gustav's farmyard.
+Pit hat die Uhr von Oma kaputtgemacht. | Pit broke Grandma's watch.
+Der Fisch stinkt schon. | The fish already stinks.
+Kannst du den Mann genau beschreiben, Alma? | Can you describe the man exactly, Alma?
+Die Größe passt Theo nicht. | The size doesn't fit Theo.
+Schmeiß den alten Pullover weg, Ole! | Chuck out the old jumper, Ole!
+Die Theorie von Emil ist interessant. | Emil's theory is interesting.
+Ist dir bewusst, wie spät es ist? | Are you aware how late it is?
+Am Freitag gehen wir ins Kino. | On Friday we're going to the cinema.
+Für den Fehler bekommt Pit keine Strafe. | Pit doesn't get a punishment for the mistake.
+Der Abend mit Frieda war sehr angenehm. | The evening with Frieda was very pleasant.
+Die Schule hat zwölf Lehrer. | The school has twelve teachers.
+Wir löschen das Feuer mit Wasser. | We put out the fire with water.
+Wir benötigen zwei Zimmer für eine Nacht. | We need two rooms for one night.
+Alma hat einen Schnupfen und bleibt zu Hause. | Alma has a cold and is staying at home.
+Der Priester von Möwenhafen kennt jeden. | The priest of Möwenhafen knows everyone.
+Das ist eine Angelegenheit zwischen Theo und mir. | That's a matter between Theo and me.
+Wir respektieren die Regeln im Dorf. | We respect the rules in the village.
+Immerhin hat Pit sich entschuldigt. | At least Pit apologised.
+Wir sind innerhalb einer Stunde da. | We'll be there within an hour.
+Bitte zahlen Sie innerhalb von zwei Wochen. | Please pay within two weeks.
+Hör dir das neue Lied von Lena an! | Listen to Lena's new song!
+Der Code für die Tür ist geheim. | The code for the door is secret.
+Kennst du den Code? | Do you know the code?
+Ein kleines Auto ist sehr praktisch. | A small car is very practical.
+Benimm dich nicht wie ein Affe, Pit! | Don't behave like a monkey, Pit!
+Hol mich hier raus! | Get me out of here!
+Wir holen das Beste raus. | We'll make the best of it.
+Wer kam zuletzt? | Who came last?
+Zuletzt habe ich ihn in Möwenhafen gesehen. | I last saw him in Möwenhafen.
+Sara isst nur vegetarisch. | Sara only eats vegetarian food.
+Gibt es hier ein vegetarisches Essen? | Is there a vegetarian dish here?
+Er trägt einen schweren Sack. | He's carrying a heavy sack.
+Das ist illegal, Ole! | That's illegal, Ole!
+Er arbeitet illegal in Möwenhafen. | He works illegally in Möwenhafen.
+Die Polizei sichert die Straße. | The police secure the road.
+Sichere deine Arbeit! | Save your work!
+Frieda summt ein Lied. | Frieda hums a song.
+Zehn Prozent der Leute sind krank. | Ten percent of the people are ill.
+Das ist nur ein Trick. | That's only a trick.
+Zeig mir den Trick, Leo! | Show me the trick, Leo!
+Hast du das Gerücht über Anna gehört? | Have you heard the rumour about Anna?
+Mal einen Kreis! | Draw a circle!
+Unsere Freundschaft ist sehr wichtig. | Our friendship is very important.
+Auf unsere Freundschaft! | To our friendship!
+Am Sonntag schläft Gustav lange. | On Sunday Gustav sleeps late.
+Du bist sehr mutig, Alma. | You're very brave, Alma.
+Das war eine mutige Entscheidung. | That was a brave decision.
+Theo hat seine Stelle gekündigt. | Theo has quit his job.
+Der Vermieter hat uns gekündigt. | The landlord has given us notice.
+Wir brauchen mehr Unterstützung. | We need more support.
+Die Portion ist zu klein. | The portion is too small.
+Das ist ein großer Verlust für uns. | That's a big loss for us.
+Möglicherweise kommt Leo später. | Possibly Leo will come later.
+Das ist möglicherweise ein Fehler. | That is possibly a mistake.
+Ich komme definitiv nicht. | I'm definitely not coming.
+Wir laufen ums Haus. | We run around the house.
+Bedenke, was du sagst! | Consider what you're saying!
+Das musst du bedenken. | You have to consider that.
+Ein Vogel kreist über dem Dorf. | A bird is circling over the village.
+Ihre Schönheit ist berühmt. | Her beauty is famous.
+Die Dusche ist kaputt. | The shower is broken.
+Ich gehe unter die Dusche. | I'm getting in the shower.
+Das Hotel ist billig. | The hotel is cheap.
+Schönes Wochenende! – Danke, ebenfalls! | Have a nice weekend! – Thanks, you too!
+Ich bin ebenfalls müde. | I'm tired as well.
+Du kannst mich jederzeit anrufen. | You can call me any time.
+Komm jederzeit vorbei! | Drop by any time!
+Ich garantiere dir, es klappt. | I guarantee you it'll work.
+Er ist ein anständiger Mensch. | He's a decent person.
+Benimm dich anständig! | Behave decently!
+Zur Nachspeise gibt es Eis. | For dessert there's ice cream.
+Möchtest du eine Nachspeise? | Would you like a dessert?
+Das Risiko ist gering. | The risk is small.
+Er liegt auf Station drei. | He's on ward three.
+Ich gratuliere dir zum Geburtstag! | Happy birthday to you!
+Wir gratulieren Anna zur Hochzeit. | We congratulate Anna on her wedding.
+Welche Zutaten brauchen wir? | What ingredients do we need?
+Die Zutaten sind frisch. | The ingredients are fresh.
+Das Universum ist riesig. | The universe is huge.
+Wir bereiten das Essen zu. | We're preparing the food.
+Wer bereitet das Abendessen zu? | Who's preparing dinner?
+Frieda bereitet einen Fisch zu. | Frieda is preparing a fish.
+Er hat mich gestern versetzt. | He stood me up yesterday.
+Sie wurde nach Möwenhafen versetzt. | She was transferred to Möwenhafen.
+Hast du die Erlaubnis? | Do you have permission?
+Ohne Erlaubnis darfst du nicht gehen. | You can't go without permission.
+Die Sicht ist heute schlecht. | Visibility is bad today.
+Ich bereue nichts. | I regret nothing.
+Du wirst es bereuen! | You'll regret it!
+Zu viel Pfeffer! | Too much pepper!
+Ein Schiff nähert sich. | A ship is approaching.
+Wir nähern uns dem Dorf. | We're approaching the village.
+Lies den Text laut! | Read the text out loud!
+Er hat eine innere Ruhe. | He has an inner calm.
+Das ist ein Notfall! | This is an emergency!
+Im Notfall ruf mich an! | In an emergency call me!
+Wir präsentieren unseren Plan. | We're presenting our plan.
+Sie präsentiert das Ergebnis. | She presents the result.
+Das ist real. | That's real.
+Ist das real oder ein Traum? | Is that real or a dream?
+Unterbrich mich nicht! | Don't interrupt me!
+Entschuldigung, dass ich unterbreche. | Sorry to interrupt.
+Inzwischen kocht Anna. | Meanwhile Anna is cooking.
+Reiz den Hund nicht! | Don't provoke the dog!
+Hab Geduld! | Be patient!
+Mir fehlt die Geduld. | I lack the patience.
+Alle Kinder stehen auf der Bühne. | All the children are on stage.
+Er ist kriminell. | He's a criminal.
+Das ist eine kriminelle Tat. | That is a criminal act.
+Möchtest du Sahne zum Kuchen? | Would you like cream with the cake?
+Der Wald ist unheimlich. | The forest is scary.
+Er wohnt jetzt in den USA. | He lives in the USA now.
+Die Medizin hilft. | The medicine helps.
+Er ist ein berühmter Schauspieler. | He's a famous actor.
+Der Schauspieler kommt aus Möwenhafen. | The actor comes from Möwenhafen.
+In der Küche herrscht Chaos. | There's chaos in the kitchen.
+Das ist das Werk von Pit. | That is Pit's work.
+Beinahe hätte ich es vergessen. | I almost forgot it.
+Wir fahren nach Norden. | We're driving north.
+Im Norden ist es kalt. | It's cold in the north.
+Ich bin sehr hungrig. | I'm very hungry.
+Die Kinder sind hungrig. | The children are hungry.
+Er übernimmt die Leitung. | He takes over the management.
+Geh in Deckung! | Take cover!
+Er betritt das Zimmer. | He enters the room.
+Das ist ein falscher Alarm. | That's a false alarm.
+Das hast du extra gemacht! | You did that on purpose!
+Er macht einen guten Eindruck. | He makes a good impression.
+Wir begrüßen die Gäste. | We welcome the guests.
+Er begrüßt mich mit einem Lächeln. | He greets me with a smile.
+Folge den Anweisungen! | Follow the instructions!
+Ich habe eine klare Anweisung. | I have a clear instruction.
+Ich habe mir auf die Zunge gebissen. | I bit my tongue.
+Lass mich ausreden! | Let me finish!
+Das rede ich dir aus. | I'll talk you out of that.
+Er verteilt die Karten. | He deals the cards.
+Er bedroht uns mit einem Messer. | He threatens us with a knife.
+Wir fühlen uns bedroht. | We feel threatened.
+Die Blume geht ein. | The flower is dying.
+Wir gehen kein Risiko ein. | We're not taking any risks.
+Ich gehe auf dein Angebot ein. | I'll accept your offer.
+Er hat ein neues Spiel erschaffen. | He created a new game.
+Bring den Abfall raus! | Take out the rubbish!
+Angeblich war er nicht da. | Supposedly he wasn't there.
+Sie trägt eine goldene Kette. | She's wearing a gold necklace.
+Der Hund ist an der Kette. | The dog is on a chain.
+Das Wetter ist jedoch schlecht. | The weather is, however, bad.
+Er wollte kommen, jedoch war er krank. | He wanted to come, but he was ill.
+Die Brücke ist aus Stahl. | The bridge is made of steel.
+Prost! Auf dich! | Cheers! To you!
+Das war unrecht von dir. | That was wrong of you.
+Aktiviere den Alarm! | Activate the alarm!
+Die Karte ist aktiviert. | The card is activated.
+Ich bin beim Film eingeschlafen. | I fell asleep during the film.
+Verschwende keine Zeit! | Don't waste time!
+Du verschwendest dein Geld. | You're wasting your money.
+Ein Funke reicht. | One spark is enough.
+Wo kann ich den Abfall entsorgen? | Where can I dispose of the rubbish?
+Der Täter ist geflohen. | The culprit has fled.
+Die Polizei sucht den Täter. | The police are looking for the culprit.
+Kann ich mit Scheck zahlen? | Can I pay by cheque?
+Er schreibt einen Scheck. | He writes a cheque.
+Das ist positiv. | That's positive.
+Er ist in Möwenhafen aufgewachsen. | He grew up in Möwenhafen.
+Er hat keine Schwächen. | He has no weaknesses.
+Mein Schlafzimmer ist klein. | My bedroom is small.
+Es sind noch drei Kilometer. | It's another three kilometres.
+Er hat Gift getrunken. | He drank poison.
+Das Ergebnis ist negativ. | The result is negative.
+Das hat keinen Zweck. | There's no point.
+Die Bombe ist explodiert. | The bomb exploded.
+Er ist taub. | He's deaf.
+Meine Finger sind taub. | My fingers are numb.
+Sie erhöhen die Miete. | They're raising the rent.
+Der Preis wurde erhöht. | The price was increased.
+Der Ring ist sehr wertvoll. | The ring is very valuable.
+Du bist mir wertvoll. | You are precious to me.
+Wir führen den Plan durch. | We carry out the plan.
+Wer führt die Untersuchung durch? | Who is carrying out the investigation?
+Die Polizei führt eine Kontrolle durch. | The police carry out a check.
+Wir haben das Experiment durchgeführt. | We carried out the experiment.
+Das ist meine Bedingung. | That's my condition.
+Ich putze die Küche. | I'm cleaning the kitchen.
+Putz dir die Zähne! | Brush your teeth!
+Das Schild am Laden von Gustav ist alt. | The sign on Gustav's shop is old.
+Die Tür von Alma ist nicht dicht. | Alma's door doesn't close properly.
+Der Laden von Theo hat sonntags dicht. | Theo's shop is closed on Sundays.
+Es ist eine Schande, dass Ole nie hilft. | It's a disgrace that Ole never helps.
+Die Zeit für Leo ist knapp. | Time is short for Leo.
+Der Schatten von Pit ist lang. | Pit's shadow is long.
+Der Prozess gegen Ole beginnt am Montag. | Ole's trial begins on Monday.
+Wir verabschieden uns von Gustav und fahren los. | We say goodbye to Gustav and set off.
+In Möwenhafen ist es üblich, früh zu essen. | In Möwenhafen it's usual to eat early.
+Lena ist sehr reif für ihr Alter. | Lena is very mature for her age.
+Die Leute im Dorf geraten nicht in Panik. | The people in the village don't panic.
+Ole bekommt Panik vor dem Arzt. | Ole panics before seeing the doctor.
+Zahl bitte die Miete im Voraus. | Please pay the rent in advance.
+Emil läuft schon voraus. | Emil is already running ahead.
+Lena und Theo vertrauen einander. | Lena and Theo trust one another.
+Die Brüder helfen einander immer. | The brothers always help one another.
+Die Stadt hat Helga für ihre Hilfe ausgezeichnet. | The town gave Helga an award for her help.
+Ohne Versichertenkarte kann Alma nicht zum Arzt. | Alma can't go to the doctor without her health insurance card.
+Gustav nimmt jeden Abend ein Schmerzmittel. | Gustav takes a painkiller every evening.
+Das Schmerzmittel hilft Helga nicht. | The painkiller doesn't help Helga.
+Gute Besserung, Pit! | Get well soon, Pit!
+Wir wünschen Oma gute Besserung. | We wish Grandma a speedy recovery.
+Gestern hat sich Frieda erkältet. | Yesterday Frieda caught a cold.
+Der neue Koffer von Leo ist sehr praktisch. | Leo's new suitcase is very practical.
+Gustav trägt den Sack zum Auto. | Gustav carries the sack to the car.
+Theo sichert die Tür mit einem Schloss. | Theo secures the door with a lock.
+Alma summt beim Kochen. | Alma hums while cooking.
+Das Gerücht über Leo ist falsch. | The rumour about Leo is false.
+Nur Gustav hat Zugang zu dem Zimmer. | Only Gustav has access to the room.
+Ohne Zugang zum Internet kann Sara nicht arbeiten. | Without internet access Sara can't work.
+Mit der Unterstützung von Helga schaffen wir es. | With Helga's support we'll manage it.
+Pit isst zwei Portionen Eis. | Pit eats two portions of ice cream.
+Der Tod von Gustav war ein großer Verlust. | Gustav's death was a big loss.
+Das ist eine medizinische Frage, Herr Doktor. | That's a medical question, doctor.
+Frieda braucht medizinische Hilfe. | Frieda needs medical help.
+Leo kommt definitiv morgen. | Leo is definitely coming tomorrow.
+Wir gehen ums Haus herum. | We walk around the house.
+Die Treppe zum Keller ist dunkel. | The stairs to the cellar are dark.
+Alma läuft schnell die Treppe hoch. | Alma runs quickly up the stairs.
+Die Schönheit von Möwenhafen ist berühmt. | The beauty of Möwenhafen is famous.
+Gustav garantiert, dass das Auto fährt. | Gustav guarantees that the car will run.
+Das Interesse von Pit ist gering. | Pit's interest is low.
+Die nächste Station ist Möwenhafen. | The next station is Möwenhafen.
+Wie groß ist das Universum? | How big is the universe?
+Theo liest ein Buch über das Universum. | Theo is reading a book about the universe.
+Mit Erlaubnis von Helga darf Pit mitkommen. | With Helga's permission Pit may come along.
+Die Beerdigung von Gustav war sehr traurig. | Gustav's funeral was very sad.
+Nach der Beerdigung essen wir zusammen. | After the funeral we eat together.
+Ole bereut seine Worte. | Ole regrets his words.
+Alma hat eine innere Stimme. | Alma has an inner voice.
+Bei einem Notfall ruft Frieda den Arzt. | In an emergency Frieda calls the doctor.
+Der Traum von Theo war sehr real. | Theo's dream was very real.
+Pit unterbricht seine Mutter dauernd. | Pit keeps interrupting his mother.
+Inzwischen wohnt Lena in Möwenhafen. | By now Lena lives in Möwenhafen.
+Der Kuchen reizt Pit sehr. | The cake really tempts Pit.
+Gustav hat viel Geduld mit den Kindern. | Gustav has a lot of patience with the children.
+Möchtest du Sahne in den Kaffee, Helga? | Would you like cream in your coffee, Helga?
+Der Keller von Gustav ist unheimlich. | Gustav's cellar is scary.
+Sara wohnt seit zehn Jahren in den USA. | Sara has lived in the USA for ten years.
+Die Leute im Dorf wollen Gerechtigkeit. | The people in the village want justice.
+Gerechtigkeit ist für Helga sehr wichtig. | Justice is very important to Helga.
+Ole ist ein Lügner, glaub ihm nicht. | Ole is a liar, don't believe him.
+Niemand mag einen Lügner. | Nobody likes a liar.
+Frieda bringt Gustav seine Medizin. | Frieda brings Gustav his medicine.
+Das Meer ist salzig. | The sea is salty.
+Das Brot von Gustav ist zu salzig. | Gustav's bread is too salty.
+Im Zimmer von Pit herrscht Chaos. | Chaos reigns in Pit's room.
+Das Bild ist ein Werk von Helga. | The picture is a work by Helga.
+Beinahe hätte Theo den Zug verpasst. | Theo almost missed the train.
+Pit hat zu viel gegessen und hält sich den Bauch. | Pit ate too much and holds his belly.
+Der Bauch von Gustav ist rund. | Gustav's belly is round.
+Hallo? Ist da jemand in der Leitung? | Hello? Is anyone on the line?
+Die Soldaten suchen Deckung hinter dem Haus. | The soldiers look for cover behind the house.
+Bleib in Deckung, Leo! | Stay under cover, Leo!
+Für Alma gibt es ein extra Stück Kuchen. | There's an extra piece of cake for Alma.
+Pit hat das extra gemacht! | Pit did that on purpose!
+Theo macht einen guten Eindruck auf Helga. | Theo makes a good impression on Helga.
+Ich befürchte, dass Ole recht hat. | I fear that Ole is right.
+Frieda befürchtet das Schlimmste. | Frieda fears the worst.
+Für Helga bitte ein Mineralwasser. | A mineral water for Helga, please.
+Gustav trinkt Mineralwasser statt Wein. | Gustav drinks mineral water instead of wine.
+Die Anweisung vom Chef ist klar. | The boss's instruction is clear.
+Pit streckt die Zunge raus. | Pit sticks his tongue out.
+Emil ist ein kleines Genie. | Emil is a little genius.
+Die Explosion hat das Haus zerstört. | The explosion destroyed the house.
+Nach der Explosion kam die Polizei. | After the explosion the police came.
+Lass Alma doch ausreden! | Let Alma finish speaking!
+Theo verteilt das Brot an alle. | Theo shares the bread out to everyone.
+Ich gehe auf den Vorschlag von Frieda ein. | I accept Frieda's suggestion.
+Die Pflanze von Helga ist eingegangen. | Helga's plant died.
+Der Künstler hat ein großes Bild erschaffen. | The artist created a big picture.
+Angeblich hat Ole viel Geld. | Supposedly Ole has a lot of money.
+Alma trägt die Kette von ihrer Oma. | Alma wears her grandma's necklace.
+Sie haben über sexuelle Gewalt gesprochen. | They talked about sexual violence.
+Das Haus ist aus Stahl und Glas. | The house is made of steel and glass.
+Gustav spricht nicht über politische Fragen. | Gustav doesn't talk about political questions.
+Das ist eine politische Entscheidung. | That's a political decision.
+Prost, Gustav! Auf deinen Geburtstag! | Cheers, Gustav! To your birthday!
+Der Fehler ist eindeutig von Pit. | The mistake is clearly Pit's.
+Leo hat Alma unrecht getan. | Leo wronged Alma.
+Verschwende nicht das Wasser, Pit! | Don't waste the water, Pit!
+Ein Funke hat das Feuer verursacht. | A spark caused the fire.
+Der Täter war ein Mann aus Möwenhafen. | The culprit was a man from Möwenhafen.
+Gustav gibt Theo einen Scheck. | Gustav gives Theo a cheque.
+Das Ergebnis von Helga ist positiv. | Helga's result is positive.
+Süßes ist die Schwäche von Pit. | Sweets are Pit's weakness.
+Wir unterstützen uns gegenseitig. | We support each other.
+Gegenseitiger Respekt ist wichtig. | Mutual respect is important.
+In der Flasche ist Gift! | There's poison in the bottle!
+Der Test von Theo ist negativ. | Theo's test is negative.
+Zu welchem Zweck brauchst du das Geld? | For what purpose do you need the money?
+Ole ist ein Feigling, er läuft immer weg. | Ole is a coward, he always runs away.
+Der Motor von Gustav ist explodiert. | Gustav's engine exploded.
+Frieda hat nur eine Bedingung. | Frieda has only one condition.
+Danke für die Einladung, Helga! | Thanks for the invitation, Helga!
+Wir haben eine Einladung zur Hochzeit bekommen. | We've received an invitation to the wedding.
+Gustav nimmt jeden Morgen eine Pille. | Gustav takes a pill every morning.
+Die Pille ist sehr klein. | The pill is very small.
+Es ist null Grad draußen. | It's zero degrees outside.
+Pit hat null Lust auf Schule. | Pit has zero desire to go to school.
+Ich habe keinen Cent mehr. | I don't have a cent left.
+Die Ermittlung dauert noch an. | The investigation is still ongoing.
+Ich bedaure, dass ich nicht kommen kann. | I regret that I can't come.
+Wir bedauern den Fehler sehr. | We very much regret the mistake.
+Alma flüstert Theo etwas ins Ohr. | Alma whispers something in Theo's ear.
+Wir essen heute chinesisch. | We're eating Chinese today.
+Ich kann es nicht in Worten ausdrücken. | I can't express it in words.
+Er drückt sich sehr klar aus. | He expresses himself very clearly.
+Wie drückt man das auf Deutsch aus? | How do you say that in German?
+Sie drückt ihre Liebe mit Musik aus. | She expresses her love through music.
+Kannst du dich besser ausdrücken? | Can you express yourself better?
+Wir treffen uns zum Mittagessen. | We're meeting for lunch.
+Ich bin neugierig. | I'm curious.
+Sei nicht so neugierig, Pit! | Don't be so curious, Pit!
+Der Minister besucht Möwenhafen. | The minister is visiting Möwenhafen.
+Der Minister spricht im Fernsehen. | The minister is speaking on TV.
+Der Wolf kommt aus dem Wald. | The wolf comes out of the forest.
+Hast du Angst vor dem Wolf? | Are you afraid of the wolf?
+Du warst sehr tapfer, Alma. | You were very brave, Alma.
+Er kämpft tapfer. | He fights bravely.
+Die Abteilung ist im dritten Stock. | The department is on the third floor.
+Lass mich los! | Let me go!
+Lass nicht los! | Don't let go!
+Er lässt ihre Hand nicht los. | He doesn't let go of her hand.
+Ich kann nicht loslassen. | I can't let go.
+Wer ist der Anführer? | Who is the leader?
+Er ist unser Anführer. | He is our leader.
+Ich lese täglich die Zeitung. | I read the newspaper daily.
+Er spricht erstaunlich gut Deutsch. | He speaks amazingly good German.
+Wir essen Krebs am Meer. | We eat crab by the sea.
+Sieh in den Spiegel! | Look in the mirror!
+Beißt der Hund? | Does the dog bite?
+Wir eröffnen ein Restaurant. | We're opening a restaurant.
+Das Geschäft wurde gestern eröffnet. | The shop was opened yesterday.
+Das hat viele Vorteile. | That has many advantages.
+Der Vorteil ist klar. | The advantage is clear.
+Der Reifen ist platt. | The tyre is flat.
+Ich bin total platt. | I'm totally exhausted.
+Nimm Tee anstatt Kaffee. | Have tea instead of coffee.
+Das ist extrem gefährlich. | That's extremely dangerous.
+Das Wetter ist extrem. | The weather is extreme.
+Die Müllabfuhr ist spät. | The rubbish collection is late.
+Das Huhn läuft über die Straße. | The chicken runs across the road.
+Wir essen heute Huhn. | We're eating chicken today.
+Er steht an der Spitze. | He's at the top.
+Die Spitze des Berges ist weiß. | The top of the mountain is white.
+Die Pizza ist kalt. | The pizza is cold.
+Mein Leben ist ruiniert! | My life is ruined!
+Das Kleid ist ruiniert. | The dress is ruined.
+Wir brauchen warme Kleidung. | We need warm clothing.
+Nach dem Essen verabschiedet sich Helga von allen. | After the meal Helga says goodbye to everyone.
+Wie üblich ist Pit als Letzter fertig. | As usual Pit is the last to finish.
+Gustav sucht seine Versichertenkarte. | Gustav is looking for his health insurance card.
+Pit hat sich beim Baden im See erkältet. | Pit caught a cold swimming in the lake.
+Die Gefahr für Theo ist gering. | The danger for Theo is small.
+Gustav mag viel Pfeffer im Essen. | Gustav likes a lot of pepper in his food.
+Nachts ist das alte Haus unheimlich. | At night the old house is scary.
+Niemand darf das Zimmer von Gustav betreten. | Nobody may enter Gustav's room.
+Alma rechnet wie ein Genie. | Alma calculates like a genius.
+Nach der Geburt von Alma war Helga glücklich. | After Alma's birth Helga was happy.
+Das Schiff von Gustav ist aus Stahl. | Gustav's ship is made of steel.
+Die Antwort von Theo ist eindeutig: nein. | Theo's answer is clear: no.
+Wo entsorgt man hier alte Flaschen? | Where do you dispose of old bottles here?
+Das Schlafzimmer von Gustav ist sehr kalt. | Gustav's bedroom is very cold.
+Der Zweck der Reise ist geheim. | The purpose of the trip is secret.
+Leo ist kein Feigling, er hilft Alma. | Leo is no coward, he helps Alma.
+Die Ermittlung gegen Ole läuft noch. | The investigation against Ole is still going on.
+Pit flüstert, damit Oma nicht aufwacht. | Pit whispers so that Grandma doesn't wake up.
+Gustav kocht heute chinesisch. | Gustav is cooking Chinese today.
+Kannst du das einfacher ausdrücken, Leo? | Can you express that more simply, Leo?
+Lena drückt ihre Gefühle in Bildern aus. | Lena expresses her feelings in pictures.
+Zum Mittagessen gibt es Fisch. | For lunch there's fish.
+Alma ist ein neugieriges Kind. | Alma is a curious child.
+Pit trägt beim Fest eine Maske. | Pit wears a mask at the party.
+Theo arbeitet in der Abteilung von Helga. | Theo works in Helga's department.
+Lass den Hund nicht los, Pit! | Don't let go of the dog, Pit!
+Gustav geht täglich zum Markt. | Gustav goes to the market daily.
+Die Hütte von Gustav steht am See. | Gustav's hut is by the lake.
+Der Bart von Gustav ist erstaunlich lang. | Gustav's beard is amazingly long.
+Gustav ist an Krebs gestorben. | Gustav died of cancer.
+Alma schaut sich lange im Spiegel an. | Alma looks at herself in the mirror for a long time.
+Wir ersetzen das alte Auto von Gustav. | We're replacing Gustav's old car.
+Ein Vorteil von Möwenhafen ist das Meer. | One advantage of Möwenhafen is the sea.
+Nach dem Fest ist Theo total platt. | After the party Theo is completely exhausted.
+Anstatt zu helfen, schaut Ole nur zu. | Instead of helping, Ole only watches.
+Die Müllabfuhr kommt in Möwenhafen am Freitag. | The rubbish collection in Möwenhafen comes on Friday.
+Pit isst die ganze Pizza allein. | Pit eats the whole pizza by himself.
+Die Kleidung von Alma ist nass. | Alma's clothes are wet.
+Das Gras im Garten ist hoch. | The grass in the garden is high.
+Die Kühe fressen Gras. | The cows eat grass.
+Theo legt sich ins Gras. | Theo lies down in the grass.
+Gustav trägt einen schwarzen Mantel. | Gustav wears a black coat.
+Er hat ein großes Vermögen. | He has a large fortune.
+Das Vermögen der Familie ist weg. | The family's fortune is gone.
+Ohne Alma ist Leo unglücklich. | Without Alma Leo is unhappy.
+Sie ist sehr unglücklich in der Stadt. | She is very unhappy in the city.
+Das ist ein unglücklicher Zufall. | That's an unfortunate coincidence.
+Die Umwelt ist uns wichtig. | The environment is important to us.
+Plastik ist schlecht für die Umwelt. | Plastic is bad for the environment.
+Mir fällt nichts ein. | Nothing occurs to me.
+Fällt dir etwas ein, Theo? | Can you think of something, Theo?
+Mir ist eingefallen, wo der Schlüssel ist. | It occurred to me where the key is.
+Helga ist erfreut über den Brief. | Helga is pleased about the letter.
+Sehr erfreut, Sie kennenzulernen. | Very pleased to meet you.
+Sie halten drei Geiseln fest. | They're holding three hostages.
+Die Polizei befreit die Geiseln. | The police free the hostages.
+Hinterher ist man immer klüger. | Afterwards you're always wiser.
+Der Hund läuft hinterher. | The dog runs behind.
+Was empfehlen Sie mir? | What do you recommend?
+Ich empfehle den Fisch. | I recommend the fish.
+Theo empfiehlt mir ein Buch. | Theo recommends a book to me.
+Die Sendung ist angekommen. | The parcel has arrived.
+Ich sehe die Sendung jeden Abend. | I watch the programme every evening.
+Er ist ein großer Krieger. | He is a great warrior.
+Die Krieger kämpfen tapfer. | The warriors fight bravely.
+Der Kaiser hat keine Kleider. | The emperor has no clothes.
+Dahinter ist ein Garten. | Behind it is a garden.
+Sara spricht spanisch. | Sara speaks Spanish.
+Das ist ein spanisches Lied. | That's a Spanish song.
+Wir essen heute spanisch. | We're eating Spanish today.
+Alles geht schief! | Everything is going wrong!
+Das ist schief gelaufen. | That went wrong.
+Das Publikum lacht. | The audience laughs.
+Das Publikum war begeistert. | The audience was delighted.
+Das Publikum wartet. | The audience is waiting.
+Danke, bestens! | Thanks, very well!
+Ich suche etwas Spezielles. | I'm looking for something special.
+Wonach fragt er? | What is he asking about?
+Die Unterhaltung war lang. | The conversation was long.
+Gute Unterhaltung! | Enjoy the show!
+Das Kino ist gute Unterhaltung. | The cinema is good entertainment.
+Ich sehe im Buch nach. | I'll look it up in the book.
+Sieh mal nach, wer da ist! | Go and check who's there!
+Kannst du nachsehen, ob die Tür zu ist? | Can you check whether the door is shut?
+Lass mich nachsehen. | Let me check.
+Die Polizei überwacht das Haus. | The police are watching the house.
+Er wird überwacht. | He is being monitored.
+Die Kamera überwacht die Straße. | The camera monitors the street.
+Was ist die Bedeutung des Wortes? | What is the meaning of the word?
+Das ist von großer Bedeutung. | That's of great importance.
+Der Stoff ist teuer. | The material is expensive.
+Wir wohnen im oberen Stock. | We live on the upper floor.
+Die obere Tür ist zu. | The upper door is shut.
+Ich stimme dir zu. | I agree with you.
+Stimmst du zu? | Do you agree?
+Alle stimmen dem Plan zu. | Everyone agrees to the plan.
+Helga stimmt nicht zu. | Helga doesn't agree.
+Wir haben zugestimmt. | We agreed.
+Der Strom im Fluss ist stark. | The current in the river is strong.
+Er legt alle rein. | He tricks everyone.
+So eine dämliche Idee! | Such a stupid idea!
+Sei nicht so dämlich! | Don't be so stupid!
+Was ist die Quelle? | What's the source?
+Die Quelle ist im Berg. | The spring is in the mountain.
+Wir trinken Wasser aus der Quelle. | We drink water from the spring.
+Ein Dutzend Eier, bitte. | A dozen eggs, please.
+Ich habe ein Dutzend Fragen. | I have a dozen questions.
+Es kamen Dutzende Leute. | Dozens of people came.
+Typisch Pit! | Typical Pit!
+Das ist ein typisches Essen hier. | That's a typical dish here.
+Mein Computer hat ein Virus. | My computer has a virus.
+Er tippt sehr schnell. | He types very fast.
+Sie tippt mir auf die Schulter. | She taps me on the shoulder.
+Ich tippe auf Theo. | My guess is Theo.
+Wer organisiert das Fest? | Who's organising the party?
+Helga organisiert alles. | Helga organises everything.
+Wir organisieren eine Reise. | We're organising a trip.
+Die heutige Zeitung ist da. | Today's newspaper is here.
+Das heutige Essen ist gut. | Today's food is good.
+In der heutigen Zeit ist alles schnell. | In today's world everything is fast.
+Wir bewundern die Berge. | We admire the mountains.
+Der Pilot spricht. | The pilot is speaking.
+Er spricht sanft mit dem Kind. | He speaks gently to the child.
+Der Wind ist sanft. | The wind is gentle.
+Im Westen ist das Meer. | In the west is the sea.
+Wir bekämpfen das Feuer. | We fight the fire.
+Wir müssen das Problem bekämpfen. | We have to fight the problem.
+Die Blume ist gelb. | The flower is yellow.
+Das gelbe Auto ist meins. | The yellow car is mine.
+Das Kind weint dauernd. | The child cries constantly.
+Der Geschmack ist gut. | The taste is good.
+Du hast einen guten Geschmack. | You have good taste.
+Er hat eine gute Figur. | He has a good figure.
+Die Figur im Buch ist spannend. | The character in the book is exciting.
+Pech gehabt! | Tough luck!
+Der Mann ist bewaffnet. | The man is armed.
+Sie sind schwer bewaffnet. | They are heavily armed.
+Vorsicht, er ist bewaffnet! | Careful, he's armed!
+Die Rechnung beträgt zehn Euro. | The bill amounts to ten euros.
+Er lebt in Europa. | He lives in Europe.
+Sie arbeitet im Umweltschutz. | She works in environmental protection.
+Wir machen etwas für den Umweltschutz. | We do something for environmental protection.
+Wir haben uns im Wald verlaufen. | We got lost in the forest.
+Verlauf dich nicht! | Don't get lost!
+Ich verlaufe mich immer. | I always get lost.
+Eine Träne läuft über ihr Gesicht. | A tear runs down her face.
+Sie weint Tränen. | She cries tears.
+Er hat Tränen in den Augen. | He has tears in his eyes.
+Wir kämpfen gegen die Umweltverschmutzung. | We fight against pollution.
+Die Umweltverschmutzung ist schlimm. | The pollution is bad.
+Du hast mich belogen! | You lied to me!
+Belüg mich nicht! | Don't lie to me!
+Er belügt alle. | He lies to everyone.
+Der Mann ist unbekannt. | The man is unknown.
+Das ist mir unbekannt. | That's unknown to me.
+Ein unbekannter Mann klopft. | An unknown man knocks.
+Die Firma stellt Autos her. | The company produces cars.
+Wir stellen Brot her. | We produce bread.
+Wo wird das hergestellt? | Where is that produced?
+Das Ereignis ist morgen. | The event is tomorrow.
+So entsteht ein Problem. | That's how a problem arises.
+Hier entsteht ein neues Haus. | A new house is being built here.
+Die Flasche ist aus Plastik. | The bottle is made of plastic.
+Wir brauchen weniger Plastik. | We need less plastic.
+Sie reden gleichzeitig. | They're talking at the same time.
+Ich kann nicht zwei Dinge gleichzeitig tun. | I can't do two things at once.
+Bieg hier links ab! | Turn left here!
+Wir biegen rechts ab. | We turn right.
+Die Polizei nimmt den Dieb fest. | The police arrest the thief.
+Halt mich nicht ab! | Don't hold me back!
+Nichts hält ihn ab. | Nothing stops him.
+Wir fahren nach Süden. | We're driving south.
+Wir treffen uns in der Fußgängerzone. | We'll meet in the pedestrian zone.
+Sie haben ein Schiff gesichtet. | They sighted a ship.
+Wir sichten die Akten. | We go through the files.
+Pater Gustav ist sehr nett. | Father Gustav is very nice.
+Die Polizei befragt die Leute. | The police question the people.
+Hast du einen Tipp für mich? | Do you have a tip for me?
+Danke für den Tipp! | Thanks for the tip!
+Die Menschheit ist in Gefahr. | Humanity is in danger.
+Für die Menschheit! | For humanity!
+Ich bin ganz nass. | I'm completely wet.
+Wir kommen rechtzeitig. | We'll arrive on time.
+Sei rechtzeitig zu Hause! | Be home on time!
+In diesem Bereich ist es verboten. | It's forbidden in this area.
+Das ist der vierte Tag. | This is the fourth day.
+Er wohnt im vierten Stock. | He lives on the fourth floor.
+Das schockiert mich. | That shocks me.
+Ich bin schockiert. | I'm shocked.
+Die Schlange ist gefährlich. | The snake is dangerous.
+Leg es in den Schrank! | Put it in the cupboard!
+Sie hat rote Lippen. | She has red lips.
+Das ist mein Anteil. | That is my share.
+Wo ist mein Anteil? | Where is my share?
+Beeilung, Kinder! | Hurry up, children!
+Beeilung, der Zug kommt! | Hurry up, the train is coming!
+Ich weise dich darauf hin. | I'm pointing it out to you.
+Er weist auf den Fehler hin. | He points out the mistake.
+Zu Mittag essen wir Fisch. | At midday we eat fish.
+Es ist schon Mittag. | It's already noon.
+Leg den Mantel an! | Put on the coat!
+Das Schiff legt an. | The ship docks.
+Er legt sein Geld gut an. | He invests his money well.
+Sie betreibt ein Hotel. | She runs a hotel.
+Wer betreibt das Geschäft? | Who runs the shop?
+Die Küche ist sehr modern. | The kitchen is very modern.
+Das ist moderne Kunst. | That's modern art.
+Pass auf den Radfahrer auf! | Watch out for the cyclist!
+In der Dunkelheit sieht man nichts. | You can't see anything in the darkness.
+Die Klinik ist modern. | The clinic is modern.
+Das Experiment war ein Erfolg. | The experiment was a success.
+Misch die Farben! | Mix the colours!
+Er mischt die Karten. | He shuffles the cards.
+Das ist sehr verdächtig. | That's very suspicious.
+Fahr die Linie zehn! | Take line ten!
+Mal eine Linie! | Draw a line!
+Wegen der Umleitung kommen wir zu spät. | Because of the diversion we'll be late.
+Schneid das Brot ab! | Cut off the bread!
+Er fliegt nach Mexiko. | He's flying to Mexico.
+Mexiko ist sehr groß. | Mexico is very big.
+Ich bin gespannt! | I'm excited to see!
+Das ist genial! | That's brilliant!
+Was für eine geniale Idee! | What a brilliant idea!
+Er kniet nieder. | He kneels down.
+Ich lese einen Roman. | I'm reading a novel.
+Er schreibt einen Roman. | He's writing a novel.
+Der Fluss fließt ins Meer. | The river flows into the sea.
+Das Wasser fließt schnell. | The water flows fast.
+Die Familie ist auseinander. | The family has split up.
+Wir gehen auseinander. | We're splitting up.
+Wer beschuldigt ihn? | Who is accusing him?
+Wir ziehen nächsten Monat um. | We're moving next month.
+Ich ziehe mich schnell um. | I'll get changed quickly.
+Der Bus ist ein Verkehrsmittel. | The bus is a means of transport.
+Das war sehr dramatisch. | That was very dramatic.
+Ich habe es eilig. | I'm in a hurry.
+Warum so eilig? | Why such a hurry?
+Er ist kein Sklave. | He's not a slave.
+Der Verkehr ist schlimm. | The traffic is bad.
+Er ist ein grausamer König. | He's a cruel king.
+Das Auto überholt uns. | The car overtakes us.
+Überhol nicht hier! | Don't overtake here!
+Er verschafft sich Respekt. | He earns himself respect.
+Ich verschaffe dir Zeit. | I'll get you time.
+Wo ist meine Brille? | Where are my glasses?
+Mach mir eine Kopie! | Make me a copy!
+Bedien dich! | Help yourself!
+Wer bedient hier? | Who's serving here?
+Es herrscht Stille. | There is silence.
+Er ist sehr clever. | He's very clever.
+Das war clever. | That was clever.
+Ein nützlicher Tipp! | A useful tip!
+Ich teile dir mit, wann wir kommen. | I'll let you know when we're coming.
+Er teilt uns die Nachricht mit. | He tells us the news.
+Teil mir das Ergebnis mit! | Let me know the result!
+Wie gehen wir vor? | How do we proceed?
+Meine Uhr geht vor. | My watch is fast.
+Schick es per Post! | Send it by post!
+Ich zahle per Karte. | I'm paying by card.
+Mach das Schild ab! | Take the sign off!
+Lenk mich nicht ab! | Don't distract me!
+Er lenkt die Kinder ab. | He distracts the children.
+Musik lenkt mich ab. | Music distracts me.
+Ein Stück genügt mir. | One piece is enough for me.
+Spritz mich nicht nass! | Don't splash me!
+Der Arzt spritzt ein Medikament. | The doctor injects a medicine.
+Ich bin erschrocken. | I got a fright.
+Um Mitternacht ist das Fest vorbei. | At midnight the party is over.
+Es ist schon Mitternacht. | It's already midnight.
+Wo ist das Klo? | Where's the loo?
+Das löst Panik aus. | That triggers panic.
+Wer wäscht heute ab? | Who's washing up today?
+Ich wasche ab. | I'll wash up.
+Er eilt zum Zug. | He hurries to the train.
+Das ist doch bescheuert! | That's daft!
+Sie spendet Blut. | She donates blood.
+Wehr dich! | Defend yourself!
+Er wehrt sich nicht. | He doesn't defend himself.
+Wie war seine Reaktion? | What was his reaction?
+Das war eine gute Reaktion. | That was a good reaction.
+Das ist korrekt. | That's correct.
+Er ist sehr korrekt. | He's very correct.
+Er wird verlegen. | He gets embarrassed.
+Ich habe meinen Schlüssel verlegt. | I've misplaced my key.
+Wir verhandeln über den Preis. | We negotiate the price.
+Ich verhandle nicht! | I don't negotiate!
+Das Brot ist trocken. | The bread is dry.
+Die Wäsche ist trocken. | The washing is dry.
+Der Löwe ist gefährlich. | The lion is dangerous.
+Wo ist der Hammer? | Where's the hammer?
+Ich verdenke es ihm nicht. | I don't blame him.
+Das Waschmittel ist leer. | The detergent is used up.
+Gustav zählt jeden Cent. | Gustav counts every cent.
+Theo drückt seinen Dank mit Blumen aus. | Theo expresses his thanks with flowers.
+Gustav drückt sich nicht gern aus. | Gustav doesn't like expressing himself.
+Hinter der Maske war Leo. | Behind the mask was Leo.
+Die Hütte von Gustav hat kein Licht. | Gustav's hut has no light.
+Niemand kann Oma Helga ersetzen. | Nobody can replace Grandma Helga.
+Pit läuft seiner Schwester hinterher. | Pit runs after his sister.
+Der Biss der Schlange ist tödlich. | The snake's bite is deadly.
+Der Sturm war für drei Leute tödlich. | The storm was fatal for three people.
+Ich weiß, wer dahinter steckt: Pit! | I know who's behind it: Pit!
+Gustav geht es heute bestens. | Gustav is doing very well today.
+Das Kleid ist speziell für Alma. | The dress is specially for Alma.
+Wonach sucht Gustav im Keller? | What is Gustav looking for in the cellar?
+Helga kauft Stoff für ein neues Kleid. | Helga buys fabric for a new dress.
+Gustav stimmt dem Vorschlag von Helga zu. | Gustav agrees to Helga's suggestion.
+Der Strom ist in ganz Möwenhafen weg. | The power is off in the whole of Möwenhafen.
+Pit hat seinen Bruder reingelegt. | Pit tricked his brother.
+Das Virus hat das ganze Dorf krank gemacht. | The virus made the whole village ill.
+Alma bewundert ihren großen Bruder. | Alma admires her big brother.
+Der Pilot begrüßt die Gäste an Bord. | The pilot welcomes the guests on board.
+Der Wind kommt heute aus Westen. | The wind is coming from the west today.
+Die Ärzte bekämpfen die Krankheit. | The doctors are fighting the disease.
+Ole hat mit dem Wetter Pech gehabt. | Ole had bad luck with the weather.
+Gustav reist im Sommer durch Europa. | Gustav travels through Europe in summer.
+In Möwenhafen stellt man Boote her. | In Möwenhafen they build boats.
+Die Hochzeit von Lena war das Ereignis des Jahres. | Lena's wedding was the event of the year.
+Die Straße vor dem Haus von Gustav ist eine Einbahnstraße. | The street in front of Gustav's house is a one-way street.
+Ich darf hier nicht fahren, es ist eine Einbahnstraße. | I can't drive here, it's a one-way street.
+Helga trinkt eine Tasse Tee. | Helga drinks a cup of tea.
+Pit hat die Tasse von Oma kaputtgemacht. | Pit broke Grandma's cup.
+An der Kreuzung steht eine Ampel. | There's a traffic light at the crossroads.
+Biege an der zweiten Kreuzung rechts ab. | Turn right at the second crossroads.
+Im Süden von Möwenhafen ist ein Wald. | In the south of Möwenhafen is a forest.
+In der Fußgängerzone gibt es viele Geschäfte. | There are lots of shops in the pedestrian zone.
+Der Pater von Möwenhafen besucht die Kranken. | The father of Möwenhafen visits the sick.
+In diesem Bereich darf man nicht rauchen. | You may not smoke in this area.
+Die Nachricht hat das ganze Dorf schockiert. | The news shocked the whole village.
+Alma pflanzt Blumen im Garten. | Alma plants flowers in the garden.
+In der Schlange vor dem Kino stehen viele Leute. | Lots of people are in the queue outside the cinema.
+Das Essen bei Helga war herrlich. | The food at Helga's was wonderful.
+Der Blick auf das Meer ist herrlich. | The view of the sea is wonderful.
+Der Schrank von Alma ist voller Kleider. | Alma's wardrobe is full of clothes.
+Gustav hat seine Lippe verletzt. | Gustav has hurt his lip.
+Das Schiff legt in Möwenhafen an. | The ship docks in Möwenhafen.
+Der Fußgänger wartet an der Ampel. | The pedestrian waits at the lights.
+Die Fußgänger gehen über die Brücke. | The pedestrians cross the bridge.
+Der Radfahrer klingelt laut. | The cyclist rings his bell loudly.
+In der Dunkelheit verläuft sich Pit. | In the darkness Pit gets lost.
+Alma hat Angst vor der Dunkelheit im Keller. | Alma is afraid of the darkness in the cellar.
+Hiermit kündige ich meine Wohnung. | I hereby give notice on my flat.
+Hiermit lade ich alle zum Fest ein. | I hereby invite everyone to the party.
+Gustav liegt seit einer Woche in der Klinik. | Gustav has been in the clinic for a week.
+Wir nehmen die Ausfahrt nach Möwenhafen. | We take the exit to Möwenhafen.
+Alma mischt Wasser und Farbe. | Alma mixes water and paint.
+Der Mann am Fenster ist verdächtig. | The man at the window is suspicious.
+Wegen einer Umleitung fährt der Bus nicht durch Möwenhafen. | Because of a diversion the bus doesn't go through Möwenhafen.
+Gustav schneidet ein Stück Brot ab. | Gustav cuts off a piece of bread.
+Ich möchte das Fleisch mittel, bitte. | I'd like the meat medium, please.
+Ich bin gespannt, was Alma sagt. | I'm curious what Alma will say.
+Die Idee von Theo ist genial. | Theo's idea is brilliant.
+Der Stil des Hauses ist alt. | The style of the house is old.
+Theo kniet vor Alma nieder. | Theo kneels down in front of Alma.
+Gustav liest einen alten Roman. | Gustav is reading an old novel.
+Der Fluss fließt durch Möwenhafen. | The river flows through Möwenhafen.
+Ole beschuldigt Pit, das Geld genommen zu haben. | Ole accuses Pit of taking the money.
+Der Künstler malt das Meer. | The artist paints the sea.
+Theo ist fähig, das Auto zu reparieren. | Theo is capable of repairing the car.
+Ist Pit fähig, allein zu reisen? | Is Pit capable of travelling alone?
+Der Bus ist das beste Verkehrsmittel in Möwenhafen. | The bus is the best means of transport in Möwenhafen.
+Gustav hat es immer eilig. | Gustav is always in a hurry.
+Leo hat schon wieder einen Strafzettel. | Leo has a parking ticket again.
+Ohne Strafzettel geht es bei Theo nicht. | Theo never manages without a parking ticket.
+Entschuldige die Störung, Gustav. | Sorry to disturb you, Gustav.
+In der Geschichte befreit der Held den Sklaven. | In the story the hero frees the slave.
+In Möwenhafen gibt es wenig Verkehr. | There's little traffic in Möwenhafen.
+Der König in der Geschichte ist grausam. | The king in the story is cruel.
+Gustav sucht seine Brille. | Gustav is looking for his glasses.
+Helga macht eine Kopie von dem Brief. | Helga makes a copy of the letter.
+Momentan wohnt Leo bei Gustav. | At the moment Leo lives with Gustav.
+Momentan ist alles ruhig. | At the moment everything is quiet.
+Pit braucht eine Ewigkeit im Bad. | Pit takes forever in the bathroom.
+Die Ewigkeit ist lang. | Eternity is long.
+In der Stille hört Alma ihr Herz. | In the silence Alma hears her heart.
+Alma schläft mit ihrer Puppe. | Alma sleeps with her doll.
+Die Puppe von Alma heißt Frieda. | Alma's doll is called Frieda.
+Ein Messer ist auf der Reise nützlich. | A knife is useful on a trip.
+Wie geht Theo bei dem Problem vor? | How does Theo proceed with the problem?
+Die Klimaanlage in Gustav's Auto ist laut. | The air conditioning in Gustav's car is loud.
+Im Sommer brauchen wir eine Klimaanlage. | In summer we need air conditioning.
+Gustav und Theo haben einen Preis abgemacht. | Gustav and Theo agreed a price.
+Pit lenkt seine Schwester beim Lernen ab. | Pit distracts his sister while she's studying.
+Alma füttert die Katze. | Alma feeds the cat.
+Ein Glas Wasser genügt Gustav. | A glass of water is enough for Gustav.
+Nach der Scheidung zieht Ole nach Möwenhafen. | After the divorce Ole moves to Möwenhafen.
+Die Scheidung von Nele und Ole dauert lange. | Nele and Ole's divorce takes a long time.
+Im Winter heizt Gustav das ganze Haus. | In winter Gustav heats the whole house.
+Pit erschreckt seine Schwester. | Pit frightens his sister.
+Alma saugt ihr Zimmer staub. | Alma vacuums her room.
+Pit muss aufs Klo. | Pit needs the loo.
+Ein Funke hat die Explosion ausgelöst. | A spark triggered the explosion.
+Theo wäscht nach dem Essen ab. | Theo washes up after the meal.
+Die Idee von Ole ist bescheuert. | Ole's idea is daft.
+Gustav spendet Geld für die Kinder. | Gustav donates money for the children.
+Die Antwort von Alma ist korrekt. | Alma's answer is correct.
+Theo wird verlegen und sieht weg. | Theo gets embarrassed and looks away.
+Die Bürger von Möwenhafen wählen den Bürgermeister. | The citizens of Möwenhafen elect the mayor.
+Jeder Bürger hat eine Stimme. | Every citizen has a vote.
+Niemand kann Alma ihren Ärger verdenken. | Nobody can blame Alma for her anger.
+Helga kauft Waschmittel im Laden. | Helga buys washing powder in the shop.
+Gustav nimmt den Hörer ab. | Gustav picks up the phone.
+Pit nimmt Alma die Puppe weg. | Pit takes the doll away from Alma.
+Nimm mir nicht das Brot weg! | Don't take my bread away!
+Gustav liest täglich zwei Zeitungen. | Gustav reads two newspapers daily.
+Die Spitze des Messers ist scharf. | The tip of the knife is sharp.
+Der alte Kaiser hatte keine Kinder. | The old emperor had no children.
+In der Fußgängerzone von Möwenhafen spielt Musik. | Music is playing in the pedestrian zone of Möwenhafen.
+Alma hat sich auf die Lippe gebissen. | Alma bit her lip.
+Wir verpassen die Ausfahrt! | We're missing the exit!
+Mein Deutsch ist nur mittel. | My German is only medium.
+Das Kleid ist nicht mein Stil. | The dress isn't my style.
+Die Störung am Telefon dauert noch. | The fault on the phone line is still going on.
+Mit Ole kann man nicht verhandeln. | You can't negotiate with Ole.
+Gustav leiht Theo seinen Hammer. | Gustav lends Theo his hammer.
+Der Film über Möwenhafen ist sehr dramatisch. | The film about Möwenhafen is very dramatic.
+Der kleine Affe springt auf das Dach. | The little monkey jumps onto the roof.
+Der alte Löwe von Möwenhafen ist sehr ruhig. | The old lion of Möwenhafen is very calm.
+Der Pullover von Oma ist sehr weich. | Grandma's jumper is very soft.
 #6
 Das Medikament muss man vor dem Essen einnehmen.|You have to take the medicine before eating.
 Wir haben heute viel Geld eingenommen.|We took in a lot of money today.
@@ -6115,6 +8355,1351 @@ Das Verhältnis zwischen den Brüdern ist schlecht.|The relationship between the
 Der Sturm hat viele Häuser beschädigt.|The storm damaged many houses.
 Das Personal im Hotel spricht Englisch.|The hotel staff speak English.
 Die Lampe auf dem Schreibtisch ist hell.|The lamp on the desk is bright.
+Wie oft soll ich das Medikament einnehmen? | How often should I take the medicine?
+Helga klagt über Schmerzen im Rücken. | Helga complains about pain in her back.
+Der Nachbar will gegen uns klagen. | The neighbour wants to sue us.
+Das ganze Dorf trauert um Gustav. | The whole village mourns Gustav.
+Kommst du allein zurecht, Alma? | Can you cope on your own, Alma?
+Ich finde mich in Bücherberg gut zurecht. | I find my way around Bücherberg well.
+Theo vertritt heute den Chef. | Theo is standing in for the boss today.
+Wer vertritt die Firma in Berlin? | Who represents the company in Berlin?
+Wir müssen das Fest leider absagen. | Unfortunately we have to cancel the party.
+Lena sagt den Termin beim Arzt ab. | Lena cancels her doctor's appointment.
+Wie spricht man dieses Wort aus? | How do you pronounce this word?
+Alma spricht ihren Namen sehr schön aus. | Alma pronounces her name very nicely.
+Sprich es nicht aus, Theo! | Don't say it out loud, Theo!
+Ich kann das Wort nicht aussprechen. | I can't pronounce the word.
+Wer macht bei euch den Haushalt? | Who does the housework at your place?
+Im Haushalt von Gustav leben vier Leute. | Four people live in Gustav's household.
+Der Krankenwagen kommt in fünf Minuten. | The ambulance is coming in five minutes.
+Im Winter liegt in Bücherberg viel Schnee. | In winter there's a lot of snow in Bücherberg.
+Der Alltag in Bücherberg ist ruhig. | Everyday life in Bücherberg is quiet.
+Ich stelle einen Antrag auf ein Visum. | I'm submitting an application for a visa.
+Theo hat Alma einen Antrag gemacht. | Theo proposed to Alma.
+Die Königin trägt eine goldene Krone. | The queen wears a golden crown.
+Die Polizei sucht einen Terroristen. | The police are looking for a terrorist.
+Es gab einen heftigen Sturm. | There was a violent storm.
+Der Streit war sehr heftig. | The argument was very intense.
+Alle Kinder beteiligen sich an dem Spiel. | All the children take part in the game.
+Willst du dich an dem Geschenk beteiligen? | Do you want to chip in for the present?
+Die Bibliothek in Bücherberg ist beeindruckend. | The library in Bücherberg is impressive.
+Das war eine beeindruckende Rede. | That was an impressive speech.
+Ist die Katze männlich oder weiblich? | Is the cat male or female?
+Die Rolle ist weiblich. | The role is female.
+Auf dem Hemd ist ein Fleck. | There's a stain on the shirt.
+Der Fleck geht nicht raus. | The stain won't come out.
+Alma hat blonde Haare. | Alma has blond hair.
+Der blonde Mann ist Theo. | The blond man is Theo.
+Gustav hackt Holz für den Winter. | Gustav chops wood for the winter.
+Bücherberg ist meine Heimat. | Bücherberg is my home.
+Er vermisst seine Heimat. | He misses his homeland.
+Was isst du am liebsten? | What do you like eating most?
+Pit hustet die ganze Nacht. | Pit coughs all night.
+Warum hustest du so? | Why are you coughing like that?
+Bitte kontaktieren Sie uns per Telefon. | Please contact us by phone.
+Ich kontaktiere dich morgen. | I'll contact you tomorrow.
+Die Behandlung dauert zwei Wochen. | The treatment lasts two weeks.
+Die Behandlung beim Arzt war gut. | The treatment at the doctor's was good.
+Beschreib deinen Tagesablauf! | Describe your daily routine!
+China ist ein großes Land. | China is a big country.
+Sara fliegt nach China. | Sara is flying to China.
+Das Essen ist widerlich. | The food is disgusting.
+Wie widerlich! | How disgusting!
+Heutzutage liest kaum jemand Briefe. | Nowadays hardly anyone reads letters.
+Die Steckdose ist kaputt. | The socket is broken.
+Die Leute jubeln. | The people cheer.
+Das Publikum jubelt laut. | The audience cheers loudly.
+Die Kinder finden eine Höhle im Berg. | The children find a cave in the mountain.
+Zum Glück ist Pit heil zu Hause. | Luckily Pit got home safe and sound.
+Er ergreift die Chance. | He seizes the chance.
+Die Polizei ergreift den Dieb. | The police seize the thief.
+Ich vermeide Streit. | I avoid arguments.
+Vermeide diesen Fehler! | Avoid this mistake!
+Die Veränderung ist gut. | The change is good.
+Wir brauchen eine Veränderung. | We need a change.
+Das ist der achte Tag. | This is the eighth day.
+Theo wohnt im achten Stock. | Theo lives on the eighth floor.
+Am achten Mai hat Alma Geburtstag. | Alma's birthday is on the eighth of May.
+Das ist schon das achte Glas! | That's already the eighth glass!
+Pit ist heute der achte in der Schlange. | Pit is eighth in the queue today.
+Am Sonntag faulenzen wir. | On Sunday we laze around.
+Hör auf zu faulenzen, Pit! | Stop lazing around, Pit!
+Wir gehen durchs Dorf. | We walk through the village.
+Der Hund springt durchs Fenster. | The dog jumps through the window.
+Halte Abstand! | Keep your distance!
+Der Abstand ist zu klein. | The gap is too small.
+Ich habe kein Geld auf dem Konto. | I have no money in my account.
+Ich möchte ein Konto eröffnen. | I'd like to open an account.
+Der Zug fährt durch einen Tunnel. | The train goes through a tunnel.
+Die Ursache war ein Fehler. | The cause was a mistake.
+Das unterliegt dem Gesetz. | That is subject to the law.
+Er unterliegt im Spiel. | He loses in the game.
+Ich ahne nichts Gutes. | I sense nothing good.
+Das habe ich geahnt! | I sensed that!
+Er weigert sich zu essen. | He refuses to eat.
+Sie weigert sich, mitzukommen. | She refuses to come along.
+Ich bin sehr beeindruckt. | I'm very impressed.
+Alle sind beeindruckt von Alma. | Everyone is impressed by Alma.
+Aufgrund des Wetters bleiben wir hier. | Because of the weather we're staying here.
+Aufgrund der Krankheit fehlt er. | Because of the illness he's absent.
+Die Realität ist anders. | Reality is different.
+Der Besitzer des Ladens ist nett. | The owner of the shop is nice.
+Das ist meine Vision für Bücherberg. | That's my vision for Bücherberg.
+Der Arzt untersucht den Schädel. | The doctor examines the skull.
+Lena macht ein Praktikum in Berlin. | Lena is doing an internship in Berlin.
+Er hat seine Identität verloren. | He has lost his identity.
+Zeig mir deine Identität! | Show me your identity!
+Theo ist ein ordentlicher Mensch. | Theo is a tidy person.
+Mach das ordentlich! | Do that properly!
+Der Flughafen ist international. | The airport is international.
+Er hat nicht geholfen, stattdessen hat er geschlafen. | He didn't help; instead he slept.
+Das Glas ist zerbrochen. | The glass is broken.
+Die Freundschaft zerbricht. | The friendship is breaking up.
+Der neue Praktikant heißt Emil. | The new intern is called Emil.
+Der Praktikant kocht Kaffee. | The intern makes coffee.
+Das ist sehr unangenehm. | That's very unpleasant.
+Ein unangenehmer Geruch! | An unpleasant smell!
+Der Bau des Hauses dauert ein Jahr. | The building of the house takes a year.
+Gustav ist sehr großzügig. | Gustav is very generous.
+In der Karte ist ein Chip. | There's a chip in the card.
+Der Himmel ist grau. | The sky is grey.
+Gustav hat graue Haare. | Gustav has grey hair.
+Das Buch hat hundert Seiten. | The book has a hundred pages.
+Ich verzichte auf den Kuchen. | I'll do without the cake.
+Er kann nicht auf Kaffee verzichten. | He can't do without coffee.
+Mein Mitarbeiter ist krank. | My colleague is ill.
+Die Verletzung ist schlimm. | The injury is bad.
+Er hat eine Verletzung am Knie. | He has a knee injury.
+Sie hat eine Lehrstelle gefunden. | She has found an apprenticeship.
+Er springt übers Wasser. | He jumps over the water.
+Ich bezweifle das. | I doubt that.
+Ich bezweifle, dass er kommt. | I doubt that he'll come.
+Der Lehrling lernt schnell. | The apprentice learns fast.
+Er ist Lehrling bei Gustav. | He's an apprentice with Gustav.
+Sie hat ein Haus geerbt. | She inherited a house.
+Er ist der letzte lebende Zeuge. | He's the last living witness.
+Wir wollen ihn lebend. | We want him alive.
+Die junge Generation ist anders. | The young generation is different.
+Das Haus ist seit drei Generationen in der Familie. | The house has been in the family for three generations.
+Beherrsch dich! | Control yourself!
+Sie ist völlig verzweifelt. | She is completely desperate.
+Er ist verzweifelt. | He is desperate.
+Lies den Satz laut. | Read the sentence aloud.
+Der Satz ist zu lang. | The sentence is too long.
+Ich sehe eine neue Serie. | I'm watching a new series.
+Theo und Alma sind verlobt. | Theo and Alma are engaged.
+Wann zieht ihr ein? | When are you moving in?
+Wir haben den Gegner besiegt. | We defeated the opponent.
+Er ist äußerst nett. | He is extremely nice.
+Der Käse riecht stark. | The cheese smells strong.
+Das Zimmer steht zur Verfügung. | The room is available.
+Die Uniform ist neu. | The uniform is new.
+Er hat eine männliche Stimme. | He has a male voice.
+Gesundheit! | Bless you!
+Die Gesundheit ist das Wichtigste. | Health is the most important thing.
+Sie macht eine Weiterbildung. | She is doing further training.
+Die Weiterbildung dauert ein Jahr. | The further training lasts a year.
+Die Strecke ist lang. | The route is long.
+Die Schale ist voll. | The bowl is full.
+Leg die Schale in den Müll! | Put the peel in the bin!
+Gib mir die Schale, bitte. | Give me the bowl, please.
+Gustav stellt die Schale auf den Tisch. | Gustav puts the bowl on the table.
+Dräng mich nicht! | Don't push me!
+Spuck das aus! | Spit that out!
+Er spuckt auf den Boden. | He spits on the ground.
+Der Staatsanwalt spricht. | The public prosecutor is speaking.
+Der Staatsanwalt hat keine Beweise. | The public prosecutor has no evidence.
+Viele Grüße an Anna! | Best wishes to Anna!
+Die Fortbildung ist in Berlin. | The training course is in Berlin.
+Ich mache eine Fortbildung. | I'm doing a training course.
+Die nationale Bibliothek ist groß. | The national library is big.
+Bring ihn aufs Revier! | Take him to the police station!
+Alma hat im April Geburtstag. | Alma's birthday is in April.
+Das Zeugnis ist gut. | The school report is good.
+Ich brauche ein Zeugnis. | I need a reference.
+Das ist nur deine Fantasie. | That's just your imagination.
+Er ist sehr verärgert. | He's very annoyed.
+Sie klingt verärgert. | She sounds annoyed.
+Sie arbeitet in der Wissenschaft. | She works in science.
+Sicherlich kommt er bald. | Certainly he'll come soon.
+Das ist sicherlich richtig. | That's certainly right.
+Die Öffentlichkeit darf es nicht wissen. | The public mustn't know.
+Er spricht vor der Öffentlichkeit. | He speaks in public.
+Die Welle ist hoch. | The wave is high.
+Eine große Welle kommt. | A big wave is coming.
+Die Verstärkung kommt. | Reinforcements are coming.
+Möchtest du einen Keks? | Would you like a biscuit?
+Die Kekse sind lecker. | The biscuits are delicious.
+Das gefährdet die Kinder. | That endangers the children.
+Lehn dich nicht aus dem Fenster! | Don't lean out of the window!
+Der Franzose spricht kein Deutsch. | The Frenchman speaks no German.
+Der Russe trinkt Tee. | The Russian drinks tea.
+Ich habe morgen ein Vorstellungsgespräch. | I have a job interview tomorrow.
+Das Vorstellungsgespräch war gut. | The job interview went well.
+Er sieht elend aus. | He looks miserable.
+Er sitzt am Schreibtisch. | He sits at the desk.
+Lektion drei ist schwer. | Lesson three is hard.
+Das war mir eine Lektion. | That was a lesson to me.
+Heb das auf! | Pick that up!
+Ich hebe den Brief auf. | I'm keeping the letter.
+Er ist sehr dünn. | He's very thin.
+Das ist eine Bedrohung. | That's a threat.
+Die Bedrohung ist real. | The threat is real.
+Der Student lernt viel. | The student studies a lot.
+Er ist Student in Bücherberg. | He's a student in Bücherberg.
+Das Hotel liegt zentral. | The hotel is centrally located.
+Brauche ich eine Arbeitserlaubnis? | Do I need a work permit?
+Er hat keine Arbeitserlaubnis. | He has no work permit.
+Sei gnädig! | Be merciful!
+Gott sei uns gnädig. | God have mercy on us.
+Das Zimmer sieht wüst aus. | The room looks chaotic.
+Der Krankenwagen bringt Gustav ins Krankenhaus. | The ambulance takes Gustav to hospital.
+Ole baut mit Pit einen Mann aus Schnee. | Ole builds a snowman with Pit.
+Der Terrorist hat eine Bombe im Zug versteckt. | The terrorist hid a bomb on the train.
+Auf der Hose von Theo ist ein roter Fleck. | There's a red stain on Theo's trousers.
+Die Schüler haben den Computer der Schule gehackt. | The pupils hacked the school's computer.
+Am liebsten bleibt Alma zu Hause. | Alma likes staying at home most of all.
+Der Tagesablauf von Gustav beginnt um fünf Uhr. | Gustav's daily routine begins at five o'clock.
+Die Höhle bei Bücherberg ist sehr alt. | The cave near Bücherberg is very old.
+Die Methode von Helga funktioniert. | Helga's method works.
+Zwischen den Häusern ist kein Abstand. | There's no gap between the houses.
+Der Tunnel unter dem Berg ist neu. | The tunnel under the mountain is new.
+Aufgrund des Schnees fährt kein Bus. | Because of the snow there's no bus.
+Die Realität sieht anders aus, Theo. | The reality looks different, Theo.
+Der Besitzer der Bibliothek ist Gustav. | The owner of the library is Gustav.
+Lena hat eine klare Vision für ihre Firma. | Lena has a clear vision for her company.
+Im Museum liegt ein alter Schädel. | There's an old skull in the museum.
+Der Film langweilt Pit. | The film bores Pit.
+Das Praktikum von Emil ist bei einer Zeitung. | Emil's internship is at a newspaper.
+Die Bibliothek in Bücherberg ist international bekannt. | The library in Bücherberg is internationally known.
+Theo hat keine Zeit, stattdessen kommt Alma. | Theo has no time; Alma is coming instead.
+Der Teller ist in drei Teile zerbrochen. | The plate broke into three pieces.
+Der Bau der Brücke kostet viel Geld. | Building the bridge costs a lot of money.
+Gustav ist zu allen Kindern großzügig. | Gustav is generous to all the children.
+Im Hund von Alma ist ein Chip. | There's a chip in Alma's dog.
+Der Mantel von Gustav ist alt und grau. | Gustav's coat is old and grey.
+Jeder Mitarbeiter bekommt ein Geschenk. | Every employee gets a present.
+Gustav bindet das Boot mit einem Seil fest. | Gustav ties the boat up with a rope.
+Emil hat eine Lehrstelle bei Gustav. | Emil has an apprenticeship with Gustav.
+Lena spricht gern übers Reisen. | Lena likes talking about travelling.
+Die Mutter sucht verzweifelt ihr Kind. | The mother desperately searches for her child.
+Die Serie über Bücherberg ist sehr beliebt. | The series about Bücherberg is very popular.
+Die Farm von Gustav liegt hinter dem Berg. | Gustav's farm lies behind the mountain.
+Auf der Farm gibt es viele Tiere. | There are lots of animals on the farm.
+Der Gegner von Theo ist sehr schnell. | Theo's opponent is very fast.
+Gustav ist äußerst zufrieden mit dem Ergebnis. | Gustav is extremely satisfied with the result.
+In Bücherberg macht man guten Käse. | They make good cheese in Bücherberg.
+Gustav stellt Theo sein Auto zur Verfügung. | Gustav lets Theo use his car.
+Die Polizisten tragen eine blaue Uniform. | The police officers wear a blue uniform.
+Gustav achtet sehr auf seine Gesundheit. | Gustav pays great attention to his health.
+Lena hat heute Abend eine Verabredung. | Lena has a date tonight.
+Der Albtraum von Pit war schrecklich. | Pit's nightmare was terrible.
+Die Albträume kommen jede Nacht. | The nightmares come every night.
+Die Strecke nach Bücherberg ist schön. | The route to Bücherberg is beautiful.
+Die Kinder drängen sich vor der Tür. | The children crowd in front of the door.
+Theo wird sehr emotional, wenn er von seiner Mutter spricht. | Theo gets very emotional when he talks about his mother.
+Lena ist ein emotionaler Mensch. | Lena is an emotional person.
+Der Klient von Helga ist unschuldig. | Helga's client is innocent.
+Der Anwalt spricht mit seinem Klienten. | The lawyer talks to his client.
+Die Polizisten fahren zurück ins Revier. | The police officers drive back to the station.
+Pit macht immer alberne Witze. | Pit always makes silly jokes.
+Für die Reise ist ein Visum notwendig. | A visa is necessary for the trip.
+Es ist notwendig, früh zu kommen. | It's necessary to come early.
+Gustav geht mit seinem Hund auf die Jagd. | Gustav goes hunting with his dog.
+Die Jagd auf den Wolf beginnt. | The hunt for the wolf begins.
+In der Fabrik arbeiten hundert Leute. | A hundred people work in the factory.
+Alma hat eine große Fantasie. | Alma has a great imagination.
+Sicherlich hat Gustav das Buch noch. | Gustav certainly still has the book.
+Die Polizei schickt Verstärkung nach Bücherberg. | The police send reinforcements to Bücherberg.
+Pit isst heimlich alle Kekse. | Pit secretly eats all the biscuits.
+Zu schnelles Fahren gefährdet die Kinder. | Driving too fast endangers the children.
+Ein Franzose wohnt neben Gustav. | A Frenchman lives next to Gustav.
+Der kranke Hund sieht elend aus. | The sick dog looks miserable.
+Theo findet Alma sehr attraktiv. | Theo finds Alma very attractive.
+Das Eis auf dem See ist zu dünn. | The ice on the lake is too thin.
+Der Sturm ist eine Bedrohung für das Dorf. | The storm is a threat to the village.
+Die Bibliothek liegt zentral in Bücherberg. | The library is in the centre of Bücherberg.
+Nach dem Fest sieht der Garten wüst aus. | After the party the garden looks chaotic.
+Das Training beginnt um sechs Uhr. | Training starts at six o'clock.
+Hast du einen Stift für mich? | Do you have a pen for me?
+Der Stift von Alma ist rot. | Alma's pencil is red.
+Theo schreibt mit einem Stift auf das Papier. | Theo writes on the paper with a pencil.
+Meine neue Arbeitsstelle ist in Bücherberg. | My new job is in Bücherberg.
+Er hat seine Arbeitsstelle verloren. | He has lost his job.
+Der Reporter macht ein Interview mit Gustav. | The reporter does an interview with Gustav.
+Das Interview war im Radio. | The interview was on the radio.
+Ich gebe kein Interview! | I'm not giving an interview!
+Deine Klamotten liegen überall! | Your clothes are everywhere!
+Pit braucht neue Klamotten. | Pit needs new clothes.
+Wo sind meine Klamotten? | Where are my clothes?
+Der Polizist hat heute Dienst. | The policeman is on duty today.
+Danke für den Dienst! | Thanks for the service!
+Er ist im Dienst des Königs. | He is in the king's service.
+Er hat großen Einfluss auf Theo. | He has great influence on Theo.
+Die Mutter hat viel Einfluss. | The mother has a lot of influence.
+Die Musik setzt plötzlich aus. | The music suddenly stops.
+Sie setzen den Hund im Wald aus. | They abandon the dog in the forest.
+Mein Herz setzt aus! | My heart stops!
+Ich setze diese Woche aus. | I'm sitting this week out.
+Er setzt sich der Gefahr aus. | He exposes himself to danger.
+Der Arzt operiert das Knie. | The doctor operates on the knee.
+Er wurde gestern operiert. | He was operated on yesterday.
+Wir müssen sofort operieren. | We have to operate immediately.
+Der Wissenschaftler arbeitet im Labor. | The scientist works in the lab.
+Die Wissenschaftler haben eine Lösung. | The scientists have a solution.
+Er ist ein berühmter Wissenschaftler. | He's a famous scientist.
+Er ist krank, drum kommt er nicht. | He's ill, that's why he isn't coming.
+Ich gehe drum herum. | I'll go round it.
+Das ist ein guter Hinweis. | That's a good clue.
+Danke für den Hinweis! | Thanks for the hint!
+Die Polizei hat keinen Hinweis. | The police have no clue.
+Gestatten, mein Name ist Gustav. | Allow me, my name is Gustav.
+Er belästigt die Frauen. | He harasses the women.
+Belästige mich nicht! | Don't bother me!
+Darf ich Sie kurz belästigen? | May I bother you for a moment?
+Was sagt die Verteidigung? | What does the defence say?
+Die Verteidigung spielt gut. | The defence is playing well.
+Wir versorgen das Dorf mit Wasser. | We supply the village with water.
+Die Ärzte versorgen die Kranken. | The doctors care for the sick.
+Einst war hier ein Wald. | Once there was a forest here.
+Einst lebte ein König. | Once upon a time there lived a king.
+Er war einst sehr reich. | He was once very rich.
+Die Maus ist klein und grau. | The mouse is small and grey.
+Klick mit der Maus! | Click with the mouse!
+Irgendwer hat geklopft. | Somebody knocked.
+Hat irgendwer meine Brille gesehen? | Has somebody seen my glasses?
+Irgendwer muss es tun. | Somebody has to do it.
+Das ist sinnlos. | That's pointless.
+Es ist sinnlos zu warten. | It's pointless to wait.
+Ein sinnloser Streit! | A pointless argument!
+Der Applaus ist laut. | The applause is loud.
+Applaus für Alma! | A round of applause for Alma!
+Nach dem Lied gibt es Applaus. | After the song there's applause.
+Er beschwert sich über das Essen. | He complains about the food.
+Beschwer dich nicht! | Don't complain!
+Ich möchte mich beschweren. | I'd like to complain.
+Der Hund ist intelligent. | The dog is intelligent.
+Ein intelligenter Mann! | An intelligent man!
+Die ehemaligen Kollegen treffen sich. | The former colleagues meet.
+Im Osten ist es kalt. | It's cold in the east.
+Pit ist elf Jahre alt. | Pit is eleven years old.
+Wir sind elf Leute. | We are eleven people.
+Der Sand ist heiß. | The sand is hot.
+Was bedeutet dieser Begriff? | What does this term mean?
+Er arbeitet in Teilzeit. | He works part-time.
+Ich suche eine Stelle in Teilzeit. | I'm looking for a part-time job.
+Teilzeit ist besser für mich. | Part-time is better for me.
+Wir verschieben das Treffen. | We're postponing the meeting.
+Verschieb den Tisch ans Fenster! | Move the table to the window!
+Das Fest wird verschoben. | The party is postponed.
+Was ist das Motiv? | What is the motive?
+Das Motiv auf dem Bild ist schön. | The motif in the picture is beautiful.
+Er ist ein brutaler Mann. | He's a brutal man.
+Die Arbeit ist brutal hart. | The work is brutally hard.
+Die Vereinigten Staaten sind groß. | The United States is big.
+Die Länder sind vereinigt. | The countries are united.
+Wir sind vereinigt. | We are united.
+Er stiftet Geld für die Schule. | He donates money for the school.
+Die Familie stiftet ein Fenster. | The family donates a window.
+Bleib hier! Du musst hierbleiben. | Stay here! You have to stay here.
+Kann ich hierbleiben? | Can I stay here?
+Die Nation feiert. | The nation celebrates.
+Er spricht zur Nation. | He speaks to the nation.
+Bring das Buch zurück! | Bring the book back!
+Was nützt das? | What good is that?
+Das nützt uns viel. | That's of great use to us.
+Wo ist das Dokument? | Where's the document?
+Zum Frühstück esse ich Toast. | For breakfast I eat toast.
+Der Toast ist verbrannt. | The toast is burnt.
+Ein Toast auf Gustav! | A toast to Gustav!
+Musik ist seine Leidenschaft. | Music is his passion.
+Sie kocht mit Leidenschaft. | She cooks with passion.
+Er hat keine Leidenschaft. | He has no passion.
+Die Suppe ist heiß. | The soup is hot.
+Ich koche eine Suppe. | I'm cooking a soup.
+Meinetwegen! | Fine by me!
+Er arbeitet Vollzeit. | He works full-time.
+Ich suche eine Stelle in Vollzeit. | I'm looking for a full-time job.
+Vollzeit ist zu viel für mich. | Full-time is too much for me.
+Die Katze schleicht durch den Garten. | The cat creeps through the garden.
+Er schleicht aus dem Haus. | He sneaks out of the house.
+Schleich dich nicht weg! | Don't sneak away!
+Die Verhandlungen sind schwer. | The negotiations are difficult.
+Die Verhandlung dauert lange. | The negotiation takes a long time.
+Der Spieler ist verletzt. | The player is injured.
+Sie arbeitet halbtags. | She works half-days.
+Ich gehe halbtags zur Arbeit. | I go to work half-days.
+Halbtags ist genug. | Half-days is enough.
+Wir gehen den Plan noch einmal durch. | We go through the plan again.
+Das Pferd ist durchgegangen. | The horse bolted.
+Lass uns die Liste durchgehen. | Let's go through the list.
+Es ist Viertel nach acht. | It's quarter past eight.
+Wir wohnen im alten Viertel. | We live in the old quarter.
+Er verbreitet Gerüchte. | He spreads rumours.
+Das Feuer verbreitet sich schnell. | The fire spreads fast.
+Die Nachricht verbreitet sich. | The news is spreading.
+Er reist nach Afrika. | He's travelling to Africa.
+Sie kommt aus Afrika. | She comes from Africa.
+Zurück zur Basis! | Back to base!
+Die Basis ist stark. | The base is strong.
+Die Flamme brennt. | The flame is burning.
+Eine kleine Flamme. | A small flame.
+Sie ist eine alte Flamme von ihm. | She's an old flame of his.
+Das Schiff ist im Hafen. | The ship is in the harbour.
+Der Hafen ist groß. | The harbour is big.
+Was ist der Titel des Buches? | What's the title of the book?
+Der Titel ist lang. | The title is long.
+Kennst du die Legende? | Do you know the legend?
+Wir diskutieren über Politik. | We're discussing politics.
+Lass uns das diskutieren. | Let's discuss that.
+Sie diskutieren lange. | They discuss for a long time.
+Das war flott! | That was quick!
+Mach flott! | Get a move on!
+Das Fest findet am Samstag statt. | The party takes place on Saturday.
+Wo findet das Treffen statt? | Where does the meeting take place?
+Das Konzert hat nicht stattgefunden. | The concert didn't take place.
+Erhol dich gut! | Get some good rest!
+Ein winziger Hund! | A tiny dog!
+Check das mal! | Check that!
+Hast du es gecheckt? | Did you get it?
+Das ist totaler Schwachsinn! | That's total nonsense!
+So ein Schwachsinn! | Such nonsense!
+Wir essen italienisch. | We're eating Italian.
+Er spricht italienisch. | He speaks Italian.
+Das ist ein italienisches Restaurant. | That's an Italian restaurant.
+Er führt den Plan aus. | He carries out the plan.
+Ich führe den Hund aus. | I'm taking the dog out.
+Er führt sie zum Essen aus. | He takes her out to eat.
+Das Haus daneben ist alt. | The house next to it is old.
+Der Schuss ging daneben. | The shot missed.
+Er steht daneben. | He stands next to it.
+Der Jäger geht in den Wald. | The hunter goes into the forest.
+Er hat eine Gabe. | He has a gift.
+Sie hat die Gabe, Menschen zu helfen. | She has the gift of helping people.
+Das ist eine seltene Gabe. | That's a rare gift.
+Es gibt Milliarden Sterne. | There are billions of stars.
+Eine Milliarde Menschen. | A billion people.
+Wir müssen zusammenarbeiten. | We have to work together.
+Wir sehen uns am Dienstag. | See you on Tuesday.
+Er trifft sie heimlich. | He meets her secretly.
+Das ist ein heimlicher Plan. | That's a secret plan.
+Sie arbeitet im Studio. | She works in the studio.
+Er hat erneut angerufen. | He called again.
+Erneut kommt er zu spät. | Again he's late.
+Wir haben uns verabredet. | We've arranged to meet.
+Ich bin mit Anna verabredet. | I'm meeting Anna.
+Wir schließen das aus. | We rule that out.
+Das ist ausgeschlossen! | That's out of the question!
+Sie schließen ihn aus der Gruppe aus. | They exclude him from the group.
+Das Kleid ist rosa. | The dress is pink.
+Am liebsten liest Gustav alte Bücher. | Most of all Gustav likes reading old books.
+Heutzutage lesen Kinder weniger Bücher. | Nowadays children read fewer books.
+Die Steckdose in der Küche von Helga ist kaputt. | The socket in Helga's kitchen is broken.
+Mit dieser Methode lernt Alma schnell. | With this method Alma learns fast.
+Die Bücher unterliegen strengen Regeln. | The books are subject to strict rules.
+Die alten Geschichten langweilen Pit. | The old stories bore Pit.
+Gustav beherrscht seinen Ärger. | Gustav controls his anger.
+Bücherberg hat eine nationale Bibliothek. | Bücherberg has a national library.
+Im April fahren Theo und Alma nach Bücherberg. | In April Theo and Alma go to Bücherberg.
+Hör auf, so albern zu lachen, Pit! | Stop laughing so sillily, Pit!
+Lena interessiert sich für Wissenschaft. | Lena is interested in science.
+Alma lehnt den Kopf an die Schulter von Theo. | Alma leans her head on Theo's shoulder.
+Der ehemalige Lehrer von Theo wohnt in Bücherberg. | Theo's former teacher lives in Bücherberg.
+Bücherberg liegt im Osten des Landes. | Bücherberg is in the east of the country.
+Pit hat Sand in den Schuhen. | Pit has sand in his shoes.
+Die ganze Nation feiert den Sieg. | The whole nation celebrates the victory.
+Theo bringt das Buch in die Bibliothek zurück. | Theo brings the book back to the library.
+Das alte Dokument liegt in der Bibliothek. | The old document is in the library.
+Helga kocht eine Suppe für Gustav. | Helga cooks a soup for Gustav.
+Meinetwegen kann Pit noch eine Stunde spielen. | For all I care Pit can play for another hour.
+Meinetwegen, dann gehen wir eben. | Fine by me, then let's go.
+Jeder Spieler muss eine Karte nehmen. | Every player has to take a card.
+Gustav ist stets höflich zu den Gästen. | Gustav is always polite to the guests.
+Alma trägt stets eine Kette. | Alma always wears a necklace.
+Das Vertrauen ist die Basis einer Freundschaft. | Trust is the basis of a friendship.
+Die alte Uhr von Gustav tickt laut. | Gustav's old clock ticks loudly.
+Es gibt eine Legende über Bücherberg. | There's a legend about Bücherberg.
+Nach der Reise erholt sich Helga im Garten. | After the trip Helga relaxes in the garden.
+Alma hat eine winzige Katze. | Alma has a tiny cat.
+Der Jäger hat einen Wolf gesehen. | The hunter saw a wolf.
+Theo und Lena arbeiten gut zusammen. | Theo and Lena work well together.
+Am Dienstag ist die Bibliothek geschlossen. | On Tuesday the library is closed.
+Lena nimmt ein Lied im Studio auf. | Lena records a song in the studio.
+In dieser Höhe ist die Luft dünn. | At this height the air is thin.
+Gustav hat ein gutes Gedächtnis. | Gustav has a good memory.
+Mein Gedächtnis ist schlecht. | My memory is bad.
+Die Technik ist neu. | The technology is new.
+Das ist ein königliches Essen! | That's a royal meal!
+Der königliche Palast ist alt. | The royal palace is old.
+Beide Eltern sind berufstätig. | Both parents work.
+Ist Ihre Frau berufstätig? | Does your wife work?
+Erspar mir die Details! | Spare me the details!
+Das hat mir viel Arbeit erspart. | That saved me a lot of work.
+In Wirklichkeit ist er sehr nett. | In reality he's very nice.
+Die Wirklichkeit ist anders. | Reality is different.
+Das Schiff sinkt. | The ship is sinking.
+Die Preise sinken. | The prices are falling.
+Sie sprengen die alte Brücke. | They blow up the old bridge.
+Das ist eine originale Idee. | That's an original idea.
+Ich esse ein Sandwich. | I'm eating a sandwich.
+Das Sandwich ist mit Käse. | The sandwich has cheese in it.
+Er hat seine Kündigung bekommen. | He received his notice.
+Die Kündigung kam per Post. | The notice came by post.
+Quäl das Tier nicht! | Don't torment the animal!
+Bitte treten Sie ein! | Please come in!
+Der Fall ist eingetreten. | The case has occurred.
+Der Tiger schläft. | The tiger is sleeping.
+Die Arbeitslosigkeit sinkt. | Unemployment is falling.
+In der Not hilft er uns. | In times of need he helps us.
+Die Stellung ist gut. | The position is good.
+Er hat eine gute Stellung. | He has a good position.
+Das ist ein großes Unglück. | That's a great misfortune.
+Es gab ein Unglück im Tunnel. | There was an accident in the tunnel.
+Die Behörde ist geschlossen. | The authority's office is closed.
+Ich muss zur Behörde. | I have to go to the authorities.
+Er ist ein außergewöhnlicher Mann. | He's an extraordinary man.
+Seine Ehefrau ist Ärztin. | His wife is a doctor.
+Ich stelle fest, dass du recht hast. | I find that you're right.
+Der Arzt stellt fest, dass alles gut ist. | The doctor establishes that everything is fine.
+Wir haben einen Fehler festgestellt. | We found a mistake.
+Die Polizei stellt fest, wer es war. | The police establish who it was.
+Gustav stellt fest, dass das Buch fehlt. | Gustav finds that the book is missing.
+Ich bedanke mich bei dir. | I thank you.
+Bedank dich bei Oma! | Say thank you to Grandma!
+Der Abschied ist schwer. | The farewell is hard.
+Zum Abschied gibt es ein Fest. | There's a party as a farewell.
+Das Hirn ist ein Wunder. | The brain is a marvel.
+Wir sehen uns am Donnerstag. | See you on Thursday.
+Irgendwann kommt er. | At some point he'll come.
+Mein Neffe ist zehn Jahre alt. | My nephew is ten years old.
+Der Neffe von Gustav heißt Pit. | Gustav's nephew is called Pit.
+Der Diener bringt den Tee. | The servant brings the tea.
+Ich bin nicht dein Diener! | I'm not your servant!
+Das Essen ist köstlich! | The food is delicious!
+Was für ein köstlicher Kuchen! | What a delicious cake!
+Zeigen Sie mir Ihren Ausweis! | Show me your ID card!
+Ich habe meinen Ausweis vergessen. | I've forgotten my ID card.
+Ich mache viel Sport. | I do a lot of sport.
+Sport ist gesund. | Sport is healthy.
+Sein Einkommen ist gering. | His income is low.
+Wie hoch ist Ihr Einkommen? | How high is your income?
+Ich zahle Geld auf mein Konto ein. | I pay money into my account.
+Wo kann ich Geld einzahlen? | Where can I deposit money?
+Er wohnt nebenan. | He lives next door.
+Die Leute von nebenan sind laut. | The people next door are loud.
+Die Arbeiter haben Hunger. | The workers are hungry.
+Sie trägt ein Kostüm. | She's wearing a costume.
+Das Kostüm ist toll. | The costume is great.
+Hup nicht so laut! | Don't honk so loudly!
+Das Auto hupt. | The car honks.
+Zieh die Schuhe ab! | Pull the shoes off!
+Er zieht die Kosten vom Lohn ab. | He deducts the costs from the wage.
+Ich bemühe mich sehr. | I try very hard.
+Bemüh dich nicht! | Don't trouble yourself!
+Auf dem Schrank liegt Staub. | There's dust on the cupboard.
+Das Fahrzeug ist kaputt. | The vehicle is broken.
+Dein Fahrzeug steht falsch. | Your vehicle is parked wrongly.
+Ich brauche kein Mitleid. | I don't need pity.
+Die Last ist schwer. | The load is heavy.
+Die Korrektur ist fertig. | The correction is finished.
+Danke für die Korrektur! | Thanks for the correction!
+Das ist unsere Abmachung. | That's our deal.
+Auf der Kirche ist ein Kreuz. | There's a cross on the church.
+Mach ein Kreuz hier! | Put a cross here!
+Übung macht den Meister. | Practice makes perfect.
+Wir ermitteln in dem Fall. | We're investigating the case.
+Ich habe ein Girokonto. | I have a current account.
+Er knackt das Schloss. | He cracks the lock.
+Wir knacken den Code. | We crack the code.
+Es geht voran! | Things are moving forward!
+Er manipuliert alle. | He manipulates everyone.
+Das Spiel war manipuliert. | The game was rigged.
+Ein Kilo Käse, bitte. | A kilo of cheese, please.
+Er arbeitet für eine Organisation. | He works for an organisation.
+Das verdanke ich meiner Mutter. | I owe that to my mother.
+Wir sprechen nicht über den Vorfall. | We don't talk about the incident.
+Ich brauche eine Versicherung. | I need insurance.
+Die Versicherung zahlt nicht. | The insurance doesn't pay.
+Das ist ein technisches Problem. | That's a technical problem.
+Er ist technisch sehr gut. | He's very good technically.
+Es gibt keinen Widerstand. | There's no resistance.
+Leiste keinen Widerstand! | Don't resist!
+Schließ den Computer an! | Connect the computer!
+Darf ich mich anschließen? | May I join you?
+Sie engagiert sich für Kinder. | She gets involved for children.
+Neue Technologie hilft uns. | New technology helps us.
+Die Gemeinde hilft. | The municipality helps.
+Der Pfarrer kennt alle. | The vicar knows everyone.
+Das Hotel kostet hundert Euro plus Frühstück. | The hotel costs a hundred euros plus breakfast.
+Der Bauer schert die Schafe. | The farmer shears the sheep.
+Scher dich weg! | Get lost!
+Die Rückkehr war schön. | The return was nice.
+Er ist britisch. | He's British.
+Das ist britischer Humor. | That's British humour.
+Die Zahlung kommt spät. | The payment is late.
+Er hört nicht auf die Warnung. | He doesn't heed the warning.
+Rechne das aus! | Work that out!
+Die Frist ist zu kurz. | The deadline is too short.
+Meine Kindheit war schön. | My childhood was beautiful.
+In meiner Kindheit wohnten wir hier. | In my childhood we lived here.
+Das ist völlig unverständlich. | That's completely incomprehensible.
+Seine Worte sind unverständlich. | His words are incomprehensible.
+Spätestens um acht bin ich da. | I'll be there at eight at the latest.
+Komm spätestens morgen! | Come tomorrow at the latest!
+Was ist ihr zugestoßen? | What happened to her?
+Was enthält das Paket? | What does the parcel contain?
+Daheim ist es am schönsten. | It's nicest at home.
+Bist du daheim? | Are you at home?
+Er ist auf der höchsten Stufe. | He's at the highest level.
+Du verdirbst mir den Spaß! | You're spoiling my fun!
+Der Fisch ist verdorben. | The fish has gone off.
+Wir servieren das Essen. | We serve the food.
+Das Frühstück wird um acht serviert. | Breakfast is served at eight.
+Ich gehe ungern zum Arzt. | I don't like going to the doctor.
+Er hilft nur ungern. | He only helps reluctantly.
+Wir essen japanisch. | We're eating Japanese.
+Geh zurück! | Go back!
+Die Preise gehen zurück. | Prices are going down.
+Wir vertreiben die Vögel. | We drive away the birds.
+Guten Appetit! | Enjoy your meal!
+Ich habe keinen Appetit. | I have no appetite.
+Er beeinflusst seine Freunde. | He influences his friends.
+Das beeinflusst das Ergebnis. | That influences the result.
+Er hat gute Laune. | He's in a good mood.
+Wir müssen das verbessern. | We have to improve that.
+Mein Deutsch hat sich verbessert. | My German has improved.
+Ich fahre mit dem Fahrrad. | I ride my bike.
+Das Fahrrad ist neu. | The bicycle is new.
+Er hat einen guten Abschluss. | He has a good degree.
+Zum Abschluss singen wir. | To conclude we sing.
+Ich löse das Rätsel. | I solve the riddle.
+Sei nicht so faul! | Don't be so lazy!
+Der Apfel ist faul. | The apple is rotten.
+Ich wünschte, ich wäre unsichtbar. | I wish I were invisible.
+Ich habe den Fehler übersehen. | I overlooked the mistake.
+Das kann man nicht übersehen. | You can't overlook that.
+Er steht am Rand. | He stands at the edge.
+Der Rand ist gefährlich. | The edge is dangerous.
+Der Roboter putzt. | The robot cleans.
+Er ist wie ein Roboter. | He's like a robot.
+Ist das vollständig? | Is that complete?
+Wähl eine Farbe aus! | Select a colour!
+Sie wählt ein Kleid aus. | She selects a dress.
+Hast du schon ausgewählt? | Have you selected yet?
+Das Zelt ist klein. | The tent is small.
+Oh, ich habe mich versehen. | Oh, I made a mistake.
+Die Aufnahme ist gut. | The recording is good.
+Die Aufnahme ins Krankenhaus war schnell. | The admission to hospital was quick.
+Die Katastrophe war schlimm. | The disaster was bad.
+Setz dich hin! | Sit down!
+Seine Frau ist verstorben. | His wife has died.
+Der verstorbene König. | The late king.
+Der Manager kommt heute. | The manager is coming today.
+Er ist Manager in einer Firma. | He's a manager at a company.
+Das Schaf ist weiß. | The sheep is white.
+Die Schafe sind auf dem Berg. | The sheep are on the mountain.
+Er zieht sich zurück. | He withdraws.
+Zieh deine Hand zurück! | Pull your hand back!
+Die Armee zieht sich zurück. | The army is withdrawing.
+Sie hat die Klage zurückgezogen. | She withdrew the lawsuit.
+Ich denke mir eine Geschichte aus. | I'm thinking up a story.
+Was hast du dir ausgedacht? | What have you come up with?
+Er denkt sich immer etwas aus. | He always thinks something up.
+Denk dir etwas aus! | Think something up!
+Ich bin mit Anna befreundet. | I'm friends with Anna.
+Der Blitz schlägt ein. | Lightning strikes.
+Ein Blitz am Himmel! | A flash of lightning in the sky!
+Der Ausweis ist noch gültig. | The ID card is still valid.
+Das Ticket ist nicht gültig. | The ticket isn't valid.
+Ist der Platz besetzt? | Is this seat taken?
+Die Toilette ist besetzt. | The toilet is occupied.
+Die Belohnung ist hoch. | The reward is high.
+Er bekommt eine Belohnung. | He gets a reward.
+Der Chinese kocht gut. | The Chinese man cooks well.
+Die Garage ist voll. | The garage is full.
+Er ist geschäftlich in Berlin. | He's in Berlin on business.
+Ich reise geschäftlich. | I'm travelling on business.
+Wo ist mein Gepäck? | Where's my luggage?
+Das Gepäck ist schwer. | The luggage is heavy.
+Er erstickt fast. | He's almost choking.
+Ich ersticke hier! | I'm suffocating here!
+Er erteilt mir die Erlaubnis. | He gives me permission.
+Wer erteilt die Antwort? | Who gives the answer?
+Das ist der fünfte Tag. | This is the fifth day.
+Er wohnt im fünften Stock. | He lives on the fifth floor.
+Wo bekomme ich Auskunft? | Where do I get information?
+Ich gehe zur Uni. | I go to uni.
+Die Uni ist groß. | The uni is big.
+Scheinbar ist er krank. | Seemingly he's ill.
+Rase nicht so! | Don't speed like that!
+Die Jugend von heute! | The youth of today!
+Das Benzin ist teuer. | Petrol is expensive.
+Wir brauchen Benzin. | We need petrol.
+Leg nicht auf! | Don't hang up!
+Er hat einfach aufgelegt. | He just hung up.
+Sie legt den Hörer auf. | She hangs up the receiver.
+Ich lege jetzt auf. | I'm hanging up now.
+Leg dich hin! | Lie down!
+Sie spielt Flügel. | She plays the grand piano.
+Er zittert vor Angst. | He's trembling with fear.
+Das ist ein Symbol. | That's a symbol.
+Die Taube ist ein Symbol für Frieden. | The dove is a symbol of peace.
+Er hat eine gute Einstellung. | He has a good attitude.
+Ändere die Einstellung! | Change the setting!
+Wir segeln auf dem See. | We sail on the lake.
+Er segelt gern. | He likes sailing.
+Die Bibel ist alt. | The Bible is old.
+Niemand kennt die Ursache für den Streit zwischen Ole und Leo. | Nobody knows the cause of the argument between Ole and Leo.
+Lena ist Jungfrau, Theo ist Löwe. | Lena is a Virgo, Theo is a Leo.
+Theo und Gustav arbeiten an einem Buch zusammen. | Theo and Gustav are working together on a book.
+Die Höhe der Miete in Bücherberg ist normal. | The level of rent in Bücherberg is normal.
+Die Mutter von Alma ist nicht berufstätig. | Alma's mother doesn't work.
+Erspar Alma die traurige Nachricht! | Spare Alma the sad news!
+Die Katze von Helga sitzt im Käfig. | Helga's cat sits in the cage.
+Das Buch in der Bibliothek ist ein Original. Es ist original. | The book in the library is an original. It's original.
+Alma macht für Theo ein Sandwich mit Käse. | Alma makes Theo a cheese sandwich.
+Der Gedanke an Lena quält Theo. | The thought of Lena torments Theo.
+Gustav tritt ohne zu klopfen ein. | Gustav enters without knocking.
+Die Stimme von Lena ist außergewöhnlich schön. | Lena's voice is extraordinarily beautiful.
+Die Ehefrau von Gustav heißt Helga. | Gustav's wife is called Helga.
+Gustav liebt seine Ehefrau sehr. | Gustav loves his wife very much.
+Mit dem Hirn von Alma kann sie alles lernen. | With Alma's brains she can learn anything.
+Irgendjemand hat irgendwas gesagt. | Somebody said something.
+Gibt es irgendeinen Grund dafür? | Is there any reason for that?
+Der alte Diener von Gustav heißt Emil. | Gustav's old servant is called Emil.
+Die Überweisung an Gustav ist unterwegs. | The transfer to Gustav is on its way.
+Hast du die Überweisung schon gemacht, Theo? | Have you made the transfer yet, Theo?
+Alma hat Mitleid mit dem kranken Hund. | Alma feels pity for the sick dog.
+Die Korrektur von Gustav ist sehr genau. | Gustav's correction is very precise.
+Theo hält sich an die Abmachung mit Lena. | Theo keeps to the agreement with Lena.
+Für die Übung braucht Alma zehn Minuten. | Alma needs ten minutes for the exercise.
+Der Sarg von Gustav ist aus dunklem Holz. | Gustav's coffin is made of dark wood.
+Der Bruder von Leo ist beim Militär. | Leo's brother is in the military.
+Das Militär hilft nach dem Sturm in Bücherberg. | The military helps in Bücherberg after the storm.
+Die Polizei ermittelt gegen Ole. | The police are investigating Ole.
+Theo eröffnet ein Girokonto bei der Bank. | Theo opens a current account at the bank.
+Die Bank zahlt kaum Zinsen. | The bank pays hardly any interest.
+Mit dem Bau geht es gut voran. | The building work is progressing well.
+Alma geht voran, und alle folgen ihr. | Alma goes ahead and everyone follows her.
+Helga arbeitet für eine Organisation in Bücherberg. | Helga works for an organisation in Bücherberg.
+Gustav ist ein Experte für alte Bücher. | Gustav is an expert on old books.
+Theo verdankt Gustav seine Arbeit. | Theo owes his job to Gustav.
+Nach dem Vorfall in der Bibliothek ist Gustav vorsichtig. | After the incident in the library Gustav is careful.
+Der Zug steht wegen eines technischen Problems. | The train is stopped because of a technical problem.
+Alma lernt ein Gedicht für die Schule. | Alma is learning a poem for school.
+Gustav schreibt Gedichte über Bücherberg. | Gustav writes poems about Bücherberg.
+Im Kühlschrank von Theo ist nur Käse. | There's only cheese in Theo's fridge.
+Alma holt die Milch aus dem Kühlschrank. | Alma gets the milk out of the fridge.
+Darf ich mich euch anschließen, Theo? | May I join you, Theo?
+Theo hat schon die dritte Mahnung bekommen. | Theo has already received the third reminder.
+Die Mahnung von der Bibliothek ist für Pit. | The reminder from the library is for Pit.
+Die Technologie in der Bibliothek ist modern. | The technology in the library is modern.
+Die Gemeinde Bücherberg hat tausend Leute. | The municipality of Bücherberg has a thousand people.
+Der Pfarrer von Bücherberg liebt Bücher. | The vicar of Bücherberg loves books.
+Drei plus vier ist sieben. | Three plus four is seven.
+Gustav schert die Schafe im Mai. | Gustav shears the sheep in May.
+Nach seiner Rückkehr aus Afrika war Theo müde. | After his return from Africa Theo was tired.
+Der britische Gast spricht kein Deutsch. | The British guest speaks no German.
+Die Zahlung an Gustav kommt am Montag. | The payment to Gustav comes on Monday.
+Gustav hat Theo eine Warnung gegeben. | Gustav gave Theo a warning.
+Alma rechnet aus, wie viel das Fest kostet. | Alma works out how much the party costs.
+Die Frist für den Antrag ist Freitag. | The deadline for the application is Friday.
+Hoffentlich ist Pit nichts zugestoßen. | Hopefully nothing has happened to Pit.
+Das Buch enthält viele Bilder. | The book contains many pictures.
+Die erste Stufe der Treppe ist kaputt. | The first step of the stairs is broken.
+Pit geht ungern in die Schule. | Pit doesn't like going to school.
+Gustav kocht heute japanisch für Helga. | Gustav is cooking Japanese food for Helga today.
+Erstens ist es spät, zweitens bin ich müde. | Firstly it's late, secondly I'm tired.
+Erstens muss Pit essen, dann darf er spielen. | First Pit has to eat, then he can play.
+Pit hat immer großen Appetit. | Pit always has a big appetite.
+Theo fährt mit dem Fahrrad zur Bibliothek. | Theo cycles to the library.
+Alma schickt Theo eine SMS. | Alma sends Theo a text.
+Die SMS von Lena war kurz. | Lena's text was short.
+Für Gustav ist das Buch ein Rätsel. | For Gustav the book is a puzzle.
+Der Fluss bei Bücherberg ist sehr breit. | The river near Bücherberg is very wide.
+Der Geist im Buch ist unsichtbar. | The ghost in the book is invisible.
+Kürzlich hat Gustav ein altes Buch gefunden. | Recently Gustav found an old book.
+Kürzlich ist Lena nach Bücherberg gezogen. | Lena moved to Bücherberg recently.
+Gustav hat das Schild übersehen. | Gustav overlooked the sign.
+Die Liste von Alma ist vollständig. | Alma's list is complete.
+Theo und Pit schlafen im Zelt im Garten. | Theo and Pit sleep in the tent in the garden.
+Jedes Zimmer ist mit einem Bett versehen. | Every room is provided with a bed.
+Die Aufnahme von Lena im Studio ist fertig. | Lena's recording in the studio is finished.
+Das Fest war eine Katastrophe. | The party was a disaster.
+Gustav setzt sich hin und liest. | Gustav sits down and reads.
+Die Lieferung der Bücher kommt am Montag. | The delivery of the books comes on Monday.
+Theo zieht sich in sein Zimmer zurück. | Theo withdraws to his room.
+Pit isst die ganze Schokolade allein. | Pit eats all the chocolate by himself.
+Alma hat Theo Schokolade geschenkt. | Alma gave Theo chocolate.
+Theo ist mit Gustav befreundet. | Theo is friends with Gustav.
+Der Blitz hat den Baum getroffen. | The lightning hit the tree.
+Gustav zittert am ganzen Leib vor Kälte. | Gustav is shaking all over with cold.
+Der Leib ist schwach. | The body is weak.
+Alle Tische im Café sind besetzt. | All the tables in the café are taken.
+Die Leitung von Gustav ist besetzt. | Gustav's line is busy.
+Der Chinese aus Bücherberg kocht für alle. | The Chinese man from Bücherberg cooks for everyone.
+Gustav repariert das Auto in der Garage. | Gustav repairs the car in the garage.
+Das Gepäck von Lena ist noch am Flughafen. | Lena's luggage is still at the airport.
+Das Hotel in Bücherberg hat keinen Pool. | The hotel in Bücherberg has no pool.
+Pit springt in den Pool. | Pit jumps into the pool.
+Die Auskunft am Bahnhof hilft Theo. | The information desk at the station helps Theo.
+Pit macht seine Hausaufgabe nie. | Pit never does his homework.
+Alma macht ihre Hausaufgabe mit Theo. | Alma does her homework with Theo.
+Lena studiert an der Uni in Bücherberg. | Lena studies at the uni in Bücherberg.
+Gustav ist im Dorf sehr beliebt. | Gustav is very popular in the village.
+Scheinbar hat Pit keine Lust. | Seemingly Pit doesn't feel like it.
+Theo rast mit dem Auto nach Hause. | Theo races home in the car.
+Theo legt den Hörer auf und lacht. | Theo hangs up the phone and laughs.
+Der Vogel von Alma hat einen weißen Flügel. | Alma's bird has a white wing.
+Die Beratung bei der Bank war gut. | The advice at the bank was good.
+Pit lässt den Teller fallen. | Pit drops the plate.
+Gustav segelt jeden Sommer. | Gustav sails every summer.
+In der Bibliothek liegt eine alte Bibel. | There's an old Bible in the library.
+Der Reporter fragt Gustav nach dem Buch. | The reporter asks Gustav about the book.
+Der Reporter von der Zeitung ist da. | The reporter from the newspaper is here.
+Die Wolken sind dunkel. | The clouds are dark.
+Ich halte das nicht mehr aus! | I can't stand it any more!
+Wie hältst du das aus? | How do you stand it?
+Alma hält die Schmerzen aus. | Alma bears the pain.
+Gustav hat es lange ausgehalten. | Gustav endured it for a long time.
+Halt durch! Du hältst es aus! | Hang on! You can stand it!
+Die Wohnung ist sehr gemütlich. | The flat is very cosy.
+Mach es dir gemütlich! | Make yourself comfortable!
+Die Universität ist alt. | The university is old.
+Er studiert an der Universität. | He studies at the university.
+Innen ist das Haus schön. | Inside the house is nice.
+Das Brot ist innen weich. | The bread is soft inside.
+Welche Anrede benutze ich? | Which form of address do I use?
+In unserer Familie ist das Tradition. | In our family that's a tradition.
+Weswegen weinst du? | Why are you crying?
+Im Hintergrund ist Musik. | There's music in the background.
+Der Hintergrund des Bildes ist blau. | The background of the picture is blue.
+Der Zug trifft um acht ein. | The train arrives at eight.
+Die Gäste treffen ein. | The guests are arriving.
+Wann trifft er ein? | When will he arrive?
+Er verstößt gegen die Regeln. | He violates the rules.
+Sie haben ihn verstoßen. | They cast him out.
+Der Diamant ist wertvoll. | The diamond is valuable.
+Die Krankheit wird übertragen. | The disease is transmitted.
+Der Bär lebt im Wald. | The bear lives in the forest.
+Der Bär hat Hunger. | The bear is hungry.
+Häng den Mantel an den Haken! | Hang the coat on the hook!
+Wir campen am See. | We're camping by the lake.
+Im Sommer campen wir. | In summer we camp.
+Brems! | Brake!
+Aus welchem Material ist das? | What material is that made of?
+Krass, wie schnell du bist! | Awesome how fast you are!
+Das Haus ist sein Erbe. | The house is his inheritance.
+Das Erbe der Familie ist groß. | The family's heritage is great.
+Wir wandern in den Bergen. | We hike in the mountains.
+Er veröffentlicht ein Buch. | He publishes a book.
+Das Buch wurde veröffentlicht. | The book was published.
+Schreiben Sie hier Ihren Familiennamen. | Write your surname here.
+Was ist Ihr Familienstand? | What is your marital status?
+Familienstand: ledig. | Marital status: single.
+Wo ist mein Werkzeug? | Where are my tools?
+Er braucht das richtige Werkzeug. | He needs the right tool.
+Das ist womöglich falsch. | That's possibly wrong.
+Wir kehren um! | We're turning back!
+Kehr um, es ist zu gefährlich! | Turn back, it's too dangerous!
+Meine Cousine wohnt in Berlin. | My cousin lives in Berlin.
+Die Cousine von Alma ist nett. | Alma's cousin is nice.
+Er ist in einer schweren Phase. | He's going through a hard phase.
+Die Sitzung beginnt um zehn. | The meeting begins at ten.
+Die Führung durch das Schloss dauert eine Stunde. | The guided tour of the castle lasts an hour.
+Wer hat die Führung? | Who has the lead?
+Er hat eine gute Note. | He has a good grade.
+Sie spielt jede Note richtig. | She plays every note correctly.
+Der Besucher wartet. | The visitor is waiting.
+Viele Besucher kommen. | Many visitors come.
+Das Kind klettert auf den Baum. | The child climbs the tree.
+Wir klettern auf den Berg. | We climb the mountain.
+Der Apfel ist rot. | The apple is red.
+Er bevorzugt das Auto. | He prefers the car.
+Das Feuer löscht alles aus. | The fire wipes out everything.
+Sie wurden ausgelöscht. | They were wiped out.
+Richte ihm Grüße aus! | Give him my regards!
+Der Lärm ist schlimm. | The noise is bad.
+Mach nicht so viel Lärm! | Don't make so much noise!
+Das ist eine unwichtige Frage. | That's an unimportant question.
+Der Fisch ist im Netz. | The fish is in the net.
+Das Netz funktioniert nicht. | The network isn't working.
+Wir fahren nach Spanien. | We're going to Spain.
+Spanien ist schön. | Spain is beautiful.
+Er hat Humor. | He has a sense of humour.
+Wir brechen die Reise ab. | We're breaking off the trip.
+Er bricht das Gespräch ab. | He breaks off the conversation.
+Brich das nicht ab! | Don't break that off!
+Wir ziehen das durch! | We'll see it through!
+Die Aussicht ist toll. | The view is great.
+Ich mache die Wäsche. | I'm doing the laundry.
+Die Glocke läutet. | The bell rings.
+Die Glocke ist alt. | The bell is old.
+Das ist ein Prinzip. | That's a principle.
+Er gewährt mir Hilfe. | He grants me help.
+Der König gewährt ihm einen Wunsch. | The king grants him a wish.
+Meine Stiefel sind nass. | My boots are wet.
+Zieh die Stiefel an! | Put your boots on!
+Korrigiere den Fehler! | Correct the mistake!
+Der Lehrer korrigiert die Arbeit. | The teacher corrects the work.
+Der Flur ist lang. | The hallway is long.
+Das ist ein alter Spruch. | That's an old saying.
+Er hat immer einen Spruch. | He always has a saying.
+Die Kultur ist wichtig. | Culture is important.
+Wir lernen eine neue Kultur. | We're learning a new culture.
+Begeben Sie sich zum Ausgang. | Proceed to the exit.
+Er begibt sich in Gefahr. | He puts himself in danger.
+Das Spielzeug ist kaputt. | The toy is broken.
+Räum dein Spielzeug auf! | Tidy up your toys!
+Er hat die Krankheit überstanden. | He got through the illness.
+Mein Wohnort ist Bücherberg. | My place of residence is Bücherberg.
+Das dauert höchstens eine Stunde. | That takes an hour at most.
+Ich habe höchstens zehn Euro. | I have ten euros at most.
+Viele Leute, darunter auch Kinder. | Many people, among them children.
+Er zögert lange. | He hesitates for a long time.
+Das Schiff hat eine große Ladung. | The ship has a big cargo.
+Das hängt vom Wetter ab. | That depends on the weather.
+Wir hängen im Park ab. | We hang out in the park.
+Wir stellen ein Zelt auf. | We set up a tent.
+Er stellt einen Plan auf. | He draws up a plan.
+Sie stellen Stühle auf. | They set up chairs.
+Stell die Flaschen auf den Tisch auf. | Set the bottles up on the table.
+Er brüstet sich mit seinem Auto. | He boasts about his car.
+Brüste dich nicht! | Don't boast!
+Der Soldat ist verwundet. | The soldier is wounded.
+Er ist schwer verwundet. | He is badly wounded.
+Der Hund spürt ihn auf. | The dog tracks him down.
+Die Polizei hat ihn aufgespürt. | The police tracked him down.
+Ich habe die Postleitzahl vergessen. | I've forgotten the postcode.
+Ein Hubschrauber fliegt über das Dorf. | A helicopter flies over the village.
+Erstmal essen wir. | First of all we'll eat.
+Erstmal muss ich schlafen. | First of all I need to sleep.
+Das Objekt ist alt. | The object is old.
+Wie ist die Vorwahl? | What's the dialling code?
+Die Vorwahl für Berlin ist null drei null. | The dialling code for Berlin is zero three zero.
+Das Öl ist teuer. | The oil is expensive.
+Wir kochen mit Öl. | We cook with oil.
+Wir gehen auf den Hügel. | We go up the hill.
+Lasst ihn frei! | Let him go!
+Sie lassen die Geiseln frei. | They release the hostages.
+Er wurde freigelassen. | He was released.
+Wir lassen den Vogel frei. | We set the bird free.
+Die Sekretärin ist nett. | The secretary is nice.
+Frag die Sekretärin! | Ask the secretary!
+Rauchen ist schlecht für die Lunge. | Smoking is bad for the lungs.
+Wir verklagen ihn. | We're suing him.
+Sie verklagt die Firma. | She's suing the company.
+Du bist nutzlos! | You're useless!
+Er kramt in seiner Tasche. | He rummages in his bag.
+Das Amt ist geschlossen. | The office is closed.
+Die Leute verhungern. | The people are starving.
+Zunächst war alles gut. | At first everything was fine.
+Zunächst müssen wir essen. | First we have to eat.
+Ich habe keinerlei Interesse. | I have no interest whatsoever.
+Es gibt keinerlei Problem. | There's no problem whatsoever.
+Wir warten ab. | We'll wait and see.
+Wart's ab! | Wait and see!
+Das ist eine Herausforderung. | That's a challenge.
+Ich liebe Herausforderungen. | I love challenges.
+Das werte ich als Erfolg. | I rate that as a success.
+Das ist unhöflich. | That's rude.
+Sei nicht unhöflich! | Don't be rude!
+Wo ist mein Mobiltelefon? | Where's my mobile phone?
+Das Mobiltelefon ist neu. | The mobile phone is new.
+Gib mir das Rezept! | Give me the recipe!
+Der Arzt gibt mir ein Rezept. | The doctor gives me a prescription.
+Was hast du angerichtet? | What have you done?
+Sie richtet das Essen an. | She arranges the food.
+Die Schicht dauert acht Stunden. | The shift lasts eight hours.
+Beunruhige dich nicht! | Don't worry!
+Die Jungfrau in der Geschichte von Gustav heißt Alma. | The maiden in Gustav's story is called Alma.
+Der Russe aus der Bibliothek spricht gut Deutsch. | The Russian from the library speaks good German.
+Gustav gestattet den Kindern, im Garten zu spielen. | Gustav allows the children to play in the garden.
+Alma und Lena wollen im Sommer zusammenarbeiten. | Alma and Lena want to work together in the summer.
+Die Soldaten haben die Brücke bei Bücherberg gesprengt. | The soldiers blew up the bridge near Bücherberg.
+Hör auf, die Katze zu quälen, Pit! | Stop tormenting the cat, Pit!
+Wegen der Arbeitslosigkeit ziehen viele Leute weg. | Because of unemployment many people move away.
+Die Behörde in Bücherberg ist sehr langsam. | The authority in Bücherberg is very slow.
+Gibt es irgendeine Lösung, Gustav? | Is there any solution, Gustav?
+Irgendwie ist Pit immer zu spät. | Somehow Pit is always late.
+Theo hat kein Benzin mehr im Auto. | Theo has no petrol left in the car.
+Gustav liest ein Buch über die Revolution. | Gustav reads a book about the revolution.
+Die Revolution kam aus dem Volk. | The revolution came from the people.
+Helga stellt eine Kerze ins Fenster. | Helga puts a candle in the window.
+Im Brief an Gustav ist die Anrede „Lieber Gustav“. | In the letter to Gustav the greeting is "Dear Gustav".
+Pit will später Clown werden. | Pit wants to be a clown later.
+Das Fest im Mai ist eine Tradition in Bücherberg. | The party in May is a tradition in Bücherberg.
+Weswegen hat Gustav die Bibliothek geschlossen? | Why did Gustav close the library?
+Die Bibliothek von Bücherberg ist gewaltig. | The library of Bücherberg is enormous.
+Der Sturm hat gewaltige Schäden angerichtet. | The storm caused enormous damage.
+Helga trägt einen kleinen Diamanten. | Helga wears a small diamond.
+Das Konzert von Lena wird im Radio übertragen. | Lena's concert is broadcast on the radio.
+Die Sache hat einen Haken, Theo. | There's a catch, Theo.
+Theo und Pit campen am Fluss. | Theo and Pit camp by the river.
+Gustav bremst vor der Kreuzung. | Gustav brakes before the crossroads.
+Alma bezeichnet Gustav als ihren besten Freund. | Alma calls Gustav her best friend.
+Wie bezeichnet man das auf Deutsch, Theo? | What do you call that in German, Theo?
+Gustav kauft Material für das neue Dach. | Gustav buys material for the new roof.
+Das neue Auto von Theo ist krass. | Theo's new car is awesome.
+Die Bibliothek ist das Erbe von Gustav. | The library is Gustav's legacy.
+Am Wochenende wandern Alma und Theo. | At the weekend Alma and Theo go hiking.
+Das Land von Gustav liegt seit Jahren brach. | Gustav's land has been lying fallow for years.
+Der Familienname von Alma ist Weber. | Alma's surname is Weber.
+Gustav leiht Theo sein Werkzeug. | Gustav lends Theo his tools.
+Womöglich ist Pit schon zu Hause. | Possibly Pit is already at home.
+Alma ist in einer schwierigen Phase. | Alma is going through a difficult phase.
+Pit isst jeden Tag einen Apfel. | Pit eats an apple every day.
+Gustav bevorzugt alte Bücher. | Gustav prefers old books.
+Wovor hat Alma Angst? | What is Alma afraid of?
+Wovor warnst du uns, Gustav? | What are you warning us about, Gustav?
+Kannst du Gustav etwas ausrichten? | Can you pass a message on to Gustav?
+Das Wasser tropft vom Dach. | The water is dripping from the roof.
+Für Pit ist Schule unwichtig. | For Pit school is unimportant.
+Gustav fängt Fische mit dem Netz. | Gustav catches fish with the net.
+Die Aktion der Kinder hilft dem Dorf. | The children's campaign helps the village.
+Die Aktion beginnt am Montag. | The campaign starts on Monday.
+Pit wirft das Papier einfach weg. | Pit just throws the paper away.
+Theo bricht das Gespräch plötzlich ab. | Theo suddenly breaks off the conversation.
+Gustav schreibt das Protokoll der Sitzung. | Gustav writes the minutes of the meeting.
+Im Protokoll steht der Name von Theo. | Theo's name is in the minutes.
+Von der Bibliothek hat man eine schöne Aussicht. | From the library you have a beautiful view.
+Die Glocke der Kirche läutet um zwölf. | The church bell rings at twelve.
+Aus Prinzip zahlt Gustav immer bar. | On principle Gustav always pays cash.
+Die Schuhe von Pit liegen im Flur. | Pit's shoes are lying in the hallway.
+Gustav kennt jeden alten Spruch. | Gustav knows every old saying.
+Gustav hat den Winter gut überstanden. | Gustav got through the winter well.
+Der Wohnort von Lena ist jetzt Bücherberg. | Lena's place of residence is now Bücherberg.
+Gustav liest höchstens eine Stunde am Tag. | Gustav reads at most an hour a day.
+Unter dem Bett ist eine Kiste, darunter liegt ein Buch. | There's a box under the bed; under it lies a book.
+Alma zögert nicht und springt ins Wasser. | Alma doesn't hesitate and jumps into the water.
+Das Schiff bringt eine Ladung Bücher nach Bücherberg. | The ship brings a load of books to Bücherberg.
+Ob wir fahren, hängt von Gustav ab. | Whether we go depends on Gustav.
+Ole brüstet sich mit seinem Geld. | Ole boasts about his money.
+Der verwundete Soldat liegt im Krankenhaus. | The wounded soldier is in hospital.
+Die Postleitzahl von Bücherberg ist neu. | Bücherberg's postcode is new.
+Ein Hubschrauber bringt Gustav ins Krankenhaus. | A helicopter takes Gustav to hospital.
+Das Objekt im Museum ist sehr alt. | The object in the museum is very old.
+Hinter dem Hügel liegt Bücherberg. | Bücherberg lies behind the hill.
+Die körperliche Arbeit macht Gustav müde. | The physical work makes Gustav tired.
+Die neue Rufnummer von Theo ist lang. | Theo's new phone number is long.
+Ich habe die Rufnummer von Alma verloren. | I've lost Alma's phone number.
+Es gibt keine Anzeichen für einen Einbruch. | There are no signs of a break-in.
+Das erste Anzeichen war ein Husten. | The first sign was a cough.
+Der Arzt hört die Lunge von Gustav ab. | The doctor listens to Gustav's lungs.
+Ohne Benzin ist das Auto nutzlos. | Without petrol the car is useless.
+Pit kramt in der Kiste nach seinem Ball. | Pit rummages in the box for his ball.
+Gustav muss morgen zum Amt. | Gustav has to go to the office tomorrow.
+Im Winter verhungern viele Vögel. | In winter many birds starve.
+Wir warten ab, was Gustav sagt. | We'll wait and see what Gustav says.
+Das neue Buch ist eine Herausforderung für Alma. | The new book is a challenge for Alma.
+Je länger Pit wartet, umso nervöser wird er. | The longer Pit waits, the more nervous he gets.
+Umso schöner, dass Lena kommt! | All the nicer that Lena is coming!
+Theo spricht auf den Anrufbeantworter von Gustav. | Theo speaks on Gustav's answering machine.
+Der Anrufbeantworter von Helga ist voll. | Helga's answering machine is full.
+Die Lehrerin wertet die Arbeit von Alma als gut. | The teacher rates Alma's work as good.
+Wie wertet Gustav das Ergebnis? | How does Gustav rate the result?
+Es ist unhöflich, nicht zu grüßen, Pit. | It's rude not to say hello, Pit.
+Theo fährt mit dem Motorrad nach Bücherberg. | Theo rides his motorbike to Bücherberg.
+Das Motorrad von Theo ist rot. | Theo's motorbike is red.
+Pit hat in der Küche ein Chaos angerichtet. | Pit has made chaos in the kitchen.
+Gustav arbeitet in der Nacht, er hat die späte Schicht. | Gustav works at night; he has the late shift.
+Die Nachricht beunruhigt Helga sehr. | The news worries Helga a lot.
+Alma will das Buch herunterladen. | Alma wants to download the book.
+Hast du das Buch schon heruntergeladen? | Have you downloaded the book yet?
+So etwas kommt in Bücherberg selten vor. | Something like that rarely happens in Bücherberg.
+Das Essen bei Helga war fabelhaft. | The food at Helga's was fabulous.
+Du siehst fabelhaft aus, Alma! | You look fabulous, Alma!
+Gustav baut ein Modell der Bibliothek. | Gustav builds a model of the library.
+Das neue Modell von dem Auto ist teuer. | The new model of the car is expensive.
+Theo holt seine Bücher von Gustav zurück. | Theo gets his books back from Gustav.
+Wie viel wiegst du, Pit? | How much do you weigh, Pit?
+Gustav hat eine Narbe am Arm. | Gustav has a scar on his arm.
+Die Narbe ist vom Krieg. | The scar is from the war.
+Dem Polizisten entgeht nichts. | Nothing escapes the policeman.
+Diese Chance darf dir nicht entgehen! | You mustn't miss this chance!
+Der Sender spielt alte Lieder. | The station plays old songs.
+Der Botschafter besucht Bücherberg. | The ambassador visits Bücherberg.
+Der Botschafter von Frankreich spricht. | The ambassador of France speaks.
+Das ist meine zukünftige Frau. | That's my future wife.
+In zukünftigen Zeiten wird alles anders. | In future times everything will be different.
+Die Katze kratzt Pit. | The cat scratches Pit.
+Schalte den Computer ab! | Switch off the computer!
+Im Urlaub schaltet Gustav ab. | On holiday Gustav unwinds.
+Das Wetter ist ideal zum Wandern. | The weather is ideal for hiking.
+Der Ort ist ideal für Kinder. | The place is ideal for children.
+Wir essen eine Kleinigkeit. | We're having a snack.
+Gustav ist ein gerechter Mann. | Gustav is a just man.
+Der Tempel ist sehr alt. | The temple is very old.
+Wir besuchen einen Tempel in China. | We visit a temple in China.
+Das Fenster klemmt schon wieder. | The window is jammed again.
+Die Krone hat sieben Zacken. | The crown has seven points.
+Dir fällt kein Zacken aus der Krone. | It won't hurt your pride.
+Alma schreibt jeden Abend in ihr Tagebuch. | Alma writes in her diary every evening.
+Lies nicht mein Tagebuch! | Don't read my diary!
+Beam mich hoch! | Beam me up!
+Das ist gegen die Vorschrift. | That's against the regulations.
+Vorschrift ist Vorschrift. | Rules are rules.
+Das ist eine professionelle Arbeit. | That's professional work.
+Die Aufzeichnung des Gesprächs ist da. | The recording of the conversation is here.
+Gustav liest seine Aufzeichnungen. | Gustav reads his notes.
+Der Elefant ist groß. | The elephant is big.
+Ein Elefant vergisst nie. | An elephant never forgets.
+Das Gewicht ist zu schwer. | The weight is too heavy.
+Achte auf dein Gewicht! | Watch your weight!
+Das Virus infiziert viele Leute. | The virus infects many people.
+Pit ist seit einer Stunde im Badezimmer. | Pit has been in the bathroom for an hour.
+Er erregt sich über alles. | He gets worked up about everything.
+Pit hat dreimal gefragt. | Pit asked three times.
+Nach dem Wandern ist Theo erschöpft. | After hiking Theo is exhausted.
+Ich bin völlig erschöpft. | I'm completely exhausted.
+Der Enkel von Gustav heißt Pit. | Gustav's grandson is called Pit.
+Oma liebt ihre Enkel. | Grandma loves her grandchildren.
+Es gibt nur einen Überlebenden. | There's only one survivor.
+Die Überlebenden sind im Krankenhaus. | The survivors are in hospital.
+Sei nicht so feige! | Don't be so cowardly!
+Es gibt zwei Versionen der Geschichte. | There are two versions of the story.
+Hopp, hopp, Kinder! | Quick, quick, children!
+Klick auf das Bild! Klick es an! | Click on the picture! Click it!
+Du musst den Knopf anklicken. | You have to click on the button.
+Klicken Sie hier an. | Click here.
+Welche Option nehmen wir? | Which option shall we take?
+Der Wald ist düster. | The forest is gloomy.
+Er hat düstere Gedanken. | He has gloomy thoughts.
+Pit sammelt alte Münzen. | Pit collects old coins.
+Ich habe keine Münze. | I don't have a coin.
+Leg deinen Mantel ab! | Take your coat off!
+Leg das Buch hier ab. | Put the book down here.
+Er legt eine Prüfung ab. | He takes an exam.
+Wir dürfen nicht scheitern. | We mustn't fail.
+Alma hat einen Zwilling. | Alma has a twin.
+Die Zwillinge sehen gleich aus. | The twins look the same.
+Sie will Schauspielerin werden. | She wants to become an actress.
+Der Käse riecht eklig. | The cheese smells disgusting.
+Sie ist im Verein aktiv. | She's active in the club.
+Sieh auf den Bildschirm! | Look at the screen!
+Das ist eine verbotene Zone. | That's a forbidden zone.
+Wir sind in der Zone. | We're in the zone.
+Er verzieht das Gesicht. | He pulls a face.
+Du verziehst das Kind. | You're spoiling the child.
+Sie hört klassische Musik. | She listens to classical music.
+Das ist ein Missverständnis. | That's a misunderstanding.
+Es war nur ein Missverständnis. | It was just a misunderstanding.
+Aus der Asche entsteht Neues. | Something new rises from the ashes.
+Die Marmelade ist süß. | The jam is sweet.
+Das Essen ist hervorragend. | The food is excellent.
+Er spricht hervorragend Deutsch. | He speaks excellent German.
+Der Teppich ist rot. | The carpet is red.
+Der Hund liegt auf dem Teppich. | The dog lies on the rug.
+Mein Pass läuft bald ab. | My passport expires soon.
+Wie läuft das ab? | How does that go?
+Die Zeit läuft ab. | Time is running out.
+Das Visum ist abgelaufen. | The visa has expired.
+Wir sitzen auf der Couch. | We sit on the couch.
+Die Notiz liegt auf dem Tisch. | The note is on the table.
+Wo ist meine Socke? | Where's my sock?
+Die Socken sind nass. | The socks are wet.
+Die Tür ist verschlossen. | The door is locked.
+Seine Haut ist glatt. | His skin is smooth.
+Nach dem Einbruch ruft Gustav die Polizei. | After the burglary Gustav calls the police.
+Was sind die Symptome? | What are the symptoms?
+Der Assistent hilft dem Arzt. | The assistant helps the doctor.
+Er ist mein Assistent. | He's my assistant.
+Er arbeitet in einem kleinen Betrieb. | He works in a small company.
+Der Betrieb ist geschlossen. | The business is closed.
+Ich bin so erleichtert. | I'm so relieved.
+Die Passagiere steigen ein. | The passengers get on.
+Der Passagier wartet. | The passenger waits.
+Sein Ausdruck ist traurig. | His expression is sad.
+Ich bin pleite. | I'm broke.
+Die Firma ist pleite. | The company is broke.
+Sie ist beleidigt. | She's offended.
+Sei nicht beleidigt! | Don't be offended!
+Der Knopf ist ab. | The button has come off.
+Starr mich nicht so an! | Don't stare at me like that!
+Er starrt auf die Wand. | He stares at the wall.
+Er investiert in eine Firma. | He invests in a company.
+Wir investieren viel Zeit. | We invest a lot of time.
+Das Buch fesselt mich. | The book captivates me.
+Ich fahre Rad. | I ride a bike.
+Die Herrschaft des Königs war lang. | The king's reign was long.
+Er hat jahrelang gewartet. | He waited for years.
+Sie haben jahrelang hier gewohnt. | They lived here for years.
+Wo ist mein Handschuh? | Where's my glove?
+Zieh die Handschuhe an! | Put the gloves on!
+Der Lehrer lobt Alma. | The teacher praises Alma.
+Lob ihn nicht so viel! | Don't praise him so much!
+Die Welt ist digital. | The world is digital.
+Ich habe eine digitale Kamera. | I have a digital camera.
+Ich habe einen Schrecken bekommen. | I got a fright.
+Er steht unter Zwang. | He's under pressure.
+Kleb das Bild an die Wand! | Stick the picture on the wall!
+Das Wasser dringt ein. | The water is getting in.
+Jemand ist ins Haus eingedrungen. | Someone broke into the house.
+Wie deutest du das? | How do you interpret that?
+Wir mieten ein Apartment. | We're renting an apartment.
+Das hat Konsequenzen. | That has consequences.
+Zieh die Konsequenzen! | Draw the consequences!
+Das Boot fährt auf dem Kanal. | The boat sails on the canal.
+Welcher Kanal? | Which channel?
+Er geht endgültig weg. | He's leaving for good.
+Rutsch rüber! | Slide over!
+Die Umgebung ist schön. | The surroundings are beautiful.
+Wir wandern in der Umgebung. | We hike in the area.
+Mach eine Kopie am Kopierer! | Make a copy on the photocopier!
+Ich bin verpflichtet zu helfen. | I'm obliged to help.
+Er verpflichtet sich dazu. | He commits to it.
+Das ist logisch. | That's logical.
+Das ist nicht logisch. | That's not logical.
+Er spricht sie auf Deutsch an. | He addresses her in German.
+Hier fehlt deine Unterschrift. | Your signature is missing here.
+Hast du einen Bleistift? | Do you have a pencil?
+Schreib mit Bleistift! | Write in pencil!
+Drück die Taste! | Press the key!
+Welche Taste? | Which button?
+Sie gestaltet den Garten. | She designs the garden.
+Wo ist ein Parkplatz? | Where's a car park?
+Ich finde keinen Parkplatz. | I can't find a parking space.
+Ich rufe dich zurück. | I'll call you back.
+Er ist fast ertrunken. | He almost drowned.
+Hilfe, er ertrinkt! | Help, he's drowning!
+Sie arbeitet als Krankenschwester. | She works as a nurse.
+Die DNA ist eindeutig. | The DNA is clear.
+Sie haben seine DNA gefunden. | They found his DNA.
+Wir beseitigen den Müll. | We remove the rubbish.
+Er beseitigt alle Spuren. | He removes all traces.
+Er ist in den Fall verwickelt. | He is involved in the case.
+Verwickle mich nicht da rein! | Don't get me involved in that!
+Das ist eine gute Leistung. | That's a good achievement.
+Seine Leistung ist schwach. | His performance is weak.
+Die Kameraden helfen sich. | The comrades help each other.
+Probier das aus! | Try that out!
+Ich probiere das neue Rezept aus. | I'm trying out the new recipe.
+Ein Sprung ins Wasser! | A jump into the water!
+Der Sprung war hoch. | The jump was high.
+Ich habe Kopfschmerzen. | I have a headache.
+Der Kopfschmerz ist weg. | The headache is gone.
+Das Verhältnis ist drei zu eins. | The ratio is three to one.
+Der Sturm hat das Dach beschädigt. | The storm damaged the roof.
+Der Ordner ist voll. | The folder is full.
+Er gehört zu einer Bande. | He belongs to a gang.
+Sei höflich! | Be polite!
+Die Mappe ist auf dem Tisch. | The folder is on the table.
+Wo ist meine Mappe? | Where's my briefcase?
+Wir brauchen mehr Personal. | We need more staff.
+Er erweist sich als guter Freund. | He proves to be a good friend.
+Erweise mir einen Gefallen! | Do me a favour!
+Irgendein Kind hat das Fenster kaputtgemacht. | Some child broke the window.
+Irgendwann besuchen wir Gustav in Bücherberg. | At some point we'll visit Gustav in Bücherberg.
+Sechs Männer tragen den Sarg aus der Kirche. | Six men carry the coffin out of the church.
+Der Clown wirft Bälle in die Luft. | The clown throws balls into the air.
+Bitte begeben Sie sich zum Bahnsteig drei. | Please proceed to platform three.
+Die zukünftige Frau von Theo heißt Alma. | Theo's future wife is called Alma.
+Pit regt sich über jede Kleinigkeit auf. | Pit gets worked up about every little thing.
+Der Lehrer von Alma ist streng, aber gerecht. | Alma's teacher is strict but fair.
+In der Stadt gibt es einen alten Tempel. | There's an old temple in the town.
+In dem Film beamt sich Theo auf ein Schiff. | In the film Theo beams himself onto a ship.
+Lena singt sehr professionell. | Lena sings very professionally.
+Im Buch von Pit gibt es einen Elefanten. | There's an elephant in Pit's book.
+Der Hund hat sich bei der Katze infiziert. | The dog got infected from the cat.
+Das Badezimmer von Gustav ist klein. | Gustav's bathroom is small.
+Die Kehle von Lena tut weh. | Lena's throat hurts.
+Der Fisch bleibt Gustav in der Kehle stecken. | The fish gets stuck in Gustav's throat.
+Der neue Film erregt viel Aufmerksamkeit. | The new film attracts a lot of attention.
+Gustav klopft dreimal an die Tür. | Gustav knocks three times on the door.
+Zweitens will Alma auch mitkommen. | Secondly Alma wants to come too.
+Nach dem langen Tag ist Helga erschöpft. | After the long day Helga is exhausted.
+Es war feige, einfach wegzulaufen, Ole. | It was cowardly to just run away, Ole.
+Das ist die Version von Pit. | That's Pit's version.
+Hopp, hopp, Pit, wir müssen los! | Quick, quick, Pit, we have to go!
+Gustav hat keine andere Option. | Gustav has no other option.
+Der Keller von Gustav ist düster. | Gustav's cellar is gloomy.
+Der Plan von Ole ist gescheitert. | Ole's plan failed.
+Die Schauspielerin aus Bücherberg ist sehr bekannt. | The actress from Bücherberg is very well known.
+Die Therapie von Gustav dauert drei Wochen. | Gustav's therapy lasts three weeks.
+Nach der Therapie geht es Helga besser. | After the therapy Helga feels better.
+Gustav ist für sein Alter sehr aktiv. | Gustav is very active for his age.
+Der Russe in Bücherberg kommt aus Russland. | The Russian in Bücherberg comes from Russia.
+Lena reist im Winter nach Russland. | Lena travels to Russia in the winter.
+Pit sitzt zu lange vor dem Bildschirm. | Pit sits in front of the screen for too long.
+Alma verzieht das Gesicht. | Alma pulls a face.
+Gustav hört gern klassische Musik. | Gustav likes listening to classical music.
+Zwischen Theo und Lena gab es ein Missverständnis. | There was a misunderstanding between Theo and Lena.
+Nach dem Unfall ist Gustav ohne Bewusstsein. | After the accident Gustav is unconscious.
+Alma kommt langsam wieder zu Bewusstsein. | Alma slowly regains consciousness.
+Der Kuchen von Helga ist hervorragend. | Helga's cake is excellent.
+Der Pass von Gustav ist abgelaufen. | Gustav's passport has expired.
+Pit schläft auf der Couch. | Pit sleeps on the couch.
+Gustav schreibt eine Notiz für Helga. | Gustav writes a note for Helga.
+Die Bibliothek ist am Sonntag verschlossen. | The library is locked on Sunday.
+Gustav ist ein verschlossener Mensch. | Gustav is a reserved person.
+Der Weg ist im Winter glatt. | The path is slippery in winter.
+Theo sehnt sich nach Alma. | Theo longs for Alma.
+Gustav sehnt sich nach seiner Heimat. | Gustav longs for his homeland.
+Ein Passagier hat seinen Koffer vergessen. | A passenger forgot his suitcase.
+Gustav hat einen traurigen Ausdruck im Gesicht. | Gustav has a sad expression on his face.
+Die lokale Zeitung schreibt über Gustav. | The local newspaper writes about Gustav.
+Theo ist schon wieder pleite. | Theo is broke again.
+Pit starrt auf den Kuchen. | Pit stares at the cake.
+Alma macht Theo ein Kompliment für sein Essen. | Alma compliments Theo on his food.
+Das war ein schönes Kompliment, Gustav. | That was a nice compliment, Gustav.
+Die Geschichte von Gustav fesselt die Kinder. | Gustav's story captivates the children.
+Pit fährt mit dem Rad zur Schule. | Pit rides his bike to school.
+Der kleine Hund von Alma ist harmlos. | Alma's little dog is harmless.
+Die Frage von Pit ist harmlos. | Pit's question is harmless.
+Die Herrschaft des Kaisers dauerte lange. | The emperor's reign lasted a long time.
+Der Schrecken sitzt Alma noch in den Knochen. | Alma is still shaken by the fright.
+Gustav hat einen schlechten Atem. | Gustav has bad breath.
+Alma holt tief Atem. | Alma takes a deep breath.
+Gustav deutet auf das Buch. | Gustav points at the book.
+Das Apartment von Lena ist modern. | Lena's apartment is modern.
+Lena mietet ein Apartment in Bücherberg. | Lena rents an apartment in Bücherberg.
+Der Fehler hat keine Konsequenz für Pit. | The mistake has no consequence for Pit.
+Die Entscheidung von Gustav ist endgültig. | Gustav's decision is final.
+Pit rutscht auf dem Eis aus. | Pit slips on the ice.
+Die Umgebung von Bücherberg ist ruhig. | The surroundings of Bücherberg are quiet.
+Der Kopierer in der Bibliothek ist alt. | The photocopier in the library is old.
+Die Partei von Helga hat viele Stimmen. | Helga's party has many votes.
+Die Antwort von Alma ist logisch. | Alma's answer is logical.
+Die Unterschrift von Gustav ist schwer zu lesen. | Gustav's signature is hard to read.
+Bücherberg liegt nicht an der Küste. | Bücherberg is not on the coast.
+Gustav fährt jeden Sommer an die Küste. | Gustav goes to the coast every summer.
+Gustav ruft Theo gleich zurück. | Gustav will call Theo back right away.
+Im Fluss bei Bücherberg ist ein Hund fast ertrunken. | A dog almost drowned in the river near Bücherberg.
+Die Krankenschwester bringt Gustav Tee. | The nurse brings Gustav tea.
+Die Arbeiter beseitigen den Schnee. | The workers clear away the snow.
+Gustav ist in einen Streit verwickelt. | Gustav is involved in an argument.
+Ich habe Lena grade gesehen. | I've just seen Lena.
+Grade jetzt ist Gustav nicht da. | Gustav isn't here right now.
+Die Ärztin von Gustav ist sehr nett. | Gustav's doctor is very nice.
+Gustav und Emil waren im Krieg Kameraden. | Gustav and Emil were comrades in the war.
+Pit macht eine Faust. | Pit makes a fist.
+Gustav hält die Münze in der Faust. | Gustav holds the coin in his fist.
+Alma hat heute Kopfschmerzen. | Alma has a headache today.
+Der Film handelt von einer Entführung. | The film is about a kidnapping.
+Die Entführung von Pit war nur ein Spiel. | Pit's kidnapping was only a game.
+Gustav hat ein gutes Verhältnis zu seinem Enkel. | Gustav has a good relationship with his grandson.
+Der Sturm hat die Bibliothek beschädigt. | The storm damaged the library.
+Die Bande von Ole ist im Wald. | Ole's gang is in the forest.
+Gustav ist immer höflich zu Fremden. | Gustav is always polite to strangers.
+Das Personal der Bibliothek ist klein. | The library's staff is small.
+Gustav macht die Lampe aus. | Gustav switches off the lamp.
+Die Lampe auf dem Schreibtisch ist alt. | The lamp on the desk is old.
+Theo erweist sich als guter Lehrer. | Theo proves to be a good teacher.
+Ein Tiger kann sehr schnell laufen. | A tiger can run very fast.
+Komm bitte früh, wenn irgend möglich. | Please come early if at all possible.
+Gustav hilft, wo er irgend kann. | Gustav helps wherever he possibly can.
+Da war irgend so ein Mann an der Tür. | There was some man or other at the door.
+Das Wasser tropft durch das Dach der Bibliothek. | The water is dripping through the library roof.
+Die Katze von Alma wiegt fünf Kilo. | Alma's cat weighs five kilos.
+Das Fenster in der Bibliothek klemmt im Winter. | The window in the library sticks in winter.
+Das Geschirr von Oma ist sehr alt. | Grandma's crockery is very old.
+Der alte Käse im Kühlschrank ist eklig. | The old cheese in the fridge is disgusting.
+Nach dem Feuer war nur noch Asche übrig. | After the fire only ash was left.
+Fieber ist ein typisches Symptom. | Fever is a typical symptom.
+Die lokale Polizei sucht den Dieb. | The local police are looking for the thief.
+Alma lernt ohne Zwang, nur aus Freude. | Alma learns without pressure, just for joy.
+Zum Frühstück gibt es Brot und Marmelade bei Gustav. | For breakfast at Gustav's there is bread and jam.
+Die neue Partei hat viele junge Mitglieder. | The new party has many young members.
 #7
 Das Medikament hat eine starke Wirkung.|The medicine has a strong effect.
 Die Wirkung kommt nach einer Stunde.|The effect comes after an hour.
@@ -7457,6 +11042,1321 @@ Du musst dich von ihm fernhalten.|You have to keep away from him.
 Darf ich mich hier umsehen?|May I look around here?
 Er will sich eine Zigarette anzünden.|He wants to light a cigarette.
 Ich weiß nicht, ob ich das durchhalten kann.|I don't know if I can keep it up.
+Die Wirkung des Wassers in Bad Quellbrunn ist bekannt. | The effect of the water in Bad Quellbrunn is well known.
+Das Medikament zeigt bei Gustav keine Wirkung. | The medicine has no effect on Gustav.
+Gustav tankt das Auto vor der Reise. | Gustav fills up the car before the trip.
+Der Zustand von Helga ist stabil. | Helga's condition is stable.
+Der Tisch von Theo ist nicht stabil. | Theo's table isn't stable.
+Mein Mandant sagt nichts, Herr Richter. | My client says nothing, Your Honour.
+Der alte Friedhof liegt hinter der Kirche. | The old cemetery lies behind the church.
+Gustav besucht jeden Sonntag den Friedhof. | Gustav visits the cemetery every Sunday.
+Pit erzählt gern gruselige Geschichten. | Pit likes telling creepy stories.
+Für das Zimmer zahlen Sie zusätzlich zehn Euro. | For the room you pay an additional ten euros.
+Wir brauchen zusätzliche Handtücher. | We need additional towels.
+Meiner Ansicht nach hat Alma recht. | In my view Alma is right.
+Gustav hat eine andere Ansicht. | Gustav has a different opinion.
+Das ist erbärmlich, Ole! | That's pathetic, Ole!
+Das Spiel war erbärmlich. | The game was pathetic.
+Schreib die Adresse auf den Briefumschlag. | Write the address on the envelope.
+Im Briefumschlag ist Geld. | There's money in the envelope.
+Vergiss dein Handtuch nicht, Pit! | Don't forget your towel, Pit!
+Im Bad liegen frische Handtücher. | There are fresh towels in the bathroom.
+Alma sucht das Wort im Wörterbuch. | Alma looks the word up in the dictionary.
+Ein Wörterbuch ist sehr nützlich. | A dictionary is very useful.
+Danke, das war sehr hilfreich! | Thanks, that was very helpful!
+Die Tipps von Gustav sind hilfreich. | Gustav's tips are helpful.
+Die Ankunft des Zuges ist um zehn. | The train's arrival is at ten.
+Nach der Ankunft gehen wir ins Bad. | After arrival we go to the baths.
+Gustav hat einen starken Charakter. | Gustav has a strong character.
+Der Charakter im Film ist interessant. | The character in the film is interesting.
+Die Haare von Pit stehen ab. | Pit's hair sticks out.
+Seine Ohren stehen ab. | His ears stick out.
+Die Haare stehen nach allen Seiten ab. | The hair sticks out in all directions.
+Warum stehen deine Haare so ab? | Why is your hair sticking out like that?
+Wer ist der Absender des Briefes? | Who is the sender of the letter?
+Auf dem Paket fehlt der Absender. | The sender is missing on the parcel.
+Der Empfänger ist nicht zu Hause. | The recipient isn't at home.
+Schreib den Empfänger auf den Brief. | Write the recipient on the letter.
+Gustav schickt den Brief als Einschreiben. | Gustav sends the letter by registered mail.
+Für Sie ist ein Einschreiben gekommen. | A registered letter has arrived for you.
+Das Wasser ist vergiftet! | The water is poisoned!
+Der Hund wurde vergiftet. | The dog was poisoned.
+Wir essen Reis mit Huhn. | We eat rice with chicken.
+Religion ist für Helga wichtig. | Religion is important to Helga.
+Im August ist es in Bad Quellbrunn heiß. | In August it's hot in Bad Quellbrunn.
+Alma hat im August Geburtstag. | Alma's birthday is in August.
+Wir versammeln uns um acht. | We gather at eight.
+Die Quelle in Bad Quellbrunn ist einzigartig. | The spring in Bad Quellbrunn is unique.
+Wir brauchen eine gute Ausrüstung für den Berg. | We need good equipment for the mountain.
+Die Ausrüstung von Theo ist neu. | Theo's equipment is new.
+Hast du die Wettervorhersage gehört? | Have you heard the weather forecast?
+Die Wettervorhersage sagt Sonne. | The weather forecast says sun.
+Laut Wetterbericht wird es kalt. | According to the weather report it'll be cold.
+Heute Morgen ist es sehr neblig. | It's very foggy this morning.
+Das ist ein eigenartiger Mann. | That's a peculiar man.
+Der Geruch ist eigenartig. | The smell is peculiar.
+Gustav spielt jeden Freitag Golf. | Gustav plays golf every Friday.
+Lena fährt nach Polen. | Lena is going to Poland.
+Die Familie von Emil kommt aus Polen. | Emil's family comes from Poland.
+Theo wurde zum Chef befördert. | Theo was promoted to boss.
+Der Bus befördert viele Gäste. | The bus transports many guests.
+Ist das Frühstück im Preis eingeschlossen? | Is breakfast included in the price?
+Pit hat sich im Bad eingeschlossen. | Pit locked himself in the bathroom.
+Bad Quellbrunn liegt in einem grünen Tal. | Bad Quellbrunn lies in a green valley.
+Im Tal fließt ein Fluss. | A river flows in the valley.
+Das war eine große Dummheit. | That was a great stupidity.
+Mach keine Dummheiten, Pit! | Don't do anything stupid, Pit!
+Er hat anonym angerufen. | He called anonymously.
+Das Buch hat zwölf Kapitel. | The book has twelve chapters.
+Was für ein niedlicher Hund! | What a cute dog!
+Ich finde meinen Schlüssel nirgends. | I can't find my key anywhere.
+Wir sitzen im Wohnzimmer. | We're sitting in the living room.
+Das Wohnzimmer von Helga ist gemütlich. | Helga's living room is cosy.
+Gestern hat es stark gehagelt. | Yesterday it hailed heavily.
+Ich habe großen Durst. | I'm very thirsty.
+Trink etwas gegen den Durst! | Drink something for your thirst!
+Bitte stellen Sie sicher, dass die Tür zu ist. | Please make sure that the door is shut.
+Die Zuschauer klatschen. | The spectators clap.
+Das Spiel hat viele Zuschauer. | The game has many viewers.
+Mach mir keine Vorwürfe! | Don't reproach me!
+Der Vorwurf ist falsch. | The accusation is false.
+Das ist eine tragische Geschichte. | That's a tragic story.
+Der Unfall war tragisch. | The accident was tragic.
+Im Juli fahren wir nach Bad Quellbrunn. | In July we're going to Bad Quellbrunn.
+Das Verfahren gegen Ole beginnt. | The proceedings against Ole begin.
+Sie widmet ihr Leben der Musik. | She dedicates her life to music.
+Das Buch ist Gustav gewidmet. | The book is dedicated to Gustav.
+Ich habe meine Kreditkarte verloren. | I've lost my credit card.
+Das ist allzu einfach. | That's all too easy.
+Er kommt nicht allzu oft. | He doesn't come all too often.
+Das ist ein häufiger Fehler. | That's a frequent mistake.
+Die Hitze im Sommer ist schlimm. | The heat in summer is bad.
+Die folgende Frage ist schwer. | The following question is hard.
+Am folgenden Tag kam Gustav. | On the following day Gustav came.
+Der Motor läuft. Er ist laufend. | The engine is running.
+Ich halte dich auf dem Laufenden. | I'll keep you up to date.
+Dafür bin ich nicht zuständig. | I'm not responsible for that.
+Er hat kräftige Arme. | He has strong arms.
+Trink einen kräftigen Kaffee! | Drink a strong coffee!
+Der Minister unterzeichnet den Vertrag. | The minister signs the treaty.
+Bitte unterzeichnen Sie hier. | Please sign here.
+Die Sterne leuchten am Himmel. | The stars shine in the sky.
+Der Zucker löst sich im Tee auf. | The sugar dissolves in the tea.
+Die Gruppe löst sich auf. | The group is breaking up.
+Die Polizei löst die Menge auf. | The police disperse the crowd.
+Der Winter ist dieses Jahr mild. | Winter is mild this year.
+Er ist ein guter Kämpfer. | He's a good fighter.
+Die Kämpfer sind müde. | The fighters are tired.
+Alle verehren den alten König. | Everyone reveres the old king.
+Pit verehrt seinen großen Bruder. | Pit adores his big brother.
+Alma ist fest entschlossen. | Alma is firmly determined.
+Er ist entschlossen zu kämpfen. | He is determined to fight.
+Gustav hat einen alten Fotoapparat. | Gustav has an old camera.
+Wir finden einen Ausweg. | We'll find a way out.
+Er springt über den Zaun hinweg. | He jumps over the fence.
+Über alle Grenzen hinweg. | Across all borders.
+Der Schmuck ist gestohlen. | The jewellery has been stolen.
+Der Kandidat ist nervös. | The candidate is nervous.
+Wer ist der beste Kandidat? | Who is the best candidate?
+Der Brand im Wald ist gelöscht. | The fire in the forest is out.
+Es gab einen Brand im Hotel. | There was a fire at the hotel.
+Sie erobern die Stadt. | They conquer the town.
+In den Ferien fahren wir weg. | In the holidays we go away.
+Setz mich am Bahnhof ab! | Drop me off at the station!
+Er setzt die Brille ab. | He takes off his glasses.
+Kannst du mir dein Auto verleihen? | Can you lend me your car?
+Sie hat ihm einen Preis verliehen. | She awarded him a prize.
+Er macht eine Ausbildung zum Koch. | He's training to be a cook.
+Das Klima hier ist mild. | The climate here is mild.
+Pit geht in den Kindergarten. | Pit goes to nursery school.
+Der Kindergarten ist neben der Kirche. | The nursery school is next to the church.
+Ein Feuer ist ausgebrochen. | A fire has broken out.
+Der Krieg bricht aus. | War breaks out.
+Er bricht aus dem Gefängnis aus. | He breaks out of prison.
+Sie bricht in Tränen aus. | She bursts into tears.
+Alma ist sehr schüchtern. | Alma is very shy.
+Er ist sehr gründlich. | He is very thorough.
+Putz gründlich! | Clean thoroughly!
+Alternativ können wir laufen. | Alternatively we can walk.
+Der Arzt misst den Puls. | The doctor takes the pulse.
+Die Rettung kommt! | Rescue is coming!
+Das war die Rettung! | That was the rescue!
+Das Auto streift die Wand. | The car brushes against the wall.
+Sie verweigert das Essen. | She refuses the food.
+Er nutzt alle aus. | He takes advantage of everyone.
+Nutz die Zeit aus! | Make use of the time!
+Wir nehmen den Aufzug. | We take the lift.
+Der Laster ist groß. | The lorry is big.
+Ein Laster steht vor dem Haus. | A lorry is standing in front of the house.
+Er ist sozusagen der Chef. | He is the boss, so to speak.
+Sozusagen ein Freund. | A friend, so to speak.
+Am Mittwoch gehe ich ins Bad. | On Wednesday I'm going to the baths.
+Wir treffen uns am Mittwoch. | We're meeting on Wednesday.
+Sie hütet die Kinder. | She looks after the children.
+Wir warten am Eingang. | We'll wait at the entrance.
+Sie umarmt ihren Vater. | She hugs her father.
+Umarm mich! | Hug me!
+Die Forschung ist wichtig. | Research is important.
+Ruhm und Geld. | Fame and money.
+Er schleppt den Koffer. | He drags the suitcase.
+Schlepp das nicht allein! | Don't drag that by yourself!
+Das ist ein Irrtum. | That's an error.
+Ein Irrtum ist möglich. | An error is possible.
+Er tritt die Reise morgen an. | He starts the journey tomorrow.
+Die Soldaten treten an. | The soldiers line up.
+Sie tritt die neue Stelle an. | She starts the new job.
+Wer tritt gegen ihn an? | Who is competing against him?
+Pit bekommt fünf Euro Taschengeld. | Pit gets five euros pocket money.
+Das Taschengeld ist zu wenig. | The pocket money is too little.
+Lebe in der Gegenwart! | Live in the present!
+In der Gegenwart ist alles gut. | In the present everything is fine.
+Er bringt den Mut nicht auf. | He can't muster the courage.
+Wir bringen das Geld auf. | We'll raise the money.
+Er missbraucht seine Macht. | He abuses his power.
+Das Vertrauen wurde missbraucht. | The trust was abused.
+Er hat durchaus recht. | He's definitely right.
+Das fasziniert mich. | That fascinates me.
+Musik fasziniert Alma. | Music fascinates Alma.
+Apropos Gustav, wo ist er? | Speaking of Gustav, where is he?
+Ansonsten kommen wir später. | Otherwise we'll come later.
+Ich habe das Bedürfnis zu schlafen. | I feel the need to sleep.
+Das ist ein Bedürfnis. | That's a need.
+Die Nichte von Gustav heißt Alma. | Gustav's niece is called Alma.
+Wirf ihn raus! | Throw him out!
+Sie haben ihn rausgeworfen. | They threw him out.
+Der Chef wirft Ole raus. | The boss throws Ole out.
+Es gab einen Anschlag. | There was an attack.
+Der Anschlag hängt an der Wand. | The notice hangs on the wall.
+Das ist fies! | That's nasty!
+Sei nicht so fies! | Don't be so nasty!
+Der Herd ist heiß. | The stove is hot.
+Jenseits des Berges ist das Meer. | Beyond the mountain is the sea.
+Er blockt den Ball. | He blocks the ball.
+Er hat einen guten Instinkt. | He has a good instinct.
+Folge deinem Instinkt! | Follow your instinct!
+Die Sonne erzeugt Energie. | The sun generates energy.
+Das erzeugt Angst. | That produces fear.
+Hast du einen Führerschein? | Do you have a driving licence?
+Er hat den Führerschein verloren. | He lost his driving licence.
+Ich kaufe online. | I buy online.
+Bist du online? | Are you online?
+Das ist legal. | That's legal.
+Die Werbung ist laut. | The advertising is loud.
+Ich mag keine Werbung. | I don't like adverts.
+Alma gibt Nachhilfe. | Alma gives tutoring.
+Sei aufmerksam! | Be attentive!
+Er ist ein aufmerksamer Schüler. | He's an attentive pupil.
+Schlag die Tür nicht zu! | Don't slam the door!
+Die Polizei schlägt zu. | The police strike.
+Er schlägt plötzlich zu. | He suddenly strikes.
+Das Schicksal schlägt zu. | Fate strikes.
+Er entwirft ein Haus. | He designs a house.
+Was für ein Anblick! | What a sight!
+Der Anblick ist schön. | The sight is beautiful.
+Der Mandant von Helga wartet schon im Flur. | Helga's client is already waiting in the hallway.
+Der Mandant ruft den Anwalt jeden Tag an. | The client calls the lawyer every day.
+Der alte Keller unter dem Hotel ist gruselig. | The old cellar under the hotel is creepy.
+Alma schreibt die Adresse auf den Briefumschlag. | Alma writes the address on the envelope.
+Die Haare von Pit stehen nach dem Bad ab. | Pit's hair sticks out after the bath.
+Gustav spricht nicht gern über Religion. | Gustav doesn't like talking about religion.
+Die Gäste versammeln sich vor dem Hotel. | The guests gather in front of the hotel.
+Das Wasser von Bad Quellbrunn ist einzigartig. | The water of Bad Quellbrunn is unique.
+Der Wetterbericht sagt Regen für morgen. | The weather report says rain for tomorrow.
+Am Morgen ist es in Bad Quellbrunn oft neblig. | In the morning it's often foggy in Bad Quellbrunn.
+Gustav spielt am Wochenende Golf. | Gustav plays golf at the weekend.
+Der Brief an Helga war anonym. | The letter to Helga was anonymous.
+Nele liest jeden Abend ein Kapitel. | Nele reads a chapter every evening.
+Der kleine Hund von Sara ist niedlich. | Sara's little dog is cute.
+Die Familie sitzt abends im Wohnzimmer. | The family sits in the living room in the evening.
+Plötzlich hagelt es, und alle laufen ins Haus. | Suddenly it hails, and everyone runs into the house.
+Die Zuschauer klatschen nach dem Konzert. | The audience claps after the concert.
+Das Verfahren gegen den Dieb dauert lange. | The proceedings against the thief take a long time.
+Kann ich hier mit Kreditkarte bezahlen? | Can I pay by credit card here?
+Lena kommt häufig zu spät. | Lena is often late.
+Wer ist hier für die Gäste zuständig? | Who is responsible for the guests here?
+Die Lampen im Park leuchten die ganze Nacht. | The lamps in the park glow all night.
+Theo hat seinen Fotoapparat im Zug vergessen. | Theo forgot his camera on the train.
+Es gibt immer einen Ausweg. | There is always a way out.
+Der Vogel fliegt über das Dach hinweg. | The bird flies away over the roof.
+Helga trägt heute ihren schönsten Schmuck. | Helga is wearing her most beautiful jewellery today.
+Die Armee wollte die Stadt erobern. | The army wanted to conquer the city.
+Mit ihrem Lachen erobert Alma alle Herzen. | With her laugh, Alma wins all hearts.
+Der König erobert das ganze Land. | The king conquers the whole country.
+In den Ferien fährt Ole nach Bad Quellbrunn. | In the holidays Ole goes to Bad Quellbrunn.
+Ein großes Auto blockiert die Straße. | A big car is blocking the road.
+Frieda spielt jeden Abend Klavier. | Frieda plays piano every evening.
+Im Hotel steht ein altes Klavier. | There is an old piano in the hotel.
+Die Hauptsache ist, dass wir zusammen sind. | The main thing is that we are together.
+Das Klima hier ist gut für die Gesundheit. | The climate here is good for your health.
+Anna läuft ihrem Vater entgegen. | Anna runs towards her father.
+Entgegen seinem Rat bleibt Nele hier. | Contrary to his advice, Nele stays here.
+Der Wind kommt uns kalt entgegen. | The wind blows cold towards us.
+Neben der Schule gibt es einen großen Spielplatz. | Next to the school there's a big playground.
+Leo ist schüchtern und spricht leise. | Leo is shy and speaks quietly.
+Alternativ können wir auch den Bus nehmen. | Alternatively we can also take the bus.
+Der Arzt misst den Puls von Gustav. | The doctor takes Gustav's pulse.
+Die Rettung kam in letzter Minute. | Rescue came at the last minute.
+Die Katze streift durch den Garten. | The cat roams through the garden.
+Der Zeuge verweigert die Aussage. | The witness refuses to testify.
+Der Aufzug im Hotel ist kaputt. | The lift in the hotel is broken.
+Emil ist sozusagen der Chef hier. | Emil is the boss here, so to speak.
+Pit hütet die Ziegen seines Onkels. | Pit looks after his uncle's goats.
+Wir treffen uns am Eingang vom Hotel. | Let's meet at the entrance of the hotel.
+Helga arbeitet in der Forschung. | Helga works in research.
+Ole schleppt den schweren Koffer ins Hotel. | Ole drags the heavy suitcase into the hotel.
+Das war ein großer Irrtum. | That was a big mistake.
+In der Gegenwart ihres Vaters ist Lena ruhig. | In her father's presence Lena is calm.
+Die alten Bäder faszinieren die Gäste. | The old baths fascinate the guests.
+Der Regisseur liest das Drehbuch. | The director reads the screenplay.
+Sara schreibt ein Drehbuch über Bad Quellbrunn. | Sara is writing a screenplay about Bad Quellbrunn.
+Das Drehbuch für den Film ist fertig. | The screenplay for the film is finished.
+Apropos Essen, hast du Hunger? | Speaking of food, are you hungry?
+Jeder Gast hat Anspruch auf ein Frühstück. | Every guest is entitled to a breakfast.
+Ansonsten ist alles in Ordnung. | Otherwise everything is fine.
+Nach dem Bad hat Gustav das Bedürfnis zu schlafen. | After the bath Gustav feels the need to sleep.
+Helga besucht ihre Nichte in Neustadt. | Helga visits her niece in Neustadt.
+Die Polizei hat den Anschlag verhindert. | The police prevented the attack.
+Es ist nicht leicht, Kinder zu erziehen. | It isn't easy to raise children.
+Das Essen steht noch auf dem Herd. | The food is still on the stove.
+Jenseits des Flusses liegt ein kleines Dorf. | Beyond the river lies a small village.
+Leo blockt den Ball mit der Hand. | Leo blocks the ball with his hand.
+Mein Handy blockt diese Nummer. | My phone blocks this number.
+Der Spieler blockt jeden Schuss. | The player blocks every shot.
+Der Diebstahl im Hotel ist noch nicht geklärt. | The theft at the hotel hasn't been solved yet.
+Pit meldet den Diebstahl bei der Polizei. | Pit reports the theft to the police.
+Diese Maschine erzeugt Wärme. | This machine produces heat.
+Ole macht gerade den Führerschein. | Ole is just doing his driving licence.
+Nele hat die Klassenarbeit gut geschafft. | Nele did well in the class test.
+Welche Rasse ist dein Hund? | What breed is your dog?
+Diese Rasse ist sehr ruhig. | This breed is very calm.
+Ist das überhaupt legal? | Is that even legal?
+Theo gibt Nele Nachhilfe in Englisch. | Theo gives Nele tutoring in English.
+Alma entwirft ein neues Kleid. | Alma designs a new dress.
+Der Anblick der Berge ist wunderschön. | The sight of the mountains is beautiful.
+Wir fahren mit der Bahn nach Bad Quellbrunn. | We take the train to Bad Quellbrunn.
+Die Patientin schläft nach der Behandlung. | The patient sleeps after the treatment.
+Die Ärztin spricht mit der neuen Patientin. | The doctor talks to the new patient.
+Sara richtet ihre neue Wohnung ein. | Sara furnishes her new flat.
+Wir müssen noch das Zimmer einrichten. | We still have to furnish the room.
+Das Büro ist schön eingerichtet. | The office is nicely furnished.
+Diese Fahrt war völlig unnötig. | This trip was completely unnecessary.
+Die Sonne strahlt über dem Tal. | The sun shines over the valley.
+Nach dem Sieg strahlt Leo vor Glück. | After the win Leo beams with happiness.
+Gustav macht jeden Tag kleine Fortschritte. | Gustav makes small progress every day.
+Der Trainer ist mit der Mannschaft zufrieden. | The coach is happy with the team.
+Der neue Trainer kommt aus Neustadt. | The new coach comes from Neustadt.
+Alle Schüler sind heute anwesend. | All pupils are present today.
+Der Arzt war bei der Geburt anwesend. | The doctor was present at the birth.
+Die Diskussion dauert schon zwei Stunden. | The discussion has been going on for two hours.
+Nach dem Film gibt es eine Diskussion. | After the film there is a discussion.
+Der Unfall war eine Tragödie für die Familie. | The accident was a tragedy for the family.
+Wir sehen heute Abend eine Tragödie im Theater. | Tonight we're seeing a tragedy at the theatre.
+Warum hast du mir das verschwiegen? | Why did you keep that from me?
+Ole verschweigt seinen Eltern die schlechte Note. | Ole hides the bad mark from his parents.
+Das Hotel bietet viele Aktivitäten für Kinder. | The hotel offers many activities for children.
+Schwimmen ist meine liebste Aktivität. | Swimming is my favourite activity.
+Niemand kann dich daran hindern. | Nobody can stop you.
+Der Sturm hat das alte Haus verschont. | The storm spared the old house.
+Bitte verschone mich mit deinen Geschichten! | Please spare me your stories!
+Bist du mit Helga verwandt? | Are you related to Helga?
+Emil und Leo sind nicht verwandt. | Emil and Leo aren't related.
+Der Vorgesetzte von Sara ist sehr streng. | Sara's boss is very strict.
+Der Vorgesetzte lobt die gute Arbeit. | The boss praises the good work.
+Die Fabrik produziert Schuhe. | The factory produces shoes.
+Die Firma von Gustav produziert Filme. | Gustav's company produces films.
+Anna schwingt die Arme beim Laufen. | Anna swings her arms when running.
+Die Tür schwingt im Wind. | The door swings in the wind.
+Der Engländer im Hotel spricht kein Deutsch. | The Englishman in the hotel doesn't speak German.
+Der Engländer trinkt seinen Tee mit Milch. | The Englishman drinks his tea with milk.
+Helga hat soeben angerufen. | Helga has just called.
+Die alte Frau ist gütig zu allen. | The old woman is kind to everyone.
+Sie haben ein gütiges Herz. | You have a kind heart.
+Gib mir bitte deine Telefonnummer. | Please give me your phone number.
+Die Telefonnummer des Hotels steht auf der Karte. | The hotel's phone number is on the card.
+Der Gesang der Vögel weckt mich jeden Morgen. | The birdsong wakes me every morning.
+Frieda nimmt Unterricht in Gesang. | Frieda takes singing lessons.
+Der Kellner ist sehr charmant. | The waiter is very charming.
+Du bist heute aber charmant! | You're charming today!
+Die Familie hat finanzielle Probleme. | The family has financial problems.
+Finanziell geht es Gustav gut. | Financially, Gustav is doing well.
+Das Kleid hat ein schönes Muster. | The dress has a nice pattern.
+Erkennst du das Muster? | Do you recognise the pattern?
+Helga arbeitet bei einer sozialen Einrichtung. | Helga works at a social institution.
+Alma bezieht das Bett frisch. | Alma puts fresh sheets on the bed.
+Worauf beziehst du dich? | What are you referring to?
+Fast hätte das Auto die Katze überfahren. | The car almost ran over the cat.
+Pass auf, sonst wirst du überfahren! | Watch out or you'll be run over!
+Das Produkt ist neu auf dem Markt. | The product is new on the market.
+Warum hast du dich eingemischt? | Why did you interfere?
+Nele will sich nicht in den Streit einmischen. | Nele doesn't want to get involved in the argument.
+Gustav mischt sich immer ein. | Gustav always interferes.
+Lena hält morgen ein Referat über Wasser. | Tomorrow Lena is giving a presentation about water.
+Das Referat von Theo war sehr gut. | Theo's presentation was very good.
+Der Gewinner bekommt einen Preis. | The winner gets a prize.
+Helga hat viel Verständnis für die Kinder. | Helga has lots of understanding for the children.
+Opa liest den Kindern eine Geschichte vor. | Grandpa reads the children a story.
+Die Firma liefert die Möbel morgen aus. | The company delivers the furniture tomorrow.
+Der Teenager schläft bis Mittag. | The teenager sleeps until noon.
+Als Teenager war Gustav sehr schüchtern. | As a teenager Gustav was very shy.
+Der Hund muss im Park an die Leine. | The dog has to be on the lead in the park.
+Die Wäsche hängt auf der Leine. | The washing is hanging on the line.
+Der freche Junge lacht über den Lehrer. | The cheeky boy laughs at the teacher.
+Der Wächter schließt das Tor um zehn Uhr. | The guard locks the gate at ten.
+Im Allgemeinen ist das Wetter hier gut. | In general the weather here is good.
+Der Zirkus kommt nächste Woche nach Bad Quellbrunn. | The circus is coming to Bad Quellbrunn next week.
+Die Kinder lieben den Zirkus. | The children love the circus.
+Das Volk macht einen Aufstand gegen den König. | The people rise up against the king.
+Mach keinen Aufstand wegen so einer Kleinigkeit! | Don't make a fuss about such a small thing!
+Zurzeit wohnt Emil bei seiner Tante. | At the moment Emil lives with his aunt.
+Das Bad ist zurzeit geschlossen. | The bath is closed at the moment.
+Das Auto fährt mit hoher Geschwindigkeit. | The car is driving at high speed.
+Achte auf die Geschwindigkeit! | Watch your speed!
+Der Apparat macht ein seltsames Geräusch. | The device is making a strange noise.
+Bleiben Sie bitte am Apparat. | Please stay on the line.
+Das neue Semester beginnt im Oktober. | The new semester starts in October.
+Theo studiert im dritten Semester. | Theo is in his third semester.
+Die Firma steckt in einer Krise. | The company is in a crisis.
+Am Abend wird es kühl. | In the evening it gets cool.
+Das Wasser im See ist kühl. | The water in the lake is cool.
+Oma erzählt den Kindern ein Märchen. | Grandma tells the children a fairy tale.
+Das klingt wie ein Märchen. | That sounds like a fairy tale.
+Gustav hat einen starken Willen. | Gustav has a strong will.
+Alma hängt die Wäsche im Garten auf. | Alma hangs the washing up in the garden.
+Wo soll ich das Bild aufhängen? | Where should I hang the picture?
+Theo hat den Mantel aufgehängt. | Theo hung up the coat.
+Ich muss jetzt aufhängen, tschüss! | I have to hang up now, bye!
+Frieda hängt das Bild über dem Sofa auf. | Frieda hangs the picture above the sofa.
+Der Arzt gibt Gustav eine Spritze. | The doctor gives Gustav an injection.
+Der Fahrer erleidet einen Schock. | The driver suffers a shock.
+Niemand soll Schmerzen erleiden. | Nobody should suffer pain.
+Wir essen heute in der Mensa. | We're eating in the canteen today.
+Das Essen in der Mensa ist billig. | The food in the canteen is cheap.
+Unsere Mannschaft hat gewonnen. | Our team won.
+Leo spielt in der Mannschaft von Bad Quellbrunn. | Leo plays in the Bad Quellbrunn team.
+Die Zimmer sind unterschiedlich groß. | The rooms are different sizes.
+Die Meinungen sind sehr unterschiedlich. | Opinions vary a lot.
+Kannst du Ole überreden mitzukommen? | Can you persuade Ole to come along?
+Sara hat mich zu einem Bad überredet. | Sara talked me into a bath.
+Die Ziege frisst das Gras. | The goat eats the grass.
+Auf dem Hof leben drei Ziegen. | Three goats live on the farm.
+Die beiden Länder verbünden sich. | The two countries form an alliance.
+Pit und Leo haben sich gegen Emil verbündet. | Pit and Leo have teamed up against Emil.
+Leg die Taschen in den Kofferraum. | Put the bags in the boot.
+Der Kofferraum ist voll. | The boot is full.
+Eine Feder liegt auf dem Weg. | A feather is lying on the path.
+Die Polizei muss eingreifen. | The police must intervene.
+Der Lehrer greift sofort ein. | The teacher intervenes immediately.
+Warum hast du nicht eingegriffen? | Why didn't you intervene?
+Wir dürfen nicht eingreifen. | We mustn't intervene.
+Der Trainer greift in das Spiel ein. | The coach intervenes in the game.
+Der Weg auf den Berg ist anstrengend. | The path up the mountain is tiring.
+Die Arbeit heute war sehr anstrengend. | Work today was very tiring.
+Am Abend grillen wir im Garten. | In the evening we're having a barbecue in the garden.
+Gustav grillt Fleisch für alle. | Gustav grills meat for everyone.
+Ich rufe bezüglich Ihres Zimmers an. | I'm calling regarding your room.
+Haben Sie Fragen bezüglich der Behandlung? | Do you have questions regarding the treatment?
+Das Seminar beginnt um neun Uhr. | The seminar starts at nine.
+Lena besucht ein Seminar über Medizin. | Lena attends a seminar on medicine.
+Vor lauter Aufregung kann Pit nicht schlafen. | Pit can't sleep for excitement.
+Das Wasser fühlt sich warm an. | The water feels warm.
+Wie fühlt sich das an? | How does that feel?
+Der Stoff soll sich weich anfühlen. | The fabric should feel soft.
+Es hat sich wie ein Traum angefühlt. | It felt like a dream.
+Die Hand von Gustav fühlt sich kalt an. | Gustav's hand feels cold.
+Am Fluss steht ein großer Fels. | There's a big rock by the river.
+Die zweite Staffel der Serie ist besser. | The second season of the series is better.
+Ich schaue die neue Staffel jeden Abend. | I watch the new season every evening.
+Heute machen wir eine Ausnahme. | Today we'll make an exception.
+Mach gefälligst die Tür zu! | Close the door, will you!
+Pit rudert über den See. | Pit rows across the lake.
+Wir rudern morgen zur Insel. | Tomorrow we row to the island.
+Helga ist ein aufrichtiger Mensch. | Helga is a sincere person.
+Draußen donnert es laut. | It's thundering loudly outside.
+In der Nacht hat es gedonnert. | It thundered in the night.
+Das Tempo ist mir zu schnell. | The pace is too fast for me.
+Ole fährt mit hohem Tempo. | Ole drives at high speed.
+Das Baby kriecht über den Boden. | The baby crawls across the floor.
+Die Schlange kriecht unter den Stein. | The snake crawls under the stone.
+Die Decke im Keller ist niedrig. | The ceiling in the cellar is low.
+Die Preise sind hier niedrig. | Prices are low here.
+Auf dem See schwimmt eine Ente. | A duck is swimming on the lake.
+Nele füttert die Enten im Park. | Nele feeds the ducks in the park.
+Das ist eine doofe Idee. | That's a stupid idea.
+Ich finde den Film doof. | I think the film is stupid.
+Ich möchte einen Tisch für zwei reservieren. | I'd like to reserve a table for two.
+Wir haben ein Zimmer im Hotel reserviert. | We reserved a room at the hotel.
+Lass uns sichergehen, dass alles stimmt. | Let's make sure everything is right.
+Der Fischer braucht einen Köder. | The fisherman needs bait.
+Der Käse ist der Köder für die Maus. | The cheese is the bait for the mouse.
+Diese Idee ist absurd. | This idea is absurd.
+Das klingt völlig absurd. | That sounds completely absurd.
+Frieda hat eine starke Persönlichkeit. | Frieda has a strong personality.
+Er ist eine wichtige Persönlichkeit in der Stadt. | He is an important figure in the town.
+Die Wiederholung ist wichtig beim Lernen. | Repetition is important when learning.
+Hör nicht auf das Gerede der Leute. | Don't listen to people's gossip.
+Das ist nur dummes Gerede. | That's just silly talk.
+Alma malt ein Gemälde vom See. | Alma paints a picture of the lake.
+Gustav bestellt ein Steak. | Gustav orders a steak.
+Das Steak ist zu trocken. | The steak is too dry.
+Der Hund gehorcht nur Pit. | The dog only obeys Pit.
+Kinder müssen nicht immer gehorchen. | Children don't always have to obey.
+Der Lehrer prüft die Anwesenheit. | The teacher takes the register.
+Danke für Ihre Anwesenheit. | Thank you for your presence.
+Der Fremde lächelt geheimnisvoll. | The stranger smiles mysteriously.
+Die Quelle im Wald ist geheimnisvoll. | The spring in the forest is mysterious.
+Ich schlage das Wort im Wörterbuch nach. | I look the word up in the dictionary.
+Kannst du das bitte nachschlagen? | Can you look that up please?
+Lena hat die Adresse nachgeschlagen. | Lena looked up the address.
+Theo schlägt die Bedeutung nach. | Theo looks up the meaning.
+Ich muss das erst nachschlagen. | I have to look that up first.
+Das Dorf ist von Bergen umgeben. | The village is surrounded by mountains.
+Bad Quellbrunn ist von Wald umgeben. | Bad Quellbrunn is surrounded by forest.
+Der Schauspieler träumt von Geld und Ruhm. | The actor dreams of money and fame.
+Der Regen hindert uns nicht an einem Spaziergang. | The rain doesn't stop us from going for a walk.
+Der Fels ist zu hoch zum Klettern. | The rock is too high to climb.
+Nirgends ist das Wasser so gut wie hier. | Nowhere is the water as good as here.
+Der Pass war gefälscht. | The passport was forged.
+Hauptsache, das Wetter ist schön. | The main thing is the weather is nice.
+Pit trifft seine Freunde auf dem Spielplatz. | Pit meets his friends at the playground.
+Der Fuchs streift nachts durch das Dorf. | The fox roams through the village at night.
+Das kann durchaus sein. | That may well be.
+Mein Instinkt sagt mir, dass er lügt. | My instinct tells me he's lying.
+Das ist unnötig teuer. | That's unnecessarily expensive.
+Soeben ist ein Brief gekommen. | A letter has just arrived.
+Das Hemd hat ein buntes Muster. | The shirt has a colourful pattern.
+Theo malt den Zaun weiß. | Theo paints the fence white.
+Pit gibt eine freche Antwort. | Pit gives a cheeky answer.
+Die allgemeine Lage ist gut. | The general situation is good.
+Das war nicht mein Wille. | That wasn't my will.
+In der Aufregung vergisst Ole seinen Koffer. | In the excitement Ole forgets his suitcase.
+Mit Ausnahme von Pit sind alle da. | With the exception of Pit everyone is here.
+Hör gefälligst zu! | Listen, will you!
+Ich danke Ihnen aufrichtig. | I sincerely thank you.
+Gustav will sichergehen, dass die Tür zu ist. | Gustav wants to make sure the door is shut.
+Die mündliche Prüfung ist morgen. | The oral exam is tomorrow.
+Nach der Wiederholung kann Nele alle Wörter. | After revising, Nele knows all the words.
+Das Gemälde zeigt die alte Quelle. | The painting shows the old spring.
+Seine Anwesenheit macht Lena nervös. | His presence makes Lena nervous.
+Pit hat sich in den Daumen geschnitten. | Pit cut his thumb.
+Wir übernachten im Hotel am See. | We stay overnight at the hotel by the lake.
+Kann ich bei dir übernachten? | Can I stay the night at yours?
+Das Hotel hat einen enormen Garten. | The hotel has an enormous garden.
+Alle verwechseln Emil mit seinem Bruder. | Everyone mixes Emil up with his brother.
+Hast du die Schlüssel verwechselt? | Did you mix up the keys?
+Alma schließt sacht die Tür. | Alma gently closes the door.
+Der Wind weht sacht über den See. | The wind blows gently over the lake.
+Die Batterie vom Handy ist leer. | The phone battery is empty.
+Wir brauchen neue Batterien. | We need new batteries.
+Nele schreibt die Hausaufgaben von Theo ab. | Nele copies Theo's homework.
+Du darfst nicht abschreiben! | You mustn't copy!
+Der Lehrer hat gesehen, dass Ole abgeschrieben hat. | The teacher saw that Ole copied.
+Schreib den Text bitte ab. | Please copy out the text.
+Lena hat das Rezept abgeschrieben. | Lena copied out the recipe.
+Helga liest eine wissenschaftliche Studie. | Helga reads a scientific study.
+Der Regisseur ist mit der Szene zufrieden. | The director is happy with the scene.
+Unser Zimmer liegt in der dritten Etage. | Our room is on the third floor.
+Der Aufzug fährt bis zur letzten Etage. | The lift goes up to the top floor.
+Ein Frosch sitzt am Brunnen. | A frog is sitting by the fountain.
+Nach dem Unfall lag er im Koma. | After the accident he was in a coma.
+Die Patientin ist aus dem Koma aufgewacht. | The patient woke up from the coma.
+In der Schachtel sind alte Fotos. | There are old photos in the box.
+Gustav öffnet die kleine Schachtel. | Gustav opens the little box.
+Der Mann liegt bewusstlos auf der Straße. | The man is lying unconscious on the street.
+Die Nachbarn machen viel Krach. | The neighbours make a lot of noise.
+Emil hatte Krach mit seiner Freundin. | Emil had a row with his girlfriend.
+Was für ein ekelhafter Geruch! | What a disgusting smell!
+Ole erfasst die Lage sofort. | Ole grasps the situation immediately.
+Die Daten der Gäste werden am Computer erfasst. | The guests' data is recorded on the computer.
+Das ist eine leere Drohung. | That's an empty threat.
+Die Polizei nimmt die Drohung ernst. | The police take the threat seriously.
+Ich habe die Prüfung vermasselt. | I messed up the exam.
+Du darfst das nicht vermasseln. | You mustn't mess this up.
+Die Gäste sowie die Ärzte sind eingeladen. | The guests as well as the doctors are invited.
+Im Meer gibt es Haie. | There are sharks in the sea.
+Der Hai schwimmt nah am Boot. | The shark swims close to the boat.
+Ey, warte mal! | Hey, wait a moment!
+Das ist exakt das, was ich meine. | That's exactly what I mean.
+Der Zug kommt exakt um acht Uhr. | The train arrives at exactly eight.
+Der Weg scheint unendlich lang. | The path seems endlessly long.
+Das ist mir zu riskant. | That's too risky for me.
+Der Plan von Leo ist sehr riskant. | Leo's plan is very risky.
+In der Ferne hört man eine Sirene. | In the distance you can hear a siren.
+Der Kursleiter erklärt die Übung. | The course instructor explains the exercise.
+Unser Kursleiter heißt Gustav. | Our course instructor is called Gustav.
+Zum Fleisch gibt es Kartoffeln. | There are potatoes with the meat.
+Helga kocht die Kartoffeln. | Helga boils the potatoes.
+Die Einrichtung des Zimmers ist modern. | The room's furnishings are modern.
+Nach dem Bad ist Gustav ganz entspannt. | After the bath Gustav is completely relaxed.
+Die Stimmung ist entspannt. | The mood is relaxed.
+Der Film erzählt von den Nazis. | The film is about the Nazis.
+Der Großvater hat gegen die Nazis gekämpft. | Grandfather fought against the Nazis.
+Ole zieht die alte Uhr auf. | Ole winds up the old clock.
+Die anderen ziehen Pit wegen seiner Haare auf. | The others tease Pit about his hair.
+Sie hat drei Kinder allein aufgezogen. | She raised three children on her own.
+Ein Sturm zieht auf. | A storm is brewing.
+Das Taxi fährt vor dem Hotel vor. | The taxi drives up in front of the hotel.
+Fahr schon mal vor, ich komme gleich. | Drive on ahead, I'll be right there.
+Der Wagen ist gerade vorgefahren. | The car has just pulled up.
+Ein schwarzes Auto fährt vor. | A black car drives up.
+Die Existenz der Quelle war lange geheim. | The existence of the spring was secret for a long time.
+Das Hotel ist die Existenz der Familie. | The hotel is the family's livelihood.
+Der Kurs hat zwölf Teilnehmer. | The course has twelve participants.
+Im Umschlag ist ein Brief. | There's a letter in the envelope.
+Der Arzt legt einen kalten Umschlag auf die Stirn. | The doctor puts a cold compress on the forehead.
+Die Frau ist plötzlich ohnmächtig geworden. | The woman suddenly fainted.
+Wir fühlen uns ohnmächtig. | We feel powerless.
+Leo schlingt den Schal um den Hals. | Leo wraps the scarf around his neck.
+Der Hund schlingt das Fleisch in Sekunden. | The dog gobbles the meat in seconds.
+Wir ernten Kartoffeln im Garten. | We harvest potatoes in the garden.
+Frieda erntet viel Lob für ihre Arbeit. | Frieda gets a lot of praise for her work.
+Sei nicht so grob zu ihm! | Don't be so rough with him!
+Grob gesagt ist das richtig. | Roughly speaking that's right.
+Das Grundstück hinter dem Hotel ist groß. | The plot behind the hotel is large.
+Gustav kauft ein Grundstück am See. | Gustav buys a plot by the lake.
+Das Zimmer entspricht unseren Wünschen. | The room meets our wishes.
+Nele holt einen Eimer Wasser. | Nele fetches a bucket of water.
+Gustav schüttelt den Kopf. | Gustav shakes his head.
+Vor dem Trinken die Flasche schütteln. | Shake the bottle before drinking.
+Die Suppe braucht mehr Salz. | The soup needs more salt.
+Das ist total unfair! | That's totally unfair!
+Das Spiel war unfair. | The game was unfair.
+Diese Arbeit erfordert viel Geduld. | This work requires a lot of patience.
+Die Lage erfordert Mut. | The situation requires courage.
+Der Esel trägt die Taschen. | The donkey carries the bags.
+Das Feuer wärmt die Hände. | The fire warms the hands.
+Das warme Wasser wärmt den ganzen Körper. | The warm water warms the whole body.
+Theo schreibt einen Kommentar unter das Video. | Theo writes a comment under the video.
+Pack genug Unterwäsche ein! | Pack enough underwear!
+Gustav trägt eine rote Krawatte. | Gustav is wearing a red tie.
+Muss ich eine Krawatte tragen? | Do I have to wear a tie?
+Die Entfernung bis zum See ist klein. | The distance to the lake is short.
+Aus der Entfernung sieht das Hotel schön aus. | From a distance the hotel looks nice.
+Das Problem belastet Helga sehr. | The problem weighs heavily on Helga.
+Die Aussage belastet den Dieb. | The statement incriminates the thief.
+Heute geht es mir wesentlich besser. | Today I feel considerably better.
+Der Ozean ist tief und kalt. | The ocean is deep and cold.
+Das Schiff fährt über den Ozean. | The ship sails across the ocean.
+Wir haben einen Vorrat an Wasser. | We have a supply of water.
+Wer regiert zurzeit in Berlin? | Who is governing in Berlin at the moment?
+Leo überwindet seine Angst vor Wasser. | Leo overcomes his fear of water.
+Gemeinsam können wir das überwinden. | Together we can overcome this.
+Das Auto fährt elektrisch. | The car is electric.
+Der Bus in Bad Quellbrunn ist elektrisch. | The bus in Bad Quellbrunn is electric.
+Im September beginnt die Schule. | School starts in September.
+Lena hat im September Geburtstag. | Lena's birthday is in September.
+Der alte Mann hat ein Testament geschrieben. | The old man wrote a will.
+Im Testament steht der Name von Helga. | Helga's name is in the will.
+Theo bringt ein Schild an der Tür an. | Theo puts up a sign on the door.
+Wo soll ich die Lampe anbringen? | Where should I attach the lamp?
+Wir müssen noch ein Schild anbringen. | We still have to put up a sign.
+Pit bringt den Helm am Fahrrad an. | Pit attaches the helmet to the bike.
+Alle Infos stehen auf der Karte. | All the info is on the card.
+Das Wasser der Quelle ist ein altes Heilmittel. | The water of the spring is an old remedy.
+Gegen diese Krankheit gibt es kein Heilmittel. | There is no cure for this disease.
+Wir warten vorm Hotel. | We're waiting in front of the hotel.
+Der Hund schläft vorm Haus. | The dog sleeps in front of the house.
+Die Polizei will den Fall aufklären. | The police want to solve the case.
+Der Arzt klärt Gustav über die Risiken auf. | The doctor informs Gustav about the risks.
+Der Rauch steigt in den Himmel auf. | The smoke rises into the sky.
+Steig auf, wir fahren los! | Get on, let's go!
+Nebel steigt aus dem Tal auf. | Fog rises from the valley.
+Die Mannschaft will aufsteigen. | The team wants to go up a league.
+Ich habe lediglich eine Frage. | I merely have one question.
+Es fehlt lediglich eine Unterschrift. | Only one signature is missing.
+Die Entwicklung der Stadt ist schnell. | The development of the town is fast.
+Der Arzt ist mit der Entwicklung zufrieden. | The doctor is happy with the progress.
+Mach doch kein Drama daraus! | Don't make a drama out of it!
+Im Theater spielen sie ein Drama. | They're performing a drama at the theatre.
+Ein Journalist stellt Fragen über das Bad. | A journalist asks questions about the spa.
+Der Journalist schreibt für eine Zeitung. | The journalist writes for a newspaper.
+Das ist geistige Arbeit. | That's mental work.
+Theo hat seine Brieftasche verloren. | Theo lost his wallet.
+In der Brieftasche sind zehn Euro. | There are ten euros in the wallet.
+Alma belegt das Brot mit Käse. | Alma tops the bread with cheese.
+Ursprünglich wollten wir länger bleiben. | Originally we wanted to stay longer.
+Der ursprüngliche Plan war anders. | The original plan was different.
+Der Dieb leugnet alles. | The thief denies everything.
+Das kann man nicht leugnen. | You can't deny that.
+Die Teilnahme am Kurs kostet zehn Euro. | Participation in the course costs ten euros.
+Nach dem Kurs bekommt Lena ein Zertifikat. | After the course Lena gets a certificate.
+Pit öffnet eine Dose Bohnen. | Pit opens a tin of beans.
+Das Knie von Leo ist blutig. | Leo's knee is bloody.
+Die Mülltonne steht vor dem Haus. | The bin is in front of the house.
+Wirf das bitte in die Mülltonne. | Please throw that in the bin.
+Sie sehen bezaubernd aus! | You look charming!
+Bad Quellbrunn ist ein bezaubernder Ort. | Bad Quellbrunn is a charming place.
+Sara hat ihr Diplom bekommen. | Sara got her diploma.
+Weit weg von der Zivilisation liegt eine Hütte. | Far from civilisation lies a hut.
+Endlich sind wir zurück in der Zivilisation. | At last we're back in civilisation.
+Helga liest ein Magazin im Garten. | Helga reads a magazine in the garden.
+Gustav spricht mit einem starken Akzent. | Gustav speaks with a strong accent.
+Man hört deinen Akzent kaum. | You can hardly hear your accent.
+Was besagt diese Regel? | What does this rule say?
+Bei der Schießerei wurde niemand verletzt. | Nobody was injured in the shoot-out.
+Der Film endet mit einer Schießerei. | The film ends with a shoot-out.
+Im warmen Wasser scheint Gustav zu schweben. | In the warm water Gustav seems to float.
+Emil flirtet mit Lena. | Emil flirts with Lena.
+Welche Sorte Tee möchtest du? | What kind of tea would you like?
+Diese Sorte Brot mag ich. | I like this kind of bread.
+Das Frühstück ist die wichtigste Mahlzeit. | Breakfast is the most important meal.
+Nimm die Tablette nach der Mahlzeit. | Take the pill after the meal.
+Loyalität ist ihm sehr wichtig. | Loyalty is very important to him.
+Danke für deine Loyalität. | Thanks for your loyalty.
+Die Familie braucht einen Kredit für das Haus. | The family needs a loan for the house.
+Die Bank gibt Gustav keinen Kredit. | The bank won't give Gustav a loan.
+Als Dankeschön bekommt Pit ein Eis. | As a thank-you Pit gets an ice cream.
+Viele Politiker kommen nach Bad Quellbrunn. | Many politicians come to Bad Quellbrunn.
+Sara hat die richtige Qualifikation für den Job. | Sara has the right qualification for the job.
+Die Mannschaft hat die Qualifikation geschafft. | The team made it through qualifying.
+Befolge den Rat des Arztes! | Follow the doctor's advice!
+Gustav befolgt die Regeln genau. | Gustav follows the rules exactly.
+Letztendlich hat alles gut geklappt. | In the end everything worked out.
+Letztendlich ist es deine Entscheidung. | In the end it's your decision.
+Eventuell kommt Ole später. | Ole may come later.
+Bei eventuellen Fragen rufen Sie mich an. | If you have any questions, call me.
+Eine neue Studie zeigt die Wirkung des Wassers. | A new study shows the effect of the water.
+Die Studie dauert zwei Jahre. | The study lasts two years.
+Nach dem Witz gibt es großes Gelächter. | After the joke there is great laughter.
+Der Besuch kam unerwartet. | The visit came unexpectedly.
+Das ist eine unerwartete Nachricht. | That's unexpected news.
+Gute Gesundheit ist eine Voraussetzung. | Good health is a requirement.
+Deutsch ist keine Voraussetzung für den Kurs. | German isn't a requirement for the course.
+Das Horn der Kuh ist lang. | The cow's horn is long.
+Der Musiker spielt Horn. | The musician plays the horn.
+Die äußere Tür ist immer offen. | The outer door is always open.
+Der äußere Teil des Gartens ist wild. | The outer part of the garden is wild.
+Nele arbeitet sehr selbstständig. | Nele works very independently.
+Sara ist seit einem Jahr selbstständig. | Sara has been self-employed for a year.
+Pit kann sein Lachen nicht zurückhalten. | Pit can't hold back his laughter.
+In der Tüte ist frisches Brot. | There's fresh bread in the bag.
+Die Frucht ist noch nicht reif. | The fruit isn't ripe yet.
+Diese Frucht wächst nur im Süden. | This fruit only grows in the south.
+Die Firma kürzt das Gehalt. | The company cuts the salary.
+Zum Mittag essen wir Salat. | We eat salad for lunch.
+Der Salat ist frisch aus dem Garten. | The lettuce is fresh from the garden.
+Ole stopft die Kleider in den Koffer. | Ole stuffs the clothes into the suitcase.
+Alma stopft das Kissen mit Federn. | Alma stuffs the cushion with feathers.
+Nach dem Blitz kommt der Donner. | After the lightning comes the thunder.
+Der Hund hat Angst vor dem Donner. | The dog is afraid of the thunder.
+Im Juni ist es in Bad Quellbrunn warm. | In June it's warm in Bad Quellbrunn.
+Der Kurs beginnt im Juni. | The course starts in June.
+Die Klinke der Tür ist kaputt. | The door handle is broken.
+Gustav hält die Hand an der Klinke. | Gustav keeps his hand on the door handle.
+Die Beschreibung passt genau auf ihn. | The description fits him exactly.
+Lies zuerst die Beschreibung. | Read the description first.
+Die Koordinaten der Quelle sind geheim. | The coordinates of the spring are secret.
+Gustav hatte letztes Jahr einen Herzinfarkt. | Gustav had a heart attack last year.
+Nach dem Herzinfarkt kam er zur Erholung hierher. | After the heart attack he came here to recover.
+Die Kinder stürmen in den Garten. | The children storm into the garden.
+Ole passt sich schnell an. | Ole adapts quickly.
+Wir müssen den Plan anpassen. | We have to adjust the plan.
+Der Arzt hat die Behandlung angepasst. | The doctor adjusted the treatment.
+Die Tiere passen sich an das Klima an. | The animals adapt to the climate.
+Lena kann sich gut anpassen. | Lena can adapt well.
+Die Tiere suchen Nahrung im Wald. | The animals look for food in the forest.
+Gesunde Nahrung ist wichtig. | Healthy food is important.
+Sara will unabhängig sein. | Sara wants to be independent.
+Unabhängig davon kommen wir morgen. | Regardless of that, we're coming tomorrow.
+Schalte bitte das Licht ein. | Please switch the light on.
+Theo hat den Fernseher eingeschaltet. | Theo switched on the TV.
+Die Sache ist sehr mysteriös. | The matter is very mysterious.
+Ein mysteriöser Mann wohnt im Hotel. | A mysterious man is staying at the hotel.
+Nebenbei arbeitet Lena in einem Café. | On the side Lena works in a café.
+Nebenbei gesagt, das Essen war gut. | By the way, the food was good.
+Der Nebel liegt über dem See. | Fog lies over the lake.
+In der Zwischenzeit trinken wir einen Kaffee. | In the meantime we'll have a coffee.
+In der Zwischenzeit hat sich viel verändert. | A lot has changed in the meantime.
+Nur der Chef hat Zugriff auf die Daten. | Only the boss has access to the data.
+Ich habe keinen Zugriff auf mein Konto. | I have no access to my account.
+Helga ist beruflich in Neustadt. | Helga is in Neustadt for work.
+Wie geht es dir beruflich? | How are things at work?
+Kann ich noch eine Scheibe Brot haben? | Can I have another slice of bread?
+Gustav hat hohen Blutdruck. | Gustav has high blood pressure.
+Der Plan muss flexibel sein. | The plan has to be flexible.
+Zum Essen gibt es Hühnchen mit Reis. | For dinner there's chicken with rice.
+Das Hühnchen ist noch im Ofen. | The chicken is still in the oven.
+Ich finde Leo sympathisch. | I find Leo likeable.
+Die Leute hier sind sehr tolerant. | The people here are very tolerant.
+Helga ist tolerant gegenüber allen. | Helga is tolerant towards everyone.
+Der Arzt ist optimistisch. | The doctor is optimistic.
+Pit schläft auf dem Sofa. | Pit sleeps on the sofa.
+Das neue Sofa ist sehr bequem. | The new sofa is very comfortable.
+Sara reist nächstes Jahr nach Indien. | Sara is travelling to India next year.
+Der Tee kommt aus Indien. | The tea comes from India.
+Leo ist sehr sportlich. | Leo is very sporty.
+Eine Biene sitzt auf der Blume. | A bee is sitting on the flower.
+Gustav beauftragt einen Anwalt. | Gustav hires a lawyer.
+Wer hat dich damit beauftragt? | Who gave you this job?
+Der Arzt stoppt die Blutung. | The doctor stops the bleeding.
+Die Blutung hat aufgehört. | The bleeding has stopped.
+Die Natur inspiriert Alma beim Malen. | Nature inspires Alma when she paints.
+Dein Mut hat mich inspiriert. | Your courage inspired me.
+Die Familie ist sehr religiös. | The family is very religious.
+Es gibt eine neue Meldung über den Unfall. | There's a new report about the accident.
+Moralisch war das falsch. | Morally that was wrong.
+Die Praxis des Arztes ist im ersten Stock. | The doctor's surgery is on the first floor.
+In der Praxis sieht das anders aus. | In practice it looks different.
+Gustav geht zu einem Psychiater. | Gustav goes to a psychiatrist.
+Deine Gesundheit hat Priorität. | Your health has priority.
+Was ist deine erste Priorität? | What is your first priority?
+Die Temperatur des Wassers ist angenehm. | The water temperature is pleasant.
+Hast du Temperatur? | Do you have a temperature?
+Ole schneidet das Brot auf dem Brett. | Ole cuts the bread on the board.
+Die alte Villa am See ist ein Hotel. | The old villa by the lake is a hotel.
+Gustav wohnt in einer großen Villa. | Gustav lives in a big villa.
+Frieda gewinnt den Wettbewerb. | Frieda wins the competition.
+Der Wettbewerb beginnt um zehn Uhr. | The competition starts at ten.
+Das Hotel liegt im Zentrum. | The hotel is in the centre.
+Das ist reizend von Ihnen! | That's lovely of you!
+Was für ein reizendes Kind! | What a charming child!
+Helga arrangiert ein Treffen. | Helga arranges a meeting.
+Wir haben uns arrangiert. | We've come to an arrangement.
+Die Getränke sind im Kühlschrank. | The drinks are in the fridge.
+Was für ein Getränk möchtest du? | What sort of drink would you like?
+Lena ist groß und schlank. | Lena is tall and slim.
+Der Blitz schlägt in den Baum ein. | Lightning strikes the tree.
+Pit kippt das Wasser in den Garten. | Pit tips the water into the garden.
+Das Fenster ist gekippt. | The window is tilted open.
+Emil hat ein Tattoo am Arm. | Emil has a tattoo on his arm.
+Das Tattoo sieht cool aus. | The tattoo looks cool.
+Helga ist sehr sparsam. | Helga is very thrifty.
+Das Gelände des Hotels ist groß. | The hotel grounds are large.
+Auf dem Gelände darf man nicht rauchen. | Smoking isn't allowed on the grounds.
+Sara bekommt ein gutes Gehalt. | Sara gets a good salary.
+Was ist draus geworden? | What became of it?
+Mach dir nichts draus! | Don't let it bother you!
+Das ist wirklich ärgerlich. | That's really annoying.
+Gustav ist ärgerlich über den Lärm. | Gustav is annoyed about the noise.
+Die Möbel im Zimmer sind alt. | The furniture in the room is old.
+Wir kaufen neue Möbel. | We're buying new furniture.
+Im Dschungel leben viele Tiere. | Many animals live in the jungle.
+Der Garten sieht aus wie ein Dschungel. | The garden looks like a jungle.
+Die Strategie von Leo funktioniert. | Leo's strategy works.
+Ohne jegliche Hilfe hat Nele es geschafft. | Nele did it without any help.
+Ich habe jegliche Hoffnung verloren. | I've lost all hope.
+Auf dem Berg steht ein altes Kloster. | An old monastery stands on the mountain.
+Die Mönche leben im Kloster. | The monks live in the monastery.
+Theo schlägt einen Nagel in die Wand. | Theo hammers a nail into the wall.
+Der Nagel ist zu kurz. | The nail is too short.
+Der Regen behindert die Arbeit. | The rain hinders the work.
+Die Frisur steht dir gut. | The hairstyle suits you.
+Hast du Bargeld dabei? | Do you have cash on you?
+Im Café zahlt man nur mit Bargeld. | In the café you only pay with cash.
+Ole mag Filme mit Action. | Ole likes action films.
+Nach dem Sport tun die Muskeln weh. | After sport the muscles ache.
+Das warme Wasser ist gut für die Muskeln. | Warm water is good for the muscles.
+Die Lage ist militärisch schwierig. | The situation is militarily difficult.
+Der Arzt analysiert das Blut. | The doctor analyses the blood.
+Die Kinder spielen vergnügt im Wasser. | The children play happily in the water.
+Gustav singt vergnügt ein Lied. | Gustav sings a song cheerfully.
+Aus Langeweile spielt Pit mit dem Handy. | Out of boredom Pit plays with his phone.
+Im Hotel gibt es keine Langeweile. | There's no boredom in the hotel.
+Frieda hat brillant gespielt. | Frieda played brilliantly.
+Im Gegensatz zu Emil ist Leo ruhig. | In contrast to Emil, Leo is calm.
+Die beiden Brüder sind ein großer Gegensatz. | The two brothers are complete opposites.
+Leg dir ein Kissen unter den Kopf. | Put a cushion under your head.
+Ole hat Heimweh nach Lindenau. | Ole is homesick for Lindenau.
+Im Hotel hat Nele manchmal Heimweh. | At the hotel Nele is sometimes homesick.
+Ich bitte dich um Vergebung. | I ask your forgiveness.
+Vergebung ist nicht immer leicht. | Forgiveness isn't always easy.
+Der Gefangene ist gefesselt. | The prisoner is tied up.
+Die Geschichte hat mich gefesselt. | The story gripped me.
+Gustav kommt zur Erholung nach Bad Quellbrunn. | Gustav comes to Bad Quellbrunn to recover.
+Du brauchst dringend Erholung. | You urgently need rest.
+Niemand beachtet das Schild. | Nobody pays attention to the sign.
+Beim Laufen schwitzt Leo stark. | Leo sweats a lot when running.
+Ich schwitze in dieser Jacke. | I'm sweating in this jacket.
+Ein Lkw steht vor dem Hotel. | A lorry is standing in front of the hotel.
+Der Fahrer vom Lkw macht Pause. | The lorry driver takes a break.
+Ich gehe heute nirgendwohin. | I'm not going anywhere today.
+Der Weg führt nirgendwohin. | The path leads nowhere.
+Emil spielt Gitarre am Feuer. | Emil plays guitar by the fire.
+Die Gitarre ist alt, aber gut. | The guitar is old but good.
+Der Mann ist total besoffen. | The man is totally drunk.
+Bist du besoffen? | Are you drunk?
+Komm endlich zur Vernunft! | Come to your senses at last!
+Hör auf die Vernunft. | Listen to reason.
+Bitte zahlen Sie an der Kasse. | Please pay at the till.
+Die Ärzte untersuchen seine Nieren. | The doctors examine his kidneys.
+Das Wasser ist gut für die Nieren. | The water is good for the kidneys.
+Pit beichtet seiner Mutter alles. | Pit confesses everything to his mother.
+Nichts für ungut! | No offence!
+Vor dem Fenster ist ein Gitter. | There are bars in front of the window.
+Der Dieb sitzt hinter Gittern. | The thief is behind bars.
+Das ist die aktuelle Liste. | That's the current list.
+Was ist aktuell los in der Stadt? | What's going on in town at the moment?
+Ein Gast hat eine Beschwerde. | A guest has a complaint.
+Gustav schreibt eine Beschwerde an das Hotel. | Gustav writes a complaint to the hotel.
+Morgen machen wir eine Wanderung. | Tomorrow we're going on a hike.
+Die Wanderung zum Fels dauert drei Stunden. | The hike to the rock takes three hours.
+Wann wollen wir hinfahren? | When shall we drive there?
+Ich fahre morgen hin. | I'm driving there tomorrow.
+Wir sind mit dem Bus hingefahren. | We went there by bus.
+Fährst du mit Ole hin? | Are you driving there with Ole?
+Das Dorf ist schön, du musst mal hinfahren. | The village is nice, you have to go there sometime.
+Der Bauer trinkt gern Schnaps. | The farmer likes drinking schnapps.
+Nach dem Essen gibt es einen Schnaps. | After the meal there's a schnapps.
+Das Wasser rauscht im Bach. | The water rushes in the stream.
+Der Wind rauscht in den Bäumen. | The wind rustles in the trees.
+Die Kinder spielen in der Scheune. | The children play in the barn.
+Die alte Scheune brennt. | The old barn is burning.
+Das Haus ist ihr Eigentum. | The house is her property.
+Das ist fremdes Eigentum! | That's someone else's property!
+Auf dem Zettel steht eine Nummer. | There's a number on the note.
+Nele schreibt die Adresse auf einen Zettel. | Nele writes the address on a slip of paper.
+Nach dem Fall war Pit kurz bewusstlos. | After the fall Pit was briefly unconscious.
+Pit hat das Glas nicht absichtlich kaputt gemacht. | Pit didn't break the glass on purpose.
+Die Oma und der Opa haben Lena aufgezogen. | Grandma and grandpa raised Lena.
+Gustav hat das Regal an der Wand angebracht. | Gustav put the shelf up on the wall.
+Der Rauch ist langsam aufgestiegen. | The smoke slowly rose.
+Gustav ist geistig noch sehr wach. | Gustav is still mentally very alert.
+Der Vogel schwebt über dem See. | The bird hovers over the lake.
+Lautes Gelächter kommt aus dem Zimmer. | Loud laughter comes from the room.
+Der Hund hat den Tisch umgeworfen. | The dog knocked over the table.
+Ich bin heute flexibel. | I'm flexible today.
+Der neue Nachbar ist sehr sympathisch. | The new neighbour is very nice.
+Der Psychiater hört ruhig zu. | The psychiatrist listens calmly.
+Die Flasche hat eine schlanke Form. | The bottle has a slim shape.
+Nach der Klassenarbeit gehen alle ins Schwimmbad. | After the class test everyone goes to the swimming pool.
+Der Arzt zeigt viel Verständnis für Gustav. | The doctor shows a lot of understanding for Gustav.
+Leo hebt den Daumen. | Leo gives a thumbs up.
+Die Quelle hat eine enorme Kraft. | The spring has enormous power.
+Der Arzt arbeitet wissenschaftlich. | The doctor works scientifically.
+Nele findet einen Frosch im Garten. | Nele finds a frog in the garden.
+Der Saft schmeckt ekelhaft. | The juice tastes disgusting.
+Ich habe dich nicht absichtlich getroffen. | I didn't hit you on purpose.
+Ole hat das Spiel vermasselt. | Ole messed up the game.
+Im Hotel gibt es ein Bad sowie einen Garten. | The hotel has a pool as well as a garden.
+Ey, das ist mein Platz! | Hey, that's my seat!
+Die Zeit im Hotel scheint unendlich. | Time at the hotel seems endless.
+Die Sirene weckt das ganze Dorf. | The siren wakes the whole village.
+Der Preis entspricht der Qualität. | The price matches the quality.
+Pit trägt den Eimer zum Brunnen. | Pit carries the bucket to the well.
+Im Wasser der Quelle ist viel Salz. | There's a lot of salt in the spring water.
+Der Esel frisst Gras. | The donkey eats grass.
+Helga liest die Kommentare im Internet. | Helga reads the comments on the internet.
+Ole kauft neue Unterwäsche. | Ole buys new underwear.
+Das Zimmer ist wesentlich größer als gedacht. | The room is considerably bigger than expected.
+Helga kauft Brot auf Vorrat. | Helga buys bread to keep in stock.
+Die Königin regiert seit vielen Jahren. | The queen has been ruling for many years.
+Der September ist in Bad Quellbrunn noch warm. | September is still warm in Bad Quellbrunn.
+Hast du eine Info für mich? | Do you have any info for me?
+Der Hund bewacht den Bauernhof. | The dog guards the farm.
+Das Zimmer ist leider schon belegt. | The room is unfortunately already taken.
+Die Teilnahme an der Wanderung lohnt sich. | Taking part in the hike is worth it.
+In der Dose ist Suppe. | There's soup in the tin.
+Mit dem Diplom findet Theo schnell Arbeit. | With the diploma Theo quickly finds work.
+In dem Magazin steht ein Text über Bad Quellbrunn. | In the magazine there's an article about Bad Quellbrunn.
+Das Schild besagt, dass Hunde verboten sind. | The sign says dogs are forbidden.
+Die beiden flirten den ganzen Abend. | The two flirt all evening.
+Das ist ein kleines Dankeschön für dich. | This is a little thank-you for you.
+Der Politiker besucht das Krankenhaus. | The politician visits the hospital.
+Pit trägt die Tüte nach Hause. | Pit carries the bag home.
+Die Koordinaten stimmen nicht. | The coordinates are wrong.
+Die Leute stürmen in den Laden. | People storm into the shop.
+Das Wetter spielt heute nicht mit. | The weather isn't playing along today.
+Der Blutdruck von Helga ist zu hoch. | Helga's blood pressure is too high.
+Gustav ist optimistisch für die Zukunft. | Gustav is optimistic about the future.
+Die Blutung ist nicht schlimm. | The bleeding isn't bad.
+Helga ist nicht religiös. | Helga isn't religious.
+Die Meldung ist falsch. | The report is wrong.
+Pit hat moralisch richtig gehandelt. | Pit acted morally right.
+Im Zentrum der Stadt steht ein Brunnen. | In the centre of the town there's a fountain.
+Die Frau im Café ist reizend. | The woman in the café is charming.
+Sei sparsam mit dem Wasser! | Be sparing with the water!
+Die Mannschaft hat keine Strategie. | The team has no strategy.
+Im Kloster ist es sehr ruhig. | It's very quiet in the monastery.
+Das Bein behindert ihn beim Laufen. | His leg hinders him when running.
+Alma probiert eine neue Frisur. | Alma tries a new hairstyle.
+Im Urlaub will Leo viel Action. | On holiday Leo wants lots of action.
+Das Gelände war früher militärisch. | The grounds used to be military.
+Theo analysiert das Spiel. | Theo analyses the game.
+Die Analyse ist brillant. | The analysis is brilliant.
+Zum Trost bekommt Pit ein Eis. | As a consolation Pit gets an ice cream.
+Beachte die Zeit! | Mind the time!
+An der Kasse ist eine lange Schlange. | There's a long queue at the till.
+Ole beichtet, dass er gelogen hat. | Ole confesses that he lied.
+Hier kommt kein Auto durch. | No car gets through here.
+Die Sonne geht hinter dem Berg unter. | The sun sets behind the mountain.
+Nach der Schule spielen die Jungen Fußball. | After school the boys play football.
+Die Bohnen sind noch hart. | The beans are still hard.
+Ein kleiner Bach fließt durch den Garten. | A small stream flows through the garden.
+Die Mutter küsst Pit auf die Stirn. | The mother kisses Pit on the forehead.
+Nimm eine Tablette gegen die Schmerzen. | Take a pill for the pain.
+Ein Blatt fällt vom Baum. | A leaf falls from the tree.
+Das Wasser im Brunnen ist klar. | The water in the well is clear.
+Das Hotel bildet junge Köche aus. | The hotel trains young cooks.
+Wie kommen wir hier weg? | How do we get away from here?
+Die Nachbarn klatschen über Emil. | The neighbours gossip about Emil.
+Kannst du mir das Foto mailen? | Can you e-mail me the photo?
+Ohne Helm darf Pit nicht Fahrrad fahren. | Pit may not ride a bike without a helmet.
+Das Buch steht oben im Regal. | The book is at the top of the shelf.
+Die Teilnehmer treffen sich vor dem Hotel. | The participants meet in front of the hotel.
+Jeder Teilnehmer bekommt eine Karte. | Every participant gets a card.
+Der Lehrer beurteilt die Arbeit. | The teacher assesses the work.
+Wie beurteilen Sie die Lage? | How do you judge the situation?
+Ich danke Ihnen vielmals für die Hilfe. | Many thanks for your help.
+Gustav entschuldigt sich vielmals. | Gustav apologises profusely.
+Das Vieh braucht Wasser. | The cattle need water.
+Auf dem Bauernhof gibt es viel Vieh. | There's a lot of livestock on the farm.
+Nichts für ungut, aber das stimmt nicht. | No offence, but that's not right.
+Die Sache hat ein ungutes Ende. | The matter has a bad ending.
+Stell das Wasser ab! | Turn off the water!
+Pit stellt das Fahrrad vor dem Haus ab. | Pit leaves the bike in front of the house.
+Wo kann ich den Koffer abstellen? | Where can I put the suitcase down?
+Unterschätze nie die Kraft des Wassers. | Never underestimate the power of water.
+Alle haben Nele unterschätzt. | Everyone underestimated Nele.
+Bei schönem Wetter essen wir im Freien. | In nice weather we eat outdoors.
+Die Kinder spielen gern im Freien. | The children like to play outdoors.
+Vielen Dank nochmals! | Thanks once again!
+Lies den Brief nochmals. | Read the letter again.
+Der Frühling kommt bald. | Spring is coming soon.
+Die Medien berichten über das Bad. | The media report on the spa.
+Die Familie adoptiert ein Kind. | The family adopts a child.
+Sara hat einen Hund adoptiert. | Sara adopted a dog.
+Nach der Verhaftung ist der Dieb ruhig. | After the arrest the thief is calm.
+Die Polizei meldet eine Verhaftung. | The police report an arrest.
+Ole schwänzt heute die Schule. | Ole skips school today.
+Wer schwänzt, bekommt Ärger. | Whoever skips gets into trouble.
+Das Schwimmbad in Bad Quellbrunn ist warm. | The swimming pool in Bad Quellbrunn is warm.
+Im Schwimmbad ist heute viel los. | The pool is busy today.
+Nach der Trennung zieht Emil aus. | After the break-up Emil moves out.
+Die Trennung war schwer für die Kinder. | The separation was hard for the children.
+Gustav spricht der Familie sein Beileid aus. | Gustav offers the family his condolences.
+Der Mann beweist seine Unschuld. | The man proves his innocence.
+Niemand glaubt an ihre Unschuld. | Nobody believes in her innocence.
+Aus dem Lautsprecher kommt Musik. | Music comes from the loudspeaker.
+Viele Leute wollen das Video liken. | Many people want to like the video.
+Bitte vergiss nicht, das Foto zu liken. | Please don't forget to like the photo.
+Der Fernseher ist stumm. | The TV is on mute.
+Pit sitzt stumm am Tisch. | Pit sits silently at the table.
+Gibt es genügend Zimmer für alle? | Are there enough rooms for everyone?
+Die Tür hat einen Sensor. | The door has a sensor.
+Bei Regen gehen wir ins Hallenbad. | When it rains we go to the indoor pool.
+Das Hallenbad öffnet um acht Uhr. | The indoor pool opens at eight.
+Die Soldaten sind in feindlichem Gebiet. | The soldiers are in enemy territory.
+Der Hund ist feindlich zu Fremden. | The dog is hostile to strangers.
+Brot mit Butter schmeckt gut. | Bread and butter tastes good.
+Kannst du mir die Butter geben? | Can you pass me the butter?
+Der Brief ist streng vertraulich. | The letter is strictly confidential.
+In der Nachbarschaft wohnen viele Familien. | Many families live in the neighbourhood.
+Helga kennt alle in der Nachbarschaft. | Helga knows everyone in the neighbourhood.
+Zum Frühstück trinkt Nele Saft. | Nele drinks juice at breakfast.
+Der Saft ist frisch. | The juice is fresh.
+Eine Wolke verdeckt die Sonne. | A cloud hides the sun.
+Der Baum verdeckt den Blick auf den See. | The tree blocks the view of the lake.
+Schwimmen ist eine gesunde Sportart. | Swimming is a healthy sport.
+Welche Sportart machst du? | Which sport do you do?
+Das Auto ist in der Werkstatt. | The car is in the garage.
+Opa arbeitet in seiner Werkstatt. | Grandpa works in his workshop.
+Iss mehr Gemüse! | Eat more vegetables!
+Das Gemüse kommt vom Bauernhof. | The vegetables come from the farm.
+Die Kinder wollen in den Zoo. | The children want to go to the zoo.
+Im Zoo gibt es viele Tiere. | There are many animals in the zoo.
+Ein Zivilist wurde verletzt. | A civilian was injured.
+Die Soldaten schützen die Zivilisten. | The soldiers protect the civilians.
+Die Polizei sucht nach einem Gegenstand. | The police are looking for an object.
+Gustav sieht jugendlich aus. | Gustav looks youthful.
+Die jugendlichen Gäste schwimmen im See. | The young guests swim in the lake.
+Die Assistentin bringt den Kaffee. | The assistant brings the coffee.
+Die Assistentin des Arztes ruft an. | The doctor's assistant is calling.
+Der Sieger bekommt Geld. | The winner gets money.
+Am Ende gibt es nur einen Sieger. | In the end there is only one winner.
+Gustav ist in guter Verfassung. | Gustav is in good shape.
+Die Verfassung schützt die Freiheit. | The constitution protects freedom.
+Der Premierminister besucht Deutschland. | The prime minister visits Germany.
+Theo braucht einen neuen Gürtel. | Theo needs a new belt.
+Halte dich an unsere Vereinbarung! | Stick to our agreement!
+Viele Sportler trainieren in Bad Quellbrunn. | Many athletes train in Bad Quellbrunn.
+Der Sportler ist verletzt. | The athlete is injured.
+Wo ist das Kabel für das Handy? | Where is the phone cable?
+Helga bearbeitet die Fotos. | Helga edits the photos.
+Der Arzt bearbeitet den Fall. | The doctor works on the case.
+Pit liegt auf der Krankenstation. | Pit is in the sick bay.
+Die Krankenstation ist neben dem Bad. | The sick bay is next to the bath.
+Die erste Episode ist spannend. | The first episode is exciting.
+Wir schauen noch eine Episode. | Let's watch one more episode.
+Der Großvater hat in einer Mine gearbeitet. | Grandfather worked in a mine.
+Die alte Mine ist geschlossen. | The old mine is closed.
+Der Patient braucht Sauerstoff. | The patient needs oxygen.
+Die Luft hier hat viel Sauerstoff. | The air here has a lot of oxygen.
+Nichts kann das rechtfertigen. | Nothing can justify that.
+Angesichts des Wetters bleiben wir zu Hause. | In view of the weather we're staying at home.
+Angesichts der Lage ist Gustav ruhig. | In view of the situation Gustav is calm.
+Kannst du mir dein Fahrrad borgen? | Can you lend me your bike?
+Ich habe mir Geld von Pit geborgt. | I borrowed money from Pit.
+Wasser ist ein wichtiges Element. | Water is an important element.
+Im Wasser ist Gustav in seinem Element. | In the water Gustav is in his element.
+Leo spielt heute im Stadion. | Leo is playing in the stadium today.
+Deinetwegen sind wir zu spät. | Because of you we're late.
+Ich bin nur deinetwegen hier. | I'm only here because of you.
+Oma ist voller Weisheit. | Grandma is full of wisdom.
+Helga trägt ein elegantes Kleid. | Helga wears an elegant dress.
+Das Hotel ist sehr elegant. | The hotel is very elegant.
+Pit bettelt um ein Eis. | Pit begs for an ice cream.
+Der Blick ist einmalig. | The view is unique.
+Die Handlung des Films ist spannend. | The plot of the film is exciting.
+Seine Handlung war mutig. | His action was brave.
+Der Sturm bringt viel Zerstörung. | The storm brings a lot of destruction.
+Die Zerstörung der Stadt war schrecklich. | The destruction of the city was terrible.
+Ich habe keine Kenntnis davon. | I have no knowledge of it.
+Sara hat gute Kenntnisse in Englisch. | Sara has good knowledge of English.
+Die Analyse des Wassers zeigt viel Salz. | The analysis of the water shows a lot of salt.
+Der Arzt erklärt die Analyse. | The doctor explains the analysis.
+Zu welchem Anlass ist die Feier? | What's the occasion of the party?
+Es gibt keinen Anlass zur Sorge. | There's no reason to worry.
+Die Atmosphäre im Hotel ist ruhig. | The atmosphere in the hotel is calm.
+Das Café hat eine schöne Atmosphäre. | The café has a nice atmosphere.
+Das Wetter ist fürchterlich. | The weather is dreadful.
+Ich habe fürchterlichen Hunger. | I'm terribly hungry.
+Wer finanziert das neue Bad? | Who is financing the new pool?
+Ein Japaner macht Fotos am Brunnen. | A Japanese man takes photos at the fountain.
+Die Japaner im Hotel sind sehr höflich. | The Japanese guests in the hotel are very polite.
+Pit isst gern Nüsse. | Pit likes eating nuts.
+Diese Nuss ist hart. | This nut is hard.
+Zu viel Schnaps ist schlecht für die Leber. | Too much schnapps is bad for the liver.
+Der Arzt untersucht die Leber. | The doctor examines the liver.
+Der Frosch hat eine gute Tarnung. | The frog has good camouflage.
+Der Regen versaut uns das Fest. | The rain is spoiling our party.
+Emil fliegt nach Kanada. | Emil flies to Canada.
+Lena spielt gern Tennis. | Lena likes playing tennis.
+Nach dem Tennis gehen wir schwimmen. | After tennis we go swimming.
+Der Hund ist nicht aggressiv. | The dog isn't aggressive.
+Warum bist du so aggressiv? | Why are you so aggressive?
+Pit kann dem Kuchen nicht widerstehen. | Pit can't resist the cake.
+Ich konnte nicht widerstehen. | I couldn't resist.
+Die Anwältin spricht mit dem Richter. | The lawyer speaks with the judge.
+Helga ist Anwältin in Neustadt. | Helga is a lawyer in Neustadt.
+Die Moral der Geschichte ist einfach. | The moral of the story is simple.
+Die Moral der Mannschaft ist gut. | The team's morale is good.
+Mein geliebter Garten! | My beloved garden!
+Das ist mein geliebtes Buch. | This is my beloved book.
+Ich möchte etwas klarstellen. | I'd like to make something clear.
+Lass mich das klarstellen. | Let me make that clear.
+Gustav stellt klar, dass er bleibt. | Gustav makes it clear that he's staying.
+Am Morgen macht Gustav Gymnastik. | In the morning Gustav does exercises.
+Die Gymnastik im Wasser ist gut für den Rücken. | Water gymnastics is good for the back.
+Die Melodie kenne ich. | I know that tune.
+Frieda spielt eine schöne Melodie. | Frieda plays a lovely melody.
+Auf dem Dach weht eine Flagge. | A flag flies on the roof.
+Ole will heute irgendwohin gehen. | Ole wants to go somewhere today.
+Der Mönch betet im Kloster. | The monk prays in the monastery.
+Ein alter Mönch zeigt uns den Garten. | An old monk shows us the garden.
+Sämtliche Zimmer sind belegt. | All rooms are occupied.
+Bad Quellbrunn ist ein kleines Juwel. | Bad Quellbrunn is a little gem.
+Das Juwel ist sehr wertvoll. | The jewel is very valuable.
+Das Telefon ist eine tolle Erfindung. | The telephone is a great invention.
+Theo arbeitet an einer Erfindung. | Theo is working on an invention.
+Die Kinder basteln Sterne aus Papier. | The children make stars out of paper.
+Opa bastelt gern. | Grandpa likes making things.
+Er ist Christ und geht in die Kirche. | He is a Christian and goes to church.
+Viele Christen feiern Weihnachten. | Many Christians celebrate Christmas.
+Das Kleid ist altmodisch. | The dress is old-fashioned.
+Opa hat altmodische Ideen. | Grandpa has old-fashioned ideas.
+Die Familie flüchtet vor dem Krieg. | The family flees from the war.
+Der Dieb ist durch das Fenster geflüchtet. | The thief fled through the window.
+Der Jäger drückt ab. | The hunter pulls the trigger.
+Nicht abdrücken! | Don't shoot!
+Er hat nicht abgedrückt. | He didn't pull the trigger.
+Er zielt und drückt ab. | He aims and pulls the trigger.
+Der Polizist will nicht abdrücken. | The policeman doesn't want to shoot.
+Das Wasser bewirkt wahre Wunder. | The water works real wonders.
+Mit Geduld kann man viel bewirken. | With patience you can achieve a lot.
+Die Leute glotzen auf das Auto. | The people gawp at the car.
+Gehen Sie geradeaus bis zum Brunnen. | Go straight ahead to the fountain.
+Das Hotel ist immer geradeaus. | The hotel is straight ahead.
+Der Chirurg operiert am Morgen. | The surgeon operates in the morning.
+Ein bekannter Chirurg arbeitet hier. | A well-known surgeon works here.
+Der Fisch kommt an die Oberfläche. | The fish comes to the surface.
+Wir müssen rauskriegen, wer das war. | We have to find out who it was.
+Hast du was rausgekriegt? | Did you find anything out?
+Kannst du das rauskriegen? | Can you find that out?
+Auf dem Flohmarkt kauft Alma eine Lampe. | At the flea market Alma buys a lamp.
+Gustav verkauft alte Bücher auf dem Flohmarkt. | Gustav sells old books at the flea market.
+Wie ist Ihr Nachname? | What's your surname?
+Schreiben Sie Ihren Nachnamen hier. | Write your surname here.
+Theo erstellt eine Liste. | Theo creates a list.
+Der Arzt erstellt einen Plan für Gustav. | The doctor draws up a plan for Gustav.
+Die Bevölkerung der Stadt wächst. | The town's population is growing.
+Der See ist künstlich. | The lake is artificial.
+Der Mann ist obdachlos. | The man is homeless.
+Nach dem Feuer war die Familie obdachlos. | After the fire the family was homeless.
+Der erste Buchstabe ist A. | The first letter is A.
+Just in dem Moment klingelt das Telefon. | Just at that moment the phone rings.
+Just heute ist das Bad geschlossen. | Today of all days the pool is closed.
+Der Service im Hotel ist gut. | The service in the hotel is good.
+Danke für den schnellen Service. | Thanks for the quick service.
+Der Mann wurde gewalttätig. | The man became violent.
+Der Film ist zu gewalttätig. | The film is too violent.
+Die Qualität des Wassers ist sehr gut. | The quality of the water is very good.
+Der Koch schleift das Messer. | The cook sharpens the knife.
+Pit schleift die Tasche über den Boden. | Pit drags the bag across the floor.
+Setz die Mütze auf! | Put your hat on!
+Leo trägt eine rote Mütze. | Leo wears a red woolly hat.
+Wolken bedecken den Himmel. | Clouds cover the sky.
+Blätter bedecken den Weg. | Leaves cover the path.
+Das Dorf liegt nördlich von Bad Quellbrunn. | The village lies north of Bad Quellbrunn.
+Im nördlichen Teil ist es kälter. | In the northern part it's colder.
+Der Geheimdienst sucht den Mann. | The secret service is looking for the man.
+Kann ich dein Buch ausleihen? | Can I borrow your book?
+Pit leiht sich ein Fahrrad aus. | Pit borrows a bike.
+Mein Vorname ist Gustav. | My first name is Gustav.
+Wie ist Ihr Vorname? | What's your first name?
+Komm sofort da herunter! | Come down from there at once!
+Die Katze springt vom Dach herunter. | The cat jumps down from the roof.
+Der Schriftsteller schreibt ein neues Buch. | The writer is writing a new book.
+Ein berühmter Schriftsteller wohnte in Bad Quellbrunn. | A famous writer lived in Bad Quellbrunn.
+Im Korb liegen Brot und Käse. | There's bread and cheese in the basket.
+Alma trägt einen Korb zum Markt. | Alma carries a basket to the market.
+Nele macht eine Zeichnung vom Hotel. | Nele makes a drawing of the hotel.
+Die Zeichnung hängt an der Wand. | The drawing hangs on the wall.
+Andererseits ist das Wasser hier gut. | On the other hand the water here is good.
+Andererseits hat Pit recht. | On the other hand Pit is right.
+Gustav glaubt an eine Verschwörung. | Gustav believes in a conspiracy.
+Das ist keine Verschwörung. | That's not a conspiracy.
+Der Bürgermeister verkündet die Neuigkeit. | The mayor announces the news.
+Sara verkündet ihre Hochzeit. | Sara announces her wedding.
+Das ist nur eine Illusion. | That's just an illusion.
+Die Jury gibt Frieda die beste Note. | The jury gives Frieda the best mark.
+Die Jury ist noch nicht fertig. | The jury isn't finished yet.
+Der Schlüssel liegt in der Schublade. | The key is in the drawer.
+Mach die Schublade zu! | Close the drawer!
+Anna tröstet ihre kleine Schwester. | Anna comforts her little sister.
+Nichts kann ihn trösten. | Nothing can comfort him.
+Das Hotel ist ungeheuer groß. | The hotel is enormously big.
+Im See lebt ein Ungeheuer. | A monster lives in the lake.
+Das Wasser fließt durch ein Rohr. | The water flows through a pipe.
+Das alte Rohr ist kaputt. | The old pipe is broken.
+Das Geld ermöglicht eine neue Schule. | The money makes a new school possible.
+Die Bahn ermöglicht schnelle Reisen. | The railway makes fast travel possible.
+Im Tierpark gibt es Ziegen und Esel. | There are goats and donkeys in the wildlife park.
+Wir gehen morgen in den Tierpark. | We're going to the wildlife park tomorrow.
+Sie müssen sich zuerst registrieren. | You have to register first.
+Niemand hat den Fehler registriert. | Nobody noticed the error.
+Spielst du ein Instrument? | Do you play an instrument?
+Das Klavier ist ein schönes Instrument. | The piano is a lovely instrument.
+Zieh mich da nicht mit rein! | Don't drag me into this!
+Ich will Pit nicht in die Sache reinziehen. | I don't want to drag Pit into this.
+Warum hast du mich da reingezogen? | Why did you drag me into it?
+Der Fluss zieht alles rein. | The river pulls everything in.
+Wir ziehen das Netz rein. | We pull the net in.
+Wo bewahrst du die Schlüssel auf? | Where do you keep the keys?
+Das Hotel bewahrt die Koffer auf. | The hotel stores the suitcases.
+Ich habe alle Briefe aufbewahrt. | I kept all the letters.
+Bitte kühl aufbewahren. | Store in a cool place.
+Gustav raucht eine Zigarre. | Gustav smokes a cigar.
+Die Zigarre riecht stark. | The cigar smells strong.
+Der Drucker funktioniert nicht. | The printer doesn't work.
+Im Büro steht ein neuer Drucker. | There's a new printer in the office.
+Ole wohnt auf einem Bauernhof. | Ole lives on a farm.
+Auf dem Bauernhof gibt es frische Milch. | There's fresh milk at the farm.
+Das Papier kommt in die blaue Tonne. | The paper goes in the blue bin.
+Der Lkw wiegt zehn Tonnen. | The lorry weighs ten tonnes.
+Helga arbeitet in einer Kanzlei. | Helga works at a law firm.
+Dem Wetterbericht zufolge regnet es morgen. | According to the weather report it'll rain tomorrow.
+Dem Arzt zufolge ist das Wasser gesund. | According to the doctor the water is healthy.
+Pit wählt den Notruf. | Pit dials the emergency number.
+Der Notruf kam um drei Uhr. | The emergency call came at three.
+Es mangelt an Wasser. | There's a lack of water.
+An Geld mangelt es Gustav nicht. | Gustav isn't short of money.
+Das Zimmer ist für Kinder geeignet. | The room is suitable for children.
+Ist das Wasser zum Trinken geeignet? | Is the water suitable for drinking?
+Gustav hat Schmerzen in der Hüfte. | Gustav has pain in his hip.
+Das warme Wasser hilft der Hüfte. | The warm water helps the hip.
+Links ist das Hotel, rechts das Bad, und dazwischen ein Park. | On the left is the hotel, on the right the spa, and in between a park.
+Leider ist etwas dazwischen gekommen. | Unfortunately something came up.
+Wir gehen schwimmen, wobei das Wasser kalt ist. | We're going swimming, although the water is cold.
+Pit hilft mir, wobei er selbst müde ist. | Pit helps me, although he's tired himself.
+Die Zeremonie beginnt um zwei Uhr. | The ceremony begins at two.
+Nach der Zeremonie gibt es Essen. | After the ceremony there's food.
+Frieda zeigt keine Emotion. | Frieda shows no emotion.
+Musik weckt starke Emotionen. | Music awakens strong emotions.
+Hinter dem Hotel beginnt das Gebirge. | Behind the hotel the mountains begin.
+Im Gebirge ist die Luft frisch. | In the mountains the air is fresh.
+Wir frühstücken auf der Terrasse. | We have breakfast on the terrace.
+Die Terrasse hat einen Blick auf den See. | The terrace has a view of the lake.
+Gustav geht regelmäßig ins Bad. | Gustav regularly goes to the baths.
+Du musst regelmäßig trinken. | You have to drink regularly.
+Hast du noch ein Argument? | Do you have another argument?
+Pardon, war das Ihr Platz? | Pardon, was that your seat?
+Oh, Pardon! | Oh, sorry!
+Die Genossen treffen sich am Abend. | The comrades meet in the evening.
+Er war ein alter Genosse von Gustav. | He was an old comrade of Gustav's.
+Welche Route nehmen wir? | Which route shall we take?
+Die Route über den Berg ist schön. | The route over the mountain is nice.
+Die Forderung ist zu hoch. | The demand is too high.
+Die Arbeiter haben eine Forderung. | The workers have a demand.
+Das alte Haus wird abgerissen. | The old house is being torn down.
+Reiß das Blatt nicht ab! | Don't tear off the page!
+Sie reißen die alte Scheune ab. | They are tearing down the old barn.
+Das war sehr egoistisch von dir. | That was very selfish of you.
+Die Luft im Bad ist feucht. | The air in the bath is humid.
+Im Frühling ist der Park voller Blumen. | In spring the park is full of flowers.
+Der Hund bettelt um Fleisch. | The dog begs for meat.
+Sara finanziert die Reise selbst. | Sara pays for the trip herself.
+Der neue Gast ist nur eine Tarnung. | The new guest is only a cover.
+Aus dem Plan von Gustav ist nichts draus geworden. | Nothing came of Gustav's plan.
+Im Sommer schläft Ole gern im Freien. | In summer Ole likes to sleep outdoors.
+Die Medien sprechen über die neue Quelle. | The media are talking about the new spring.
+Die Verhaftung des Diebes kam überraschend. | The thief's arrest came as a surprise.
+Der Lautsprecher im Bahnhof ist kaputt. | The loudspeaker at the station is broken.
+Im Hotel gibt es genügend Handtücher. | There are enough towels in the hotel.
+Der Sensor an der Tür reagiert sofort. | The sensor on the door reacts immediately.
+Die Akten von Helga sind vertraulich. | Helga's files are confidential.
+Theo bringt das Fahrrad in die Werkstatt. | Theo takes the bike to the workshop.
+Das kleine Boot ist im Sturm untergegangen. | The little boat sank in the storm.
+Alma presst eine Zitrone für den Tee. | Alma squeezes a lemon for the tea.
+Ein Saft aus Zitronen ist gesund. | A juice made from lemons is healthy.
+Nimm eine Zitrone gegen den Husten. | Take a lemon for the cough.
+In der Tasche von Pit ist ein schwerer Gegenstand. | There's a heavy object in Pit's bag.
+Für das Konzert ist ein Kleid angemessen. | A dress is appropriate for the concert.
+Die Strafe für den Dieb ist angemessen. | The punishment for the thief is appropriate.
+Gustav findet den Lohn nicht angemessen. | Gustav doesn't think the wage is fair.
+Der Premierminister kommt zur Erholung nach Bad Quellbrunn. | The prime minister comes to Bad Quellbrunn to relax.
+Die Vereinbarung gilt ab Montag. | The agreement applies from Monday.
+Hast du Hunger? – Nö, noch nicht. | Are you hungry? – Nah, not yet.
+Nö, Pit, heute nicht. | Nah, Pit, not today.
+Nö, das glaube ich nicht. | Nah, I don't think so.
+Das Stadion von Neustadt ist riesig. | The Neustadt stadium is huge.
+Die Weisheit kommt mit dem Alter. | Wisdom comes with age.
+Die Reise nach Bad Quellbrunn war einmalig. | The trip to Bad Quellbrunn was unique.
+In der Nacht war ein fürchterlicher Sturm. | In the night there was a dreadful storm.
+Sara hat ein Jahr in Kanada gelebt. | Sara lived in Canada for a year.
+Die Flagge von Bad Quellbrunn ist blau. | The flag of Bad Quellbrunn is blue.
+Leg den Schlüssel nicht irgendwohin! | Don't put the key just anywhere!
+Sämtliche Gäste sind schon im Bad. | All the guests are already in the pool.
+Der Kellner im Café ist neu. | The waiter in the café is new.
+Nele bastelt eine Karte für Oma. | Nele makes a card for grandma.
+Hör auf zu glotzen! | Stop gawping!
+Auf der Oberfläche schwimmt ein Blatt. | A leaf is floating on the surface.
+Lena hat einen langen Nachnamen. | Lena has a long surname.
+Die Bevölkerung von Bad Quellbrunn ist klein. | The population of Bad Quellbrunn is small.
+Ich habe eine Vermutung, wer das war. | I have an idea who it was.
+Die Vermutung von Pit stimmt nicht. | Pit's assumption isn't right.
+Das künstliche Licht stört beim Schlafen. | The artificial light disturbs sleep.
+Der Geheimdienst weiß alles über ihn. | The secret service knows everything about him.
+Gustav hat keine Illusionen mehr. | Gustav has no illusions any more.
+Jeder Bezirk hat einen eigenen Markt. | Every district has its own market.
+Der Bezirk um das Bad ist sehr grün. | The district around the baths is very green.
+Frieda spielt drei Instrumente. | Frieda plays three instruments.
+Die Kanzlei von Helga hat drei Anwälte. | Helga's law firm has three lawyers.
+Auf der Terrasse ist es am Abend kühl. | It's cool on the terrace in the evening.
+Gegen dieses Argument kann Pit nichts sagen. | Pit can't say anything against this argument.
+Der Fuchs läuft über die Straße. | The fox runs across the street.
+Teilen ist nicht egoistisch. | Sharing isn't selfish.
+Nach dem Regen ist das Gras feucht. | After the rain the grass is damp.
+Helga spricht der Frau ihr Beileid aus. | Helga offers the woman her condolences.
+Der Gürtel von Gustav ist braun. | Gustav's belt is brown.
+Pit fällt fast über ein Kabel. | Pit almost falls over a cable.
+Der Regen hat uns den Ausflug versaut. | The rain ruined our trip.
+Theo schreibt einen großen Buchstaben an die Wand. | Theo writes a big letter on the wall.
+Oma hat eine Mütze für Opa gemacht. | Grandma made a woolly hat for grandpa.
+Gustav wohnt im alten Bezirk der Stadt. | Gustav lives in the old district of the town.
+Die Route zum Hotel ist leicht zu finden. | The route to the hotel is easy to find.
+Ich muss mich vor niemandem rechtfertigen. | I don't have to justify myself to anyone.
+Das Bild von Ole stellt den Hafen von Möwenhafen dar. | Ole's picture shows the harbour of Möwenhafen.
+Was stellt die Figur im Park dar, Nele? | What does the figure in the park represent, Nele?
+Der Turm stellt für Turmlingen ein Problem dar. | The tower is a problem for Turmlingen.
 #8
 Ich gönne dir den Erfolg.|I'm glad you've had the success.
 Er war nur ein flüchtiger Bekannter.|He was just a passing acquaintance.
@@ -8841,6 +13741,1311 @@ Das war ein psychologischer Trick.|That was a psychological trick.
 Die Kinder malen eine Fahne.|The children are painting a flag.
 Er will dich nur ausnehmen.|He just wants to rip you off.
 Trink keine fremde Flüssigkeit!|Don't drink an unknown liquid!
+Gönn dir eine Pause! | Treat yourself to a break!
+Der Dieb ist noch flüchtig. | The thief is still on the run.
+Ich kenne ihn nur flüchtig. | I only know him slightly.
+Komm bitte hierhin! | Come here please!
+Stell den Koffer hierhin. | Put the suitcase here.
+Opa sitzt im Sessel am Fenster. | Grandpa sits in the armchair by the window.
+Der Sessel ist alt, aber bequem. | The armchair is old but comfortable.
+Die Vorbereitung für das Fest dauert lange. | Preparing for the festival takes a long time.
+Die Vorbereitungen in Turmlingen laufen. | The preparations in Turmlingen are under way.
+Der Bauer zieht einen Karren. | The farmer pulls a cart.
+Auf dem Karren liegen Kartoffeln. | There are potatoes on the cart.
+Der Hund vergräbt etwas im Garten. | The dog buries something in the garden.
+Die Stadt genehmigt den Bau. | The town approves the building.
+Der Chef hat den Urlaub genehmigt. | The boss approved the holiday.
+Es regnet, sodass wir zu Hause bleiben. | It's raining, so we stay at home.
+Der Knopf ist lose. | The button is loose.
+Die Seiten liegen lose im Buch. | The pages lie loose in the book.
+Der Arzt untersucht alle Organe. | The doctor examines all the organs.
+Der Trip nach Turmlingen war toll. | The trip to Turmlingen was great.
+Wir machen einen kurzen Trip ans Meer. | We're taking a short trip to the sea.
+Der Musiker spielt auf dem Platz. | The musician plays in the square.
+Die Frauen plaudern im Café. | The women chat in the café.
+Wir haben lange geplaudert. | We chatted for a long time.
+Pit ist hoffnungslos verliebt. | Pit is hopelessly in love.
+Der Kuchen schmeckt göttlich. | The cake tastes divine.
+Das Essen war göttlich! | The food was divine!
+Leo neigt dazu, zu spät zu kommen. | Leo tends to be late.
+Der Turm neigt sich zur Seite. | The tower leans to the side.
+Alma saugt das Wohnzimmer. | Alma vacuums the living room.
+Das Herz pumpt Blut. | The heart pumps blood.
+Die Feuerwehr pumpt das Wasser aus dem Keller. | The fire brigade pumps the water out of the cellar.
+Lena arbeitet bei einer Agentur. | Lena works at an agency.
+Die Agentur sucht neue Leute. | The agency is looking for new people.
+Du bist doch paranoid! | You're paranoid!
+Gustav wird langsam paranoid. | Gustav is slowly becoming paranoid.
+Ich komme gut klar. | I'm coping fine.
+Kommst du allein klar? | Can you manage on your own?
+Mit dem neuen Chef komme ich nicht klar. | I can't get on with the new boss.
+Wir müssen ohne Auto klarkommen. | We have to cope without a car.
+Nele ist gut klargekommen. | Nele coped well.
+Der Pastor predigt über die Liebe. | The pastor preaches about love.
+Das Dinner beginnt um acht Uhr. | Dinner begins at eight.
+Wir sind heute zum Dinner eingeladen. | We're invited to dinner today.
+Gustav trifft seine Exfrau im Park. | Gustav meets his ex-wife in the park.
+Seine Exfrau wohnt in Turmlingen. | His ex-wife lives in Turmlingen.
+Der Turm wird Tag und Nacht bewacht. | The tower is guarded day and night.
+Die Vase steht auf dem Tisch. | The vase is on the table.
+Alma stellt die Blumen in eine Vase. | Alma puts the flowers in a vase.
+Das Museum ist vorübergehend geschlossen. | The museum is temporarily closed.
+Das ist nur eine vorübergehende Lösung. | That's only a temporary solution.
+Rühr das nicht an! | Don't touch that!
+Pit hat sein Essen nicht angerührt. | Pit didn't touch his food.
+Niemand darf die Bilder anrühren. | Nobody may touch the pictures.
+Gustav rührt keinen Alkohol an. | Gustav doesn't touch alcohol.
+Ich habe nichts angerührt! | I didn't touch anything!
+Ich habe eine Verpflichtung gegenüber meiner Familie. | I have an obligation to my family.
+Das ist keine Verpflichtung. | That isn't an obligation.
+Lena unterdrückt ein Lachen. | Lena suppresses a laugh.
+Der König unterdrückt das Volk. | The king oppresses the people.
+Der Zeuge will kooperieren. | The witness wants to cooperate.
+Die beiden Firmen kooperieren. | The two companies cooperate.
+Frieda ist sehr sensibel. | Frieda is very sensitive.
+Im Set sind drei Teller. | There are three plates in the set.
+Am Set des Films ist es laut. | It's loud on the film set.
+Das Dorf liegt westlich von Turmlingen. | The village lies west of Turmlingen.
+Im westlichen Teil der Stadt ist ein Park. | There's a park in the western part of the town.
+Oma braucht Nadel und Faden. | Grandma needs a needle and thread.
+Die Nadel der Spritze ist dünn. | The needle of the syringe is thin.
+Ein altes Ehepaar sitzt auf der Bank. | An old married couple sits on the bench.
+Das Ehepaar feiert den Hochzeitstag. | The couple celebrate their wedding anniversary.
+Wir platzieren die Tische im Garten. | We place the tables in the garden.
+Der Spieler platziert den Ball genau. | The player places the ball precisely.
+Die Eltern von Ole leben getrennt. | Ole's parents live apart.
+Gustav und Helga leben seit einem Jahr getrennt. | Gustav and Helga have been separated for a year.
+Pit ist der alten Frau behilflich. | Pit helps the old woman.
+Helga zeigt viel Mitgefühl. | Helga shows a lot of sympathy.
+Du hast mein Mitgefühl. | You have my sympathy.
+Die Spannung im Stadion steigt. | The tension in the stadium rises.
+Vorsicht, das Kabel steht unter Spannung! | Careful, the cable is live!
+Opa bekommt ein Telegramm. | Grandpa gets a telegram.
+Früher hat man Telegramme geschickt. | In the past people sent telegrams.
+Das Fleisch ist sehr zart. | The meat is very tender.
+Sie hat eine zarte Stimme. | She has a delicate voice.
+Pit muss in die Notaufnahme. | Pit has to go to A&E.
+In der Notaufnahme ist es voll. | A&E is full.
+Wir geben dem Kellner ein Trinkgeld. | We give the waiter a tip.
+Nele ist noch unsicher. | Nele is still unsure.
+Die Brücke ist unsicher. | The bridge is unsafe.
+Gegen die Infektion hilft eine Tablette. | A pill helps against the infection.
+Geh bitte ans Telefon ran! | Please answer the phone!
+Warum gehst du nicht ran? | Why don't you answer?
+Leo geht mutig an die Aufgabe ran. | Leo tackles the task bravely.
+Das ist pure Freude! | That's pure joy!
+Das Wasser ist hier ganz pur. | The water is really pure here.
+Die Stadt veranstaltet ein Fest. | The town holds a festival.
+Wir veranstalten ein Konzert im Turm. | We're organising a concert in the tower.
+Der Eintritt ist kostenlos. | Entry is free.
+Pit schubst Leo ins Wasser. | Pit pushes Leo into the water.
+In Bezug auf das Geld gibt es kein Problem. | Regarding the money there's no problem.
+Der Bezug vom Kissen ist blau. | The cushion cover is blue.
+Der Marsch dauert drei Stunden. | The march lasts three hours.
+Der Skandal ist in allen Zeitungen. | The scandal is in all the papers.
+Der Junge hat gute Manieren. | The boy has good manners.
+Opa hatte einen Anfall. | Grandpa had a fit.
+Pit bekommt einen Anfall von Wut. | Pit has a fit of rage.
+Die Kombination ist geheim. | The combination is secret.
+Die Pflanze ist empfindlich gegen Kälte. | The plant is sensitive to cold.
+Das Meer liegt südlich der Stadt. | The sea is south of the town.
+Im südlichen Teil ist es wärmer. | In the southern part it's warmer.
+Lena hört gern Pop. | Lena likes listening to pop.
+Im Radio läuft Pop. | Pop is playing on the radio.
+Bist du nüchtern? | Are you sober?
+Nimm die Tablette nüchtern. | Take the pill on an empty stomach.
+Ein Adler fliegt über den Turm. | An eagle flies over the tower.
+Der Adler hat scharfe Augen. | The eagle has sharp eyes.
+Theo macht eine Lehre als Koch. | Theo is doing an apprenticeship as a cook.
+Der Ring ist wertlos. | The ring is worthless.
+Das Papier ist wertlos. | The paper is worthless.
+Die Senioren treffen sich im Park. | The senior citizens meet in the park.
+Für Senioren ist der Eintritt billiger. | Entry is cheaper for senior citizens.
+Opa ist seit fünf Jahren pensioniert. | Grandpa has been retired for five years.
+Der pensionierte Lehrer liest viel. | The retired teacher reads a lot.
+Wir sind quasi fertig. | We're practically done.
+Der Turm ist historisch. | The tower is historic.
+Wir gehen die Treppe hinunter. | We go down the stairs.
+Der Ball rollt den Berg hinunter. | The ball rolls down the hill.
+Die schöne Zeit ist vorüber. | The good times are over.
+Das ist eine bemerkenswerte Leistung. | That's a remarkable achievement.
+Der Turm ist bemerkenswert hoch. | The tower is remarkably tall.
+Das Tier ist hilflos. | The animal is helpless.
+Gustav fühlt sich hilflos. | Gustav feels helpless.
+Wir essen hauptsächlich Gemüse. | We mainly eat vegetables.
+Die Gäste kommen hauptsächlich aus Deutschland. | The guests mainly come from Germany.
+Der alte Schuppen brennt. | The old shed is burning.
+Der Turm ist zwanzig Meter hoch. | The tower is twenty metres high.
+Pit ist zwanzig Jahre alt. | Pit is twenty years old.
+Die Katze sitzt im Busch. | The cat is sitting in the bush.
+Hinter dem Busch versteckt sich Leo. | Leo hides behind the bush.
+Im November wird es früh dunkel. | In November it gets dark early.
+Lena hat im November Geburtstag. | Lena's birthday is in November.
+Vom Turm sieht man den Sonnenuntergang. | From the tower you can see the sunset.
+Alma schmiert Butter aufs Brot. | Alma spreads butter on the bread.
+Der Politiker hat den Richter geschmiert. | The politician bribed the judge.
+Die anderen wollen Pit fertigmachen. | The others want to wear Pit down.
+Die Arbeit hat mich fertiggemacht. | Work wore me out.
+Wir brechen früh auf. | We set off early.
+Alma reinigt die Fenster. | Alma cleans the windows.
+Das Wasser wird gereinigt. | The water is cleaned.
+Opa rasiert sich jeden Morgen. | Grandpa shaves every morning.
+Gustav hat sich heute nicht rasiert. | Gustav didn't shave today.
+Das Wasser zischt auf dem Herd. | The water hisses on the stove.
+Sei nicht so naiv! | Don't be so naive!
+Das war eine naive Frage. | That was a naive question.
+Das Kind ist entzückend. | The child is delightful.
+Was für ein entzückendes Kleid! | What a delightful dress!
+Diese Leute sind Abschaum. | These people are scum.
+Der Dieb ist Abschaum. | The thief is scum.
+Die Katze hat Nachwuchs bekommen. | The cat has had kittens.
+Bei Bedarf rufen Sie mich an. | Call me if needed.
+Es gibt großen Bedarf an Ärzten. | There is great demand for doctors.
+Das Auto glänzt in der Sonne. | The car shines in the sun.
+Die Augen von Nele glänzen. | Nele's eyes shine.
+Die Schrift ist zu klein. | The writing is too small.
+Leo holt Pit schnell ein. | Leo quickly catches up with Pit.
+Er begehrt die schöne Frau. | He desires the beautiful woman.
+Die Karten für das Konzert sind sehr begehrt. | The concert tickets are much sought after.
+Pit hat Angst vor dem Zahnarzt. | Pit is afraid of the dentist.
+Morgen muss ich zum Zahnarzt. | Tomorrow I have to go to the dentist.
+Oma geht jede Woche zur Messe. | Grandma goes to mass every week.
+Die Messe in Turmlingen ist groß. | The trade fair in Turmlingen is big.
+Wie funktioniert dieses Gerät? | How does this device work?
+Lass uns das ein andermal machen. | Let's do it another time.
+Ein andermal gerne! | Another time, gladly!
+Das restliche Geld bekommst du morgen. | You'll get the remaining money tomorrow.
+Morgen ist ein Feiertag. | Tomorrow is a public holiday.
+Am Feiertag sind die Läden zu. | On the public holiday the shops are closed.
+Man hat Helga zur Chefin ernannt. | Helga was appointed boss.
+Der Präsident ernennt einen Richter. | The president appoints a judge.
+Theo arbeitet am Laptop. | Theo works on the laptop.
+Mein Laptop ist zu langsam. | My laptop is too slow.
+Helga ist in einer Besprechung. | Helga is in a meeting.
+Er büßt für seine Fehler. | He atones for his mistakes.
+Pit hat viel riskiert. | Pit risked a lot.
+Du hast dein Leben riskiert. | You risked your life.
+Lena hat ein Profil im Internet. | Lena has a profile on the internet.
+Das Foto zeigt ihn im Profil. | The photo shows him in profile.
+Wo kann ich ein Auto auftreiben? | Where can I get hold of a car?
+Theo hat das Geld aufgetrieben. | Theo got hold of the money.
+Opa braucht Betreuung. | Grandpa needs care.
+Endlich bin ich erlöst! | At last I'm released!
+Der Unfall ist unfassbar. | The accident is incomprehensible.
+Der Hund folgt seiner Herrin. | The dog follows his mistress.
+Nele trägt ein lila Kleid. | Nele wears a purple dress.
+Die Blumen sind lila. | The flowers are purple.
+Das Lied ist weltweit bekannt. | The song is known worldwide.
+Die Firma arbeitet weltweit. | The company works worldwide.
+Im Dezember ist es kalt. | In December it's cold.
+Das Fest ist im Dezember. | The festival is in December.
+Der Turm sieht prächtig aus. | The tower looks splendid.
+Wir hatten ein prächtiges Wetter. | We had splendid weather.
+Das Auto zieht einen Anhänger. | The car pulls a trailer.
+Helga betreut alte Menschen. | Helga looks after elderly people.
+Die Perle ist echt. | The pearl is real.
+Oma trägt eine Kette aus Perlen. | Grandma wears a pearl necklace.
+Gute Kommunikation ist wichtig. | Good communication is important.
+Sara lernt Arabisch. | Sara is learning Arabic.
+Heute ist unser Hochzeitstag. | Today is our wedding anniversary.
+Leo boxt im Verein. | Leo boxes in a club.
+Pit hat seinen Bruder geboxt. | Pit punched his brother.
+Opa bekommt eine kleine Rente. | Grandpa gets a small pension.
+Gustav geht nächstes Jahr in Rente. | Gustav retires next year.
+Wir brauchen Ersatz für den Spieler. | We need a replacement for the player.
+Als Ersatz nehmen wir den Bus. | As a substitute we take the bus.
+Theo will Ingenieur werden. | Theo wants to become an engineer.
+Die Polizei spricht mit der Zeugin. | The police speak with the witness.
+Im Baum ist ein Nest. | There's a nest in the tree.
+Der Vogel baut ein Nest auf dem Turm. | The bird builds a nest on the tower.
+Der Pfleger hilft Opa beim Essen. | The carer helps grandpa eat.
+Ein Pfleger kommt jeden Morgen. | A carer comes every morning.
+Emil arbeitet als Krankenpfleger. | Emil works as a nurse.
+Der Krankenpfleger bringt die Tabletten. | The nurse brings the pills.
+Pit fügt sich den Regeln. | Pit complies with the rules.
+Alles hat sich gut gefügt. | Everything has worked out well.
+Auf Wiederhören und schönen Tag noch! | Goodbye and have a nice day!
+Der Baum hat tiefe Wurzeln. | The tree has deep roots.
+Die Wurzel des Problems ist Geld. | The root of the problem is money.
+Der Produzent bezahlt den Film. | The producer pays for the film.
+Der Produzent kommt aus Turmlingen. | The producer comes from Turmlingen.
+Pit redet andauernd. | Pit talks constantly.
+Opa ist noch sehr fit. | Grandpa is still very fit.
+Ich will fit bleiben. | I want to stay fit.
+Das ist reine Zeitverschwendung. | That's a pure waste of time.
+Warten ist Zeitverschwendung. | Waiting is a waste of time.
+Vergeude keine Zeit! | Don't waste time!
+Er hat sein Geld vergeudet. | He wasted his money.
+Der Schrank ist antik. | The cupboard is antique.
+Helga sammelt antike Möbel. | Helga collects antique furniture.
+Das Bild ist zehn Zentimeter breit. | The picture is ten centimetres wide.
+Pit ist zwei Zentimeter gewachsen. | Pit has grown two centimetres.
+Er ist ein bedeutender Musiker. | He is a significant musician.
+Die Anlage am See ist neu. | The facility by the lake is new.
+Beim Autounfall wurde niemand verletzt. | Nobody was hurt in the car accident.
+Gustav hatte einen Autounfall. | Gustav had a car accident.
+Nach dem Studium arbeitet Theo in Turmlingen. | After his studies Theo works in Turmlingen.
+Das Studium dauert vier Jahre. | The degree takes four years.
+Wir essen heute griechisch. | We're eating Greek today.
+Das ist ein griechisches Wort. | That's a Greek word.
+Die Party war echt abgefahren. | The party was really wild.
+An der Tankstelle kaufen wir Wasser. | We buy water at the petrol station.
+Die Tankstelle ist geschlossen. | The petrol station is closed.
+Niemand widerspricht dem Chef. | Nobody contradicts the boss.
+Der Geschäftsmann hat wenig Zeit. | The businessman has little time.
+Ein reicher Geschäftsmann kauft den Turm. | A rich businessman buys the tower.
+Wir kommunizieren per E-Mail. | We communicate by e-mail.
+Die beiden können nicht kommunizieren. | The two can't communicate.
+Ich glaube, er blufft nur. | I think he's just bluffing.
+Sowohl Pit als auch Leo kommen. | Both Pit and Leo are coming.
+Das Hotel ist sowohl schön als auch billig. | The hotel is both nice and cheap.
+Es ist unwahrscheinlich, dass es regnet. | It's unlikely to rain.
+Das ist eine nette Geste. | That's a nice gesture.
+Mit einer Geste ruft er den Kellner. | With a gesture he calls the waiter.
+Das Baby wird morgen getauft. | The baby is being baptised tomorrow.
+Sie taufen das Schiff auf den Namen Anna. | They name the ship Anna.
+Der neue Chef ist arrogant. | The new boss is arrogant.
+Erzähl mir alle Einzelheiten! | Tell me all the details!
+Ich erinnere mich an jede Einzelheit. | I remember every detail.
+Für den Bau braucht man eine Genehmigung. | You need a permit for building.
+Wir haben keine Genehmigung. | We have no permit.
+Der Wächter hat ein Funkgerät. | The guard has a radio.
+Das Funkgerät funktioniert nicht. | The walkie-talkie doesn't work.
+Die Tür öffnet sich automatisch. | The door opens automatically.
+Das Licht geht automatisch an. | The light comes on automatically.
+Der Soldat bekommt einen Orden. | The soldier gets a medal.
+Die Mönche gehören zu einem Orden. | The monks belong to an order.
+Das mittlere Zimmer ist frei. | The middle room is free.
+Das Handy hat hier keine Reichweite. | The phone has no range here.
+Halte die Tabletten außer Reichweite von Kindern. | Keep the pills out of reach of children.
+Nach dem Essen spült Pit. | After the meal Pit washes up.
+Spül den Mund mit Wasser! | Rinse your mouth with water!
+Die Zeit ist kostbar. | Time is precious.
+Der Ring ist sehr kostbar. | The ring is very precious.
+Der Satellit fliegt um die Erde. | The satellite flies around the earth.
+Die Bilder kommen vom Satelliten. | The pictures come from the satellite.
+Pit stolpert über den Stein. | Pit trips over the stone.
+Opa ist auf der Treppe gestolpert. | Grandpa tripped on the stairs.
+Wir überschreiten die Grenze. | We cross the border.
+Du hast die Zeit überschritten. | You've exceeded the time.
+Opa spielt gern Schach. | Grandpa likes playing chess.
+Wer gewinnt beim Schach? | Who wins at chess?
+Nach der Party hat Emil einen Kater. | After the party Emil has a hangover.
+Ich frage beim Arzt nach. | I'll ask the doctor.
+Kannst du bitte nachfragen? | Can you ask please?
+Lena hat im Hotel nachgefragt. | Lena enquired at the hotel.
+Frag doch mal nach! | Just ask!
+Die Bewohner von Turmlingen sind freundlich. | The residents of Turmlingen are friendly.
+Jeder Bewohner hat einen Schlüssel. | Every resident has a key.
+Pit schmuggelt den Hund ins Hotel. | Pit smuggles the dog into the hotel.
+Der Handwerker repariert das Dach. | The tradesman repairs the roof.
+Wir brauchen einen Handwerker. | We need a tradesman.
+Das Café hat keine Konkurrenz. | The café has no competition.
+Die Familie bangt um Opa. | The family is worried about grandpa.
+Wir bangen um den Sieg. | We fear for the win.
+Emil arbeitet als Sozialarbeiter. | Emil works as a social worker.
+Der Pastor besucht die Kranken. | The pastor visits the sick.
+Der Pastor wohnt neben der Kirche. | The pastor lives next to the church.
+Der Name ist in der Datenbank. | The name is in the database.
+Theo sucht in der Datenbank. | Theo searches the database.
+Die Bombe ist hochgegangen. | The bomb went off.
+Pit spielt die Trommel. | Pit plays the drum.
+Opa hat den Weltkrieg erlebt. | Grandpa lived through the world war.
+Der Turm wurde im Weltkrieg zerstört. | The tower was destroyed in the world war.
+Der Hund zeigt große Intelligenz. | The dog shows great intelligence.
+Pit ruft seine Mutti an. | Pit calls his mum.
+Die Armee beginnt den Rückzug. | The army begins the retreat.
+Der Rückzug war die richtige Entscheidung. | The retreat was the right decision.
+Pit packt seinen Rucksack. | Pit packs his rucksack.
+Der Rucksack ist schwer. | The rucksack is heavy.
+Der Hund bellt den Briefträger an. | The dog barks at the postman.
+Alma ist sehr kreativ. | Alma is very creative.
+Das ist eine kreative Idee. | That's a creative idea.
+Theo wohnt in einer kleinen Bude. | Theo lives in a small room.
+Auf dem Markt steht eine Bude mit Essen. | There's a stall with food at the market.
+Der Turm ist aus Metall. | The tower is made of metal.
+Die Kühe saufen am Bach. | The cows drink at the stream.
+Hör auf zu saufen! | Stop boozing!
+Das Museum stellt Bilder aus. | The museum exhibits pictures.
+Der Arzt stellt ein Rezept aus. | The doctor writes a prescription.
+Helga sucht ihre Handtasche. | Helga looks for her handbag.
+In der Handtasche ist der Schlüssel. | The key is in the handbag.
+Der Vorsitzende hält eine Rede. | The chairman gives a speech.
+Gustav ist der Vorsitzende des Vereins. | Gustav is the chairman of the club.
+Der Sekretär schreibt den Brief. | The secretary writes the letter.
+Der Sekretär bringt die Akten. | The secretary brings the files.
+Das Zimmer ist ab morgen verfügbar. | The room is available from tomorrow.
+Der Arzt ist heute nicht verfügbar. | The doctor isn't available today.
+Der Wind treibt das Boot an. | The wind drives the boat.
+Der Trainer treibt die Spieler an. | The coach drives the players on.
+Was treibt dich an? | What drives you?
+Das Rad wird mit Wasser angetrieben. | The wheel is driven by water.
+Das Papier haftet an der Wand. | The paper sticks to the wall.
+Gustav erstattet Anzeige bei der Polizei. | Gustav files a report with the police.
+Hast du das Ticket für den Zug? | Do you have the ticket for the train?
+Der Mann hat das Geld im Wald vergraben. | The man buried the money in the forest.
+Das ist ein sensibler Punkt. | That's a sensitive point.
+Im nördlichen Sektor ist alles ruhig. | All is quiet in the northern sector.
+Ist das Trinkgeld im Preis dabei? | Is the tip included in the price?
+Das ist quasi das Gleiche. | That's virtually the same thing.
+Gustav gönnt sich ein Stück Torte. | Gustav treats himself to a piece of gateau.
+Das Brett am Zaun ist lose. | The board on the fence is loose.
+Der Magen ist ein Organ. | The stomach is an organ.
+Ohne Hilfe ist der Fall hoffnungslos. | Without help the case is hopeless.
+Der Hund ist sensibel und ängstlich. | The dog is sensitive and timid.
+Der Turm steht im alten Sektor der Stadt. | The tower stands in the old sector of the town.
+Der Nachbar ist uns beim Umzug behilflich. | The neighbour helps us with the move.
+Die Ärztin spricht mit viel Mitgefühl. | The doctor speaks with a lot of compassion.
+Der Plan ist höchst gefährlich. | The plan is highly dangerous.
+Die Infektion ist nicht gefährlich. | The infection isn't dangerous.
+Die blauen Augen sind genetisch. | The blue eyes are genetic.
+Das Wasser im Hotel ist kostenlos. | The water in the hotel is free.
+Nach dem langen Marsch sind alle müde. | After the long march everyone is tired.
+Der Skandal kostet den Politiker sein Amt. | The scandal costs the politician his office.
+Am Tisch zeigt Pit gute Manieren. | At the table Pit shows good manners.
+Rot und Grün ist eine schöne Kombination. | Red and green is a nice combination.
+Der Zahn ist empfindlich gegen Kälte. | The tooth is sensitive to cold.
+Der Reiter hält sein Pferd an. | The rider stops his horse.
+Am Morgen ist Emil wieder nüchtern. | In the morning Emil is sober again.
+Nach der Lehre arbeitet Theo im Hotel. | After the apprenticeship Theo works in the hotel.
+Im Turm gibt es einen Kurs für Senioren. | There's a course for senior citizens in the tower.
+Turmlingen hat einen historischen Markt. | Turmlingen has a historic market.
+Die Gefahr ist vorüber. | The danger is over.
+Im Schuppen schläft eine Katze. | A cat sleeps in the shed.
+Nach dem Sonnenuntergang wird es kühl. | After sunset it gets cool.
+Der Dieb hat die Tür aufgebrochen. | The thief broke the door open.
+Nele ist nicht so naiv, wie sie aussieht. | Nele isn't as naive as she looks.
+Im Zoo gibt es Nachwuchs. | There's a new baby at the zoo.
+Die Schrift auf dem Schild ist alt. | The writing on the sign is old.
+Schalte das Gerät aus! | Switch the device off!
+Nach der Besprechung gehen alle essen. | After the meeting everyone goes to eat.
+Pit muss für seinen Fehler büßen. | Pit has to pay for his mistake.
+Die Betreuung im Krankenhaus ist gut. | The care in the hospital is good.
+Die Katze wartet auf ihre Herrin. | The cat waits for its mistress.
+Weltweit sprechen viele Menschen Englisch. | Worldwide many people speak English.
+Der Verein hat viele Anhänger. | The club has many supporters.
+Nele betreut die Gäste im Turm. | Nele looks after the guests in the tower.
+Im Laden gibt es arabisches Essen. | The shop has Arabic food.
+Der Ingenieur prüft den alten Turm. | The engineer checks the old tower.
+Die Zeugin erinnert sich an das Auto. | The witness remembers the car.
+Vielen Dank und auf Wiederhören. | Many thanks and goodbye.
+Die Pflanze hat lange Wurzeln. | The plant has long roots.
+Warum fragst du andauernd? | Why do you keep asking?
+Wir dürfen kein Wasser vergeuden. | We mustn't waste any water.
+Im Turm stehen antike Möbel. | There is antique furniture in the tower.
+Turmlingen war früher eine bedeutende Stadt. | Turmlingen used to be a significant town.
+Die neue Anlage macht warmes Wasser. | The new system makes hot water.
+Pit widerspricht seiner Mutter. | Pit contradicts his mother.
+Ein Sieg ist leider unwahrscheinlich. | A win is unfortunately unlikely.
+Mit einer kleinen Geste zeigt sie ihre Liebe. | With a small gesture she shows her love.
+Die Polizei will jede Einzelheit wissen. | The police want to know every detail.
+Im mittleren Turm wohnt der Wächter. | The guard lives in the middle tower.
+Bitte die Linie nicht überschreiten. | Please don't cross the line.
+Der schwarze Kater sitzt auf dem Dach. | The black tomcat sits on the roof.
+Der Mann wollte Gold schmuggeln. | The man wanted to smuggle gold.
+Die beiden Läden machen sich Konkurrenz. | The two shops compete with each other.
+Nele wendet die neue Regel an. | Nele applies the new rule.
+Der Sozialarbeiter besucht die Schule. | The social worker visits the school.
+Leo hat einen Kratzer am Arm. | Leo has a scratch on his arm.
+Die Kinder schlagen die Trommel. | The children beat the drum.
+Sara hat viel Intelligenz und Humor. | Sara has lots of intelligence and humour.
+Die Mutti bringt das Kind zur Schule. | Mum takes the child to school.
+Der Briefträger kommt um zehn Uhr. | The postman comes at ten.
+Das Hotel haftet nicht für Geld im Zimmer. | The hotel isn't liable for money in the room.
+Der Laden erstattet den Preis. | The shop refunds the price.
+Die Schüler führen ein Märchen auf. | The pupils perform a fairy tale.
+Die Römer haben hier eine Straße gebaut. | The Romans built a road here.
+Gib mir bitte die Schere. | Please give me the scissors.
+Pit überbringt die Nachricht. | Pit delivers the message.
+Der Zeuge leistet einen Eid. | The witness takes an oath.
+Das Eis beginnt zu schmelzen. | The ice begins to melt.
+Im Museum gibt es römische Steine. | In the museum there are Roman stones.
+Der Film basiert auf einem Buch. | The film is based on a book.
+Turmlingen hat viele Einwohner. | Turmlingen has many inhabitants.
+Die Auswahl an Brot ist groß. | The choice of bread is large.
+Der Zaun ist aus Draht. | The fence is made of wire.
+Theo reicht seine Arbeit ein. | Theo submits his work.
+Zum Mittag gibt es Hähnchen. | For lunch there's chicken.
+Nach Feierabend trinkt Gustav ein Bier. | After work Gustav drinks a beer.
+Der Hahn weckt das ganze Dorf. | The cockerel wakes the whole village.
+Der Minister ist zurückgetreten. | The minister resigned.
+Das ist ja irre! | That's crazy!
+Pit hat einen Kaugummi im Mund. | Pit has chewing gum in his mouth.
+Die Jungen hängen am Bahnhof rum. | The boys hang around at the station.
+Nele isst eine Orange. | Nele eats an orange.
+Wir wohnen im selben Haus. | We live in the same house.
+Der Arzt berät Gustav. | The doctor advises Gustav.
+Die Stadt benennt die Straße nach ihm. | The town names the street after him.
+Der Kaffee dampft in der Tasse. | The coffee steams in the cup.
+Die Römer haben den Turm errichtet. | The Romans erected the tower.
+Die Chefin lobt Lena. | The boss praises Lena.
+Im Krieg haben sie im Bunker gewohnt. | In the war they lived in the bunker.
+Darf ich bei dir mitfahren? | Can I ride with you?
+Zum Frühstück gibt es Eier mit Speck. | For breakfast there's eggs with bacon.
+Am Turm hängt eine Fahne. | A flag hangs on the tower.
+Wir steigen auf den Turm hinauf. | We climb up the tower.
+Pit bittet den Spieler um ein Autogramm. | Pit asks the player for an autograph.
+Wir zollen ihm großen Respekt. | We pay him great respect.
+Oma trägt ein Tuch um den Kopf. | Grandma wears a scarf round her head.
+Die Feuerwehr kommt sofort. | The fire brigade comes immediately.
+Kannst du die Stühle herbringen? | Can you bring the chairs here?
+Geht schon vor, ich komme nach. | Go ahead, I'll follow.
+Der Zusammenhang ist klar. | The connection is clear.
+Ohne Zusammenhang versteht man den Satz nicht. | Without context you can't understand the sentence.
+Lena markiert die Fehler rot. | Lena marks the errors in red.
+Die Bäume sind markiert. | The trees are marked.
+Niemand geht ans Telefon ran. | Nobody answers the phone.
+Du musst einfach rangehen! | You just have to go for it!
+Die Lage in Turmlingen ist komplex. | The situation in Turmlingen is complex.
+Die Maschine ist sehr komplex. | The machine is very complex.
+Das Schiff kommt nah heran. | The ship comes close.
+Lass niemanden an das Feuer heran. | Don't let anyone near the fire.
+Alma stellt ihre Bilder im Turm aus. | Alma exhibits her pictures in the tower.
+Das Amt stellt einen neuen Pass aus. | The office issues a new passport.
+In Turmlingen spricht man einen starken Dialekt. | In Turmlingen people speak a strong dialect.
+Kinder lieben Süßigkeiten. | Children love sweets.
+Musik ist eine gute Ablenkung. | Music is a good distraction.
+Beim Lernen braucht Nele keine Ablenkung. | When studying Nele needs no distraction.
+Das Auto beschleunigt schnell. | The car accelerates quickly.
+Wir müssen die Arbeit beschleunigen. | We must speed up the work.
+Deutsch ist ihre Zweitsprache. | German is her second language.
+Viele Kinder lernen Deutsch als Zweitsprache. | Many children learn German as a second language.
+Das Hotel verfügt über zwanzig Zimmer. | The hotel has twenty rooms.
+Sara verfügt über viel Erfahrung. | Sara has a lot of experience.
+Er hat den Finger am Abzug. | He has his finger on the trigger.
+Der Abzug der Soldaten beginnt morgen. | The withdrawal of the soldiers starts tomorrow.
+Theo kann gut programmieren. | Theo can program well.
+Leo programmiert ein Spiel. | Leo is programming a game.
+Emil fährt im Sommer nach Schweden. | Emil goes to Sweden in summer.
+Schweden hat viele Seen. | Sweden has many lakes.
+Der Reichtum der Stadt kommt vom Markt. | The town's wealth comes from the market.
+Sara fotografiert den Turm. | Sara photographs the tower.
+Hier darf man nicht fotografieren. | Photography isn't allowed here.
+Im März wird es wärmer. | In March it gets warmer.
+Der Kurs beginnt im März. | The course starts in March.
+Speichere das Foto auf dem Laptop. | Save the photo on the laptop.
+Das Handy speichert alle Nummern. | The phone saves all numbers.
+Anfangs war Nele schüchtern. | At first Nele was shy.
+Anfangs verstand Ole nichts. | At first Ole understood nothing.
+Pit trinkt eine Cola. | Pit drinks a cola.
+Cola ist schlecht für die Zähne. | Cola is bad for the teeth.
+In der Kammer liegt altes Spielzeug. | Old toys lie in the box room.
+Die Kammer unter dem Dach ist klein. | The box room under the roof is tiny.
+Oma hat Löffel aus Silber. | Grandma has silver spoons.
+Bist du durchgeknallt? | Are you nuts?
+Man wirft ihm Diebstahl vor. | He's accused of theft.
+Sie hat mir Lügen vorgeworfen. | She accused me of lying.
+Ich will dir nichts vorwerfen. | I don't want to reproach you.
+Die vornehme Dame trinkt Tee. | The distinguished lady drinks tea.
+In jeder Hinsicht war die Reise gut. | The trip was good in every respect.
+Der alte Mann geht noch aufrecht. | The old man still walks upright.
+Helga liest eine Zeitschrift. | Helga reads a magazine.
+Die Zeitschrift erscheint jede Woche. | The magazine comes out every week.
+Der Brief hat nur drei Zeilen. | The letter has only three lines.
+Der Kellner nimmt die Bestellung auf. | The waiter takes the order.
+Die Bestellung kommt morgen. | The order arrives tomorrow.
+Die Integration braucht Zeit. | Integration takes time.
+Die Schule hilft bei der Integration. | The school helps with integration.
+Die Anhörung ist am Montag. | The hearing is on Monday.
+Bei der Anhörung spricht der Zeuge. | At the hearing the witness speaks.
+Emil ist seit einem Monat arbeitslos. | Emil has been unemployed for a month.
+Viele Leute in der Stadt sind arbeitslos. | Many people in the town are unemployed.
+Das Gemüse ist biologisch. | The vegetables are organic.
+Helga kauft nur biologische Eier. | Helga only buys organic eggs.
+Die Familie will sich integrieren. | The family wants to integrate.
+Die Klasse integriert den neuen Schüler. | The class integrates the new pupil.
+Jeder braucht Privatsphäre. | Everyone needs privacy.
+Bitte respektiere meine Privatsphäre. | Please respect my privacy.
+Migration verändert die Stadt. | Migration changes the town.
+Das Buch handelt von Migration. | The book is about migration.
+Nele winkt ihrer Oma. | Nele waves to her grandma.
+Die Kinder winken dem Zug. | The children wave at the train.
+Die Kabine auf dem Schiff ist klein. | The cabin on the ship is small.
+Probier die Hose in der Kabine an. | Try the trousers on in the changing room.
+Sara beantragt einen neuen Pass. | Sara applies for a new passport.
+Wir haben ein Visum beantragt. | We applied for a visa.
+Der Migrant lernt schnell Deutsch. | The migrant learns German quickly.
+Viele Migranten wohnen in Turmlingen. | Many migrants live in Turmlingen.
+Gustav kauft Aktien. | Gustav buys shares.
+Im Laden gibt es ausländische Zeitungen. | There are foreign newspapers in the shop.
+Die ausländischen Gäste sprechen Englisch. | The foreign guests speak English.
+Die Schule macht ein interkulturelles Fest. | The school holds an intercultural festival.
+Interkulturelle Arbeit ist wichtig. | Intercultural work is important.
+Nach dem Unfall will sie einfach weiterleben. | After the accident she just wants to carry on living.
+In seinen Büchern lebt er weiter. | He lives on in his books.
+Das Pferd bockt. | The horse bucks.
+Pit bockt und will nicht essen. | Pit sulks and won't eat.
+Der Konflikt dauert schon Jahre. | The conflict has lasted for years.
+Wir wollen den Konflikt lösen. | We want to solve the conflict.
+Der Wirt schmeißt den Mann raus. | The landlord throws the man out.
+Sie haben ihn aus der Schule rausgeschmissen. | They threw him out of school.
+Ich will dich nicht rausschmeißen. | I don't want to throw you out.
+Schmeiß die alten Sachen raus! | Throw the old stuff out!
+Es gibt eine Änderung im Plan. | There's a change in the plan.
+Die Änderung gilt ab heute. | The change applies from today.
+Turmlingen hat ein reiches kulturelles Leben. | Turmlingen has a rich cultural life.
+Es gibt große kulturelle Unterschiede. | There are big cultural differences.
+Die Begegnung mit Sara war schön. | The encounter with Sara was nice.
+Das Fest ist ein Ort der Begegnung. | The festival is a place to meet.
+Das Radio sucht die richtige Frequenz. | The radio looks for the right frequency.
+Die Frequenz ist zu hoch. | The frequency is too high.
+Helga ist ein Vorbild für Nele. | Helga is a role model for Nele.
+Sei ein gutes Vorbild! | Be a good role model!
+Das ist eine simple Frage. | That's a simple question.
+Pit ist neidisch auf Leo. | Pit is envious of Leo.
+Sei nicht neidisch! | Don't be envious!
+Die Konferenz findet in Turmlingen statt. | The conference takes place in Turmlingen.
+Helga spricht auf der Konferenz. | Helga speaks at the conference.
+Der Kongress dauert drei Tage. | The congress lasts three days.
+Viele Ärzte kommen zum Kongress. | Many doctors come to the congress.
+Lena bewirbt sich um die Stelle. | Lena applies for the job.
+Theo hat sich bei einer Firma beworben. | Theo applied to a company.
+Der Fotograf macht Bilder vom Turm. | The photographer takes pictures of the tower.
+Der Fotograf kommt zur Hochzeit. | The photographer comes to the wedding.
+Die Katze schläft unterm Tisch. | The cat sleeps under the table.
+Der Schlüssel liegt unterm Stein. | The key lies under the stone.
+Wir fahren mit der U-Bahn. | We take the underground.
+Die U-Bahn kommt alle fünf Minuten. | The underground comes every five minutes.
+Was ist der Status der Arbeit? | What's the status of the work?
+Geld bedeutet für ihn Status. | Money means status to him.
+Zweifellos ist Frieda die Beste. | Undoubtedly Frieda is the best.
+Im Meer schwimmt ein Wal. | A whale swims in the sea.
+Der Wal ist ein großes Tier. | The whale is a big animal.
+Das Auto fährt rückwärts. | The car reverses.
+Pit kann rückwärts laufen. | Pit can walk backwards.
+Die Minderheit hat auch Rechte. | The minority has rights too.
+Wir sind in der Minderheit. | We are in the minority.
+'Tschuldigung, war keine Absicht. | Sorry, didn't mean to.
+Gustav hasst Papierkram. | Gustav hates paperwork.
+Der Papierkram dauert lange. | The paperwork takes a long time.
+Die Gemeinschaft im Dorf ist stark. | The community in the village is strong.
+Gemeinsam sind wir eine Gemeinschaft. | Together we are a community.
+Helga ist sehr kritisch. | Helga is very critical.
+In den Flitterwochen fahren sie nach Italien. | On honeymoon they go to Italy.
+Die Flitterwochen waren wunderschön. | The honeymoon was wonderful.
+Der Fahrstuhl im Turm ist alt. | The lift in the tower is old.
+Nehmen wir den Fahrstuhl? | Shall we take the lift?
+Der König erlöst das Dorf von der Angst. | The king frees the village from fear.
+Der Gast war arrogant und laut. | The guest was arrogant and loud.
+Ein kleiner Pfad führt zum Turm. | A little path leads to the tower.
+Er ist ein würdiger Sieger. | He is a worthy winner.
+Zu viele Süßigkeiten sind schlecht für die Zähne. | Too many sweets are bad for your teeth.
+Theo geht ans Handy ran. | Theo answers his mobile.
+Im Bus schubst ein Mann die Leute. | On the bus a man pushes people.
+Der Zug zischt aus dem Bahnhof. | The train hisses out of the station.
+Die restliche Woche ist frei. | The rest of the week is free.
+Es ist unfassbar schön hier. | It's incredibly beautiful here.
+Der Arzt stellt eine Rechnung aus. | The doctor issues a bill.
+Im Turm werden alte Fotos ausgestellt. | Old photos are exhibited in the tower.
+Kannst du den Fernseher ausstellen? | Can you turn off the TV?
+Opa spricht nur Dialekt. | Grandpa only speaks dialect.
+Nach dem Essen gibt es eine Süßigkeit. | After the meal there's a sweet.
+Der Reichtum des Mannes ist groß. | The man's wealth is great.
+Am Ufer wachsen hohe Bäume. | Tall trees grow on the bank.
+Die Enten sitzen am Ufer. | The ducks sit on the bank.
+Die verängstigten Kinder weinen. | The frightened children cry.
+Nach dem Sturm ist die Katze verängstigt. | After the storm the cat is frightened.
+Die Republik hat einen neuen Präsidenten. | The republic has a new president.
+In der Republik wählt das Volk. | In the republic the people vote.
+Die Löffel sind aus echtem Silber. | The spoons are made of real silver.
+Mein Nachbar ist ein bisschen durchgeknallt. | My neighbour is a bit crazy.
+Im vornehmen Hotel trägt Gustav eine Krawatte. | In the posh hotel Gustav wears a tie.
+In mancher Hinsicht ist Turmlingen modern. | In some respects Turmlingen is modern.
+Der Soldat steht aufrecht. | The soldier stands upright.
+Schreib deinen Namen in die letzte Zeile. | Write your name on the last line.
+Der Fisch riecht verdorben. | The fish smells rotten.
+Die Aktien der Firma sind gefallen. | The company's shares have fallen.
+Ich weiß nicht, inwiefern das stimmt. | I don't know to what extent that's true.
+Der Esel bockt und bleibt stehen. | The donkey is stubborn and stands still.
+Gibt es eine Änderung beim Termin? | Is there a change to the appointment?
+Der Plan ist simpel, aber gut. | The plan is simple but good.
+Der Turm ist zweifellos alt. | The tower is undoubtedly old.
+'tschuldigung, kann ich mal vorbei? | Sorry, can I get past?
+Der Arzt sieht die Lage kritisch. | The doctor views the situation critically.
+Der Lkw transportiert Möbel. | The lorry transports furniture.
+Wie transportieren wir das Klavier? | How do we transport the piano?
+Der Lehrer hat viel Autorität. | The teacher has a lot of authority.
+Niemand respektiert seine Autorität. | Nobody respects his authority.
+Die Mehrheit der Gäste kommt aus Turmlingen. | Most of the guests come from Turmlingen.
+Kein Zutritt für Kinder! | No entry for children!
+Wir haben keinen Zutritt zum Turm. | We have no access to the tower.
+Der König verbannt den Mann aus dem Land. | The king banishes the man from the country.
+Pit verbannt das Handy aus dem Zimmer. | Pit banishes the phone from the room.
+Nele isst eine Banane. | Nele eats a banana.
+Die Banane ist noch grün. | The banana is still green.
+Die Versammlung beginnt um sieben Uhr. | The meeting begins at seven.
+Auf der Versammlung sprechen viele Bürger. | Many citizens speak at the assembly.
+Der Großvater war Kommunist. | Grandfather was a communist.
+Die Kommunisten haben eine Versammlung. | The communists have a meeting.
+Füge noch etwas Salz hinzu. | Add a little more salt.
+Möchtest du etwas hinzufügen? | Would you like to add anything?
+Lena hat ein Foto hinzugefügt. | Lena added a photo.
+Der Vortrag über den Turm war interessant. | The talk about the tower was interesting.
+Helga hält einen Vortrag. | Helga gives a lecture.
+Übermorgen fahren wir nach Turmlingen. | The day after tomorrow we go to Turmlingen.
+Das Paket kommt übermorgen. | The parcel arrives the day after tomorrow.
+Die Geschichte basiert auf Tatsachen. | The story is based on facts.
+Der Chef glaubt, er ist allmächtig. | The boss thinks he's almighty.
+Sara wohnt in der Schweiz. | Sara lives in Switzerland.
+Die Schweiz hat hohe Berge. | Switzerland has high mountains.
+Wir kaufen Milch im Supermarkt. | We buy milk at the supermarket.
+Der Supermarkt schließt um acht Uhr. | The supermarket closes at eight.
+Der Computer ist abgestürzt. | The computer crashed.
+Das Flugzeug stürzt ab. | The plane crashes.
+Pass auf, dass du nicht abstürzt! | Be careful not to fall!
+Die Reise scheint endlos. | The journey seems endless.
+Die Diskussion war endlos. | The discussion was endless.
+Im Herbst fallen die Blätter. | In autumn the leaves fall.
+Der Herbst in Turmlingen ist schön. | Autumn in Turmlingen is beautiful.
+Was verheimlichst du mir? | What are you hiding from me?
+Pit verheimlicht seine Note. | Pit hides his mark.
+Heute essen wir beim Italiener. | Today we're eating at the Italian restaurant.
+Der Italiener spricht gut Deutsch. | The Italian speaks German well.
+Wir setzen die Reise morgen fort. | We'll continue the journey tomorrow.
+Nach der Pause setzt Helga den Vortrag fort. | After the break Helga continues the lecture.
+Die Geschichte wird fortgesetzt. | The story will be continued.
+Wir müssen die Arbeit fortsetzen. | We must continue the work.
+Setz das Spiel bitte fort! | Please continue the game!
+Im Moor ist es gefährlich. | It's dangerous in the bog.
+Nebel liegt über dem Moor. | Fog lies over the moor.
+Die Firma denkt global. | The company thinks globally.
+Pit füttert die Tiere im Stall. | Pit feeds the animals in the stable.
+Jetzt sind wir quitt. | Now we're quits.
+Hier ist dein Geld, wir sind quitt. | Here's your money, we're quits.
+Sara geht zum Konsulat. | Sara goes to the consulate.
+Das Konsulat ist heute geschlossen. | The consulate is closed today.
+Der Hund kommt auf mich zu. | The dog comes towards me.
+Ein Mann kommt auf uns zu. | A man is coming up to us.
+Was kommt da auf uns zu? | What's coming our way?
+Wir werden auf Sie zukommen. | We'll get in touch with you.
+Viel Arbeit wird auf uns zukommen. | A lot of work will come our way.
+Die Torte schmeckt himmlisch. | The gateau tastes heavenly.
+Die Ruhe hier ist himmlisch. | The quiet here is heavenly.
+Der Arzt stellt die Diagnose. | The doctor makes the diagnosis.
+Die Diagnose ist nicht schlimm. | The diagnosis isn't bad.
+Leo ist der neue Champion. | Leo is the new champion.
+Der Champion verteidigt seinen Titel. | The champion defends his title.
+Gustav brät Eier zum Frühstück. | Gustav fries eggs for breakfast.
+Die Kartoffeln werden gebraten. | The potatoes are fried.
+Die Mutter wickelt das Baby. | The mother changes the baby.
+Alma wickelt das Geschenk in Papier. | Alma wraps the present in paper.
+Geduld ist eine gute Eigenschaft. | Patience is a good quality.
+Welche Eigenschaften hat das Wasser? | What properties does the water have?
+Zieh einen Strich unter die Rechnung. | Draw a line under the bill.
+Der Strich ist zu dick. | The line is too thick.
+Die Familie hält zusammen. | The family sticks together.
+In schweren Zeiten müssen wir zusammenhalten. | In hard times we must stick together.
+Das ist gegen die Bestimmungen. | That's against the regulations.
+Es war ihre Bestimmung, Ärztin zu werden. | It was her destiny to become a doctor.
+Die Fabrik verarbeitet Milch. | The factory processes milk.
+Nele muss die Nachricht erst verarbeiten. | Nele first has to process the news.
+Treten Sie bitte von der Tür weg! | Please step away from the door!
+Die Soldaten dürfen wegtreten. | The soldiers are dismissed.
+Pit braucht eine frische Unterhose. | Pit needs fresh underpants.
+Die Unterhose liegt im Koffer. | The underpants are in the suitcase.
+Leo bestellt einen Burger. | Leo orders a burger.
+Der Burger ist riesig. | The burger is huge.
+Die Mannschaft hat eine Niederlage erlitten. | The team suffered a defeat.
+Nach der Niederlage sind alle traurig. | After the defeat everyone is sad.
+Die Familie bittet um Asyl. | The family asks for asylum.
+Er hat Asyl in Deutschland bekommen. | He got asylum in Germany.
+Die Kinder essen Würstchen. | The children eat sausages.
+Zum Mittag gibt es Würstchen mit Brot. | For lunch there are sausages with bread.
+Mittlerweile spricht Sara gut Deutsch. | By now Sara speaks good German.
+Alle Bürger sind gleichberechtigt. | All citizens have equal rights.
+Für das Haus gibt es einen Käufer. | There is a buyer for the house.
+Die Entdeckung der Quelle war wichtig. | The discovery of the spring was important.
+Das ist eine große Entdeckung. | That's a great discovery.
+Pit ist der sechste in der Reihe. | Pit is sixth in the row.
+Heute ist der sechste Tag der Reise. | Today is the sixth day of the trip.
+Die Polizei entzieht ihm den Führerschein. | The police take away his driving licence.
+Man hat ihm das Vertrauen entzogen. | They withdrew their trust from him.
+Das Kätzchen spielt mit dem Ball. | The kitten plays with the ball.
+Die Katze hat drei Kätzchen. | The cat has three kittens.
+Mich plagen Kopfschmerzen. | Headaches are plaguing me.
+Sorgen plagen den alten Mann. | Worries plague the old man.
+Pit hat eine Blase am Fuß. | Pit has a blister on his foot.
+Im Wasser steigen Blasen auf. | Bubbles rise in the water.
+Weck mich bitte um sieben auf. | Please wake me at seven.
+Der Hahn hat mich aufgeweckt. | The cockerel woke me up.
+Der Kurs ist sehr intensiv. | The course is very intensive.
+Nele lernt intensiv für die Prüfung. | Nele studies intensively for the exam.
+Jeder bringt seine Ideen ein. | Everyone contributes their ideas.
+Die Arbeit bringt wenig Geld ein. | The work brings in little money.
+Sara hat viel Erfahrung eingebracht. | Sara contributed a lot of experience.
+Du kannst dich gern einbringen. | You're welcome to get involved.
+Die Bauern bringen die Kartoffeln ein. | The farmers bring in the potatoes.
+Nele tanzt Ballett. | Nele dances ballet.
+Wir gehen heute ins Ballett. | We're going to the ballet today.
+Wir müssen unsere Arbeit verdoppeln. | We must double our work.
+Die Anzahl der Gäste steigt. | The number of guests is rising.
+Eine große Anzahl Leute wartet. | A large number of people are waiting.
+Gustav weist die Anschuldigung zurück. | Gustav rejects the accusation.
+Das Orchester spielt im Turm. | The orchestra plays in the tower.
+Frieda spielt im Orchester Klavier. | Frieda plays piano in the orchestra.
+Zur Suppe braucht man einen Löffel. | You need a spoon for soup.
+Der Standort des Hotels ist gut. | The hotel's location is good.
+Die Firma sucht einen neuen Standort. | The company is looking for a new location.
+Der Kern des Problems ist Geld. | The core of the problem is money.
+Die Orange hat viele Kerne. | The orange has lots of pips.
+Das Hotel ist günstig. | The hotel is cheap.
+Das Wetter ist günstig für die Reise. | The weather is favourable for the trip.
+Notier dir die Nummer! | Note down the number!
+Lena notiert alle Wörter. | Lena notes down all the words.
+Warum hintergeht er uns? | Why is he deceiving us?
+Der Ball verfehlt das Tor. | The ball misses the goal.
+Wir dürfen das Ziel nicht verfehlen. | We mustn't miss the target.
+Frieda ist sehr musikalisch. | Frieda is very musical.
+Die Familie ist musikalisch. | The family is musical.
+Opa leidet unter Einsamkeit. | Grandpa suffers from loneliness.
+Die Einsamkeit im Turm ist schwer. | The loneliness in the tower is hard.
+Leg das Handy beiseite! | Put the phone aside!
+Spaß beiseite, wir müssen los. | Joking aside, we have to go.
+Die Musik erweckt alte Gefühle. | The music awakens old feelings.
+Er erweckt den Eindruck, er weiß alles. | He gives the impression he knows everything.
+Der Blitz spaltet den Baum. | The lightning splits the tree.
+Die Frage spaltet das Dorf. | The question divides the village.
+Gustav beugt sich über den Tisch. | Gustav leans over the table.
+Beuge die Knie! | Bend your knees!
+Oma schneidert ein Kleid. | Grandma tailors a dress.
+Der Anzug ist geschneidert. | The suit is tailor-made.
+Helga liest gern Krimis. | Helga likes reading crime novels.
+Im Fernsehen läuft ein Krimi. | There's a crime show on TV.
+Ernähr dich gesund! | Eat healthily!
+Die Bauern ernähren die Stadt. | The farmers feed the town.
+Die Reportage über Turmlingen war gut. | The documentary about Turmlingen was good.
+Sara schreibt eine Reportage. | Sara is writing a report.
+Fortsetzung folgt! | To be continued!
+Wir brauchen möglichst viele Helfer. | We need as many helpers as possible.
+Das Messer taugt nichts. | The knife is no good.
+Taugt der Plan etwas? | Is the plan any good?
+Im Sommer ist hier Saison. | Summer is the season here.
+Die Saison beginnt im Mai. | The season begins in May.
+Gustav kommt mit seiner Partnerin. | Gustav comes with his partner.
+Sara ist seine Partnerin in der Firma. | Sara is his partner in the company.
+Achte auf deine Haltung! | Mind your posture!
+Seine Haltung ist klar. | His attitude is clear.
+Draußen sind es minus fünf Grad. | It's minus five degrees outside.
+Opa ist im Ruhestand. | Grandpa is retired.
+Gustav geht bald in den Ruhestand. | Gustav is retiring soon.
+Das ist eine alte Gewohnheit. | That's an old habit.
+Aus Gewohnheit steht Opa früh auf. | Out of habit grandpa gets up early.
+Du bist ganz blass! | You're very pale!
+Nach der Krankheit ist Pit blass. | After the illness Pit is pale.
+Lena arbeitet als Kellnerin. | Lena works as a waitress.
+Wenn das Telefon klingelt, geht Oma sofort ran. | When the phone rings, grandma answers immediately.
+Inwiefern ist der Turm gefährlich? | In what way is the tower dangerous?
+Im Märchen ist der König allmächtig. | In the fairy tale the king is almighty.
+Im Herbst wird es in Turmlingen neblig. | In autumn it gets foggy in Turmlingen.
+Hinter dem Wald liegt ein Moor. | Behind the forest lies a moor.
+Im Stall ist es warm. | It's warm in the stable.
+Damit sind wir quitt, Pit. | That makes us quits, Pit.
+Mittlerweile kennt Ole alle Nachbarn. | By now Ole knows all the neighbours.
+In der Familie sind alle gleichberechtigt. | In the family everyone has equal rights.
+Der Käufer will das Auto sehen. | The buyer wants to see the car.
+Die Kinder machen eine Entdeckung im Keller. | The children make a discovery in the cellar.
+Der Husten plagt Opa seit Tagen. | The cough has been plaguing grandpa for days.
+Die Zahl der Gäste hat sich verdoppelt. | The number of guests has doubled.
+Die Anschuldigungen gegen Gustav sind ernst. | The accusations against Gustav are serious.
+Im Supermarkt ist das Brot günstig. | Bread is cheap at the supermarket.
+Sara würde ihre Freundin nie hintergehen. | Sara would never deceive her friend.
+Die Fortsetzung des Films ist besser. | The sequel to the film is better.
+In der Saison ist das Hotel voll. | In the season the hotel is full.
+Der Tänzer hat eine gute Haltung. | The dancer has good posture.
+In der Nacht waren es minus zehn Grad. | In the night it was minus ten degrees.
+Im Ruhestand reist Helga viel. | In retirement Helga travels a lot.
+Rauchen ist eine schlechte Gewohnheit. | Smoking is a bad habit.
+Meine Kollegin heißt Sara. | My colleague is called Sara.
+Helga trinkt Kaffee mit ihrer Kollegin. | Helga drinks coffee with her colleague.
+Die Erzählung von Opa ist spannend. | Grandpa's story is exciting.
+Wir lesen eine kurze Erzählung. | We're reading a short story.
+Eine Drohne fliegt über den Turm. | A drone flies over the tower.
+Theo hat eine neue Drohne. | Theo has a new drone.
+Wir essen heute mexikanisch. | We're eating Mexican today.
+Das mexikanische Essen ist scharf. | The Mexican food is spicy.
+Der Kranke wird isoliert. | The sick man is isolated.
+Wir isolieren das Dach. | We're insulating the roof.
+Die Erwartungen sind hoch. | Expectations are high.
+Das Hotel hat meine Erwartung erfüllt. | The hotel met my expectation.
+Das ist ein schräger Typ. | That's a weird guy.
+Der Esel ist stur. | The donkey is stubborn.
+Im Salat sind Tomaten. | There are tomatoes in the salad.
+Die Tomate ist rot und reif. | The tomato is red and ripe.
+Im Wald wachsen Pilze. | Mushrooms grow in the forest.
+Pit isst eine Tafel Schokolade. | Pit eats a bar of chocolate.
+Das Geschrei der Kinder ist laut. | The children's screaming is loud.
+Der Arzt betont, wie wichtig Schlaf ist. | The doctor stresses how important sleep is.
+Betone das Wort richtig! | Stress the word correctly!
+Nele hat ein weißes Kaninchen. | Nele has a white rabbit.
+Theo berechnet die Kosten. | Theo calculates the costs.
+Das Hotel berechnet das Frühstück extra. | The hotel charges extra for breakfast.
+Der Arzt findet einen Tumor. | The doctor finds a tumour.
+Der Tumor ist nicht gefährlich. | The tumour isn't dangerous.
+Es stellt sich heraus, dass Pit recht hatte. | It turns out that Pit was right.
+Am Ende hat sich alles als Irrtum herausgestellt. | In the end it all turned out to be a mistake.
+Wir benachrichtigen die Polizei. | We notify the police.
+Bitte benachrichtigen Sie die Familie. | Please notify the family.
+Leo spielt in einem Klub. | Leo plays in a club.
+Der Klub hat zwanzig Mitglieder. | The club has twenty members.
+Pit nimmt die Beleidigung nicht ernst. | Pit doesn't take the insult seriously.
+Der Ballon fliegt über Turmlingen. | The balloon flies over Turmlingen.
+Nele hat einen roten Ballon. | Nele has a red balloon.
+Die Sanitäter helfen dem Mann. | The paramedics help the man.
+Der Sanitäter bringt Pit ins Krankenhaus. | The paramedic takes Pit to hospital.
+Helga arbeitet am Institut. | Helga works at the institute.
+Sara sagt sofort zu. | Sara accepts immediately.
+Hat Ole schon zugesagt? | Has Ole already accepted?
+Das Zimmer sagt mir zu. | The room appeals to me.
+Ich kann noch nicht zusagen. | I can't accept yet.
+Alle Gäste haben zugesagt. | All guests have accepted.
+Der Turm steht seit Jahrzehnten. | The tower has stood for decades.
+In einem Jahrzehnt ändert sich viel. | A lot changes in a decade.
+Der Kaffee ist gratis. | The coffee is free.
+Kinder fahren gratis mit. | Children travel free.
+Gustav sucht seinen alten Lehrer auf. | Gustav looks up his old teacher.
+Das Hotel ist ohnehin voll. | The hotel is full anyway.
+Das Kleid schmeichelt ihr. | The dress flatters her.
+Die Befragung der Zeugen dauert lange. | Questioning the witnesses takes a long time.
+Bei der Befragung sagen alle Ja. | In the survey everyone says yes.
+Es regnet, entsprechend wenige Gäste kommen. | It's raining, so correspondingly few guests come.
+Zieh dich entsprechend an! | Dress accordingly!
+Das Wasser ist eiskalt. | The water is ice-cold.
+Draußen ist es eiskalt. | It's ice-cold outside.
+Lena lernt die Formel. | Lena learns the formula.
+Die Formel ist ganz einfach. | The formula is very simple.
+Ein Wachmann steht vor dem Tor. | A security guard stands at the gate.
+Die Gäste beklagen sich über den Lärm. | The guests complain about the noise.
+Pit beklagt sich nie. | Pit never complains.
+Opa ist physisch noch stark. | Grandpa is still physically strong.
+Deine Angst ist verständlich. | Your fear is understandable.
+Erkläre es bitte verständlich. | Please explain it clearly.
+Im Winkel des Zimmers steht ein Stuhl. | There's a chair in the corner of the room.
+Das ängstliche Kind hält die Hand der Mutter. | The timid child holds its mother's hand.
+Theo macht einen Austausch nach Frankreich. | Theo goes on an exchange to France.
+Der Austausch von Ideen ist wichtig. | The exchange of ideas is important.
+Der Arzt veranlasst einen Test. | The doctor arranges a test.
+Was hat dich dazu veranlasst? | What made you do that?
+Der Vertreter der Firma kommt morgen. | The company's representative comes tomorrow.
+Ein Vertreter klingelt an der Tür. | A sales rep rings at the door.
+Mein Genick tut weh. | The back of my neck hurts.
+Auf dem Brot ist Schinken. | There's ham on the bread.
+Der Schinken kommt vom Bauernhof. | The ham comes from the farm.
+Wir müssen die Regeln einhalten. | We must keep to the rules.
+Pit hält sein Versprechen ein. | Pit keeps his promise.
+Hast du den Termin eingehalten? | Did you keep the appointment?
+Bitte halten Sie die Zeit ein! | Please keep to the time!
+Derzeit ist der Turm geschlossen. | The tower is currently closed.
+Was machst du derzeit? | What are you doing at the moment?
+Die Zuhörer klatschen. | The listeners clap.
+Pit ist ein guter Zuhörer. | Pit is a good listener.
+Opa hat eine große Sammlung von alten Fotos. | Grandpa has a big collection of old photos.
+Die Sammlung im Museum ist berühmt. | The museum's collection is famous.
+Pit meidet den Nachbarn. | Pit avoids the neighbour.
+Meide die Sonne am Mittag! | Avoid the sun at midday!
+Der Journalist war im Irak. | The journalist was in Iraq.
+Die Familie kommt aus dem Irak. | The family comes from Iraq.
+Der Beitrag für den Klub kostet zehn Euro. | The club fee costs ten euros.
+Das neue Jahr beginnt im Januar. | The new year begins in January.
+Helga bekommt eine Beförderung. | Helga gets a promotion.
+Die Beförderung der Gäste kostet extra. | Transporting the guests costs extra.
+Eifersucht macht alles kaputt. | Jealousy ruins everything.
+Pit spürt Eifersucht. | Pit feels jealousy.
+Das U-Boot taucht unter. | The submarine dives.
+Opa war im Krieg auf einem U-Boot. | Grandpa was on a submarine in the war.
+Ein Brite wohnt im Turm. | A Briton lives in the tower.
+Was ist Ihre Empfehlung? | What's your recommendation?
+Auf Empfehlung des Arztes macht Gustav Sport. | On the doctor's recommendation Gustav does sport.
+Sara will einen Abschluss erlangen. | Sara wants to obtain a degree.
+Turmlingen hat Ruhm erlangt. | Turmlingen has gained fame.
+Er gibt vor, krank zu sein. | He pretends to be ill.
+Pit gibt vor, alles zu wissen. | Pit pretends to know everything.
+Sie hat vorgegeben, Ärztin zu sein. | She pretended to be a doctor.
+Der Lehrer gibt das Thema vor. | The teacher sets the topic.
+Du musst nicht vorgeben, glücklich zu sein. | You don't have to pretend to be happy.
+Frieda ist sehr talentiert. | Frieda is very talented.
+Der talentierte Junge malt gut. | The talented boy paints well.
+Sie schmieden einen Plan. | They're hatching a plan.
+Man muss das Eisen schmieden, solange es heiß ist. | Strike while the iron is hot.
+Herrje, ich habe den Schlüssel vergessen! | Oh dear, I forgot the key!
+Ach herrje, es regnet! | Oh dear, it's raining!
+Am Turm hängt ein großes Plakat. | A big poster hangs on the tower.
+Nele malt ein Plakat für das Fest. | Nele paints a poster for the festival.
+Im Fernsehen läuft zu viel Reklame. | There's too much advertising on TV.
+Die Reklame für das Hotel ist bunt. | The advertising for the hotel is colourful.
+Oma küsst Pit auf die Wange. | Grandma kisses Pit on the cheek.
+Ihre Wangen sind rot. | Her cheeks are red.
+Pit will Leo provozieren. | Pit wants to provoke Leo.
+Gustav liest die Annoncen in der Zeitung. | Gustav reads the adverts in the newspaper.
+Sara gibt eine Annonce auf. | Sara places an advert.
+Wie wird es ihm im Ausland ergehen? | How will he fare abroad?
+Ich hoffe, es wird dir gut ergehen. | I hope you'll fare well.
+Sara reist nach Israel. | Sara travels to Israel.
+In Israel ist es warm. | It's warm in Israel.
+Wir stehen vor dem Sonnenaufgang auf. | We get up before sunrise.
+Der Sonnenaufgang über dem Turm ist schön. | The sunrise over the tower is beautiful.
+Kannst du uns Karten beschaffen? | Can you get us tickets?
+Theo beschafft das Material. | Theo obtains the material.
+Gustav liest ein Inserat für eine Wohnung. | Gustav reads an ad for a flat.
+Das Inserat steht in der Zeitung. | The ad is in the newspaper.
+Wann kommst du heim? | When are you coming home?
+Pit kommt spät heim. | Pit comes home late.
+Wir sind um Mitternacht heimgekommen. | We came home at midnight.
+Ich will endlich heimkommen. | I finally want to come home.
+Kommt Papa bald heim? | Is dad coming home soon?
+Der Satellit fliegt im Weltraum. | The satellite flies in space.
+Leo träumt vom Weltraum. | Leo dreams of space.
+Die Gans schwimmt auf dem See. | The goose swims on the lake.
+Zum Fest gibt es eine Gans. | There's a goose for the festival.
+Das Konzert ist in der Halle. | The concert is in the hall.
+Die Halle ist groß und kalt. | The hall is big and cold.
+Der Flüchtling lernt Deutsch. | The refugee learns German.
+Viele Flüchtlinge wohnen in Turmlingen. | Many refugees live in Turmlingen.
+Pit ist ein Spitzname. | Pit is a nickname.
+Wie ist dein Spitzname? | What's your nickname?
+Der Frost schadet den Blumen. | The frost harms the flowers.
+Pit hat das Auto geschrottet. | Pit wrecked the car.
+Wir schrotten den alten Wagen. | We're scrapping the old car.
+Wir kaufen Lebensmittel im Supermarkt. | We buy groceries at the supermarket.
+Die Lebensmittel sind teuer. | The food is expensive.
+Das war eine bittere Niederlage. | That was a bitter defeat.
+Helga zitiert aus dem Buch. | Helga quotes from the book.
+Darf ich Sie zitieren? | May I quote you?
+Der Bürgermeister schneidet das Band durch. | The mayor cuts the ribbon.
+Pit hat das Kabel durchgeschnitten. | Pit cut through the cable.
+Das fehlende Geld ist wieder da. | The missing money is back.
+Die Vögel fliegen auf. | The birds fly up.
+Das ist vom Wetter abhängig. | That depends on the weather.
+Er ist von Tabletten abhängig. | He's dependent on pills.
+Pit braucht ein Pflaster. | Pit needs a plaster.
+Das Pflaster auf dem Platz ist alt. | The paving in the square is old.
+Sport braucht Disziplin. | Sport needs discipline.
+In der Schule gibt es wenig Disziplin. | There's little discipline at school.
+Pit wurde von Oma erzogen. | Pit was brought up by grandma.
+Nimm einen Schirm mit! | Take an umbrella!
+Turmlingen hat einen alten Charme. | Turmlingen has an old charm.
+Ich komme nicht an das Buch ran. | I can't reach the book.
+An das Geld kommt niemand ran. | Nobody can get at the money.
+Er hat ein Wunder vollbracht. | He has worked a miracle.
+Wir können Großes vollbringen. | We can achieve great things.
+Gustav leidet an Depression. | Gustav suffers from depression.
+Die Depression ist eine Krankheit. | Depression is an illness.
+Die Brücke bricht zusammen. | The bridge collapses.
+Nach dem Lauf ist Leo zusammengebrochen. | After the run Leo collapsed.
+Das alte Haus kann jeden Moment zusammenbrechen. | The old house could collapse at any moment.
+Das Netz ist zusammengebrochen. | The network has collapsed.
+Fast wäre sie zusammengebrochen. | She almost broke down.
+Nele ist sehr fleißig. | Nele is very hard-working.
+Die Bienen sind fleißig. | The bees are busy.
+Der Inhalt der Tasche liegt auf dem Tisch. | The contents of the bag lie on the table.
+Was ist der Inhalt des Buches? | What's the book about?
+Pit hat sich das Handgelenk verletzt. | Pit injured his wrist.
+Die Uhr ist am Handgelenk. | The watch is on the wrist.
+Der Hund hat ein weiches Fell. | The dog has soft fur.
+Das Fell der Katze ist schwarz. | The cat's coat is black.
+Deaktiviere bitte das Handy. | Please deactivate the phone.
+Das Konto wurde deaktiviert. | The account was deactivated.
+Im Hotel gibt es eine Broschüre über Turmlingen. | In the hotel there's a brochure about Turmlingen.
+Lies die Broschüre! | Read the brochure!
+Alma interessiert sich für Mode. | Alma is interested in fashion.
+Der Hut ist wieder in Mode. | The hat is back in fashion.
+Ole hat drei Geschwister. | Ole has three siblings.
+Ein Schmetterling sitzt auf der Blume. | A butterfly sits on the flower.
+Nele fängt einen Schmetterling. | Nele catches a butterfly.
+Der Lautsprecher sagt den Zug an. | The loudspeaker announces the train.
+Wer sagt das nächste Lied an? | Who announces the next song?
+Im großen Saal tanzen die Gäste. | The guests dance in the big hall.
+Nach der Arbeit gehen sie in die Wirtschaft. | After work they go to the pub.
+Pit hat sein Fahrrad zurückbekommen. | Pit got his bike back.
+Wasch dir die Hände mit Seife! | Wash your hands with soap!
+Die Seife riecht nach Blumen. | The soap smells of flowers.
+Das Anwesen am See ist groß. | The estate by the lake is large.
+Gustav kauft ein altes Anwesen. | Gustav buys an old estate.
+Im Prospekt sind schöne Fotos. | There are nice photos in the leaflet.
+Der Prospekt liegt an der Kasse. | The catalogue is at the till.
+Wir verständigen die Feuerwehr. | We notify the fire brigade.
+Die beiden können sich auf Englisch verständigen. | The two can communicate in English.
+Oma ist sehr liebevoll. | Grandma is very loving.
+Alma schaut ihr Kind liebevoll an. | Alma looks at her child lovingly.
+Das Handy hat eine rote Hülle. | The phone has a red case.
+Die Hülle vom Buch ist kaputt. | The book's cover is broken.
+Das Erdbeben hat viele Häuser zerstört. | The earthquake destroyed many houses.
+Nach dem Erdbeben hilft die Feuerwehr. | After the earthquake the fire brigade helps.
+Pit ist im Spiel auf Level fünf. | Pit is on level five in the game.
+Emil wandert nach Australien aus. | Emil emigrates to Australia.
+Australien ist sehr weit weg. | Australia is very far away.
+Er denkt nur an Profit. | He only thinks about profit.
+Schnall dich an! | Buckle up!
+Hast du es endlich geschnallt? | Have you finally got it?
+Die Gasse ist eng und dunkel. | The alley is narrow and dark.
+In der kleinen Gasse ist ein Café. | There's a café in the little lane.
+Nele ähnelt ihrer Mutter. | Nele resembles her mother.
+Die beiden Häuser ähneln sich. | The two houses resemble each other.
+Pit verliert das Gleichgewicht. | Pit loses his balance.
+Ein gutes Gleichgewicht ist wichtig. | Good balance is important.
+Der Arzt gibt psychologische Hilfe. | The doctor gives psychological help.
+Die Katze zeigt ihre Zuneigung. | The cat shows its affection.
+Zwischen den beiden wächst Zuneigung. | Affection grows between the two.
+Opa sitzt im Rollstuhl. | Grandpa is in a wheelchair.
+Der Turm hat einen Eingang für Rollstühle. | The tower has a wheelchair entrance.
+Berlin ist die Hauptstadt von Deutschland. | Berlin is the capital of Germany.
+Die Hauptstadt ist weit weg. | The capital is far away.
+Die Stadt trifft neue Maßnahmen. | The town takes new measures.
+Das ist eine gute Maßnahme. | That's a good measure.
+Er hat ihr Schmerzen zugefügt. | He caused her pain.
+Ich will niemandem Schaden zufügen. | I don't want to harm anyone.
+Der Sturm fügt dem Turm Schaden zu. | The storm causes damage to the tower.
+Du hast mir viel Leid zugefügt. | You caused me a lot of suffering.
+Füg dir nicht selbst Schmerzen zu! | Don't hurt yourself!
+Wir müssen nicht hetzen. | We don't need to rush.
+Er hetzt gegen die Fremden. | He incites against foreigners.
+Alma bestellt aus dem Katalog. | Alma orders from the catalogue.
+Der neue Katalog ist da. | The new catalogue has arrived.
+Nimm nicht mehr als die Dosis! | Don't take more than the dose!
+Was für ein entsetzlicher Lärm! | What dreadful noise!
+Pit ist süchtig nach seinem Handy. | Pit is addicted to his phone.
+Zucker macht süchtig. | Sugar is addictive.
+Helga hat ein Abonnement für die Zeitung. | Helga has a subscription to the newspaper.
+Das Abonnement kostet zehn Euro im Monat. | The subscription costs ten euros a month.
+Pit duckt sich hinter den Busch. | Pit ducks behind the bush.
+Es regnet, somit bleiben wir hier. | It's raining, so we're staying here.
+Die Prüfung ist schriftlich. | The exam is written.
+Die Torte ist eine Versuchung. | The gateau is a temptation.
+Pit widersteht der Versuchung. | Pit resists the temptation.
+Der Lehrer hat es wiederholt gesagt. | The teacher has said it repeatedly.
+Pit kam wiederholt zu spät. | Pit was repeatedly late.
+Gib den Ball weiter! | Pass the ball on!
+Bitte gib die Nachricht an Helga weiter. | Please pass the message on to Helga.
+Oma hat das Rezept weitergegeben. | Grandma passed the recipe on.
+Wir wollen unser Wissen weitergeben. | We want to pass on our knowledge.
+Pit gibt das Geheimnis nicht weiter. | Pit doesn't pass the secret on.
+Alle kommen, einschließlich Opa. | Everyone is coming, including grandpa.
+In der Finsternis sieht man nichts. | In the darkness you can't see anything.
+Der Turm liegt in tiefer Finsternis. | The tower lies in deep darkness.
+Ole hat Sehnsucht nach seiner Familie. | Ole longs for his family.
+Die Sehnsucht nach dem Meer ist groß. | The longing for the sea is great.
+Im Radio laufen alte Hits. | Old hits are playing on the radio.
+Der Adler umkreist den Turm. | The eagle circles the tower.
+Helga abonniert eine Zeitschrift. | Helga subscribes to a magazine.
+Hast du das Magazin abonniert? | Have you subscribed to the magazine?
+Der Transporter bringt die Möbel. | The van brings the furniture.
+Theo fährt einen weißen Transporter. | Theo drives a white van.
+Der Mann wildert im Wald. | The man poaches in the forest.
+Der Hund wildert. | The dog hunts game.
+Pit stützt seinen Opa. | Pit supports his grandpa.
+Die Mauer stützt den Turm. | The wall supports the tower.
+Der Chef erkennt die Arbeit an. | The boss recognises the work.
+Wir müssen die Leistung anerkennen. | We must acknowledge the achievement.
+Das Diplom wird in Deutschland anerkannt. | The diploma is recognised in Germany.
+Sara erkennt ihren Fehler an. | Sara acknowledges her mistake.
+Alle haben seinen Mut anerkannt. | Everyone acknowledged his courage.
+Im Becher ist heißer Tee. | There's hot tea in the mug.
+Pit trinkt aus einem roten Becher. | Pit drinks from a red mug.
+Auch der König ist sterblich. | Even the king is mortal.
+Über sein Privatleben spricht er nicht. | He doesn't talk about his private life.
+Das ist mein Privatleben! | That's my private life!
+Ein Insekt sitzt auf dem Tisch. | An insect is sitting on the table.
+Die Biene ist ein nützliches Insekt. | The bee is a useful insect.
+Das Zimmer ist armselig. | The room is pitiful.
+Was für eine armselige Ausrede! | What a pitiful excuse!
+Der Sicherheitsdienst kontrolliert die Taschen. | Security checks the bags.
+Ruf den Sicherheitsdienst! | Call security!
+Ole packt seinen Koffer aus. | Ole unpacks his suitcase.
+Die Kinder packen die Geschenke aus. | The children unwrap the presents.
+Er ist der Kirche angehörig. | He belongs to the church.
+Die Angehörigen warten im Krankenhaus. | The relatives wait at the hospital.
+Wie war Ihr Aufenthalt? | How was your stay?
+Der Aufenthalt in Turmlingen dauert drei Tage. | The stay in Turmlingen lasts three days.
+Die Landung war ruhig. | The landing was smooth.
+Nach der Landung steigen alle aus. | After landing everyone gets off.
+Die Tänzerin ist sehr elegant. | The dancer is very elegant.
+Nele will Tänzerin werden. | Nele wants to be a dancer.
+Helga vermittelt zwischen den beiden. | Helga mediates between the two.
+Der Lehrer vermittelt Wissen. | The teacher conveys knowledge.
+Die Creme ist gut für die Haut. | The cream is good for the skin.
+Auf der Torte ist viel Creme. | There's lots of cream on the gateau.
+Der Hund ist sehr loyal. | The dog is very loyal.
+Pit ist ein loyaler Freund. | Pit is a loyal friend.
+Kinder nur in Begleitung! | Children only when accompanied!
+Gustav kommt in Begleitung. | Gustav comes with company.
+Die Länder bilden eine Allianz. | The countries form an alliance.
+Die Allianz hält zusammen. | The alliance sticks together.
+Der Mann erpresst den Politiker. | The man blackmails the politician.
+Du kannst mich nicht erpressen! | You can't blackmail me!
+Sara arbeitet in einem Verlag. | Sara works at a publisher's.
+Gustav geht zu einem Therapeuten. | Gustav goes to a therapist.
+Wir ordnen die Stühle im Kreis an. | We arrange the chairs in a circle.
+Oma isst Brot mit Honig. | Grandma eats bread with honey.
+Die Bienen machen Honig. | The bees make honey.
+Die Überreste des Turms sind alt. | The remains of the tower are old.
+Im Moor liegen Überreste der Römer. | Roman remains lie in the moor.
+Die Wäsche trocknet in der Sonne. | The washing dries in the sun.
+Trockne dir die Haare! | Dry your hair!
+Lies zuerst die Überschrift. | Read the heading first.
+Pit hat sich den Knöchel verletzt. | Pit injured his ankle.
+Mein Knöchel tut weh. | My ankle hurts.
+Die Bahn streikt heute. | The railway is on strike today.
+Wir sind vom Weg abgekommen. | We've lost our way.
+Komm nicht vom Thema ab! | Don't stray from the subject!
+Im Februar ist es kalt. | It's cold in February.
+Lena hat im Februar Geburtstag. | Lena's birthday is in February.
+Pit hat sich eine Rippe gebrochen. | Pit broke a rib.
+Der Hund ist so dünn, man sieht die Rippen. | The dog is so thin you can see its ribs.
+Er täuscht eine Krankheit vor. | He fakes an illness.
+Pit hat den Schmerz nur vorgetäuscht. | Pit only faked the pain.
+Sie will Glück vortäuschen. | She wants to fake happiness.
+Täusch nichts vor! | Don't fake anything!
+Die Familie ist katholisch. | The family is Catholic.
+In Turmlingen gibt es eine katholische Kirche. | There's a Catholic church in Turmlingen.
+Die Grafik zeigt die Zahlen. | The chart shows the figures.
+Theo macht eine Grafik am Laptop. | Theo makes a graphic on the laptop.
+Der Mann ist wegen Diebstahl angeklagt. | The man is accused of theft.
+Wer ist angeklagt? | Who is accused?
+Die Flüssigkeit in der Flasche ist blau. | The liquid in the bottle is blue.
+Die Polizei erkennt die Fälschung. | The police recognise the fake.
+Die Katze hat eine verletzte Pfote. | The cat has an injured paw.
+Das Problem hat eine neue Dimension. | The problem has a new dimension.
+Die Dimensionen des Turms sind riesig. | The tower's dimensions are huge.
+Mach einen Knoten in das Tuch. | Tie a knot in the cloth.
+Der Knoten ist zu fest. | The knot is too tight.
+Die Kinder laufen im Garten herum. | The children run around in the garden.
+Der Hund ist den ganzen Tag herumgelaufen. | The dog ran around all day.
+Unser Klub ist oben in der Tabelle. | Our club is at the top of the table.
+Die Statistik zeigt mehr Gäste. | The statistics show more guests.
+Nach der Statistik regnet es hier oft. | According to the statistics it rains a lot here.
+Pit spielt stundenlang am Handy. | Pit plays on his phone for hours.
+Der Hausmeister repariert die Tür. | The caretaker repairs the door.
+Frag den Hausmeister! | Ask the caretaker!
+Ein Helikopter landet auf dem Dach. | A helicopter lands on the roof.
+Der Helikopter fliegt über Turmlingen. | The helicopter flies over Turmlingen.
+Insgesamt kostet es zwanzig Euro. | In total it costs twenty euros.
+Insgesamt war der Tag schön. | Overall the day was nice.
+Wir fahren spontan an den See. | We spontaneously drive to the lake.
+Sara ist sehr spontan. | Sara is very spontaneous.
+Wir legen morgen früh los. | We'll get going early tomorrow.
+Die Kritik war hart. | The criticism was harsh.
+Der Film bekommt gute Kritiken. | The film gets good reviews.
+Die Spritze ist schmerzhaft. | The injection is painful.
+Der Abschied war schmerzhaft. | The farewell was painful.
+Lena macht eine Umfrage in der Schule. | Lena does a survey at school.
+Pit ist ein durchschnittlicher Schüler. | Pit is an average pupil.
+Durchschnittlich kommen hundert Gäste. | On average a hundred guests come.
+Die Reparatur kostet viel. | The repair costs a lot.
+Das Auto ist in Reparatur. | The car is being repaired.
+Pit will sofort den Nachtisch. | Pit wants the dessert right away.
+Die Schwester von Lena ist Model. | Lena's sister is a model.
+Das Model trägt ein rotes Kleid. | The model wears a red dress.
+Dieser Pilz ist gefährlich. | This mushroom is dangerous.
+Das Institut arbeitet über Wasser. | The institute works on water.
+Gustav kann den Plan nicht einhalten. | Gustav can't stick to the plan.
+Jedes Wort hat ein Geschlecht. | Every word has a gender.
+Im Turm geht niemand ans Telefon ran. | Nobody answers the phone in the tower.
+Die Firma von Helga arbeitet global. | Helga's company works globally.
+Pit isst den Kuchen möglichst langsam. | Pit eats the cake as slowly as possible.
+Die Kellnerin im Turm heißt Alma. | The waitress in the tower is called Alma.
+Das kranke Kaninchen wird isoliert. | The sick rabbit is isolated.
+Die Straße nach Turmlingen geht schräg den Berg hoch. | The road to Turmlingen goes diagonally up the hill.
+Opa bleibt stur bei seiner Meinung. | Grandpa stubbornly sticks to his opinion.
+Nele wischt die Tafel sauber. | Nele wipes the board clean.
+Das Kaninchen von Nele heißt Pit. | Nele's rabbit is called Pit.
+Der Tumor von Gustav ist klein. | Gustav's tumour is small.
+Wer benachrichtigt die Eltern von Ole? | Who notifies Ole's parents?
+Für Pit war das eine schwere Beleidigung. | For Pit that was a serious insult.
+Hinter der Kurve liegt Turmlingen. | Turmlingen lies beyond the bend.
+In der Kurve fährt Theo zu schnell. | Theo drives too fast on the bend.
+Die Kurve der Statistik geht nach oben. | The curve of the statistics goes up.
+Morgen sucht Helga den Arzt in Turmlingen auf. | Tomorrow Helga goes to see the doctor in Turmlingen.
+Pit hat ohnehin keine Zeit. | Pit has no time anyway.
+Mit Blumen will Emil der Mutter von Lena schmeicheln. | Emil wants to flatter Lena's mother with flowers.
+Der Wind auf dem Turm ist eiskalt. | The wind on the tower is ice-cold.
+Der Wachmann im Turm macht seine Runde. | The guard in the tower does his round.
+Nach dem Unfall ist Leo physisch schwach. | After the accident Leo is physically weak.
+Der Winkel zwischen den Mauern ist klein. | The angle between the walls is small.
+Der Hund packt die Katze am Genick. | The dog grabs the cat by the scruff of the neck.
+Wegen Erpressung muss der Mann ins Gefängnis. | The man has to go to prison for blackmail.
+Die Erpressung des Politikers wird bekannt. | The blackmail of the politician becomes known.
+Helga wehrt sich gegen die Erpressung. | Helga fights back against the blackmail.
+Sara schreibt einen Beitrag für die Zeitung. | Sara writes an article for the newspaper.
+Im Januar liegt Nebel über Turmlingen. | In January fog lies over Turmlingen.
+Der Brite im Hotel heißt Gustav. | The Briton in the hotel is called Gustav.
+Hast du mitbekommen, was Helga gesagt hat? | Did you catch what Helga said?
+Ole hat vom Streit nichts mitbekommen. | Ole didn't notice anything of the argument.
+Die Nachbarn bekommen alles mit. | The neighbours notice everything.
+Bei Tieren kann man das Geschlecht nicht immer sehen. | With animals you can't always see the sex.
+Mit seiner frechen Antwort will Pit den Lehrer provozieren. | With his cheeky answer Pit wants to provoke the teacher.
+Das Resultat der Umfrage ist klar. | The result of the survey is clear.
+Leo ist mit dem Resultat zufrieden. | Leo is happy with the result.
+Das Resultat kommt morgen per Post. | The result comes by post tomorrow.
+Der Frost hat das Gemüse im Garten getroffen. | The frost has hit the vegetables in the garden.
+Die Schokolade von Pit ist bitter. | Pit's chocolate is bitter.
+Das fehlende Buch liegt bei Nele. | The missing book is at Nele's.
+Wenn das auffliegt, haben wir ein Problem. | If that comes out, we've got a problem.
+Turmlingen ist abhängig vom Turm und den Gästen. | Turmlingen depends on the tower and the guests.
+Lena ist sehr höflich erzogen. | Lena was brought up to be very polite.
+Ole hat seinen Schirm im Bus vergessen. | Ole forgot his umbrella on the bus.
+Unter dem Schirm ist Platz für zwei. | There's room for two under the umbrella.
+Der Schirm von Helga ist rot. | Helga's umbrella is red.
+Mit seinem Charme bekommt Emil alles. | With his charm Emil gets everything.
+Pit ist zu klein, er kommt nicht ans Regal ran. | Pit is too small, he can't reach the shelf.
+Kommst du an die Lampe ran? | Can you reach the lamp?
+Im Turm gibt es reichlich Platz. | There's plenty of room in the tower.
+Helga gibt dem Kellner reichlich Trinkgeld. | Helga gives the waiter a generous tip.
+Gustav hat reichlich gegessen. | Gustav has eaten plenty.
+Im Saal von Turmlingen spielt ein Orchester. | An orchestra plays in the Turmlingen hall.
+Die Wirtschaft in Turmlingen braucht Gäste. | Turmlingen's economy needs guests.
+Nele will ihr Buch von Pit zurückbekommen. | Nele wants to get her book back from Pit.
+Die Seife im Hotel ist klein. | The soap in the hotel is small.
+Leo hat das letzte Level geschafft. | Leo has finished the last level.
+Ole fliegt nächstes Jahr nach Australien. | Ole is flying to Australia next year.
+Der Profit des Hotels ist klein. | The hotel's profit is small.
+Ole schnallt den Rucksack auf das Fahrrad. | Ole straps the rucksack onto the bike.
+Der Arzt gibt Gustav eine kleine Dosis. | The doctor gives Gustav a small dose.
+Der Lärm in der Nacht war entsetzlich. | The noise in the night was dreadful.
+Die Katze duckt sich vor dem Hund. | The cat ducks down in front of the dog.
+Somit ist das Problem gelöst. | So the problem is solved.
+Die schriftliche Prüfung von Nele war gut. | Nele's written exam was good.
+Nach dem Wald juckt es überall. | After the forest everything itches.
+Die Mütze juckt am Kopf. | The hat itches on my head.
+Es juckt mich in den Fingern. | I'm itching to do it.
+Wir müssen ehrlich zueinander sein. | We must be honest with each other.
+Lena und Emil sind sehr freundlich zueinander. | Lena and Emil are very friendly to each other.
+Wie stehen die beiden zueinander? | How do the two get on?
+Der Preis ist einschließlich Wasser und Strom. | The price includes water and electricity.
+Die Finsternis im Keller macht Pit Angst. | The darkness in the cellar frightens Pit.
+Das Lied von Frieda ist ein Hit. | Frieda's song is a hit.
+Auch Helden sind sterblich. | Even heroes are mortal.
+Das Privatleben von Helga geht niemanden etwas an. | Helga's private life is nobody's business.
+Der Sicherheitsdienst schließt den Turm am Abend. | Security locks the tower in the evening.
+Die Türklingel von Oma ist laut. | Grandma's doorbell is loud.
+Plötzlich klingelt die Türklingel. | Suddenly the doorbell rings.
+Pit drückt auf die Türklingel. | Pit presses the doorbell.
+Der Verlag von Sara druckt Bücher über Turmlingen. | Sara's publisher prints books about Turmlingen.
+Der Therapeut von Gustav ist sehr ruhig. | Gustav's therapist is very calm.
+Die Polizei ordnet eine Pause an. | The police order a break.
+Die Überschrift des Artikels ist falsch. | The headline of the article is wrong.
+Der Knöchel von Leo ist dick. | Leo's ankle is swollen.
+Die Ärzte in Turmlingen streiken. | The doctors in Turmlingen are on strike.
+Bei Nebel kommt man leicht vom Weg ab. | In fog you easily lose your way.
+Die Unterschrift ist eine Fälschung. | The signature is a forgery.
+Der Hund leckt seine Pfote. | The dog licks its paw.
+In der Tabelle stehen alle Namen. | All the names are in the table.
+Ole hat stundenlang auf den Bus gewartet. | Ole waited for the bus for hours.
+Der Bräutigam trägt eine Krawatte. | The bridegroom wears a tie.
+Der Bräutigam wartet in der Kirche. | The groom waits in the church.
+Der Bräutigam heißt Emil. | The groom is called Emil.
+Morgen legen wir mit der Arbeit los. | Tomorrow we get going with the work.
+Die Umfrage im Turm war kurz. | The survey in the tower was short.
+Die Reparatur vom Turm dauert ein Jahr. | The repair of the tower takes a year.
+Der Nachtisch von Oma ist süß. | Grandma's dessert is sweet.
+Das Geschrei der Vögel weckt Ole. | The screeching of the birds wakes Ole.
+Die Vögel umkreisen das Boot. | The birds circle the boat.
+Der Hund kommt nicht an das Fleisch ran. | The dog can't get at the meat.
+Nach dem Tor gibt es lautes Geschrei. | After the goal there's loud shouting.
+Zwei Adler umkreisen die Spitze des Turms. | Two eagles circle the top of the tower.
+Pit kommt mit einer kleinen Strafe davon. | Pit gets off with a small punishment.
+Der Dieb ist in Bücherberg davongekommen. | The thief got away in Bücherberg.
+Damit kommt Leo nicht davon! | Leo won't get away with that!
+Gustav ist bei dem Unfall mit dem Schrecken davongekommen. | Gustav escaped the accident with just a fright.
+Glaubst du, Pit kommt davon? | Do you think Pit will get away with it?
 #9
 Das ist überaus freundlich von Ihnen.|That's extremely kind of you.
 Der Film war überaus spannend.|The film was extremely exciting.
@@ -10620,4 +16825,1479 @@ Ich lege ein frisches Laken aufs Bett.|I put a fresh sheet on the bed.
 Die Bremse funktioniert nicht.|The brake isn't working.
 Ich hätte dich fast nicht wiedererkannt.|I almost didn't recognise you.
 Ich halte mein Ehrenwort.|I keep my word.
+Das Konzert in Neustadt war überaus schön. | The concert in Neustadt was extremely nice.
+Der neue Chef ist überaus freundlich. | The new boss is extremely friendly.
+Pit hat das Geld buchstäblich verbrannt. | Pit literally burned the money.
+Neustadt ist buchstäblich über Nacht gewachsen. | Neustadt grew literally overnight.
+Im Winter sitzen wir am Kamin. | In winter we sit by the fireplace.
+Das Feuer im Kamin ist warm. | The fire in the fireplace is warm.
+Wir müssen diese Zeit gemeinsam durchstehen. | We have to get through this time together.
+Die Stadt erweitert den Bahnhof. | The town is extending the station.
+Das Auto hat ein Kennzeichen aus Neustadt. | The car has a Neustadt number plate.
+Die Polizei notiert das Kennzeichen. | The police note the number plate.
+Das Hotel ist relativ billig. | The hotel is relatively cheap.
+Neustadt ist relativ groß. | Neustadt is relatively big.
+Man kann Schafe klonen. | You can clone sheep.
+Der Journalist war in Afghanistan. | The journalist was in Afghanistan.
+Mein Schwager wohnt in Neustadt. | My brother-in-law lives in Neustadt.
+Gustav ist der Schwager von Helga. | Gustav is Helga's brother-in-law.
+Wir müssen den Plan überdenken. | We have to reconsider the plan.
+Die Region um Neustadt ist grün. | The region around Neustadt is green.
+Theo scannt die Dokumente. | Theo scans the documents.
+An der Kasse wird das Ticket gescannt. | The ticket is scanned at the till.
+Lena ist sehr zuverlässig. | Lena is very reliable.
+Der Bus in Neustadt ist nicht zuverlässig. | The bus in Neustadt isn't reliable.
+Das Auto rammt einen Baum. | The car rams a tree.
+Das Schiff hat das Boot gerammt. | The ship rammed the boat.
+Die Planung der Reise dauert lange. | Planning the trip takes a long time.
+Ohne Planung geht nichts. | Nothing works without planning.
+Der Jet fliegt über Neustadt. | The jet flies over Neustadt.
+Der reiche Mann hat einen eigenen Jet. | The rich man has his own jet.
+Der Lehrer ermutigt Nele. | The teacher encourages Nele.
+Seine Worte haben mich ermutigt. | His words encouraged me.
+Helga ist als Ärztin tätig. | Helga works as a doctor.
+Die Firma ist weltweit tätig. | The company is active worldwide.
+Die Fabrik macht chemische Produkte. | The factory makes chemical products.
+Die Nachbarin gießt die Blumen. | The neighbour waters the flowers.
+Unsere Nachbarin ist sehr nett. | Our neighbour is very nice.
+Die Einführung in den Kurs ist kurz. | The introduction to the course is short.
+Lena liest die Einführung im Buch. | Lena reads the introduction in the book.
+Das Wetter in Neustadt ist abscheulich. | The weather in Neustadt is abominable.
+Was für ein abscheulicher Geruch! | What an abominable smell!
+Jeder darf seine Meinung äußern. | Everyone may express their opinion.
+Pit äußert einen Wunsch. | Pit expresses a wish.
+Das Kind lutscht am Daumen. | The child sucks its thumb.
+Pit lutscht ein Eis. | Pit licks an ice lolly.
+Die Stadt will das alte Haus wiederherstellen. | The town wants to restore the old house.
+Wir müssen das Vertrauen wiederherstellen. | We have to restore trust.
+Die Katze kommt unter dem Bett hervor. | The cat comes out from under the bed.
+Hinter der Wolke kommt die Sonne hervor. | The sun comes out from behind the cloud.
+Wir fahren mit dem Wohnwagen ans Meer. | We go to the sea with the caravan.
+Der Wohnwagen steht im Garten. | The caravan is in the garden.
+Nele wünscht sich einen Welpen. | Nele wishes for a puppy.
+Die Bezahlung ist schlecht. | The pay is bad.
+Wir warten auf die Bezahlung. | We're waiting for the payment.
+Ein Päckchen für dich ist angekommen. | A small parcel has arrived for you.
+Oma schickt ein Päckchen nach Neustadt. | Grandma sends a small parcel to Neustadt.
+Stell die Schüssel auf den Tisch. | Put the bowl on the table.
+Pit gräbt mit der Schaufel. | Pit digs with the shovel.
+Die Schaufel liegt im Schuppen. | The shovel is in the shed.
+Wir können die Gäste im Hotel unterbringen. | We can put the guests up at the hotel.
+Wo bringen wir die Kinder unter? | Where shall we put the children up?
+Zum Picknick bringen wir Brot mit. | We bring bread to the picnic.
+Die Firma senkt die Preise. | The company lowers its prices.
+Der Arzt will den Blutdruck senken. | The doctor wants to lower the blood pressure.
+Ich schicke dir eine E-Mail. | I'll send you an e-mail.
+Die Angaben im Formular sind falsch. | The details on the form are wrong.
+Ohne genaue Angaben finden wir das Haus nicht. | Without exact details we won't find the house.
+Die Prüfung ist theoretisch. | The exam is theoretical.
+Ihm gebührt großer Dank. | He deserves great thanks.
+Dir gebührt ein Lob. | You deserve praise.
+Nach seiner Darstellung war alles anders. | According to his account everything was different.
+Ich kaufe einen Liter Milch. | I'm buying a litre of milk.
+Die Abbildung zeigt den Bahnhof von Neustadt. | The illustration shows Neustadt station.
+Im Buch sind viele Abbildungen. | There are many illustrations in the book.
+Alle beneiden Leo. | Everyone envies Leo.
+Der Vizepräsident besucht Neustadt. | The vice president visits Neustadt.
+Die Katze ist unser Haustier. | The cat is our pet.
+Oma gibt Pit eine Umarmung. | Grandma gives Pit a hug.
+Eine Umarmung hilft immer. | A hug always helps.
+Die Gewerkschaft fordert mehr Geld. | The union demands more money.
+Theo ist in der Gewerkschaft. | Theo is in the union.
+Gustav ist wütend auf Pit. | Gustav is furious with Pit.
+Das ist ein wichtiger Schritt. | That's an important step.
+Schritt für Schritt lernt Nele Deutsch. | Step by step Nele learns German.
+Das Wetter ist ein wichtiger Faktor. | The weather is an important factor.
+Zeit ist ein großer Faktor. | Time is a big factor.
+Zahlreiche Gäste sind gekommen. | Numerous guests have come.
+Die Fehler im Text sind zahlreich. | The mistakes in the text are numerous.
+Mach bitte den Vorhang zu. | Please close the curtain.
+Der Vorhang im Theater geht auf. | The curtain in the theatre rises.
+Emil reist nach Schottland. | Emil travels to Scotland.
+In Schottland regnet es oft. | It often rains in Scotland.
+Endlich erbarmt sich jemand und hilft. | At last someone takes pity and helps.
+Erbarme dich! | Have mercy!
+Die reisenden Gäste sind müde. | The travelling guests are tired.
+Ein reisender Händler kommt nach Neustadt. | A travelling trader comes to Neustadt.
+Unsere Meinungen stimmen überein. | Our opinions agree.
+Die Kisten sind im Lagerhaus. | The crates are in the warehouse.
+Das alte Lagerhaus brennt. | The old warehouse is burning.
+Die Tür ist elektronisch. | The door is electronic.
+Wir zahlen elektronisch. | We pay electronically.
+Errätst du, wer kommt? | Can you guess who's coming?
+Pit hat das Wort erraten. | Pit guessed the word.
+Das Geld reicht nicht aus. | The money isn't enough.
+Reicht das Essen für alle aus? | Is there enough food for everyone?
+Zwei Stunden müssen ausreichen. | Two hours will have to be enough.
+Die Zeit hat nicht ausgereicht. | The time wasn't enough.
+Ein Zimmer reicht für uns aus. | One room is enough for us.
+Die Produktion in der Fabrik läuft. | Production in the factory is running.
+Die Produktion von Autos ist teuer. | Producing cars is expensive.
+Wir sind füreinander da. | We're there for each other.
+Die beiden sind füreinander geschaffen. | The two are made for each other.
+Wir teilen das Geld auf. | We divide up the money.
+Die Kinder teilen den Kuchen auf. | The children divide up the cake.
+Lass uns die Arbeit aufteilen. | Let's divide up the work.
+Das Land wurde aufgeteilt. | The country was divided up.
+Teilt euch in zwei Gruppen auf! | Split into two groups!
+Wie wollen wir die Zimmer aufteilen? | How shall we divide up the rooms?
+Der Beamte prüft den Pass. | The official checks the passport.
+Der Beamte arbeitet im Rathaus. | The official works at the town hall.
+Wir müssen das bereden. | We need to talk that over.
+Das Ergebnis ist eine Enttäuschung. | The result is a disappointment.
+Pit kann seine Enttäuschung nicht verbergen. | Pit can't hide his disappointment.
+Das Ticket ist verfallen. | The ticket has expired.
+Pit ist in Lena verknallt. | Pit has a crush on Lena.
+Bist du verknallt? | Are you in love?
+Gustav hat ein Schuldgefühl. | Gustav has a guilty feeling.
+Die Schuldgefühle lassen ihn nicht schlafen. | The guilt won't let him sleep.
+Es gibt massive Probleme. | There are massive problems.
+Kannst du das begründen? | Can you give reasons for that?
+Er begründet seine Meinung gut. | He justifies his opinion well.
+Ohne Begründung geht das nicht. | That doesn't work without a reason.
+Die Begründung ist schwach. | The justification is weak.
+Das ist ein Kinderspiel! | That's child's play!
+Für Leo war die Prüfung ein Kinderspiel. | For Leo the exam was child's play.
+Leg eine neue Batterie ein. | Put a new battery in.
+Wir wohnen im dritten Stockwerk. | We live on the third floor.
+Das Haus hat zehn Stockwerke. | The house has ten floors.
+Ein Eindringling ist im Haus. | There's an intruder in the house.
+Die Schnecke ist langsam. | The snail is slow.
+Diese Pflanze ist giftig. | This plant is poisonous.
+Die alte Garde ist noch da. | The old guard is still there.
+Ich zeige meine Dankbarkeit. | I show my gratitude.
+Voller Dankbarkeit umarmt sie ihn. | Full of gratitude she hugs him.
+Der Chef kritisiert die Arbeit. | The boss criticises the work.
+Kritisier mich nicht immer! | Don't always criticise me!
+Pit tritt dem Verein bei. | Pit joins the club.
+Willst du dem Klub beitreten? | Do you want to join the club?
+Alma trägt kein Make-up. | Alma wears no make-up.
+Das Make-up ist zu dick. | The make-up is too thick.
+Die Leute protestieren gegen den Plan. | The people protest against the plan.
+Die Studenten protestieren vor dem Rathaus. | The students protest outside the town hall.
+Oma spricht ein Gebet. | Grandma says a prayer.
+Das Gebet dauert nur kurz. | The prayer only lasts a short time.
+Pit isst Pommes mit Salz. | Pit eats chips with salt.
+Helga bekommt viel Anerkennung. | Helga gets a lot of recognition.
+Er arbeitet ohne Anerkennung. | He works without recognition.
+Das Frühstück ist inklusive. | Breakfast is included.
+Der Preis ist inklusive Getränke. | The price includes drinks.
+Der Protest war laut. | The protest was loud.
+Sara hat ein großes Netzwerk. | Sara has a large network.
+Die Überwachung der Straßen ist streng. | Surveillance of the streets is strict.
+Der Patient braucht Überwachung. | The patient needs monitoring.
+In der vergangenen Woche hat es geregnet. | It rained last week.
+Die Bestätigung kommt per E-Mail. | The confirmation comes by e-mail.
+Unsere Mannschaft steht im Finale. | Our team is in the final.
+Der Vogel sitzt auf der Stange. | The bird sits on the perch.
+In seiner Verzweiflung ruft er die Polizei. | In his despair he calls the police.
+Die Verzweiflung ist groß. | The despair is great.
+Nach der Niederlage ist Leo deprimiert. | After the defeat Leo is depressed.
+Du siehst deprimiert aus. | You look depressed.
+Leo will Astronaut werden. | Leo wants to become an astronaut.
+Der Mann ist völlig durchgedreht. | The man has completely lost it.
+Bist du durchgedreht? | Have you gone mad?
+Das ist nur vorläufig. | That's only provisional.
+Der Dieb ist vorläufig frei. | The thief is free for the time being.
+Die Preise sind reduziert. | The prices are reduced.
+Nach der Arbeit gehen sie in die Kneipe. | After work they go to the pub.
+Der Lehrer belohnt die Kinder. | The teacher rewards the children.
+Gute Arbeit wird belohnt. | Good work is rewarded.
+Seine Logik ist klar. | His logic is clear.
+Das Konzept ist neu. | The concept is new.
+Sara hat ein gutes Konzept. | Sara has a good concept.
+Wir trinken ausschließlich Wasser. | We drink only water.
+Der Raum ist ausschließlich für Gäste. | The room is exclusively for guests.
+Opa hört alte Kassetten. | Grandpa listens to old cassettes.
+Die Bücher liegen aufeinander. | The books lie on top of each other.
+Das ist ein Andenken an Neustadt. | That's a souvenir of Neustadt.
+Zum Andenken an Opa pflanzen wir einen Baum. | In memory of grandpa we plant a tree.
+Das ist ein sogenannter Experte. | That's a so-called expert.
+Das Wort ist schwer zu definieren. | The word is hard to define.
+Wir brauchen deine Zustimmung. | We need your approval.
+Der Plan findet viel Zustimmung. | The plan meets with a lot of approval.
+Bei Flut ist der Strand weg. | At high tide the beach is gone.
+Die Flut kommt am Abend. | The tide comes in in the evening.
+Das weiß doch jedermann. | Everyone knows that.
+Der Park ist für jedermann offen. | The park is open to everyone.
+Pit ist frustriert. | Pit is frustrated.
+Die frustrierten Gäste gehen nach Hause. | The frustrated guests go home.
+Der Hund jagt mir Angst ein. | The dog scares me.
+Du hast mir einen Schrecken eingejagt. | You gave me a fright.
+Das Hotel in Neustadt ist erstklassig. | The hotel in Neustadt is first-class.
+Der Ausbruch aus dem Gefängnis klappt. | The escape from prison works.
+Der Ausbruch der Krankheit war im Frühling. | The outbreak of the disease was in spring.
+Nele lernt das Lied auswendig. | Nele learns the song by heart.
+Ich kenne die Nummer auswendig. | I know the number by heart.
+Die örtliche Zeitung schreibt darüber. | The local paper writes about it.
+Der örtliche Arzt hilft. | The local doctor helps.
+Der große Hund schüchtert Pit ein. | The big dog intimidates Pit.
+Mit sofortiger Wirkung ist die Straße zu. | With immediate effect the street is closed.
+Oma macht Pfannkuchen. | Grandma makes pancakes.
+Zum Frühstück gibt es Pfannkuchen. | There are pancakes for breakfast.
+Einerseits will ich gehen, andererseits bleiben. | On the one hand I want to go, on the other to stay.
+Einerseits ist es teuer, andererseits gut. | On the one hand it's expensive, on the other good.
+Ist ein Pass erforderlich? | Is a passport required?
+Für den Job ist Erfahrung erforderlich. | Experience is required for the job.
+Wir wandeln durch den Park. | We stroll through the park.
+Wir wechseln den Anbieter. | We're changing provider.
+Lies den Vertrag sorgfältig. | Read the contract carefully.
+Helga arbeitet sehr sorgfältig. | Helga works very carefully.
+Ehrlichkeit ist ihm wichtig. | Honesty is important to him.
+Leider kann ich das nicht rückgängig machen. | Unfortunately I can't undo that.
+Aus Neugier öffnet Pit die Tür. | Out of curiosity Pit opens the door.
+Theo vergrößert das Foto. | Theo enlarges the photo.
+Kau langsam! | Chew slowly!
+Pit kaut Kaugummi. | Pit chews gum.
+Pit ist als König verkleidet. | Pit is dressed up as a king.
+Alle profitieren von dem neuen Bahnhof. | Everyone profits from the new station.
+Wir können davon profitieren. | We can profit from it.
+Der Zug verspätet sich. | The train is late.
+Entschuldigung, ich habe mich verspätet. | Sorry, I'm late.
+Er ist der rechtmäßige Besitzer. | He is the rightful owner.
+Pit pustet die Kerzen aus. | Pit blows out the candles.
+Der Wind pustet die Blätter weg. | The wind blows the leaves away.
+Leo läuft einen neuen Rekord. | Leo runs a new record.
+Der Rekord steht seit zehn Jahren. | The record has stood for ten years.
+Gustav erwacht aus dem Schlaf. | Gustav wakes from his sleep.
+Die Auswirkungen des Sturms sind groß. | The effects of the storm are great.
+Am Kiosk kaufe ich eine Zeitung. | I buy a newspaper at the kiosk.
+Opa murmelt etwas. | Grandpa mumbles something.
+Die Herkunft des Bildes ist unklar. | The origin of the picture is unclear.
+Seine Herkunft ist ihm wichtig. | His origins are important to him.
+Meine Annahme war falsch. | My assumption was wrong.
+Die Annahme der Pakete ist im Büro. | Parcels are accepted at the office.
+Der Gestank kommt aus der Mülltonne. | The stench comes from the bin.
+Oma ist sehr gläubig. | Grandma is very religious.
+Die gläubigen Leute gehen in die Kirche. | The believers go to church.
+Der Dieb kommt durch die Hintertür. | The thief comes through the back door.
+Das Hotel in Neustadt ist sehr nobel. | The hotel in Neustadt is very posh.
+Bitte halten Sie Ihre Tickets bereit. | Please have your tickets ready.
+Nele gießt die Blumen. | Nele waters the flowers.
+Tagsüber ist es warm. | During the day it's warm.
+Tagsüber arbeitet Lena im Büro. | During the day Lena works in the office.
+Ole trägt eine blaue Jeans. | Ole wears blue jeans.
+Füllen Sie bitte das Formular aus. | Please fill in the form.
+Das Formular ist kompliziert. | The form is complicated.
+Pit hält Ausschau nach dem Bus. | Pit looks out for the bus.
+Wir halten Ausschau nach einem Café. | We're looking out for a café.
+Die Industrie in Neustadt ist groß. | Industry in Neustadt is big.
+In seiner Abwesenheit leitet Helga das Büro. | In his absence Helga runs the office.
+Die Abwesenheit des Lehrers fällt auf. | The teacher's absence is noticed.
+Für die Jahreszeit ist es warm. | It's warm for the time of year.
+Ich habe ein Exemplar des Buches. | I have a copy of the book.
+Seine Heiligkeit besucht die Stadt. | His Holiness visits the city.
+Theo installiert ein neues Programm. | Theo installs a new program.
+Wir installieren eine Lampe. | We're installing a lamp.
+Meine Uhr geht nach. | My watch is slow.
+Ich muss erst mal runterkommen. | I need to calm down first.
+Schrei mich nicht an! | Don't shout at me!
+Der Chef hat Pit angeschrien. | The boss shouted at Pit.
+In der Demokratie wählt das Volk. | In a democracy the people vote.
+Pit isst gern Nudeln. | Pit likes eating pasta.
+Viele Ausländer leben in Neustadt. | Many foreigners live in Neustadt.
+Der Ausländer spricht gut Deutsch. | The foreigner speaks good German.
+Ich zahle dir das Geld zurück. | I'll pay you the money back.
+Hast du das Geld schon zurückgezahlt? | Have you paid the money back yet?
+Pit muss den Kredit zurückzahlen. | Pit has to pay back the loan.
+Wann zahlst du mir das zurück? | When will you pay me back?
+Das zahle ich dir zurück! | I'll pay you back for that!
+Der Kellner kassiert. | The waiter takes the money.
+Die Stadt kassiert viel Geld. | The town collects a lot of money.
+Lena hat einen Ohrring verloren. | Lena lost an earring.
+Die Ohrringe sind aus Silber. | The earrings are made of silver.
+Sei geduldig! | Be patient!
+Der Lehrer ist sehr geduldig. | The teacher is very patient.
+Oma gibt Pit ein Taschentuch. | Grandma gives Pit a handkerchief.
+Das Fieber verursacht Halluzinationen. | The fever causes hallucinations.
+Der Hersteller kommt aus Japan. | The manufacturer is from Japan.
+Fragen Sie den Hersteller. | Ask the manufacturer.
+Gib mir ein Streichholz. | Give me a match.
+Die Streichhölzer sind nass. | The matches are wet.
+Der Kaffee am Morgen ist ein Ritual. | The morning coffee is a ritual.
+Das Ritual ist sehr alt. | The ritual is very old.
+Der Fluss beginnt zu schwellen. | The river begins to swell.
+Die Landwirtschaft ist wichtig für die Region. | Agriculture is important for the region.
+Opa arbeitet in der Landwirtschaft. | Grandpa works in agriculture.
+Wir suchen eine Unterkunft in Neustadt. | We're looking for accommodation in Neustadt.
+Die Unterkunft ist einfach. | The accommodation is simple.
+Gib deinen Mantel an der Garderobe ab. | Leave your coat at the cloakroom.
+Das Essen schmeckt scheußlich. | The food tastes horrible.
+Die Häuser sind weit voneinander entfernt. | The houses are far apart.
+Wir lernen voneinander. | We learn from each other.
+Im Kasten ist Bier. | There's beer in the crate.
+Ein Kasten Wasser ist schwer. | A crate of water is heavy.
+Das ist kindisch. | That's childish.
+Leo übertrifft alle. | Leo surpasses everyone.
+Das Ergebnis übertrifft unsere Erwartungen. | The result exceeds our expectations.
+Lena geht in den Salon. | Lena goes to the salon.
+Der Salon ist neu. | The salon is new.
+Demnächst öffnet ein neues Café. | A new café is opening soon.
+Wir gucken uns den Film an. | We're watching the film.
+Hast du dir das Video angeguckt? | Have you watched the video?
+Ich will mir die Stadt angucken. | I want to have a look at the town.
+Pit schwindelt manchmal. | Pit sometimes fibs.
+Hast du geschwindelt? | Did you fib?
+Das Handy hat zwei Jahre Garantie. | The phone has a two-year guarantee.
+Es gibt keine Garantie. | There's no guarantee.
+Der Sturm ängstigt die Kinder. | The storm frightens the children.
+Das ängstigt mich. | That frightens me.
+Das ist ein lausiger Job. | That's a lousy job.
+Der Tourismus wächst in Neustadt. | Tourism is growing in Neustadt.
+Pit versteht allmählich. | Pit is gradually understanding.
+Der Export nach China wächst. | Exports to China are growing.
+Die Firma lebt vom Export. | The company lives from exports.
+Ich will den Fehler wiedergutmachen. | I want to make up for the mistake.
+Im Café spielt irische Musik. | Irish music is playing in the café.
+Sein Vater ist irisch. | His father is Irish.
+Der Import von Obst ist teuer. | Importing fruit is expensive.
+Der Wein ist ein Import aus Italien. | The wine is an import from Italy.
+Der Konsum von Zucker steigt. | Sugar consumption is rising.
+Der Konsum ist zu hoch. | Consumption is too high.
+Die Leute konsumieren mehr. | People are consuming more.
+Das ist die Grundlage für alles. | That's the basis for everything.
+Auf dieser Grundlage arbeiten wir. | We work on this basis.
+Die Polizei leitet eine Suche ein. | The police start a search.
+Der Arzt hat die Behandlung eingeleitet. | The doctor has started the treatment.
+Die Idee beruht auf einem Irrtum. | The idea is based on a mistake.
+Das war der Durchbruch! | That was the breakthrough!
+Ich will mein Buch wiederhaben. | I want my book back.
+Auf dem Weg liegt ein Hindernis. | There's an obstacle on the path.
+Frieda singt im Chor. | Frieda sings in the choir.
+Die Partei macht eine Kampagne. | The party runs a campaign.
+Oma zeigt uns das Album mit Fotos. | Grandma shows us the photo album.
+Der Kellner ist sehr diskret. | The waiter is very discreet.
+Schneide die Zwiebel klein. | Chop the onion finely.
+Der Anwalt legt Berufung ein. | The lawyer appeals.
+Lehrerin zu sein ist ihre Berufung. | Being a teacher is her vocation.
+Der Zeitplan ist eng. | The schedule is tight.
+Wir halten uns an den Zeitplan. | We stick to the schedule.
+Halt dich da raus! | Stay out of it!
+Ich will mich raushalten. | I want to stay out of it.
+Die Stille ist beängstigend. | The silence is frightening.
+Das Dorf liegt östlich von Neustadt. | The village lies east of Neustadt.
+Im östlichen Teil ist ein Park. | There's a park in the eastern part.
+Pit isst einen Hamburger. | Pit eats a hamburger.
+Der Hamburger ist groß. | The hamburger is big.
+Wir verbrauchen zu viel Wasser. | We use too much water.
+Der Sonnenschein tut gut. | The sunshine does you good.
+Die Beobachtung ist richtig. | The observation is right.
+Der Patient bleibt zur Beobachtung. | The patient stays for observation.
+Der Arzt sieht einen Bruch im Bein. | The doctor sees a fracture in the leg.
+Das ist ein Bruch des Vertrags. | That's a breach of the contract.
+Der Druck ist psychisch schwer. | The pressure is psychologically hard.
+Der Baum ist uralt. | The tree is ancient.
+Das ist eine uralte Geschichte. | That's an ancient story.
+Das Hemd liegt drunter. | The shirt is underneath.
+Es ging drunter und drüber. | It was chaos.
+Mein Arbeitsplatz ist in Neustadt. | My workplace is in Neustadt.
+Die Firma schafft neue Arbeitsplätze. | The company creates new jobs.
+Das Kabel wurde gekappt. | The cable was cut.
+Wir kappen den Kontakt. | We cut off contact.
+Der Arzt spricht über Ernährung. | The doctor talks about nutrition.
+Die Investition lohnt sich. | The investment pays off.
+Wir legen einen Termin fest. | We fix a date.
+Wir haben wenig Ressourcen. | We have few resources.
+Die Zahlung steht noch aus. | The payment is still outstanding.
+Opa wird sentimental. | Grandpa gets sentimental.
+Das Lied ist sehr sentimental. | The song is very sentimental.
+Neustadt will den Park erweitern. | Neustadt wants to extend the park.
+Emil erweitert sein Café in Neustadt. | Emil is extending his café in Neustadt.
+Kann man einen Hund klonen? | Can you clone a dog?
+Gustav will seine Katze klonen. | Gustav wants to clone his cat.
+Anna will ihren Plan noch einmal überdenken. | Anna wants to reconsider her plan once more.
+Theo überdenkt seine Meinung. | Theo reconsiders his opinion.
+Theo erklärt Sara die Funktion der Maschine. | Theo explains to Sara how the machine works.
+Die neue Funktion am Handy ist praktisch. | The new function on the phone is handy.
+Welche Funktion hat Helga in der Firma? | What role does Helga have in the company?
+Helga arbeitet in einer chemischen Fabrik in Neustadt. | Helga works in a chemical factory in Neustadt.
+Emil lutscht ein Bonbon. | Emil sucks a sweet.
+Ole lutscht am Stift. | Ole sucks on the pen.
+Nele spielt mit dem kleinen Welpen. | Nele plays with the little puppy.
+Der Welpe von Gustav schläft viel. | Gustav's puppy sleeps a lot.
+Frieda stellt die Schüssel mit Salat auf den Tisch. | Frieda puts the bowl of salad on the table.
+Die Schüssel von Pit ist leer. | Pit's bowl is empty.
+Gustav bringt die Gäste in Neustadt unter. | Gustav puts the guests up in Neustadt.
+Wo können wir Sara unterbringen? | Where can we put Sara up?
+Bei Helga können wir drei Leute unterbringen. | Helga can put up three people.
+Am Sonntag machen Anna und Theo ein Picknick. | On Sunday Anna and Theo have a picnic.
+Das Picknick am Fluss war schön. | The picnic by the river was nice.
+Theoretisch kann Pit morgen kommen. | In theory Pit can come tomorrow.
+Theoretisch weiß Leo alles über Autos. | In theory Leo knows everything about cars.
+Die Darstellung von Neustadt im Film ist falsch. | The depiction of Neustadt in the film is wrong.
+Ole beneidet Leo um sein Auto. | Ole envies Leo his car.
+Ich beneide Anna um ihre Geduld. | I envy Anna her patience.
+Der Vizepräsident spricht mit Helga. | The vice president speaks with Helga.
+Gustav kennt den Vizepräsidenten. | Gustav knows the vice president.
+Hat Sara ein Haustier? | Does Sara have a pet?
+Das Haustier von Leo ist ein Hund. | Leo's pet is a dog.
+Gustav ist in der Gewerkschaft. | Gustav is in the union.
+Die Gewerkschaft in Neustadt ist stark. | The union in Neustadt is strong.
+Erbarmt euch und helft Pit! | Have mercy and help Pit!
+Gustav erbarmt sich und gibt Pit Geld. | Gustav takes pity and gives Pit money.
+Unsere Pläne stimmen überein. | Our plans agree.
+Theo und Anna stimmen überein. | Theo and Anna agree.
+Anna und Theo sind füreinander da. | Anna and Theo are there for each other.
+Nele und Ole haben keine Zeit füreinander. | Nele and Ole have no time for each other.
+Sara und Lena teilen die Arbeit auf. | Sara and Lena divide up the work.
+Gustav teilt das Geld unter den Kindern auf. | Gustav divides the money among the children.
+Anna und Theo bereden den Plan. | Anna and Theo talk the plan over.
+Das bereden wir morgen in Neustadt. | We'll talk that over tomorrow in Neustadt.
+Das alte Haus von Gustav verfällt. | Gustav's old house is falling into ruin.
+Leo ist in Sara verknallt. | Leo has a crush on Sara.
+Ole ist total verknallt. | Ole is totally in love.
+Der Ring von Helga ist aus massivem Gold. | Helga's ring is made of solid gold.
+Neustadt hat massive Probleme mit dem Verkehr. | Neustadt has massive traffic problems.
+Für Sara ist Mathe ein Kinderspiel. | For Sara maths is child's play.
+Das Spiel war für Leo ein Kinderspiel. | The game was child's play for Leo.
+Nele trägt ein rotes Armband. | Nele wears a red bracelet.
+Leo schenkt Sara ein Armband. | Leo gives Sara a bracelet.
+Das Armband von Alma ist teuer. | Alma's bracelet is expensive.
+Der Hund von Gustav bellt den Eindringling an. | Gustav's dog barks at the intruder.
+Die Polizei sucht den Eindringling. | The police are looking for the intruder.
+Der Eindringling ist durch das Fenster gekommen. | The intruder came through the window.
+Die Schnecke frisst den Salat von Frieda. | The snail eats Frieda's lettuce.
+Pit ist so langsam wie eine Schnecke. | Pit is as slow as a snail.
+Nele findet eine Schnecke im Garten. | Nele finds a snail in the garden.
+Bei Pit muss immer etwas schiefgehen. | With Pit something always has to go wrong.
+Heute ist alles schiefgegangen. | Today everything went wrong.
+Die Garde steht vor dem Palast. | The guard stands in front of the palace.
+Der Anfang der Übertragung ist um acht. | The start of the broadcast is at eight.
+Für Pit ist die Stille unerträglich. | For Pit the silence is unbearable.
+Gustav findet den Lärm unerträglich. | Gustav finds the noise unbearable.
+Die Schmerzen sind unerträglich. | The pain is unbearable.
+Theo baut ein Netzwerk für die Firma. | Theo builds a network for the company.
+Das Netzwerk von Helga ist groß. | Helga's network is big.
+Sara bekommt eine Bestätigung vom Hotel. | Sara gets a confirmation from the hotel.
+Theo braucht eine Bestätigung vom Chef. | Theo needs confirmation from the boss.
+Leo spielt im Finale. | Leo plays in the final.
+Pit hält sich an der Stange fest. | Pit holds on to the pole.
+Die Stange im Bus ist kalt. | The pole in the bus is cold.
+Der Astronaut erzählt Nele vom Weltraum. | The astronaut tells Nele about space.
+Ein Astronaut besucht die Schule in Neustadt. | An astronaut visits the school in Neustadt.
+Der Rahmen des Fensters ist alt. | The window frame is old.
+Theo kauft einen Rahmen für das Foto. | Theo buys a frame for the photo.
+Das Bild von Oma hat einen schönen Rahmen. | Grandma's picture has a nice frame.
+Das Ergebnis ist vorläufig. | The result is provisional.
+Leo wohnt vorläufig bei Gustav. | Leo is living with Gustav for now.
+Neustadt muss den Verkehr reduzieren. | Neustadt has to reduce the traffic.
+Helga reduziert den Zucker im Kaffee. | Helga reduces the sugar in her coffee.
+Im Laden sind alle Jacken reduziert. | All the jackets in the shop are reduced.
+Theo versteht die Logik nicht. | Theo doesn't understand the logic.
+Die Logik von Pit ist seltsam. | Pit's logic is strange.
+Die Polizei kennt die Todesursache noch nicht. | The police don't know the cause of death yet.
+Die Todesursache war ein Herzinfarkt. | The cause of death was a heart attack.
+Die Ärztin nennt die Todesursache. | The doctor names the cause of death.
+Gustav findet eine alte Kassette. | Gustav finds an old cassette.
+Auf der Kassette ist ein Lied von Oma. | There's a song by Grandma on the cassette.
+Die Teller stehen aufeinander. | The plates are stacked on top of each other.
+Anna und Theo hören aufeinander. | Anna and Theo listen to each other.
+Die Kinder warten in Neustadt aufeinander. | The children wait for each other in Neustadt.
+Das ist der sogenannte Bahnhof von Neustadt. | That's the so-called station of Neustadt.
+Pit hat einen sogenannten Plan. | Pit has a so-called plan.
+Wie definiert Theo Erfolg? | How does Theo define success?
+Leo definiert das Wort für Nele. | Leo defines the word for Nele.
+Das Essen bei Emil ist erstklassig. | The food at Emil's is first-class.
+Leo ist ein erstklassiger Spieler. | Leo is a first-class player.
+Das Ego von Leo ist groß. | Leo's ego is big.
+Pit hat ein kleines Ego. | Pit has a small ego.
+Das Ego von Gustav ist verletzt. | Gustav's ego is hurt.
+Gustav will Pit einschüchtern. | Gustav wants to intimidate Pit.
+Lass dich von Leo nicht einschüchtern! | Don't let Leo intimidate you!
+Der Chef verlangt die sofortige Antwort. | The boss demands an immediate answer.
+Helga will eine sofortige Antwort. | Helga wants an immediate answer.
+Die Stadt hat sich sehr gewandelt. | The town has changed a lot.
+Anna und Theo wandeln durch Neustadt. | Anna and Theo stroll through Neustadt.
+Helga liest den Vertrag sorgfältig. | Helga reads the contract carefully.
+Theo packt den Koffer sorgfältig. | Theo packs the case carefully.
+Kannst du den Kauf rückgängig machen? | Can you cancel the purchase?
+Theo macht den Fehler rückgängig. | Theo undoes the mistake.
+Emil will sein Café vergrößern. | Emil wants to enlarge his café.
+Theo vergrößert die Schrift für Oma. | Theo makes the writing bigger for Grandma.
+Helga hegt große Hoffnungen für Leo. | Helga has high hopes for Leo.
+Frieda hegt ihren Garten. | Frieda tends her garden.
+Das Paket beinhaltet zwei Bücher. | The package contains two books.
+Der Preis beinhaltet ein Ticket für den Bus. | The price includes a bus ticket.
+Was beinhaltet das Angebot von Emil? | What does Emil's offer include?
+Gustav ist der rechtmäßige Besitzer. | Gustav is the rightful owner.
+Das Geld gehört Helga rechtmäßig. | The money rightfully belongs to Helga.
+Neustadt erwacht am Morgen. | Neustadt wakes up in the morning.
+Pit erwacht um sechs Uhr. | Pit wakes up at six.
+Der neue Bahnhof hat große Auswirkungen auf Neustadt. | The new station has a big impact on Neustadt.
+Die Auswirkung auf die Preise ist klein. | The effect on prices is small.
+Am Kiosk kauft Pit ein Eis. | Pit buys an ice cream at the kiosk.
+Der Kiosk am Bahnhof ist offen. | The kiosk at the station is open.
+Gustav arbeitet am Kiosk. | Gustav works at the kiosk.
+Gustav murmelt im Schlaf. | Gustav mumbles in his sleep.
+Pit murmelt eine Antwort. | Pit mumbles an answer.
+Der Gestank in Neustadt ist schlimm. | The stench in Neustadt is bad.
+Pit kommt durch die Hintertür. | Pit comes through the back door.
+Die Jeans von Leo ist neu. | Leo's jeans are new.
+Sara kauft eine Jeans. | Sara buys a pair of jeans.
+Welche Jahreszeit mag Nele am liebsten? | Which season does Nele like best?
+Der Winter ist eine kalte Jahreszeit. | Winter is a cold season.
+Gustav hat ein Exemplar des Buches. | Gustav has a copy of the book.
+Leo schenkt Sara ein Exemplar. | Leo gives Sara a copy.
+Die Polizei geht dem Fall nach. | The police follow up on the case.
+Die Uhr von Gustav geht nach. | Gustav's clock is slow.
+Pit, komm vom Baum runter! | Pit, come down from the tree!
+Gustav muss erst runterkommen. | Gustav needs to calm down first.
+In der Demokratie darf jeder seine Meinung sagen. | In a democracy everyone may say their opinion.
+Die Demokratie ist wichtig für Helga. | Democracy is important to Helga.
+Der Fuchs lauert vor dem Haus. | The fox lurks in front of the house.
+Die Katze von Frieda lauert im Gras. | Frieda's cat lurks in the grass.
+Im Wald lauern Gefahren. | Dangers lurk in the forest.
+Helga ist sehr geduldig mit Pit. | Helga is very patient with Pit.
+Sei geduldig, Pit! | Be patient, Pit!
+Nele braucht ein Taschentuch. | Nele needs a tissue.
+Das Taschentuch von Oma ist weiß. | Grandma's handkerchief is white.
+Pit hat hohes Fieber und Halluzinationen. | Pit has a high fever and hallucinations.
+Gustav sieht eine Halluzination. | Gustav sees a hallucination.
+Das Bein von Leo schwillt an. | Leo's leg swells up.
+Die Hand ist geschwollen. | The hand is swollen.
+Sara gibt ihre Jacke an der Garderobe ab. | Sara leaves her jacket at the cloakroom.
+Die Garderobe im Theater ist voll. | The cloakroom in the theatre is full.
+Das Essen bei Gustav ist scheußlich. | The food at Gustav's is horrible.
+Was für ein scheußliches Wetter! | What horrible weather!
+Anna und Theo wohnen weit voneinander entfernt. | Anna and Theo live far apart.
+Die Kinder lernen viel voneinander. | The children learn a lot from each other.
+Der Wirt in Neustadt ist freundlich. | The landlord in Neustadt is friendly.
+Gustav fragt den Wirt nach dem Weg. | Gustav asks the landlord the way.
+Pit ist manchmal kindisch. | Pit is sometimes childish.
+Leo, sei nicht so kindisch! | Leo, don't be so childish!
+Ruhe ist jetzt geboten. | Calm is called for now.
+Im Bahnhof ist Vorsicht geboten. | Caution is advised in the station.
+Das Gewitter ängstigt den Hund von Gustav. | The storm frightens Gustav's dog.
+Der Lärm ängstigt Nele. | The noise frightens Nele.
+Das Hotel in Neustadt ist lausig. | The hotel in Neustadt is lousy.
+Pit hat lausige Noten. | Pit has lousy marks.
+Der Tourismus ist wichtig für Neustadt. | Tourism is important for Neustadt.
+Helga arbeitet im Tourismus. | Helga works in tourism.
+Allmählich wird Pit müde. | Pit is gradually getting tired.
+Allmählich lernt Sara Deutsch. | Sara is gradually learning German.
+Gustav ist nach dem Unfall benommen. | Gustav is dazed after the accident.
+Pit fühlt sich benommen. | Pit feels dazed.
+Pit will den Fehler wiedergutmachen. | Pit wants to make up for the mistake.
+Kann Gustav das wiedergutmachen? | Can Gustav make up for that?
+Die Leute in Neustadt konsumieren viel. | The people in Neustadt consume a lot.
+Gustav konsumiert zu viel Zucker. | Gustav consumes too much sugar.
+Der Film beruht auf einer wahren Geschichte. | The film is based on a true story.
+Das war der Durchbruch für Leo. | That was Leo's breakthrough.
+Pit will sein Fahrrad wiederhaben. | Pit wants his bike back.
+Gustav will sein Geld wiederhaben. | Gustav wants his money back.
+Für Leo ist das kein Hindernis. | For Leo that's no obstacle.
+Nele singt im Chor von Neustadt. | Nele sings in the Neustadt choir.
+Der Chor singt am Sonntag. | The choir sings on Sunday.
+Helga leitet die Kampagne. | Helga leads the campaign.
+Die Kampagne für den Park beginnt. | The campaign for the park begins.
+Das Schiff liegt vor Anker. | The ship lies at anchor.
+Ole wirft den Anker ins Wasser. | Ole throws the anchor into the water.
+Leo hört das neue Album. | Leo listens to the new album.
+Das Album von Oma ist alt. | Grandma's album is old.
+Helga ist sehr diskret. | Helga is very discreet.
+Sei bitte diskret, Pit! | Please be discreet, Pit!
+Frieda schneidet die Zwiebel. | Frieda cuts the onion.
+Pit mag keine Zwiebeln. | Pit doesn't like onions.
+Die Stille im Wald ist beängstigend. | The silence in the forest is frightening.
+Das Tempo ist beängstigend. | The speed is frightening.
+Das Auto von Gustav verbraucht viel. | Gustav's car uses a lot.
+Neustadt verbraucht viel Strom. | Neustadt uses a lot of electricity.
+Nele spielt im Sonnenschein. | Nele plays in the sunshine.
+Im Sonnenschein ist Neustadt schön. | In the sunshine Neustadt is beautiful.
+Gustav hat psychische Probleme. | Gustav has mental problems.
+Psychisch geht es Pit gut. | Mentally Pit is fine.
+Der Baum in Neustadt ist uralt. | The tree in Neustadt is ancient.
+Gustav fährt ein uraltes Auto. | Gustav drives an ancient car.
+Pit trägt eine Perücke. | Pit wears a wig.
+Die Perücke von Gustav ist grau. | Gustav's wig is grey.
+Alma kauft eine rote Perücke. | Alma buys a red wig.
+Die Ernährung von Pit ist schlecht. | Pit's diet is bad.
+Helga achtet auf ihre Ernährung. | Helga pays attention to her diet.
+Das Café ist eine gute Investition für Emil. | The café is a good investment for Emil.
+Die Investition in Neustadt lohnt sich. | The investment in Neustadt pays off.
+Neustadt hat wenig Ressourcen. | Neustadt has few resources.
+Die Firma von Helga spart Ressourcen. | Helga's company saves resources.
+Zeit ist eine wichtige Ressource. | Time is an important resource.
+Gustav kann Leo nicht ausstehen. | Gustav can't stand Leo.
+Die Antwort von Helga steht noch aus. | Helga's answer is still outstanding.
+Die Nahrungsmittel sind im Lager. | The food is in the store.
+Neustadt kauft Nahrungsmittel für den Winter. | Neustadt buys food for the winter.
+Die Preise für Nahrungsmittel steigen. | Food prices are rising.
+Die Tastatur von Theo ist kaputt. | Theo's keyboard is broken.
+Leo kauft eine neue Tastatur. | Leo buys a new keyboard.
+Die Tastatur ist zu laut. | The keyboard is too loud.
+Sara fährt im Sommer nach Ägypten. | Sara goes to Egypt in summer.
+In Ägypten ist es heiß. | It's hot in Egypt.
+Gustav war schon einmal in Ägypten. | Gustav has been to Egypt once.
+Die Veranstaltung in Neustadt beginnt um acht. | The event in Neustadt starts at eight.
+Helga plant eine Veranstaltung. | Helga is planning an event.
+Frieda kauft Aprikosen auf dem Markt. | Frieda buys apricots at the market.
+Die Aprikose ist süß. | The apricot is sweet.
+Nele isst eine Aprikose. | Nele eats an apricot.
+Die Schildkröte ist sehr alt. | The tortoise is very old.
+Nele hat eine Schildkröte. | Nele has a tortoise.
+Die Schildkröte von Gustav heißt Otto. | Gustav's tortoise is called Otto.
+Helga sagt das aus Überzeugung. | Helga says that out of conviction.
+Es ist meine Überzeugung. | It's my conviction.
+Gustav handelt aus Überzeugung. | Gustav acts out of conviction.
+Sei nicht voreilig, Pit! | Don't be hasty, Pit!
+Die Entscheidung war voreilig. | The decision was hasty.
+Gustav trifft eine voreilige Entscheidung. | Gustav makes a hasty decision.
+Das Flugzeug hebt ab. | The plane takes off.
+Gustav hebt hundert Euro ab. | Gustav withdraws a hundred euros.
+Der Chef will Pit demütigen. | The boss wants to humiliate Pit.
+Leo fühlt sich gedemütigt. | Leo feels humiliated.
+Gustav hat Helga gedemütigt. | Gustav humiliated Helga.
+Die Besatzung begrüßt die Gäste. | The crew welcomes the guests.
+Ole gehört zur Besatzung. | Ole is part of the crew.
+Pit grinst. | Pit grins.
+Warum grinst du so, Leo? | Why are you grinning like that, Leo?
+Gustav grinst über das ganze Gesicht. | Gustav grins from ear to ear.
+Leo will die Gunst von Sara. | Leo wants Sara's favour.
+Pit verliert die Gunst des Chefs. | Pit loses the boss's favour.
+Die Gunst der Stunde nutzen. | Seize the moment.
+Theo baut eine Website. | Theo builds a website.
+Auf der Website steht die Adresse. | The address is on the website.
+Pit kann nicht hinsehen. | Pit can't look.
+Sieh genau hin! | Look closely!
+Für Nele ist die Reise ein Privileg. | For Nele the trip is a privilege.
+Gustav hat viele Privilegien. | Gustav has many privileges.
+Es ist ein Privileg, hier in Neustadt zu arbeiten. | It's a privilege to work here in Neustadt.
+Helga erklärt ihren Standpunkt. | Helga explains her point of view.
+Theo versteht den Standpunkt von Anna. | Theo understands Anna's point of view.
+Der Helm von Leo hat ein Visier. | Leo's helmet has a visor.
+Die Polizei hat Pit im Visier. | The police have Pit in their sights.
+Leo spielt leidenschaftlich Fußball. | Leo plays football passionately.
+Gustav singt leidenschaftlich im Chor. | Gustav sings passionately in the choir.
+Pit trägt das Geld in einem Beutel. | Pit carries the money in a pouch.
+Der Beutel von Frieda ist voll mit Äpfeln. | Frieda's bag is full of apples.
+Theo will den Wald erforschen. | Theo wants to explore the forest.
+Die Kinder erforschen den Garten. | The children explore the garden.
+Helga erforscht die Geschichte von Neustadt. | Helga researches the history of Neustadt.
+Oma sitzt auf der Veranda. | Grandma sits on the veranda.
+Am Abend trinken wir Tee auf der Veranda. | In the evening we drink tea on the veranda.
+Die Veranda von Gustav ist aus Holz. | Gustav's veranda is made of wood.
+Die Strahlung der Sonne ist stark. | The sun's radiation is strong.
+Das Handy hat wenig Strahlung. | The phone gives off little radiation.
+Die Schwangerschaft von Alma verläuft gut. | Alma's pregnancy is going well.
+In der Schwangerschaft trinkt Alma keinen Wein. | During pregnancy Alma drinks no wine.
+Helga erzählt von ihrer Schwangerschaft. | Helga talks about her pregnancy.
+Kommt Pit als Partner infrage? | Is Pit an option as a partner?
+Für Sara kommt nur Neustadt infrage. | For Sara only Neustadt is an option.
+Nele hüpft durch den Garten. | Nele hops through the garden.
+Im Wald ist es finster. | It's dark in the forest.
+Gustav macht ein finsteres Gesicht. | Gustav makes a grim face.
+Die Nacht ist finster. | The night is dark.
+Zum Geburtstag trinken wir Sekt. | We drink sparkling wine for the birthday.
+Helga öffnet eine Flasche Sekt. | Helga opens a bottle of sparkling wine.
+Der Hund läuft davon. | The dog runs away.
+Pit ist vor Gustav davongelaufen. | Pit ran away from Gustav.
+Nele sieht das Feuerwerk über Neustadt. | Nele sees the fireworks over Neustadt.
+Das Feuerwerk ist bunt. | The fireworks are colourful.
+Pit bestreitet alles. | Pit denies everything.
+Gustav bestreitet das nicht. | Gustav doesn't dispute that.
+Leo bestreitet sein erstes Spiel. | Leo plays his first match.
+Zur Abwechslung kocht Theo. | For a change Theo cooks.
+Neustadt bietet viel Abwechslung. | Neustadt offers a lot of variety.
+Die Arbeit braucht mehr Abwechslung. | The work needs more variety.
+Hast du Kleingeld für den Bus? | Do you have change for the bus?
+Pit hat kein Kleingeld. | Pit has no change.
+Gustav sucht Kleingeld in der Tasche. | Gustav looks for change in his pocket.
+Gelegentlich besucht Sara Neustadt. | Sara occasionally visits Neustadt.
+Gustav trinkt gelegentlich ein Bier. | Gustav occasionally drinks a beer.
+Wir treffen uns gelegentlich. | We meet occasionally.
+Frieda säubert die Küche. | Frieda cleans the kitchen.
+Pit muss sein Zimmer säubern. | Pit has to clean his room.
+Die Stadt säubert den Park. | The town cleans the park.
+Der Arzt hört den Herzschlag. | The doctor listens to the heartbeat.
+Der Herzschlag von Pit ist schnell. | Pit's heartbeat is fast.
+Alma hört den Herzschlag des Babys. | Alma hears the baby's heartbeat.
+Glücklicherweise kommt der Bus. | Fortunately the bus is coming.
+Glücklicherweise hat Gustav einen Schirm. | Fortunately Gustav has an umbrella.
+Es gibt keine Heilung für die Krankheit. | There's no cure for the disease.
+Helga hofft auf Heilung. | Helga hopes for a cure.
+Der Stadtrat trifft sich am Montag. | The town council meets on Monday.
+Helga sitzt im Stadtrat von Neustadt. | Helga sits on the Neustadt town council.
+Der Stadtrat will einen neuen Park. | The town council wants a new park.
+Helga gibt eine Pressekonferenz. | Helga gives a press conference.
+Nach der Pressekonferenz geht Leo nach Hause. | After the press conference Leo goes home.
+Nach der Entlassung sucht Pit einen neuen Job. | After his dismissal Pit looks for a new job.
+Gustav fürchtet die Entlassung. | Gustav fears being dismissed.
+Sara vertraut Lena ein Geheimnis an. | Sara confides a secret to Lena.
+Gustav vertraut Helga sein Geld an. | Gustav entrusts his money to Helga.
+Ich kann dir das anvertrauen. | I can entrust that to you.
+Wem kann Pit das anvertrauen? | Who can Pit entrust that to?
+Helga hat Theo die Schlüssel anvertraut. | Helga entrusted Theo with the keys.
+Theo vertraut sich seiner Schwester an. | Theo confides in his sister.
+Die Glocke tönt laut. | The bell sounds loudly.
+Alma lässt die Haare tönen. | Alma has her hair tinted.
+Wer führt bei dem Film Regie? | Who is directing the film?
+Die Regie ist sehr gut. | The direction is very good.
+Sara führt Regie im Theater von Neustadt. | Sara directs at the Neustadt theatre.
+Pit spannt die Muskeln an. | Pit tenses his muscles.
+Gustav spannt das Pferd an. | Gustav harnesses the horse.
+Die Lage ist sehr angespannt. | The situation is very tense.
+Kannst du mich zum Bahnhof hinbringen? | Can you take me to the station?
+Gustav bringt Pit zum Arzt hin. | Gustav takes Pit to the doctor.
+Ich bringe dich hin. | I'll take you there.
+Wer bringt das Paket hin? | Who is taking the parcel there?
+Theo hat die Kinder hingebracht. | Theo took the children there.
+Wo soll ich die Kiste hinbringen? | Where should I take the box?
+Das Thema ist heikel. | The topic is tricky.
+Das ist eine heikle Frage, Leo. | That's a tricky question, Leo.
+Die Lage in Neustadt ist heikel. | The situation in Neustadt is delicate.
+Pit ist allergisch gegen Katzen. | Pit is allergic to cats.
+Ich bin allergisch gegen Nüsse. | I'm allergic to nuts.
+Sara ist allergisch gegen Gras. | Sara is allergic to grass.
+Nele ist eine gute Schülerin. | Nele is a good pupil.
+Die Schülerin fragt den Lehrer. | The pupil asks the teacher.
+Sara war eine Schülerin in Neustadt. | Sara was a pupil in Neustadt.
+Gustav isst schweizerischen Käse. | Gustav eats Swiss cheese.
+Die Uhr ist schweizerisch. | The watch is Swiss.
+Die schweizerische Grenze ist nah. | The Swiss border is near.
+Die Polizei sucht den Verdächtigen. | The police are looking for the suspect.
+Pit ist der Verdächtige. | Pit is the suspect.
+Der Mexikaner kocht in Neustadt. | The Mexican cooks in Neustadt.
+Ein Mexikaner wohnt neben Gustav. | A Mexican lives next to Gustav.
+Der Mexikaner spricht gut Deutsch. | The Mexican speaks good German.
+Das Schiff hat Radar. | The ship has radar.
+Die Polizei hat Pit auf dem Radar. | The police have Pit on their radar.
+Das Radar sieht das Flugzeug. | The radar sees the plane.
+Opa bekommt eine Pension. | Grandpa gets a pension.
+Die Pension in Neustadt ist billig. | The guesthouse in Neustadt is cheap.
+Alma trägt roten Lippenstift. | Alma wears red lipstick.
+Sara kauft einen Lippenstift. | Sara buys a lipstick.
+Der Lippenstift ist im Bad. | The lipstick is in the bathroom.
+Gustav verliert die Quittung. | Gustav loses the receipt.
+Die Quittung liegt auf dem Tisch. | The receipt is on the table.
+Die Substanz ist giftig. | The substance is poisonous.
+Im Wasser ist eine fremde Substanz. | There's a foreign substance in the water.
+Helga prüft die Substanz. | Helga tests the substance.
+Die Nachricht erschüttert ganz Neustadt. | The news shakes all of Neustadt.
+Gustav ist tief erschüttert. | Gustav is deeply shaken.
+Der Maler malt das Haus von Gustav. | The painter paints Gustav's house.
+Ole ist Maler. | Ole is a painter.
+Der Maler stellt in Neustadt aus. | The painter exhibits in Neustadt.
+Der Boxer trainiert jeden Tag. | The boxer trains every day.
+Leo will Boxer werden. | Leo wants to become a boxer.
+Der Boxer hat gewonnen. | The boxer has won.
+Die Ausstellung in Neustadt ist gratis. | The exhibition in Neustadt is free.
+Sara besucht eine Ausstellung. | Sara visits an exhibition.
+Die Ausstellung endet am Sonntag. | The exhibition ends on Sunday.
+Pit isst rasch sein Brot. | Pit quickly eats his bread.
+Wir brauchen eine rasche Antwort. | We need a quick answer.
+Gustav geht rasch nach Hause. | Gustav quickly goes home.
+Die Polizistin hilft Nele. | The policewoman helps Nele.
+Sara ist Polizistin in Neustadt. | Sara is a police officer in Neustadt.
+Die Polizistin fragt nach dem Pass. | The policewoman asks for the passport.
+Alma wechselt die Windel. | Alma changes the nappy.
+Die Windeln sind im Schrank. | The nappies are in the cupboard.
+Das Einkaufszentrum in Neustadt ist groß. | The shopping centre in Neustadt is big.
+Sara trifft Lena im Einkaufszentrum. | Sara meets Lena at the shopping centre.
+Das Einkaufszentrum schließt um acht. | The shopping centre closes at eight.
+Pit trägt einen schweren Karton. | Pit carries a heavy box.
+Gustav packt den Karton aus. | Gustav unpacks the box.
+Die Sonne bricht durch die Wolken. | The sun breaks through the clouds.
+In ihrer Freizeit malt Alma. | In her free time Alma paints.
+Pit hat zu wenig Freizeit. | Pit has too little free time.
+Was machst du in deiner Freizeit, Leo? | What do you do in your free time, Leo?
+Gustav verreist im Sommer. | Gustav goes away in summer.
+Sara verreist mit Lena nach Italien. | Sara goes to Italy with Lena.
+Wir verreisen morgen. | We're going away tomorrow.
+Pit braucht eine Auszeit. | Pit needs a break.
+Helga nimmt sich eine Auszeit. | Helga takes a time out.
+Die Mannschaft nimmt eine Auszeit. | The team takes a time out.
+Pit ist keineswegs dumm. | Pit is by no means stupid.
+Gustav ist keineswegs reich. | Gustav is by no means rich.
+Der Treffpunkt ist am Bahnhof. | The meeting point is at the station.
+Wo ist der Treffpunkt, Sara? | Where is the meeting point, Sara?
+Der Brunnen ist unser Treffpunkt. | The fountain is our meeting point.
+Helga ist die stellvertretende Chefin. | Helga is the deputy boss.
+Gustav spricht stellvertretend für alle. | Gustav speaks on behalf of everyone.
+Theo ist der stellvertretende Leiter. | Theo is the deputy head.
+Nele hat Mathe in der ersten Stunde. | Nele has maths in the first lesson.
+Pit braucht Konzentration für die Prüfung. | Pit needs concentration for the exam.
+Die Konzentration von Leo ist gut. | Leo's concentration is good.
+Ohne Konzentration geht es nicht. | It doesn't work without concentration.
+Ich komme liebend gern! | I'd love to come!
+Gustav hilft liebend gern. | Gustav is happy to help.
+Die liebende Mutter wartet. | The loving mother waits.
+Was beabsichtigt Gustav? | What does Gustav intend?
+Helga beabsichtigt, nach Neustadt zu ziehen. | Helga intends to move to Neustadt.
+Pit ist ein undankbares Kind. | Pit is an ungrateful child.
+Die Arbeit ist undankbar. | The work is thankless.
+Sei nicht so undankbar, Leo! | Don't be so ungrateful, Leo!
+Gustav bringt den Anzug in die Reinigung. | Gustav takes the suit to the dry cleaner's.
+Die Reinigung der Straße dauert lange. | Cleaning the street takes a long time.
+Die Reinigung ist neben der Bank. | The dry cleaner's is next to the bank.
+Pit braucht mehr Vitamine. | Pit needs more vitamins.
+Der Turm ist von weitem sichtbar. | The tower is visible from afar.
+Der Fehler ist deutlich sichtbar. | The mistake is clearly visible.
+Gustav schickt Pit weg. | Gustav sends Pit away.
+Schick mich nicht weg! | Don't send me away!
+Helga hat den Mann weggeschickt. | Helga sent the man away.
+Pit liegt in der Badewanne. | Pit is lying in the bathtub.
+Gustav putzt die Badewanne. | Gustav cleans the bathtub.
+Nele isst mit Messer und Gabel. | Nele eats with a knife and fork.
+Die Gabel liegt neben dem Teller. | The fork is next to the plate.
+Pit braucht eine Gabel. | Pit needs a fork.
+Im Zaun ist eine Lücke. | There's a gap in the fence.
+Die Lücke im Text ist groß. | The gap in the text is big.
+Pit findet eine Lücke. | Pit finds a gap.
+Die Ameise ist klein. | The ant is small.
+Nele beobachtet eine Ameise. | Nele watches an ant.
+In Neustadt herrscht Unruhe. | There's unrest in Neustadt.
+Gustav spürt eine innere Unruhe. | Gustav feels an inner restlessness.
+Die Unruhe in der Klasse ist groß. | The restlessness in the class is great.
+Gustav macht ein Nickerchen. | Gustav takes a nap.
+Nach dem Essen macht Opa ein Nickerchen. | After eating Grandpa takes a nap.
+Ein kurzes Nickerchen tut gut. | A short nap does you good.
+Zu viel Zucker ist schädlich. | Too much sugar is harmful.
+Die Strahlung ist schädlich für die Haut. | The radiation is harmful to the skin.
+Pit hat einen Buben in der Hand. | Pit has a jack in his hand.
+Der Bube ist eine Karte. | The jack is a card.
+Sara besucht den Dom. | Sara visits the cathedral.
+Der Dom steht in der Mitte der Stadt. | The cathedral stands in the middle of the town.
+Hör auf zu schnüffeln, Leo! | Stop snooping, Leo!
+Hierbei geht es um Geld. | This is about money.
+Hierbei hilft Helga. | Helga helps with this.
+Theo recherchiert im Archiv. | Theo researches in the archive.
+Die Journalistin recherchiert den Fall. | The journalist researches the case.
+Sara recherchiert für ihr Buch. | Sara does research for her book.
+Pit ist ein Anfänger. | Pit is a beginner.
+Der Kurs ist für Anfänger. | The course is for beginners.
+Gustav ist kein Anfänger mehr. | Gustav is no longer a beginner.
+Das Schiff fährt gen Norden. | The ship sails north.
+Der Lehrer ist ungerecht zu Pit. | The teacher is unfair to Pit.
+Das Leben ist manchmal ungerecht. | Life is sometimes unfair.
+Das reut mich. | I regret that.
+Es reut Gustav, dass er gelogen hat. | Gustav regrets that he lied.
+Leo tanzt im Rhythmus der Musik. | Leo dances to the rhythm of the music.
+Die Polizei hat das Auto aufgefunden. | The police found the car.
+Die Struktur des Textes ist klar. | The structure of the text is clear.
+Die Überwachungskamera filmt den Eingang. | The CCTV camera films the entrance.
+Pit isst eine Wurst. | Pit eats a sausage.
+Gustav isst eine Birne. | Gustav eats a pear.
+Helga befasst sich mit dem Fall. | Helga deals with the case.
+Neustadt ist demokratisch. | Neustadt is democratic.
+Theo zeichnet das Gespräch auf. | Theo records the conversation.
+Die Kamera zeichnet alles auf. | The camera records everything.
+Hast du das Spiel aufgezeichnet? | Did you record the match?
+Gustav will das Konzert aufzeichnen. | Gustav wants to record the concert.
+Das ist rechtlich ein Problem. | Legally that's a problem.
+Hiervon weiß Pit nichts. | Pit knows nothing of this.
+Hiervon nehme ich zwei. | I'll take two of these.
+Die Pflege der Pflanzen ist einfach. | Caring for the plants is easy.
+Die Angst lähmt Pit. | Fear paralyses Pit.
+Die Kinder marschieren in den Park. | The children march into the park.
+Mein Mitbewohner heißt Ole. | My flatmate is called Ole.
+Der Mitbewohner von Leo ist laut. | Leo's flatmate is loud.
+Die Verlobung von Sara und Leo ist im Mai. | Sara and Leo's engagement is in May.
+Danke, gleichfalls! | Thanks, same to you!
+Theo baut eine neue Küche ein. | Theo fits a new kitchen.
+Pit pennt auf dem Sofa. | Pit is kipping on the sofa.
+Stehlen ist strafbar. | Stealing is punishable.
+Gustav geht zu einem Spezialisten. | Gustav goes to a specialist.
+Die Reise war ein tolles Erlebnis. | The trip was a great experience.
+Das Konzert war ein Erlebnis für Nele. | The concert was an experience for Nele.
+Pit muss sich mehr anstrengen. | Pit has to make more of an effort.
+Das Spiel hat Leo sehr angestrengt. | The match really tired Leo out.
+Der Senat trifft sich heute. | The senate meets today.
+Die Bemerkung von Pit war dumm. | Pit's remark was stupid.
+Das Parken ist untersagt. | Parking is prohibited.
+Die Ader am Arm ist blau. | The vein on the arm is blue.
+Vorerst bleibt Pit hier. | For the time being Pit stays here.
+Der Hund hat sich im Wald verirrt. | The dog got lost in the forest.
+Ein verirrter Vogel sitzt im Zimmer. | A stray bird is sitting in the room.
+Leo spielt in der ersten Liga. | Leo plays in the first league.
+Frieda hat Brot gebacken. | Frieda has baked bread.
+Die Reform kommt nächstes Jahr. | The reform comes next year.
+Pit ist nervig. | Pit is annoying.
+Der Lärm ist nervig. | The noise is annoying.
+Der Klempner repariert das Rohr. | The plumber repairs the pipe.
+Gustav gießt mit dem Schlauch. | Gustav waters with the hose.
+Helga erwirbt ein Haus in Neustadt. | Helga acquires a house in Neustadt.
+Wir nehmen eine Abkürzung durch den Park. | We take a shortcut through the park.
+Die Abkürzung ist schwer zu verstehen. | The abbreviation is hard to understand.
+Die Patrouille geht durch Neustadt. | The patrol goes through Neustadt.
+Nele ist fasziniert von den Sternen. | Nele is fascinated by the stars.
+Sara studiert an der Akademie. | Sara studies at the academy.
+Helga arbeitet in der Branche. | Helga works in the industry.
+Die Branche wächst schnell. | The sector is growing fast.
+Die Soße ist zu salzig. | The sauce is too salty.
+Leo spielt Basketball. | Leo plays basketball.
+Nele staunt über das Feuerwerk. | Nele is amazed by the fireworks.
+Die Suite im Hotel ist groß. | The suite in the hotel is big.
+Gustav bucht eine Suite. | Gustav books a suite.
+Pit sieht seinen Fehler ein. | Pit realises his mistake.
+Sara nimmt jeden Morgen Vitamine. | Sara takes vitamins every morning.
+Der Zug geht um acht Uhr ab. | The train leaves at eight o'clock.
+Der Hund von Frieda schnüffelt im Gras. | Frieda's dog sniffs in the grass.
+Hierbei braucht Pit Hilfe. | Pit needs help with this.
+Die Gänse fliegen gen Süden. | The geese fly south.
+Auf dem Brief von Gustav ist ein rotes Siegel. | There's a red seal on Gustav's letter.
+Helga bricht das Siegel. | Helga breaks the seal.
+Die Ähnlichkeit zwischen Leo und Pit ist groß. | The resemblance between Leo and Pit is great.
+Theo wechselt die Birne in der Lampe. | Theo changes the bulb in the lamp.
+Rechtlich darf Gustav das nicht. | Legally Gustav isn't allowed to do that.
+Die Band marschiert durch Neustadt. | The band marches through Neustadt.
+Schönes Wochenende! – Danke, gleichfalls! | Have a nice weekend! – Thanks, same to you!
+Das ist in Neustadt strafbar. | That's a criminal offence in Neustadt.
+Die Wohnung von Sara ist schlicht. | Sara's flat is plain.
+Helga trägt ein schlichtes Kleid. | Helga wears a plain dress.
+Im Park ist Grillen untersagt. | Barbecuing is prohibited in the park.
+Der Generator von Gustav ist laut. | Gustav's generator is loud.
+Der Klempner kommt morgen zu Helga. | The plumber is coming to Helga's tomorrow.
+Der Hund gräbt einen Knochen aus. | The dog digs up a bone.
+Pit gräbt im Garten einen Schatz aus. | Pit digs up a treasure in the garden.
+Gustav hat alte Münzen ausgegraben. | Gustav dug up old coins.
+Frieda gräbt die Kartoffeln aus. | Frieda digs up the potatoes.
+Die Journalistin deckt den Fall auf. | The journalist uncovers the case.
+Pit ist noch minderjährig. | Pit is still underage.
+Helga arbeitet in der Verwaltung von Neustadt. | Helga works in the Neustadt administration.
+Der Umgang mit Pit ist schwer. | Dealing with Pit is hard.
+Leo gewinnt eine Medaille. | Leo wins a medal.
+Das brennende Haus steht in Neustadt. | The burning house is in Neustadt.
+Neustadt bekommt Förderung vom Staat. | Neustadt gets funding from the state.
+Helga repräsentiert die Firma. | Helga represents the company.
+Leo repräsentiert Neustadt beim Turnier. | Leo represents Neustadt at the tournament.
+Pit würgt beim Essen. | Pit chokes while eating.
+Helga weist Pit an, den Raum zu putzen. | Helga instructs Pit to clean the room.
+Der Chef weist die Arbeiter an. | The boss instructs the workers.
+Gustav hat Theo angewiesen, zu warten. | Gustav instructed Theo to wait.
+Die Ärztin weist die Schwester an. | The doctor instructs the nurse.
+Die Erhöhung der Preise ärgert Gustav. | The price rise annoys Gustav.
+Nele klammert sich an ihre Mutter. | Nele clings to her mother.
+Der Untergang des Schiffes war schlimm. | The sinking of the ship was terrible.
+Zum Dessert gibt es Eis. | There's ice cream for dessert.
+Pit isst zuerst das Dessert. | Pit eats the dessert first.
+Die Jacke von Leo ist aus Leder. | Leo's jacket is made of leather.
+Das Leder ist weich. | The leather is soft.
+Nele reitet auf einem Pony. | Nele rides a pony.
+Die Matratze von Gustav ist zu hart. | Gustav's mattress is too hard.
+Sara kauft eine neue Matratze. | Sara buys a new mattress.
+Pit hat Schmutz an den Schuhen. | Pit has dirt on his shoes.
+Der Schmutz in der Küche stört Helga. | The dirt in the kitchen bothers Helga.
+Ehrlichkeit ist eine wichtige Tugend. | Honesty is an important virtue.
+Die Polizei gibt die Straße wieder frei. | The police reopen the street.
+Gustav sucht eine Beschäftigung. | Gustav looks for something to do.
+Die Straße von Helga ist eine Sackgasse. | Helga's street is a dead end.
+Die Polizei beschlagnahmt das Auto von Pit. | The police confiscate Pit's car.
+Der Einbrecher kommt durch den Keller. | The burglar comes through the basement.
+Leo hat einen großen Vorsprung. | Leo has a big lead.
+Der Verkäufer hilft Sara. | The shop assistant helps Sara.
+Ole arbeitet als Verkäufer. | Ole works as a shop assistant.
+Der Plan von Pit ist nicht realistisch. | Pit's plan isn't realistic.
+Helga ist sehr realistisch. | Helga is very realistic.
+Gustav folgt einem Impuls. | Gustav follows an impulse.
+Ich ziehe Tee vor. | I prefer tea.
+Helga zieht den Termin vor. | Helga brings the appointment forward.
+Gustav zieht das Fahrrad dem Auto vor. | Gustav prefers the bike to the car.
+Sara hat den Zug vorgezogen. | Sara preferred the train.
+Wir würfeln um den Kuchen. | We throw dice for the cake.
+Pit würfelt eine Sechs. | Pit throws a six.
+Die Tätigkeit von Helga ist interessant. | Helga's work is interesting.
+Die Pizza ist die Spezialität von Emil. | Pizza is Emil's speciality.
+Was ist die Spezialität von Neustadt? | What is Neustadt's speciality?
+Das Feuerwerk ist der Höhepunkt des Festes. | The fireworks are the highlight of the festival.
+Der Höhepunkt der Reise war Neustadt. | The highlight of the trip was Neustadt.
+Der Ermittler spricht mit Gustav. | The investigator speaks to Gustav.
+Der Ermittler findet eine Spur. | The investigator finds a clue.
+Unglücklicherweise regnet es. | Unfortunately it's raining.
+Helga gibt Pit einen Ratschlag. | Helga gives Pit a piece of advice.
+Danke für den Ratschlag, Gustav! | Thanks for the advice, Gustav!
+Es gab einen Zwischenfall am Bahnhof. | There was an incident at the station.
+Der Zwischenfall in Neustadt war klein. | The incident in Neustadt was small.
+Pit ist gierig. | Pit is greedy.
+Nele streichelt die Katze. | Nele strokes the cat.
+Das Attentat auf den König ist gescheitert. | The assassination attempt on the king failed.
+Mir zuliebe kommt Pit mit. | Pit comes along for my sake.
+Wir steigen auf den Gipfel. | We climb to the summit.
+Der Gipfel ist sehr hoch. | The summit is very high.
+In der Galerie hängen Bilder von Ole. | Pictures by Ole hang in the gallery.
+Sara besucht die Galerie in Neustadt. | Sara visits the gallery in Neustadt.
+Die Enkelin von Gustav heißt Nele. | Gustav's granddaughter is called Nele.
+Der Füller hat keine Tinte mehr. | The fountain pen has no ink left.
+Du Glückspilz, Leo! | You lucky devil, Leo!
+Pit weicht dem Ball aus. | Pit dodges the ball.
+Gustav weicht der Frage aus. | Gustav avoids the question.
+Das Auto ist dem Hund ausgewichen. | The car swerved to avoid the dog.
+Der Kristall glänzt in der Sonne. | The crystal shines in the sun.
+Die Methode von Helga ist effektiv. | Helga's method is effective.
+Theo liest die News am Handy. | Theo reads the news on his phone.
+Die News aus Neustadt sind gut. | The news from Neustadt is good.
+Gustav nimmt ein Aspirin. | Gustav takes an aspirin.
+Gustav schuftet den ganzen Tag. | Gustav slaves away all day.
+Die Arbeiter schuften in der Fabrik. | The workers slave away in the factory.
+Neustadt fördert junge Künstler. | Neustadt supports young artists.
+Theo hat keine Lizenz. | Theo has no licence.
+Die Lizenz für die Bar ist teuer. | The licence for the bar is expensive.
+Der Falke fliegt über das Feld. | The falcon flies over the field.
+Der Architekt plant das neue Rathaus. | The architect plans the new town hall.
+Der Araber verkauft Teppiche. | The Arab sells carpets.
+Ein Araber hilft Sara in Ägypten. | An Arab helps Sara in Egypt.
+Die Debatte im Stadtrat ist lang. | The debate in the town council is long.
+Leo strebt nach dem Sieg. | Leo strives for victory.
+Helga strebt nach Erfolg. | Helga strives for success.
+Die Freude überwältigt Nele. | The joy overwhelms Nele.
+Die Polizei überwältigt den Dieb. | The police overpower the thief.
+Im Frühling blühen die Bäume in Neustadt. | In spring the trees in Neustadt bloom.
+Das hat viele Nachteile für Pit. | That has many disadvantages for Pit.
+Sara kauft eine Fahrkarte nach Neustadt. | Sara buys a ticket to Neustadt.
+Pit hat seine Fahrkarte verloren. | Pit has lost his ticket.
+Die Stadt enthüllt das Denkmal. | The town unveils the monument.
+Der Kalender hängt in der Küche. | The calendar hangs in the kitchen.
+Helga schreibt den Termin in den Kalender. | Helga writes the appointment in the calendar.
+Gustav hat ein Anliegen. | Gustav has a request.
+Theo macht viele Überstunden. | Theo works a lot of overtime.
+Helga hasst Überstunden. | Helga hates overtime.
+Der Kuchen verführt Pit. | The cake tempts Pit.
+Am Abend kommt ein Gewitter. | In the evening a thunderstorm comes.
+Der Friseur schneidet Pit die Haare. | The hairdresser cuts Pit's hair.
+Sara geht zum Friseur. | Sara goes to the hairdresser.
+Die Autobahn nach Neustadt ist voll. | The motorway to Neustadt is full.
+Gustav fährt auf der Autobahn. | Gustav drives on the motorway.
+Der Effekt ist toll. | The effect is great.
+Die Pause hat einen guten Effekt. | The break has a good effect.
+Der Polizist ist korrupt. | The policeman is corrupt.
+Der korrupte Chef nimmt Geld. | The corrupt boss takes money.
+Pit schwimmt zum anderen Ufer hinüber. | Pit swims across to the other bank.
+Der städtische Park ist schön. | The municipal park is beautiful.
+Das ist ein alltägliches Problem. | That's an everyday problem.
+Das Budget von Neustadt ist klein. | Neustadt's budget is small.
+Pit dreht völlig durch. | Pit goes completely crazy.
+Das Lied ist sehr populär. | The song is very popular.
+Das Hotelzimmer ist klein. | The hotel room is small.
+Gustav bucht ein Hotelzimmer. | Gustav books a hotel room.
+Helga macht eine Diät. | Helga is on a diet.
+Die Diät von Gustav hilft nicht. | Gustav's diet doesn't help.
+Helga arbeitet im Ministerium. | Helga works at the ministry.
+Das Essen ist exzellent. | The food is excellent.
+Leo spielt exzellent. | Leo plays excellently.
+Die Stadt führt neue Regeln ein. | The town introduces new rules.
+Das Handy ist defekt. | The phone is faulty.
+Die Lampe von Gustav ist defekt. | Gustav's lamp is faulty.
+Sara trägt eine weiße Bluse. | Sara wears a white blouse.
+Das Komitee trifft sich morgen. | The committee meets tomorrow.
+Der Dieb ist sehr unauffällig. | The thief is very inconspicuous.
+Gustav hat eine eigene Philosophie. | Gustav has his own philosophy.
+Die Rechnung ist morgen fällig. | The bill is due tomorrow.
+Die Miete ist am Ersten fällig. | The rent is due on the first.
+Die Länge des Flusses ist groß. | The length of the river is great.
+Gustav ist heute heiter. | Gustav is cheerful today.
+Im Sumpf leben Frösche. | Frogs live in the swamp.
+Die Apotheke ist neben der Bank. | The pharmacy is next to the bank.
+Gustav weist den Mann ab. | Gustav turns the man away.
+Theo lädt das Handy auf. | Theo charges his phone.
+Gustav lädt die Kisten auf. | Gustav loads the crates.
+Im Gegenzug hilft Pit beim Kochen. | In return Pit helps with the cooking.
+Helga bekommt eine Auszeichnung. | Helga gets an award.
+Ich stehe dir bei. | I'll stand by you.
+Gustav steht Pit bei. | Gustav stands by Pit.
+Helga hat Theo immer beigestanden. | Helga always stood by Theo.
+Freunde stehen einander bei. | Friends stand by each other.
+Die Parade zieht durch Neustadt. | The parade moves through Neustadt.
+Nele sieht die Parade. | Nele watches the parade.
+Helga übt Druck auf Pit aus. | Helga puts pressure on Pit.
+Gustav übt seinen Beruf seit Jahren aus. | Gustav has practised his profession for years.
+Welchen Beruf übt Sara aus? | What profession does Sara practise?
+Der Priester steht am Altar. | The priest stands at the altar.
+Auf dem Altar stehen Kerzen. | There are candles on the altar.
+Pit ist erstaunt. | Pit is astonished.
+Helga sieht Gustav erstaunt an. | Helga looks at Gustav in astonishment.
+Der Alkoholiker trinkt kein Bier mehr. | The alcoholic doesn't drink beer any more.
+Gustav war früher Alkoholiker. | Gustav used to be an alcoholic.
+Helga arbeitet sehr präzise. | Helga works very precisely.
+Gustav kuriert seine Grippe. | Gustav cures his flu.
+Leo fordert Pit heraus. | Leo challenges Pit.
+Der Vulkan ist aktiv. | The volcano is active.
+Der Vulkan spuckt Feuer. | The volcano spits fire.
+Das war eine wichtige Erkenntnis für Theo. | That was an important insight for Theo.
+Die Polizei evakuiert das Haus. | The police evacuate the house.
+Leo ist der Nachfolger von Gustav. | Leo is Gustav's successor.
+Die Schuhe von Alma haben hohe Absätze. | Alma's shoes have high heels.
+Das ist die Ironie der Geschichte. | That's the irony of the story.
+Wir haben ausreichend Zeit. | We have enough time.
+Das Essen ist ausreichend für alle. | The food is sufficient for everyone.
+Die Fahrt dauert anderthalb Stunden. | The journey takes an hour and a half.
+Das Ende der Prüfung war eine Erlösung. | The end of the exam was a relief.
+Nele gibt Oma ein Küsschen. | Nele gives Grandma a little kiss.
+Ein Küsschen für Pit! | A little kiss for Pit!
+Der Preis ist unverschämt. | The price is outrageous.
+Ihretwegen ist Leo nach Neustadt gezogen. | Leo moved to Neustadt because of her.
+Ihretwegen kommen wir zu spät. | We're late because of them.
+Nele trinkt Limonade. | Nele drinks lemonade.
+Theo trifft Sara in einem virtuellen Raum. | Theo meets Sara in a virtual room.
+Sara ist sehr mobil. | Sara is very mobile.
+Gemäß den Regeln darf Pit nicht spielen. | According to the rules Pit may not play.
+Der Angreifer schießt ein Tor. | The striker scores a goal.
+Der Angreifer ist geflohen. | The attacker has fled.
+Gustav schüttet Wasser auf das Feuer. | Gustav pours water on the fire.
+Pit schüttet Kaffee in die Tasse. | Pit pours coffee into the cup.
+Die Polizei hat den Dieb ausfindig gemacht. | The police tracked down the thief.
+Das ist mein Motto. | That's my motto.
+Die Frage von Pit ist überflüssig. | Pit's question is superfluous.
+Kannst du hierherkommen, Sara? | Can you come here, Sara?
+Gustav kocht traditionell. | Gustav cooks traditionally.
+Pit isst den Fisch roh. | Pit eats the fish raw.
+Das Fleisch ist noch roh. | The meat is still raw.
+Der BH ist zu eng. | The bra is too tight.
+Gustav ist misstrauisch. | Gustav is suspicious.
+Der Hund ist misstrauisch gegenüber Pit. | The dog is suspicious of Pit.
+Bitte fahren Sie fort. | Please continue.
+Der Plan sieht eine Pause vor. | The plan provides for a break.
+Ich mache dir das klar. | I'll make that clear to you.
+Helga macht Pit klar, dass er warten muss. | Helga makes it clear to Pit that he must wait.
+Gustav hat die Regeln klargemacht. | Gustav made the rules clear.
+Mach dir klar, was du willst! | Be clear about what you want!
+Theo macht Sara die Lage klar. | Theo makes the situation clear to Sara.
+Die Kapelle spielt im Park. | The band plays in the park.
+Nele spielt Geige. | Nele plays the violin.
+Die Geige von Oma ist alt. | Grandma's violin is old.
+Wirf den Würfel, Pit! | Throw the dice, Pit!
+Der Würfel ist aus Holz. | The cube is made of wood.
+Gustav wird wegen Körperverletzung angeklagt. | Gustav is charged with bodily harm.
+Alma trägt eine pinke Jacke. | Alma wears a pink jacket.
+Die Chemikalie ist gefährlich. | The chemical is dangerous.
+Die Antwort befriedigt Helga nicht. | The answer doesn't satisfy Helga.
+Der Rücken von Gustav ist steif. | Gustav's back is stiff.
+Das Hemd ist zu steif. | The shirt is too stiff.
+Die Mobilität in Neustadt ist gut. | Mobility in Neustadt is good.
+Gustav hat zugenommen. | Gustav has put on weight.
+Gustav überweist das Geld an Helga. | Gustav transfers the money to Helga.
+Hast du die Miete überwiesen? | Have you transferred the rent?
+Sara reist nach Kuba. | Sara travels to Cuba.
+Pit hat eine Blase an der Ferse. | Pit has a blister on his heel.
+Die Ferse tut Leo weh. | Leo's heel hurts.
+Die Länder bilden einen Bund. | The countries form a federation.
+Das Schiff fährt auf die Klippe zu. | The ship heads for the cliff.
+Ole will sein Bild vollenden. | Ole wants to complete his picture.
+Pit liest einen Comic. | Pit reads a comic.
+Die Handschrift von Gustav ist schön. | Gustav's handwriting is beautiful.
+Ich kann deine Handschrift nicht lesen. | I can't read your handwriting.
+Der Kuchen ist eine Mischung aus allem. | The cake is a mix of everything.
+Das Hotel ist purer Luxus. | The hotel is pure luxury.
+Ein Auto ist für Pit ein Luxus. | For Pit a car is a luxury.
+Die Landschaft um Neustadt ist schön. | The landscape around Neustadt is beautiful.
+Ole malt die Landschaft. | Ole paints the landscape.
+Pit nimmt Schwung. | Pit gathers momentum.
+Sara wohnt in einem Vorort. | Sara lives in a suburb.
+Der Vorort ist ruhig. | The suburb is quiet.
+Gustav hat Grippe. | Gustav has flu.
+Der Hund ist ein liebes Geschöpf. | The dog is a sweet creature.
+Welche Uhrzeit ist es? | What time is it?
+Zu welcher Uhrzeit kommt der Zug? | At what time does the train come?
+Bei Vollmond schläft Gustav schlecht. | At full moon Gustav sleeps badly.
+Gustav schickt das Paket zurück. | Gustav sends the parcel back.
+Sara schickt die Schuhe zurück. | Sara sends the shoes back.
+Hast du den Brief zurückgeschickt? | Have you sent the letter back?
+Ich will das Kleid zurückschicken. | I want to send the dress back.
+Der Unfall war ein Trauma für Pit. | The accident was a trauma for Pit.
+Gustav hat ein Trauma. | Gustav has a trauma.
+Der Mythos ist sehr alt. | The myth is very old.
+Gustav will konkrete Pläne. | Gustav wants concrete plans.
+Theo arbeitet als Buchhalter. | Theo works as an accountant.
+Aus dieser Perspektive sieht es anders aus. | From this perspective it looks different.
+Sara hat eine neue Perspektive. | Sara has a new perspective.
+Das Tor von Leo war entscheidend. | Leo's goal was decisive.
+Das ist der entscheidende Moment. | That's the decisive moment.
+Helga kämpft für Bildung. | Helga fights for education.
+Sara ist Studentin in Neustadt. | Sara is a student in Neustadt.
+Die Sonne bricht durch den Nebel über Neustadt. | The sun breaks through the fog over Neustadt.
+Gustav weiß, dass Pit minderjährig ist. | Gustav knows that Pit is underage.
+Helga spricht mit Gustav über die Erziehung von Nele. | Helga talks to Gustav about Nele's upbringing.
+Im Sommer zieht Pit Eis dem Kuchen vor. | In summer Pit prefers ice cream to cake.
+Die Anordnung der Stühle ist seltsam. | The arrangement of the chairs is strange.
+Unglücklicherweise hat Gustav den Bus verpasst. | Unfortunately Gustav missed the bus.
+Pit ist gierig nach Süßigkeiten. | Pit is greedy for sweets.
+Der Nachteil von Neustadt ist der Verkehr. | Neustadt's disadvantage is the traffic.
+Sara hat ein Anliegen an den Stadtrat. | Sara has a request for the town council.
+Emil kocht mit regionalem Gemüse. | Emil cooks with regional vegetables.
+Die Suppe von Frieda ist exzellent. | Frieda's soup is excellent.
+Helga plant jede Reise individuell. | Helga plans every trip individually.
+Die Zahlung von Pit ist längst fällig. | Pit's payment is long overdue.
+Die Stimmung in Neustadt ist heiter. | The mood in Neustadt is cheerful.
+Die Schule hat einheitliche Regeln. | The school has uniform rules.
+Pit fällt in den Sumpf. | Pit falls into the swamp.
+Theo kauft einheimisches Obst. | Theo buys local fruit.
+Sara lädt das Auto auf. | Sara charges the car.
+Wir laden die Kisten auf den Wagen auf. | We load the crates onto the cart.
+Gustav lädt sein Handy jeden Abend auf. | Gustav charges his phone every evening.
+Sara steht Lena in der schweren Zeit bei. | Sara stands by Lena in the hard time.
+Das Museum in Neustadt ist für alle zugänglich. | The museum in Neustadt is accessible to everyone.
+Nele findet einen Käfer im Garten. | Nele finds a beetle in the garden.
+Pit ist unverschämt zu Helga. | Pit is rude to Helga.
+Das Motto von Emil ist: Immer lächeln! | Emil's motto is: always smile!
+Die Jacke ist im Sommer überflüssig. | The jacket is unnecessary in summer.
+Helga fährt mit ihrer Rede fort. | Helga continues with her speech.
+Theo macht Pit klar, dass das falsch ist. | Theo makes it clear to Pit that it's wrong.
+Gustav kratzt sich am Kinn. | Gustav scratches his chin.
+Gustav erzählt, was ihm widerfahren ist. | Gustav tells what happened to him.
+Gustav war in Kuba im Urlaub. | Gustav was on holiday in Cuba.
+Neustadt ist keine Metropole. | Neustadt isn't a metropolis.
+Leo fragt Sara nach der Uhrzeit. | Leo asks Sara the time.
+Unter dem Vollmond gehen Anna und Theo spazieren. | Anna and Theo go for a walk under the full moon.
+Leo glaubt nicht an den Mythos. | Leo doesn't believe the myth.
+Der Buchhalter von Helga ist sehr genau. | Helga's accountant is very precise.
+Gute Bildung kostet Geld. | A good education costs money.
+Pit kneift Nele in den Arm. | Pit pinches Nele's arm.
+Der Schuss von Leo war ein Volltreffer. | Leo's shot was a direct hit.
+Das neue Café von Emil ist ein Volltreffer. | Emil's new café is a big hit.
+Pit muss unverzüglich nach Hause kommen. | Pit must come home immediately.
+Helga antwortet unverzüglich. | Helga answers immediately.
+Sara erkundigt sich nach dem Zug. | Sara enquires about the train.
+Gustav erkundigt sich nach Helga. | Gustav asks after Helga.
+Helga setzt sich im Stadtrat durch. | Helga asserts herself on the town council.
+Leo setzt sich gegen Pit durch. | Leo prevails against Pit.
+Gustav kann sich nicht durchsetzen. | Gustav can't assert himself.
+Die Idee von Sara hat sich durchgesetzt. | Sara's idea won through.
+Pit ist unfähig, still zu sitzen. | Pit is incapable of sitting still.
+Die Distanz nach Neustadt ist klein. | The distance to Neustadt is short.
+Leo hält Distanz zu Pit. | Leo keeps his distance from Pit.
+Sara kocht indisches Essen. | Sara cooks Indian food.
+Gustav geht heute zum Griechen. | Gustav is going to the Greek restaurant today.
+Gustav spendiert eine Runde Bier. | Gustav buys a round of beer.
+Letztens war Sara in Neustadt. | Recently Sara was in Neustadt.
+Letztens hat Pit Gustav getroffen. | Recently Pit met Gustav.
+Leo hat ein Rendezvous mit Sara. | Leo has a date with Sara.
+Sara schreibt ihren Lebenslauf. | Sara writes her CV.
+Helga liebt die Literatur. | Helga loves literature.
+Theo studiert Literatur in Neustadt. | Theo studies literature in Neustadt.
+Nele faltet das Papier. | Nele folds the paper.
+Anna und Theo finden einen Kompromiss. | Anna and Theo find a compromise.
+Der Kompromiss ist gut für alle. | The compromise is good for everyone.
+Pit läuft quer über die Straße. | Pit runs across the street.
+Helga wendet sich von Gustav ab. | Helga turns away from Gustav.
+Theo konnte den Unfall abwenden. | Theo was able to avert the accident.
+Pit wendet den Blick ab. | Pit looks away.
+Das Kraftwerk liegt am Fluss. | The power station is by the river.
+Gustav ist zutiefst traurig. | Gustav is deeply sad.
+Der Angestellte hilft Sara. | The employee helps Sara.
+Helga ist Angestellte der Stadt. | Helga is an employee of the town.
+Der Clan von Gustav ist groß. | Gustav's clan is big.
+Das Haus von Helga ist solide. | Helga's house is solid.
+Leo spielt solide. | Leo plays solidly.
+Gustav ist in den Fall involviert. | Gustav is involved in the case.
+Sara sieht hinreißend aus. | Sara looks ravishing.
+Das Kleid von Alma ist hinreißend. | Alma's dress is gorgeous.
+Der Wurf von Leo war gut. | Leo's throw was good.
+Ole arbeitet im Maschinenraum. | Ole works in the engine room.
+Die Natur ist eine Inspiration für Ole. | Nature is an inspiration for Ole.
+Theo schreibt im Forum. | Theo writes in the forum.
+Gustav ist dreißig Jahre alt. | Gustav is thirty years old.
+Das Hotel hat dreißig Zimmer. | The hotel has thirty rooms.
+Atme tief ein! | Breathe in deeply!
+Pit atmet die frische Luft ein. | Pit breathes in the fresh air.
+Gustav hat Rauch eingeatmet. | Gustav breathed in smoke.
+Nele soll langsam einatmen. | Nele should breathe in slowly.
+Das ist eine sinnvolle Idee, Sara. | That's a sensible idea, Sara.
+Die Arbeit von Helga ist sinnvoll. | Helga's work is meaningful.
+Theo hält eine Präsentation. | Theo gives a presentation.
+Das Parfüm von Alma riecht gut. | Alma's perfume smells good.
+Die Präsidentin besucht Neustadt. | The president visits Neustadt.
+Frieda friert das Brot ein. | Frieda freezes the bread.
+Gustav hat das Fleisch eingefroren. | Gustav froze the meat.
+Der See friert im Winter ein. | The lake freezes over in winter.
+Kann man Kuchen einfrieren? | Can you freeze cake?
+Helga fasst die Ergebnisse zusammen. | Helga summarises the results.
+Alma haucht einen Kuss. | Alma blows a kiss.
+Oma ist fünfzig Jahre alt. | Grandma is fifty years old.
+Das Ticket kostet fünfzig Euro. | The ticket costs fifty euros.
+Pit hat einen teuflischen Plan. | Pit has a devilish plan.
+Die Taktik von Leo ist klug. | Leo's tactics are clever.
+Die Mannschaft ändert die Taktik. | The team changes tactics.
+Der Kaffee am Morgen ist Routine für Gustav. | The morning coffee is a routine for Gustav.
+Helga braucht eine neue Routine. | Helga needs a new routine.
+Pit watet durch den Fluss. | Pit wades through the river.
+Die Kinder waten im Wasser. | The children wade in the water.
+Helga ergänzt die Liste. | Helga adds to the list.
+Pit zerrt den Hund nach Hause. | Pit drags the dog home.
+Theo unterstreicht das Wort. | Theo underlines the word.
+Sara will nach Irland reisen. | Sara wants to travel to Ireland.
+Der Ärmel von Pit ist zerrissen. | Pit's sleeve is torn.
+Gustav geht fort. | Gustav goes away.
+Helga ist gestern fortgegangen. | Helga went away yesterday.
+Geh nicht fort, Leo! | Don't go away, Leo!
+Pit will aus Neustadt fortgehen. | Pit wants to go away from Neustadt.
+Pit trickst Leo aus. | Pit tricks Leo.
+Sara simst Leo. | Sara texts Leo.
+Pit simst die ganze Zeit. | Pit texts all the time.
+Opa hatte einen Schlaganfall. | Grandpa had a stroke.
+Gustav ist Gärtner in Neustadt. | Gustav is a gardener in Neustadt.
+Das Rudel Wölfe jagt im Wald. | The pack of wolves hunts in the forest.
+Ein Rudel Hunde läuft durch das Dorf. | A pack of dogs runs through the village.
+Helga verschließt die Tür. | Helga locks the door.
+Gustav verschließt das Geld im Schrank. | Gustav locks the money in the cupboard.
+Leo ist ein Amateur. | Leo is an amateur.
+Das ist Arbeit für Amateure. | That's work for amateurs.
+Das Werkzeug ist primitiv. | The tool is primitive.
+Bei dem Unfall ist niemand umgekommen. | Nobody died in the accident.
+Frieda kocht Suppe in einem großen Topf. | Frieda cooks soup in a big pot.
+Der Topf von Gustav ist leer. | Gustav's pot is empty.
+Die Schule ist staatlich. | The school is state-run.
+Helga arbeitet bei einer staatlichen Firma. | Helga works at a state company.
+Sara studiert Chemie. | Sara studies chemistry.
+Die Fliegen sind lästig. | The flies are annoying.
+Pit ist manchmal lästig. | Pit is sometimes annoying.
+Oma ist ein spiritueller Mensch. | Grandma is a spiritual person.
+Die Reise war spirituell. | The trip was spiritual.
+Der Tumor ist nicht bösartig. | The tumour isn't malignant.
+Der Plan von Pit ist geradezu dumm. | Pit's plan is downright stupid.
+Der Investor kauft das Hotel. | The investor buys the hotel.
+Der Techniker repariert den Fernseher. | The technician repairs the TV.
+Theo ist Techniker. | Theo is a technician.
+Wir realisieren das Projekt. | We carry out the project.
+Frieda braucht Mehl für den Kuchen. | Frieda needs flour for the cake.
+Die Berührung von Alma ist sanft. | Alma's touch is gentle.
+Die Festplatte von Theo ist voll. | Theo's hard drive is full.
+Der Gorilla lebt im Zoo. | The gorilla lives in the zoo.
+Nele sieht einen Gorilla. | Nele sees a gorilla.
+Helga gibt endlich nach. | Helga finally gives in.
+Der Matrose arbeitet auf dem Schiff. | The sailor works on the ship.
+Wir brauchen hundert Gramm Butter. | We need a hundred grams of butter.
+Ein Gramm ist sehr wenig. | A gram is very little.
+Es gab einen Todesfall in Neustadt. | There was a death in Neustadt.
+Der Todesfall ist traurig. | The death is sad.
+Pit hat Hausarrest. | Pit is grounded.
+Nach der Party bekommt Pit Hausarrest. | After the party Pit is grounded.
+Die Bremse am Fahrrad ist kaputt. | The brake on the bike is broken.
+Helga kündigt eine Pressekonferenz an. | Helga announces a press conference.
+Gustav fordert Pit auf, zu gehen. | Gustav asks Pit to leave.
+Der Millionär kauft ein Schloss. | The millionaire buys a castle.
+Gustav ist kein Millionär. | Gustav isn't a millionaire.
+Hört mal her, Kinder! | Listen up, children!
+Die Provinz ist ruhig. | The province is quiet.
+Die Bindung zwischen Nele und Oma ist stark. | The bond between Nele and Grandma is strong.
+Das Hotel hat maximal zehn Zimmer frei. | The hotel has at most ten rooms free.
+Wir warten maximal eine Stunde. | We'll wait an hour at most.
+Die Kinder hocken auf dem Boden. | The children crouch on the floor.
+Pit hockt den ganzen Tag zu Hause. | Pit sits at home all day.
+Der Neid von Pit ist groß. | Pit's envy is great.
+Gustav bringt den Müll weg. | Gustav takes the rubbish away.
+Helga ist Hausfrau. | Helga is a housewife.
+Pit stapelt die Teller. | Pit stacks the plates.
+Gustav ist ein ehrenwerter Mann. | Gustav is an honourable man.
+Das ist ehrenwert. | That's honourable.
+Der Treibstoff ist alle. | The fuel has run out.
+Das Schiff braucht Treibstoff. | The ship needs fuel.
+Die Aufforderung kam vom Chef. | The request came from the boss.
+Leo ist der Trauzeuge von Theo. | Leo is Theo's best man.
+Der Trauzeuge hält eine Rede. | The best man gives a speech.
+Wir speisen im Hotel. | We dine at the hotel.
+Pit hat den Bus versäumt. | Pit missed the bus.
+Wir beschränken uns auf das Wichtigste. | We limit ourselves to the most important things.
+Gustav wartet vergeblich. | Gustav waits in vain.
+Leo spielt in Brasilien. | Leo plays in Brazil.
+Danke! – Bitteschön! | Thanks! – You're welcome!
+Bitteschön, hier ist der Kaffee. | Here you are, here's the coffee.
+Der Zug fährt von Gleis drei. | The train leaves from platform three.
+Nach zehn Jahren erkennt Gustav Helga wieder. | After ten years Gustav recognises Helga.
+Helga leitet eine Stiftung. | Helga runs a foundation.
+Kurzfristig ist kein Zimmer frei. | At short notice no room is free.
+Gustav pflanzt Mais. | Gustav plants corn.
+Pit liefert das Paket ab. | Pit delivers the parcel.
+Der Sänger singt in Neustadt. | The singer sings in Neustadt.
+Der Käse ist lange haltbar. | The cheese keeps for a long time.
+Pit hat eine Taschenlampe. | Pit has a torch.
+Gustav verpackt das Geschenk. | Gustav wraps the present.
+Theo kauft einen neuen Monitor. | Theo buys a new monitor.
+Die Fledermaus fliegt in der Nacht. | The bat flies at night.
+Im Keller wohnt eine Fledermaus. | A bat lives in the basement.
+Der Scan zeigt nichts. | The scan shows nothing.
+Pit kriegt nichts mit. | Pit doesn't notice anything.
+Nimm Rücksicht auf Oma! | Show consideration for Grandma!
+Anstelle von Pit kommt Leo. | Leo is coming instead of Pit.
+Pit gibt Gustav sein Ehrenwort. | Pit gives Gustav his word of honour.
+Pit sitzt im Sattel. | Pit sits in the saddle.
+Sara spielt die Hauptrolle. | Sara plays the leading role.
+Wer hat die Hauptrolle im Film? | Who has the leading role in the film?
+Die Eisenbahn fährt durch Neustadt. | The railway runs through Neustadt.
+Pit spielt im Schlamm. | Pit plays in the mud.
+Der Mechaniker repariert das Auto. | The mechanic repairs the car.
+Gustav ist Mechaniker. | Gustav is a mechanic.
+Der Wind wirbelt die Blätter auf. | The wind whirls up the leaves.
+Das Begräbnis ist am Freitag. | The funeral is on Friday.
+Viele Leute kommen zum Begräbnis. | Many people come to the funeral.
+Meinerseits ist alles klar. | Everything is clear on my part.
+Ich meinerseits habe keine Zeit. | I for my part have no time.
+Sara kommt gut in Neustadt zurecht. | Sara is coping well in Neustadt.
+Pit kommt mit dem Geld nicht zurecht. | Pit can't manage with the money.
+Der Unfall hat sich am Montag ereignet. | The accident happened on Monday.
+Gustav schläft unruhig. | Gustav sleeps restlessly.
+Die Kinder sind unruhig. | The children are restless.
+Helga wärmt die Suppe auf. | Helga warms up the soup.
+Der Film ist amüsant. | The film is amusing.
+Die Lage ist unklar. | The situation is unclear.
+Helga ist Ärztin und zugleich Mutter. | Helga is a doctor and a mother at the same time.
+Gustav zahlt die Hypothek ab. | Gustav pays off the mortgage.
+Wir warten in der Lobby. | We're waiting in the lobby.
+Pit reißt das Paket auf. | Pit tears open the parcel.
+Nele reißt die Tür auf. | Nele flings the door open.
+Gustav hat den Brief aufgerissen. | Gustav tore open the letter.
+Das Wasser bricht durch die Mauer von Gustav. | The water breaks through Gustav's wall.
+Leo will durch die Wand durchbrechen. | Leo wants to break through the wall.
+Ole gräbt einen alten Topf im Garten von Frieda aus. | Ole digs up an old pot in Frieda's garden.
+Die Kinder graben am Strand von Möwenhafen Steine aus. | The children dig up stones on the beach at Möwenhafen.
+Für Gustav ist Geduld die größte Tugend. | For Gustav patience is the greatest virtue.
+Helga hat viele Tugenden. | Helga has many virtues.
+Theo lädt sein Fahrrad in der Garage auf. | Theo charges his bike in the garage.
+Ole lädt die Säcke auf den Lastwagen auf. | Ole loads the sacks onto the lorry.
+Kann ich mein Handy bei dir aufladen, Sara? | Can I charge my phone at your place, Sara?
+Nele liest den zweiten Absatz laut vor. | Nele reads the second paragraph aloud.
+Gustav ist unfähig, Nein zu sagen. | Gustav is incapable of saying no.
+Der Lastwagen steht quer auf der Straße nach Neustadt. | The lorry is sideways on the road to Neustadt.
+Der Dialog zwischen Anna und Theo ist lustig. | The dialogue between Anna and Theo is funny.
+Leo atmet vor dem Spiel tief ein. | Leo breathes in deeply before the match.
+Der Dieb in Neustadt war unbewaffnet. | The thief in Neustadt was unarmed.
+Nach dem Schlaganfall kann Gustav nicht laufen. | After the stroke Gustav can't walk.
+Emil kauft ein Gewürz aus Indien. | Emil buys a spice from India.
+Der Gärtner von Helga schneidet die Bäume. | Helga's gardener cuts the trees.
+Im Frühling ist jede Blüte in Neustadt rosa. | In spring every blossom in Neustadt is pink.
+Der Hund von Gustav ist nicht bösartig. | Gustav's dog isn't vicious.
+Das Wetter in Neustadt ist geradezu perfekt. | The weather in Neustadt is just perfect.
+Frieda kauft ein Kilo Mehl. | Frieda buys a kilo of flour.
+Das neue Auto ist eine große Ausgabe für Gustav. | The new car is a big expense for Gustav.
+Theo kauft eine neue Festplatte für den Computer. | Theo buys a new hard drive for the computer.
+Ole war früher Matrose in Möwenhafen. | Ole used to be a sailor in Möwenhafen.
+Helga legt ein frisches Laken auf das Bett. | Helga puts a fresh sheet on the bed.
+Ole fährt einen Lastwagen. | Ole drives a lorry.
+Sofern Gustav Zeit hat, hilft er. | Provided Gustav has time, he helps.
+Pit schluckt eine Kapsel gegen den Husten. | Pit swallows a capsule for his cough.
+Gustav tritt die Kupplung und fährt los. | Gustav presses the clutch and drives off.
+Die Kupplung von dem Auto von Theo ist neu. | The clutch of Theo's car is new.
+Hört alle her, ich habe eine Nachricht! | Listen, everyone, I have news!
+Theo hat eine starke Bindung an Neustadt. | Theo has a strong bond with Neustadt.
+Ole taucht zum Wrack im Hafen. | Ole dives down to the wreck in the harbour.
+Das Wrack vor Möwenhafen ist hundert Jahre alt. | The wreck off Möwenhafen is a hundred years old.
+Nach dem Unfall ist das Fahrrad von Pit ein Wrack. | After the accident Pit's bike is a wreck.
+Frieda war viele Jahre Hausfrau. | Frieda was a housewife for many years.
+Das Fest dauert voraussichtlich bis Mitternacht. | The party is expected to last until midnight.
+Helga beschränkt den Zucker auf einen Löffel. | Helga limits the sugar to one spoon.
+Der Zug nach Neustadt steht auf Gleis zwei. | The train to Neustadt is on platform two.
+Das ganze Dorf ist in Quarantäne. | The whole village is in quarantine.
+Die Stiftung von Gustav baut eine Schule. | Gustav's foundation builds a school.
+Die Zeit für die Prüfung ist begrenzt. | The time for the exam is limited.
+Nele badet in einer kleinen Wanne. | Nele bathes in a small tub.
+Für ihre Recherche fährt Sara nach Neustadt. | For her research Sara goes to Neustadt.
+Der Schlüssel liegt im obersten Fach. | The key is in the top compartment.
+Der Monitor von Helga ist kaputt. | Helga's monitor is broken.
+Der Scan vom Knie von Leo ist gut. | The scan of Leo's knee is good.
+Hat Gustav mitgekriegt, dass Helga weg ist? | Did Gustav notice that Helga is gone?
+Pit bricht sein Ehrenwort. | Pit breaks his word of honour.
+Leo legt den Sattel auf das Pferd. | Leo puts the saddle on the horse.
+Der Film mit Sara ist ein Klassiker. | The film with Sara is a classic.
+Dieses Lied ist ein Klassiker in Neustadt. | This song is a classic in Neustadt.
+Emil kocht einen Klassiker aus Italien. | Emil cooks a classic from Italy.
+Der Mechaniker von Neustadt hat keine Zeit. | The Neustadt mechanic has no time.
+Die Fläche des Parks ist sehr groß. | The area of the park is very big.
+Sara wartet in der Lobby vom Hotel. | Sara waits in the hotel lobby.
+Der Angeklagte sagt kein Wort. | The defendant doesn't say a word.
+Der Anwalt spricht mit dem Angeklagten. | The lawyer speaks with the defendant.
+Der Richter glaubt dem Angeklagten nicht. | The judge doesn't believe the defendant.
+Die Brücke nach Neustadt ist sehr schmal. | The bridge to Neustadt is very narrow.
+Helga lädt am Bahnhof von Neustadt ihr Auto auf. | Helga charges her car at Neustadt station.
+Der Regen ist für Gustav lästig. | The rain is a nuisance for Gustav.
+Die Fragen von Pit sind sehr lästig. | Pit's questions are very annoying.
+Im Meer vor Möwenhafen leben viele Lebewesen. | Many living creatures live in the sea off Möwenhafen.
+Nele malt ein kleines Lebewesen. | Nele draws a little creature.
 `;
