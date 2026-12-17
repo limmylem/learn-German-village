@@ -1080,6 +1080,10 @@ Töten ist nicht richtig.|Killing is not right.
 Verdammt, wo ist das Ding?|Damn, where's that thing?
 Beim Essen verschwindet alles schnell.|At mealtimes everything disappears quickly.
 Der erste Tag beim Arbeiten.|The first day at work.
+Ich komme erst morgen.|I'm only coming tomorrow.
+Das Kind ist erst zwei.|The child is only two.
+Erst Kaffee, dann Schule!|Coffee first, then school!
+Wir essen erst jetzt.|We're only eating now.
 #2
 Ich trinke gern Kaffee.|I like drinking coffee.
 Gern! Wann?|Gladly! When?
@@ -1089,7 +1093,7 @@ Was willst du trinken?|What do you want to drink?
 Ich trinke nur Wasser.|I only drink water.
 Das Haus ist sehr hoch.|The house is very tall.
 Hände hoch!|Hands up!
-Das Spiel beginnt um acht.|The game starts at eight.
+Das Spiel beginnt um sechs.|The game starts at six.
 Wir haben das Spiel gewonnen!|We won the match!
 Sie ist sehr nett.|She's very nice.
 Das ist nett von dir.|That's nice of you.
@@ -1274,7 +1278,7 @@ Ist das dein Ernst?|Are you serious?
 Das ist eine ernste Sache.|That's a serious matter.
 Wir heiraten bald.|We're getting married soon.
 Willst du mich heiraten?|Will you marry me?
-Ich erwarte dich um acht.|I'm expecting you at eight.
+Ich erwarte dich um sechs.|I'm expecting you at six.
 Was erwartest du von mir?|What do you expect from me?
 Ich hasse dich!|I hate you!
 Ich hasse Lügen.|I hate lies.
@@ -1344,7 +1348,7 @@ Er antwortet nicht.|He's not answering.
 Ich sehe es in deinem Gesicht.|I see it in your face.
 Sie hat ein schönes Gesicht.|She has a beautiful face.
 Schließ die Tür!|Close the door!
-Der Laden schließt um acht.|The shop closes at eight.
+Der Laden schließt um sechs.|The shop closes at six.
 Manchmal bin ich gern allein.|Sometimes I like being alone.
 Manchmal gehe ich allein in die Stadt.|Sometimes I go into town alone.
 Darf ich dein Telefon benutzen?|May I use your phone?
@@ -1382,7 +1386,7 @@ Wann fängt der Film an?|When does the film start?
 Fang endlich an!|Start already!
 So etwas Dummes!|Something so stupid!
 Solche Leute mag ich nicht.|I don't like people like that.
-Die Schule beginnt um acht.|School starts at eight.
+Die Schule beginnt um zehn.|School starts at ten.
 Es beginnt gleich.|It's starting soon.
 Entschuldigung, wo ist das Café?|Excuse me, where is the café?
 Entschuldigung, das war mein Fehler.|Sorry, that was my mistake.
@@ -1546,7 +1550,7 @@ Ich bin völlig fertig.|I'm completely exhausted.
 Wir treffen uns im Café.|We'll meet at the café.
 Du fehlst mir.|I miss you.
 Was fehlt dir?|What's wrong with you?
-Es ist halb acht.|It's half past seven.
+Es ist halb sechs.|It's half past five.
 Du Idiot!|You idiot!
 Ich habe überall gesucht.|I looked everywhere.
 Gehört das dir?|Does this belong to you?
@@ -1755,7 +1759,7 @@ Was machst du eigentlich hier?|What are you actually doing here?
 Eigentlich hast du recht.|Actually, you're right.
 Wie heißt du eigentlich?|What's your name, actually?
 Er hat seine Frau verlassen.|He left his wife.
-Wir verlassen das Haus um acht.|We leave the house at eight.
+Wir verlassen das Haus um sechs.|We leave the house at six.
 Er ist ein netter Typ.|He's a nice guy.
 Habe ich etwas Falsches gesagt?|Did I say something wrong?
 Nicht so schlimm.|Not so bad.
@@ -2109,6 +2113,19 @@ Wer greift an?|Who's attacking?
 Anna hört um fünf Uhr mit der Arbeit auf. | Anna stops work at five o'clock.
 Theo sieht sich das Haus an. | Theo looks at the house.
 Sieh mal, was Anna macht! Sieh es dir an! | Look what Anna is doing! Look at it!
+Das Buch ist oben im Zimmer.|The book is upstairs in the room.
+Oben ist mein Zimmer.|My room is upstairs.
+Der Hund ist unten.|The dog is downstairs.
+Unten wartet ein Mann.|A man is waiting downstairs.
+Wir gehen nach unten.|We're going downstairs.
+Mein Vater ist unten.|My father is downstairs.
+Alle sind hier, außer Mia.|Everyone is here except Mia.
+Außer dir habe ich keinen Freund hier.|Apart from you I have no friend here.
+Alle essen, außer mir.|Everyone is eating except me.
+Halt die Klappe!|Shut up!
+Die Klappe ist zu.|The flap is shut.
+Mach die Klappe zu!|Close the flap!
+Mach die Klappe auf!|Open the flap!
 #3
 Das ist zwar schwer, aber gut.|It's hard, it's true, but good.
 Er ist zwar jung, aber sehr stark.|He's young, it's true, but very strong.
@@ -2593,7 +2610,7 @@ Derjenige, der das gemacht hat, muss zahlen.|Whoever did that has to pay.
 Ich habe dich gewarnt!|I warned you!
 Ich warne dich!|I'm warning you!
 Bleib gesund!|Stay healthy!
-Obst ist gesund.|Fruit is healthy.
+Fisch ist gesund.|Fish is healthy.
 Vermutlich kommt er später.|He's probably coming later.
 Wir starten morgen früh.|We start tomorrow morning.
 Komm näher!|Come closer!
@@ -3184,7 +3201,7 @@ Mein Computer ist zu langsam.|My computer is too slow.
 Ich arbeite den ganzen Tag am Computer.|I work at the computer all day.
 Er will die Welt entdecken.|He wants to discover the world.
 Kann ich dein Handy verwenden?|Can I use your phone?
-Wir verwenden nur gutes Obst.|We only use good fruit.
+Wir verwenden nur guten Fisch.|We only use good fish.
 Ich nehme ein heißes Bad.|I'm taking a hot bath.
 Ich kann nicht kommen, ich bin nämlich krank.|I can't come, you see I'm ill.
 Er ist nämlich mein Bruder.|He's my brother, you see.
@@ -3361,6 +3378,28 @@ Kannst du das für mich aufnehmen? | Can you record that for me?
 Gehen wir heute Abend aus? | Shall we go out tonight?
 Frieda traut dem neuen Hund nicht. | Frieda does not trust the new dog.
 Traust du dich? | Do you dare?
+Er haut auf den Tisch.|He bangs on the table.
+Hau nicht so fest!|Don't hit so hard!
+Er haut mit der Hand auf das Auto.|He bangs on the car with his hand.
+Er hat mich gehauen!|He hit me!
+Warum haust du deinen Bruder?|Why are you hitting your brother?
+Was ist deine Meinung?|What's your opinion?
+Das ist meine Meinung.|That's my opinion.
+Ich habe eine andere Meinung.|I have a different opinion.
+Welche Marke ist das Auto?|What make is the car?
+Das ist eine gute Marke.|That's a good brand.
+Ich kaufe immer diese Marke.|I always buy this brand.
+Die Marke ist nicht gut.|The brand isn't good.
+Ich brauche eine Marke für den Brief.|I need a stamp for the letter.
+Der Hund sitzt hinten im Auto.|The dog is sitting in the back of the car.
+Hinten ist noch Platz.|There's still room at the back.
+Kinder wachsen schnell.|Children grow fast.
+Du bist aber gewachsen!|My, you've grown!
+Meine Nase ist rot.|My nose is red.
+Er hat eine große Nase.|He has a big nose.
+Der Hund hat eine gute Nase.|The dog has a good nose.
+Meine Nase läuft.|My nose is running.
+Er hat eine kleine Nase.|He has a small nose.
 #4
 Es klopft an der Tür.|Someone is knocking at the door.
 Bitte klopfen Sie, bevor Sie reinkommen.|Please knock before you come in.
@@ -3420,6 +3459,7 @@ Wir fliegen nach Amerika.|We're flying to America.
 Plötzlich ist er aufgetaucht.|Suddenly he turned up.
 Er taucht immer zu spät auf.|He always shows up late.
 Was wollen wir heute unternehmen?|What shall we do today?
+Was unternehmen wir jetzt?|What shall we do now?
 Jemand hat mein Handy geklaut.|Someone nicked my phone.
 Er klaut Geld.|He steals money.
 Das ist geheim.|That's secret.
@@ -4154,6 +4194,8 @@ Er ist nicht hässlich.|He's not ugly.
 Man darf ihn nicht verurteilen.|You mustn't judge him.
 Die Jugendherberge ist voll.|The youth hostel is full.
 Das Radio ist zu laut.|The radio is too loud.
+Das Radio ist alt.|The radio is old.
+Er macht das Radio aus.|He turns off the radio.
 Ich übersetze den Brief.|I'm translating the letter.
 Riskier nicht dein Leben!|Don't risk your life!
 Ein Jahrhundert ist lang.|A century is long.
@@ -4761,7 +4803,7 @@ Ich werde ihn nicht los. | I can't get rid of him.
 Wir müssen das Auto loswerden. | We have to get rid of the car.
 Wie werde ich das los? | How do I get rid of that?
 Ich will ihn loswerden. | I want to get rid of him.
-Er ist von der Leiter gestürzt. | He fell off the ladder.
+Er ist vom Dach gestürzt. | He fell off the roof.
 Sie stürzt aus dem Zimmer. | She rushes out of the room.
 Seitdem habe ich ihn nicht gesehen. | I haven't seen him since then.
 Wo ist meine Angel? | Where is my fishing rod?
@@ -4879,7 +4921,7 @@ Gustav kocht heute französisch. | Gustav is cooking French food today.
 Der Zeitpunkt für die Reise ist perfekt. | The timing for the trip is perfect.
 Der Arm von Pit heilt langsam. | Pit's arm is healing slowly.
 Die Aussprache von Sara ist sehr gut. | Sara's pronunciation is very good.
-Der Großvater von Emil war Bauer. | Emil's grandfather was a farmer.
+Der Großvater von Emil war Arzt. | Emil's grandfather was a doctor.
 Der Hund läuft in den Garten hinaus. | The dog runs out into the garden.
 Das ist doch Wahnsinn, Leo! | That's madness, Leo!
 Der Wahnsinn hat kein Ende. | The madness has no end.
@@ -5015,6 +5057,40 @@ Leider müssen wir das Fest streichen. | Unfortunately we have to cancel the par
 Wer steuert heute das Boot, Ole? | Who's steering the boat today, Ole?
 Ich habe als Vater versagt. | I have failed as a father.
 Der Garten von Gustav ist zehn Meter lang. | Gustav's garden is ten metres long.
+Ich lese die Zeitung.|I'm reading the newspaper.
+In der Zeitung steht nichts Neues.|There's nothing new in the paper.
+Sie will eine Firma gründen.|She wants to start a company.
+Wir gründen eine Gruppe.|We're founding a group.
+Was wollen wir heute unternehmen?|What shall we do today?
+Wir unternehmen etwas zusammen.|We're doing something together.
+Hau ab!|Get lost!
+Er ist einfach abgehauen.|He simply ran off.
+Der Hund ist wieder abgehauen.|The dog has run off again.
+Sie fliehen aus der Stadt.|They're fleeing the city.
+Er ist vor der Polizei geflohen.|He fled from the police.
+Die Frage richtet sich an dich.|The question is directed at you.
+Ich richte das Zimmer für dich.|I'm getting the room ready for you.
+Sie reitet gern.|She likes riding.
+Kannst du reiten?|Can you ride?
+Wir reiten auf dem Pferd.|We're riding on the horse.
+Wir sehen heute Abend fern.|We're watching TV tonight.
+Er sieht zu viel fern.|He watches too much TV.
+Kannst du Geld wechseln?|Can you change money?
+Wir wechseln das Thema.|We're changing the subject.
+Das ist ein Verbrechen!|That's a crime!
+Er hat ein Verbrechen gesehen.|He saw a crime.
+Darf ich dir einen Kaffee anbieten?|May I offer you a coffee?
+Sie bietet mir Hilfe an.|She offers me help.
+Ich esse gern Obst.|I like eating fruit.
+Obst ist gesund.|Fruit is healthy.
+Er ist sehr berühmt.|He's very famous.
+Sie will berühmt werden.|She wants to become famous.
+Ich habe dich vorhin gesehen.|I saw you earlier.
+Vorhin war er noch hier.|He was still here a moment ago.
+Wir streichen das Zimmer.|We're painting the room.
+Er streicht die Tür rot.|He's painting the door red.
+Ich höre Radio.|I'm listening to the radio.
+Das Radio ist zu laut.|The radio is too loud.
 #5
 Du darfst dich nicht mit anderen vergleichen.|You mustn't compare yourself with others.
 Welche Sehenswürdigkeit willst du sehen?|Which sight do you want to see?
@@ -7063,7 +7139,7 @@ Nach der Scheidung zieht Ole nach Möwenhafen. | After the divorce Ole moves to 
 Die Scheidung von Nele und Ole dauert lange. | Nele and Ole's divorce takes a long time.
 Im Winter heizt Gustav das ganze Haus. | In winter Gustav heats the whole house.
 Pit erschreckt seine Schwester. | Pit frightens his sister.
-Alma saugt ihr Zimmer staub. | Alma vacuums her room.
+Alma macht ihr Zimmer sauber. | Alma cleans her room.
 Pit muss aufs Klo. | Pit needs the loo.
 Ein Funke hat die Explosion ausgelöst. | A spark triggered the explosion.
 Theo wäscht nach dem Essen ab. | Theo washes up after the meal.
@@ -7093,6 +7169,27 @@ Der Film über Möwenhafen ist sehr dramatisch. | The film about Möwenhafen is 
 Der kleine Affe springt auf das Dach. | The little monkey jumps onto the roof.
 Der alte Löwe von Möwenhafen ist sehr ruhig. | The old lion of Möwenhafen is very calm.
 Der Pullover von Oma ist sehr weich. | Grandma's jumper is very soft.
+Ich sende dir eine Nachricht.|I'm sending you a message.
+Er sendet mir ein Foto.|He's sending me a photo.
+Bitte sende mir den Brief.|Please send me the letter.
+Gutes Essen stärkt den Körper.|Good food strengthens the body.
+Das stärkt mein Herz.|That strengthens my heart.
+Welche Größe hast du?|What size are you?
+Die Größe passt.|The size fits.
+Ich trinke keinen Alkohol.|I don't drink alcohol.
+Alkohol ist nicht gut für dich.|Alcohol isn't good for you.
+Ich gehe unter die Dusche.|I'm going to take a shower.
+Die Dusche ist kalt.|The shower is cold.
+Er macht einen guten Eindruck.|He makes a good impression.
+Mein erster Eindruck war gut.|My first impression was good.
+Das Essen lockt den Hund.|The food lures the dog.
+Du kannst mich nicht locken.|You can't tempt me.
+Sie lockt die Katze mit Milch.|She lures the cat with milk.
+Das Wetter lockt uns nach draußen.|The weather tempts us outside.
+Das ist grausam!|That's cruel!
+Er war grausam zu dem Hund.|He was cruel to the dog.
+Ich bin begeistert!|I'm thrilled!
+Sie ist von dem Buch begeistert.|She's thrilled with the book.
 #6
 Das Medikament muss man vor dem Essen einnehmen.|You have to take the medicine before eating.
 Wir haben heute viel Geld eingenommen.|We took in a lot of money today.
@@ -9700,6 +9797,45 @@ Die lokale Polizei sucht den Dieb. | The local police are looking for the thief.
 Alma lernt ohne Zwang, nur aus Freude. | Alma learns without pressure, just for joy.
 Zum Frühstück gibt es Brot und Marmelade bei Gustav. | For breakfast at Gustav's there is bread and jam.
 Die neue Partei hat viele junge Mitglieder. | The new party has many young members.
+Ich vertrete heute meinen Chef.|I'm standing in for my boss today.
+Er vertritt die Firma.|He represents the company.
+Ich messe das Zimmer.|I'm measuring the room.
+Der Arzt misst das Fieber.|The doctor takes my temperature.
+Wir gehen durchs Haus.|We walk through the house.
+Er läuft durchs Zimmer.|He runs through the room.
+Die Strecke ist lang.|The distance is long.
+Wir fahren die ganze Strecke mit dem Auto.|We drive the whole way by car.
+Hier ist viel Staub.|There's a lot of dust here.
+Auf dem Buch liegt Staub.|There's dust on the book.
+Jemand ist bei uns eingebrochen.|Someone broke into our place.
+Diebe brechen in das Haus ein.|Thieves break into the house.
+Er wollte in die Firma einbrechen.|He wanted to break into the company.
+In der Nacht brechen sie ein.|They break in at night.
+Das ist eine große Summe.|That's a large sum.
+Die Summe ist zu hoch.|The sum is too high.
+Wie hoch ist die Summe?|How high is the sum?
+Er zahlt die ganze Summe.|He pays the whole sum.
+Die Summe stimmt nicht.|The total isn't right.
+Das Haus ist mein Erbe.|The house is my inheritance.
+Er hat ein großes Erbe.|He has a large inheritance.
+Außen ist das Haus weiß.|On the outside the house is white.
+Von außen sieht es gut aus.|From the outside it looks good.
+Die Tür geht nach außen auf.|The door opens outwards.
+Außen ist es kalt, innen warm.|Outside it's cold, inside warm.
+Das Auto ist außen rot.|The car is red on the outside.
+Meine Schicht beginnt um sechs.|My shift starts at six.
+Er arbeitet heute in der späten Schicht.|He's working the late shift today.
+Der Hund kratzt an der Tür.|The dog is scratching at the door.
+Mein Hals kratzt.|My throat is scratchy.
+Ich habe keine Klage.|I have no complaint.
+Seine Klage war laut.|His complaint was loud.
+Sie hat eine Klage gegen die Firma.|She has a lawsuit against the company.
+Drück den Knopf!|Press the button!
+Ein Knopf fehlt an meinem Hemd.|A button is missing from my shirt.
+Er hat jahrelang hier gewohnt.|He lived here for years.
+Wir haben jahrelang gewartet.|We waited for years.
+Ich klebe das Bild an die Wand.|I'm sticking the picture on the wall.
+Das klebt!|That's sticky!
 #7
 Das Medikament hat eine starke Wirkung.|The medicine has a strong effect.
 Die Wirkung kommt nach einer Stunde.|The effect comes after an hour.
@@ -12305,7 +12441,7 @@ Der Sensor an der Tür reagiert sofort. | The sensor on the door reacts immediat
 Die Akten von Helga sind vertraulich. | Helga's files are confidential.
 Theo bringt das Fahrrad in die Werkstatt. | Theo takes the bike to the workshop.
 Das kleine Boot ist im Sturm untergegangen. | The little boat sank in the storm.
-Alma presst eine Zitrone für den Tee. | Alma squeezes a lemon for the tea.
+Alma schneidet eine Zitrone für den Tee. | Alma cuts a lemon for the tea.
 Ein Saft aus Zitronen ist gesund. | A juice made from lemons is healthy.
 Nimm eine Zitrone gegen den Husten. | Take a lemon for the cough.
 In der Tasche von Pit ist ein schwerer Gegenstand. | There's a heavy object in Pit's bag.
@@ -12357,6 +12493,40 @@ Ich muss mich vor niemandem rechtfertigen. | I don't have to justify myself to a
 Das Bild von Ole stellt den Hafen von Möwenhafen dar. | Ole's picture shows the harbour of Möwenhafen.
 Was stellt die Figur im Park dar, Nele? | What does the figure in the park represent, Nele?
 Der Turm stellt für Turmlingen ein Problem dar. | The tower is a problem for Turmlingen.
+Wir nehmen die Fähre.|We're taking the ferry.
+Die Fähre fährt um zehn.|The ferry leaves at ten.
+Auf der Fähre ist es kalt.|It's cold on the ferry.
+Mein Großvater raucht Pfeife.|My grandfather smokes a pipe.
+Er hat eine alte Pfeife.|He has an old pipe.
+Hörst du die Pfeife?|Can you hear the whistle?
+Die Pfeife ist laut.|The whistle is loud.
+Der Hase läuft schnell.|The hare runs fast.
+Im Garten sitzt ein Hase.|There's a rabbit sitting in the garden.
+Der Hase hat lange Ohren.|The rabbit has long ears.
+Mein Kind hat einen kleinen Hasen.|My child has a little rabbit.
+Ich nehme am Kurs teil.|I'm taking part in the course.
+Willst du teilnehmen?|Do you want to take part?
+Viele Leute nehmen teil.|Many people are taking part.
+Das Produkt ist neu.|The product is new.
+Wir verkaufen ein gutes Produkt.|We sell a good product.
+Der Arzt gibt mir eine Spritze.|The doctor gives me an injection.
+Ich habe Angst vor der Spritze.|I'm afraid of the injection.
+Die Spritze tut nicht weh.|The injection doesn't hurt.
+Der Hund leckt meine Hand.|The dog licks my hand.
+Die Katze leckt die Milch.|The cat licks the milk.
+Das Kind leckt am Eis.|The child licks the ice cream.
+Das Dach leckt.|The roof is leaking.
+Er leckt sich die Finger.|He licks his fingers.
+Kannst du den Text kürzen?|Can you shorten the text?
+Sie kürzt die Hose.|She's shortening the trousers.
+Das Gen ist wichtig.|The gene is important.
+Wir suchen das Gen.|We're looking for the gene.
+Das Brett ist aus Holz.|The board is made of wood.
+Wir spielen auf dem Brett.|We're playing on the board.
+Die Firma bildet junge Leute aus.|The company trains young people.
+Er bildet Ärzte aus.|He trains doctors.
+Alle klatschen.|Everyone claps.
+Die Kinder klatschen in die Hände.|The children clap their hands.
 #8
 Ich gönne dir den Erfolg.|I'm glad you've had the success.
 Er war nur ein flüchtiger Bekannter.|He was just a passing acquaintance.
@@ -14071,7 +14241,7 @@ Der Arzt stellt ein Rezept aus. | The doctor writes a prescription.
 Helga sucht ihre Handtasche. | Helga looks for her handbag.
 In der Handtasche ist der Schlüssel. | The key is in the handbag.
 Der Vorsitzende hält eine Rede. | The chairman gives a speech.
-Gustav ist der Vorsitzende des Vereins. | Gustav is the chairman of the club.
+Gustav ist der Vorsitzende der Gruppe. | Gustav is the chairman of the group.
 Der Sekretär schreibt den Brief. | The secretary writes the letter.
 Der Sekretär bringt die Akten. | The secretary brings the files.
 Das Zimmer ist ab morgen verfügbar. | The room is available from tomorrow.
@@ -14516,7 +14686,7 @@ Die Bauern ernähren die Stadt. | The farmers feed the town.
 Die Reportage über Turmlingen war gut. | The documentary about Turmlingen was good.
 Sara schreibt eine Reportage. | Sara is writing a report.
 Fortsetzung folgt! | To be continued!
-Wir brauchen möglichst viele Helfer. | We need as many helpers as possible.
+Wir brauchen möglichst viele Leute. | We need as many people as possible.
 Das Messer taugt nichts. | The knife is no good.
 Taugt der Plan etwas? | Is the plan any good?
 Im Sommer ist hier Saison. | Summer is the season here.
@@ -15046,6 +15216,28 @@ Der Dieb ist in Bücherberg davongekommen. | The thief got away in Bücherberg.
 Damit kommt Leo nicht davon! | Leo won't get away with that!
 Gustav ist bei dem Unfall mit dem Schrecken davongekommen. | Gustav escaped the accident with just a fright.
 Glaubst du, Pit kommt davon? | Do you think Pit will get away with it?
+Ich sauge das Zimmer.|I'm vacuuming the room.
+Das Baby saugt an der Flasche.|The baby is sucking on the bottle.
+Da ist eine Spinne an der Wand!|There's a spider on the wall!
+Die Spinne ist klein.|The spider is small.
+Eine Spinne sitzt im Bad.|There's a spider in the bathroom.
+Ich habe Angst vor der Spinne.|I'm afraid of the spider.
+Die Statue ist alt.|The statue is old.
+In der Stadt steht eine Statue.|There's a statue in the town.
+Die Statue ist aus Stein.|The statue is made of stone.
+Wir sehen uns die Statue an.|We're looking at the statue.
+Ich hänge ein Foto an die Nachricht an.|I'm attaching a photo to the message.
+Er hängt den Wagen an das Auto an.|He hitches the trailer to the car.
+Kannst du das Bild anhängen?|Can you attach the picture?
+Gib mir bitte die Schere!|Please give me the scissors!
+Die Schere ist scharf.|The scissors are sharp.
+Wo ist die Schere?|Where are the scissors?
+Ich schneide das Papier mit der Schere.|I cut the paper with the scissors.
+Das ist ja irre!|That's crazy!
+Der Film war irre gut.|The film was insanely good.
+Du bist irre!|You're crazy!
+Der Arzt berät mich.|The doctor advises me.
+Wir beraten uns morgen.|We'll talk it over tomorrow.
 #9
 Das ist überaus freundlich von Ihnen.|That's extremely kind of you.
 Der Film war überaus spannend.|The film was extremely exciting.
@@ -18300,4 +18492,28 @@ Der Regen ist für Gustav lästig. | The rain is a nuisance for Gustav.
 Die Fragen von Pit sind sehr lästig. | Pit's questions are very annoying.
 Im Meer vor Möwenhafen leben viele Lebewesen. | Many living creatures live in the sea off Möwenhafen.
 Nele malt ein kleines Lebewesen. | Nele draws a little creature.
+Ich ordne meine Bücher.|I'm sorting my books.
+Sie ordnet die Papiere.|She's putting the papers in order.
+Wir müssen unsere Gedanken ordnen.|We need to order our thoughts.
+Wir vermieten unsere Wohnung.|We're renting out our flat.
+Er vermietet ein Zimmer.|He rents out a room.
+Das Haus ist schon vermietet.|The house is already rented out.
+Ich schaue dir zu.|I'm watching you.
+Darf ich zuschauen?|May I watch?
+Die Kinder schauen beim Spiel zu.|The children watch the game.
+Wir haben nur zugeschaut.|We only watched.
+Er führt die Gruppe an.|He leads the group.
+Sie führt das Team an.|She leads the team.
+Wer führt uns an?|Who's leading us?
+Du hast mich angeführt!|You fooled me!
+Ich kopiere den Text.|I'm copying the text.
+Kannst du das kopieren?|Can you copy that?
+Er hat meine Idee kopiert.|He copied my idea.
+Bitte kopiere die Seite.|Please copy the page.
+Dahinten ist der Bahnhof.|The station is over there.
+Siehst du das Haus dahinten?|Do you see the house back there?
+Dahinten steht mein Auto.|My car is over there.
+Er wohnt dahinten.|He lives back there.
+Tritt auf die Bremse!|Hit the brakes!
+Die Bremse ist kaputt.|The brake is broken.
 `;

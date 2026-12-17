@@ -137,6 +137,19 @@ input:focus-visible{outline:3px solid var(--der);outline-offset:1px}
 .lvl td{border-bottom:2px solid #e3dcc6;padding:5px 4px;vertical-align:top}
 .ticks{display:inline-flex;vertical-align:middle;gap:2px;font-size:12px;font-style:normal}.ticks i{font-style:normal;color:#9a917a}.ticks i.on{color:#16924a;font-weight:700}
 .fnote{margin:6px 0 0;padding:6px 10px;background:#fff6c9;color:#1d1b22;border:2px solid #000;font-size:16px}
+.ftab{margin:10px 0 0;padding:8px 10px;background:#fffaf0;color:#1d1b22;border:2px solid #000}
+.ftab .gh{margin:0 0 6px;font-size:17px}
+.ft{border-collapse:collapse;width:100%;font-size:15px}
+.ft td,.ft th{padding:3px 6px;border-bottom:1px solid #e3d6ad;text-align:left;vertical-align:top}
+.ft th{font-size:12px;color:#6b5a2e;font-weight:400}
+.ft td b{color:#163f86}
+.ft .en{color:#555;font-size:13px}
+.ftx{margin-top:6px}
+.ftx td:first-child{font-size:12px;color:#6b5a2e;white-space:nowrap}
+.ftn{margin:6px 0 0;font-size:13px;color:#4a3d16}
+.fm{display:flex;gap:8px;align-items:flex-start;padding:4px 0;border-bottom:1px solid #e3d6ad}
+.fm:last-child{border-bottom:0}
+.fm p{margin:0}
 .fx{margin:8px 0;padding:8px 10px;background:#fff;border:2px solid #000;color:#1d1b22}
 .fx .fn{font-size:13px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.5px}
 .fx .fs{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:4px 0}
@@ -606,7 +619,7 @@ const mRank=s=>{if(!s)return -1;const [l,sec,c]=String(s).split('.');return (+c?
 function flush(){
   if(!dbReady||!COL)return;
   for(const c of [...dirtyC]){if(inflight.has(c))continue;dirtyC.delete(c);inflight.add(c);COL.doc('w'+c).set({d:ser(c)}).catch(()=>dirtyC.add(c)).finally(()=>inflight.delete(c))}
-  if(metaDirty&&!inflight.has('m')){metaDirty=false;inflight.add('m');COL.doc('meta').set({u:S.u,cur:S.cur,stamps:S.stamps,st:S.st,slow:S.slow,ct:S.ct,gm:S.gm,gmc:S.gmc||{},GT:S.GT||{},gg:S.gg||{},sc:S.sc||{},gr:S.gr||{},sp:S.sp||{},ls:S.ls,wr:S.wr,pace:S.pace,pt:S.pt,mp:S.mp,lsr:S.lsr,gd:S.gd,rpd:S.rpd,seen:S.seen,warm:S.warm,cal:S.cal,day:S.day,miss:Object.fromEntries(Object.entries(S.miss).sort((a,b)=>b[1]-a[1]).slice(0,300))}).catch(()=>{metaDirty=true}).finally(()=>inflight.delete('m'))}
+  if(metaDirty&&!inflight.has('m')){metaDirty=false;inflight.add('m');COL.doc('meta').set({u:S.u,cur:S.cur,stamps:S.stamps,st:S.st,slow:S.slow,ct:S.ct,gm:S.gm,gmc:S.gmc||{},GT:S.GT||{},gg:S.gg||{},sc:S.sc||{},gr:S.gr||{},sp:S.sp||{},ls:S.ls,wr:S.wr,pace:S.pace,pt:S.pt,mp:S.mp,lsr:S.lsr,gd:S.gd,rpd:S.rpd,seen:S.seen,warm:S.warm,cal:S.cal,day:S.day,ft:S.ft||{},fs:S.fs||{},miss:Object.fromEntries(Object.entries(S.miss).sort((a,b)=>b[1]-a[1]).slice(0,300))}).catch(()=>{metaDirty=true}).finally(()=>inflight.delete('m'))}
 }
 setInterval(flush,3000);
 async function initDB(){
@@ -619,7 +632,7 @@ async function initDB(){
     const remote={};
     for(const d of snap.docs){const x=d.data()||{};
       if(/^w\d$/.test(d.id)&&typeof x.d==='string'){for(const ln of x.d.split('\n')){const [k,b,du,tt,mm]=ln.split('\t');if(k){remote[k]=[+b||0,+du||0];if(mm&&mRank(mm)>mRank((S.M||{})[k])){S.M=S.M||{};S.M[k]=mm}if(+tt>((S.T||{})[k]||0)){S.T=S.T||{};S.T[k]=Math.min(5,+tt)}}}}
-      else if(d.id==='meta'){if(+x.u>S.u){S.u=+x.u}if(x.stamps&&typeof x.stamps==='object')for(const [k,v] of Object.entries(x.stamps))S.stamps[k]=S.stamps[k]||v;if(x.st&&+x.st.n>S.st.n&&+x.st.last>=S.st.last-1)S.st=x.st;if(+x.gd>(S.gd||0))S.gd=+x.gd;if(+x.rpd>(S.rpd||0))S.rpd=+x.rpd;for(const f of ['ct','gm','gr','sp','cal','warm','ls','wr','pt','mp','lsr','seen','sc'])if(x[f]&&typeof x[f]==='object'){S[f]=S[f]||{};for(const [k,v] of Object.entries(x[f]))S[f][k]=S[f][k]||v}if(x.miss&&typeof x.miss==='object')for(const [k,v] of Object.entries(x.miss))S.miss[k]=Math.max(S.miss[k]||0,+v||0);if([10,20,40].includes(+x.pace))S.pace=+x.pace;if(x.day&&x.day.d===S.day.d){S.day.n=Math.max(S.day.n,+x.day.n||0);S.day.r=Math.max(S.day.r,+x.day.r||0)}}
+      else if(d.id==='meta'){if(+x.u>S.u){S.u=+x.u}if(x.stamps&&typeof x.stamps==='object')for(const [k,v] of Object.entries(x.stamps))S.stamps[k]=S.stamps[k]||v;if(x.st&&+x.st.n>S.st.n&&+x.st.last>=S.st.last-1)S.st=x.st;if(+x.gd>(S.gd||0))S.gd=+x.gd;if(+x.rpd>(S.rpd||0))S.rpd=+x.rpd;for(const f of ['ct','gm','gr','sp','cal','warm','ls','wr','pt','mp','lsr','seen','sc','ft','fs'])if(x[f]&&typeof x[f]==='object'){S[f]=S[f]||{};for(const [k,v] of Object.entries(x[f]))S[f][k]=S[f][k]||v}if(x.miss&&typeof x.miss==='object')for(const [k,v] of Object.entries(x.miss))S.miss[k]=Math.max(S.miss[k]||0,+v||0);if([10,20,40].includes(+x.pace))S.pace=+x.pace;if(x.day&&x.day.d===S.day.d){S.day.n=Math.max(S.day.n,+x.day.n||0);S.day.r=Math.max(S.day.r,+x.day.r||0)}}
     }
     for(const [k,v] of Object.entries(remote)){const l=S.L[k];if(!l||l[0]<v[0])S.L[k]=v}
     for(const k of Object.keys(S.L)){const r=remote[k];if(!r||r[0]<S.L[k][0])dirtyC.add(hash(k))}
@@ -671,11 +684,15 @@ const focusH=()=>{const f=paket();return f.length?`<div class="focus"><b data-en
 const ALIASW={der:'der, die, das',die:'der, die, das',das:'der, die, das',den:'der, die, das',dem:'der, die, das',des:'der, die, das',ein:'ein, eine',eine:'ein, eine',einen:'ein, eine',einem:'ein, eine',einer:'ein, eine',eines:'ein, eine',mich:'ich',mir:'ich',dich:'du',dir:'du',uns:'wir',euch:'ihr',ihn:'er',ihm:'er',ihnen:'sie',bin:'sein',bist:'sein',ist:'sein',sind:'sein',seid:'sein',war:'sein',waren:'sein',alles:'alle',allem:'alle',keine:'kein',keinen:'kein',keinem:'kein',meine:'mein',meinen:'mein',meinem:'mein',deine:'dein',deinen:'dein',deinem:'dein',eure:'euer',euren:'euer',eurem:'euer',eurer:'euer'};
 // every word a token could be, the most common simple word first (sagt → sagen, not aussagen)
 const TOKW=new Map();
+// words that never change: a token is never one of these plus an ending (bitter is not bitte+r, nichts is not nicht+s, aber is not ab+er)
+const NOINF=new Set('ja nein und nicht bitte danke oder aber so noch schon jetzt dann hier da wo wie was wer warum auch sehr nur mehr immer vielleicht oh man also los denn doch mal nie nichts etwas zu in mit auf für von aus nach bei vor über um an ab bis durch gegen ohne seit unter hinter neben zwischen während wegen trotz als ob weil dass wenn wann heute morgen gestern gern gerne eben halt wohl sogar bald oft fast sofort wieder zurück weg hin her oben unten links rechts draußen drinnen hallo tschüss okay ach na hey nun leider zusammen sonst trotzdem deshalb darum damit dabei dafür dagegen davon dazu daran darauf darüber irgendwo irgendwie nirgendwo überall manchmal nachher vorher erst zuerst lieber besonders kaum außer hm hmm tja doch ebenfalls jedoch sowieso übrigens bloß schließlich zwar entweder weder noch sondern nämlich dort drüben hinten vorne nebenan heim'.split(' '));
+// endings that never make a verb (bitter is no form of bitten) / that never sit on a word ending in -e (nichts is no form of Nichte)
+const SUF_ADJ=/^(er|es|em|ern|ste|sten|ster|stes|stem|este|esten|ester|estes|estem|s)$/,SUF_VB=/^(s|st|t|et|te|ten|test|tet)$/;
 function tokW(tok){const l=tok.toLowerCase();if(TOKW.has(l))return TOKW.get(l);const M=formMap();const c=new Set();const add=x=>{for(const w of M.get(x)||[])c.add(w)};
   // a rebuilt stem must be the word itself, not just one of its forms (bier → bi+n = bin would be wrong)
-  const base=x=>{for(const w of M.get(x)||[])if(String(w.base).toLowerCase().replace(/^sich\s+/,'')===x)c.add(w)};
+  const base=x=>{if(x!==l&&NOINF.has(x))return;for(const w of M.get(x)||[])if(String(w.base).toLowerCase().replace(/^sich\s+/,'')===x)c.add(w)};
   add(l);if(IRREG[l])add(IRREG[l]);{const wf=wordForms().get(l);if(wf)c.add(wf)}const d=new Set(c);base(l+'en');base(l+'n');base(l+'r');
-  for(const suf of ['e','en','er','es','em','n','s','st','t','et','te','ten','ste','sten','ster','stes','stem']){if(l.length>suf.length+1&&l.endsWith(suf)){const st=l.slice(0,-suf.length);base(st);base(st+'en');base(st+'n');base(st+'e');base(st+'er');if(/[^aeiouäöü][lr]$|[ae]ur$/.test(st)){const x=st.slice(0,-1)+'e'+st.slice(-1);for(const w of M.get(x)||[])if(!w.art&&String(w.base).toLowerCase()===x)c.add(w)}const du=st.replace(/äu/g,'au').replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u');if(du!==st){base(du);base(du+'en');base(du+'e')}}}
+  for(const suf of ['e','en','er','es','em','n','s','st','t','et','te','ten','ste','sten','ster','stes','stem','este','esten','ester','estes','estem']){if(l.length>suf.length+1&&l.endsWith(suf)){const st=l.slice(0,-suf.length);const adj=SUF_ADJ.test(suf),vb=SUF_VB.test(suf);base(st);if(!adj){base(st+'en');base(st+'n')}if(!vb)base(st+'e');base(st+'er');if(/[^aeiouäöü][lr]$|[ae]ur$/.test(st)){const x=st.slice(0,-1)+'e'+st.slice(-1);for(const w of M.get(x)||[])if(!w.art&&String(w.base).toLowerCase()===x)c.add(w)}const du=st.replace(/äu/g,'au').replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u');if(du!==st){base(du);base(du+'en');base(du+'e')}}}
   if(l.startsWith('ge')&&l.length>5){const st=l.slice(2).replace(/(t|en)$/,'');base(st+'en');base(st+'n')}
   if(!c.size)for(const v of eiStems(l,M))base(v+'en');
   if(!c.size)for(const v of sepStems(l))base(v);
@@ -720,7 +737,7 @@ function ctxIndex(){if(CX)return CX;const L=[],seen=new Set(),idx=new Map();
   for(const d of window.DIARY||[])for(const l of d||[])add(l[0],l[1],'diary');
   return CX={S:L,idx}}
 // a sentence is clear when the player knows every word in it (names and hallo are fine)
-const ctxClear=(s,names)=>!unknownIn(s.de,names||nameSet()).some(t=>{const a=ALIASW[t.toLowerCase()];return !(a&&known(a))});
+const ctxClear=(s,names)=>!unknownIn(s.de,names||nameSet()).some(t=>{const l=t.toLowerCase();if(mgd().has(l))return !mgdKnown(l);const a=ALIASW[l];return !(a&&known(a))});
 const PRI={ctx:0,scene:1,ex:2,pat:2,story:3,convo:3,diary:3};
 function ctxFor(w,o={}){const C=ctxIndex();const names=nameSet();const max=o.maxLen||14;
   const ids=C.idx.get(w.k)||[];const ok=ids.map(i=>C.S[i]).filter(s=>s.n<=max&&s.n>=2&&(!o.need||wSpans(s.de,w).length)&&ctxClear(s,names));
@@ -754,6 +771,13 @@ function pkSent(w,forU){const used=PTU[w.k]=PTU[w.k]||new Set();
 function spread(a){const out=[];const rest=a.slice();while(rest.length){const last=out[out.length-1];let j=rest.findIndex(x=>!last||x.w!==last.w);if(j<0)j=0;out.push(rest.splice(j,1)[0])}return out}
 const formsOf=w=>[w.de,...String(w.de).split(/\s*,\s*/),w.base,...(w.forms||[])].filter(Boolean);
 
+// other forms of the same word, for "Welche Form passt?" – only for words whose forms are a table
+function formOpts(w,form){const r=fInfo(w);if(!r||!(r.kind==='pro'||r.kind==='art'||r.kind==='verb'&&V6[r.b]))return null;
+  const all=new Set();const add=x=>{for(const p of String(x).split(/\s*·\s*/))if(p&&p!=='–'&&!/\s/.test(p))all.add(p.toLowerCase())};
+  if(r.kind==='verb')r.rows.forEach(x=>add(x[1]));else if(r.kind==='pro')r.rows.forEach(x=>add(x[1]));else{const top=r.art.slice(0,3);(top.some(row=>row.some(f=>f.toLowerCase()===form.toLowerCase()))?top:r.art).forEach(row=>row.forEach(add))}
+  if(r.x&&r.x.some(x=>x[3].includes(form.toLowerCase())))for(const x of r.x)for(const f of x[3])all.add(f);
+  const l=form.toLowerCase();if(!all.has(l))return null;all.delete(l);const others=shuffle([...all]).slice(0,3);if(others.length<2)return null;
+  const cap=/^\p{Lu}/u.test(form);return [form,...others.map(x=>cap?x[0].toUpperCase()+x.slice(1):x)]}
 /* ---- one question engine for packs and the ★ check ---- */
 function pkRun(items,o){let i=0;const Q=items.slice();const res=new Map();ROUND++;const voice=o.voice||NARR;
   const show=()=>{if(i>=Q.length){o.onEnd(res);return}
@@ -763,8 +787,10 @@ function pkRun(items,o){let i=0;const Q=items.slice();const res=new Map();ROUND+
     else if(s==='h'){right=w.en;q=`Hör zu! Was bedeutet das Wort? ${say(w.de,voice)}<small class="bil">Listen – what does the word mean? (tap 🔊 to hear it again)</small>`;body=opts([w.en,...enOpts(w)])}
     else if(s==='c'){sen=pkSent(w,false);if(!sen){right=w.en;q=`Was bedeutet <b class="pkw">${wordHTML(w)}</b>?`;body=opts([w.en,...enOpts(w)])}
       else{right=sen.en;q=`Was bedeutet der Satz? ${say(sen.de,voice)}<small class="bil">What does this sentence mean?</small><span class="pks">${esc(sen.de)}</span>`;body=opts([sen.en,...senOpts(sen,w,3)])}}
-    else if(s==='u'){sen=pkSent(w,true);const tk2=sen?toks(sen.de):[];
-      if(sen&&tk2.length>=3&&tk2.length<=8&&(it.n%2===0||!wSpans(sen.de,w).length)){mode='tiles';right=sen.de;tiles=shuffle(tk2.map((t,j)=>[t,j]));
+    else if(s==='u'){sen=pkSent(w,true);const tk2=sen?toks(sen.de):[];const fsp=sen?wSpans(sen.de,w)[0]:null,fo=fsp&&(fInfo(w)?.kind!=='art'||/^\s+\p{Lu}/u.test(sen.de.slice(fsp[1])))?formOpts(w,sen.de.slice(fsp[0],fsp[1])):null;
+      if(fo&&(it.n%2===1||it.retry)){mode='opt';const [a,b]=fsp;right=sen.de.slice(a,b);
+        q=`Welche Form passt?<span class="pks">${esc(sen.de.slice(0,a))}<u>${'_'.repeat(Math.max(3,right.length))}</u>${esc(sen.de.slice(b))}</span><span class="pke">„${esc(sen.en)}“</span><small class="bil">Which form of „${esc(w.base||w.de)}“ fits? Look at who or what it is about.</small>`;body=opts(fo)}
+      else if(sen&&tk2.length>=3&&tk2.length<=8&&(it.n%2===0||!wSpans(sen.de,w).length)){mode='tiles';right=sen.de;tiles=shuffle(tk2.map((t,j)=>[t,j]));
         q=`Bau den Satz auf Deutsch:<span class="pke">„${esc(sen.en)}“</span><small class="bil">Build the German sentence: tap the words in the right order.</small>`;
         body=`<div data-notip><div class="tiles" id="built"></div><div class="tiles pool">${tiles.map(([t,j])=>`<button class="tile" data-act="tile" data-j="${j}" data-w="${esc(t)}">${esc(t)}</button>`).join('')}</div><div class="acts"><button class="btn alt" data-act="untile">Zurücksetzen</button></div></div>`}
       else if(sen&&wSpans(sen.de,w).length){mode='type';const [a,b]=wSpans(sen.de,w)[0];form=sen.de.slice(a,b);right=form;
@@ -796,9 +822,10 @@ function pkRun(items,o){let i=0;const Q=items.slice();const res=new Map();ROUND+
       if(!ok){if(note==='art')why=`Fast! Das Nomen braucht seinen Artikel: <b>${wordHTML(w)}</b>. ${gTip(w.base,w.art)}`;
         else if((s==='r'||s==='h')&&mode==='opt'){const x=WORDS.find(y=>y.en===v);why=x?`„${esc(v)}“ wäre <b>${wordHTML(x)}</b>.`:''}
         else if(s==='c'&&sen)why=`Hier heißt <b>${wordHTML(w)}</b> „${esc(enMain(w))}“.`;
+        else if(s==='u'&&mode==='opt')why=`Richtig ist „${esc(right)}“ – schau, wer es tut (ich, du, er …) oder ob es das Objekt ist.`;
         else if(mode==='tiles')why=`Deine Reihenfolge: <i>${esc(v)}</i>`;
         else if(mode==='type')why=`Du hast „${esc(v)}“ geschrieben.`}
-      const conj=kindOf(w)==='v'&&conjOf(w)?`<small class="cj">ich ${esc(conjOf(w)[0])} · du ${esc(conjOf(w)[1])} · er/sie/es ${esc(conjOf(w)[2])}</small>`:'';
+      const fl=formsLine(w),conj=fl?`<small class="cj">${esc(fl)}</small>`:kindOf(w)==='v'&&conjOf(w)?`<small class="cj">ich ${esc(conjOf(w)[0])} · du ${esc(conjOf(w)[1])} · er/sie/es ${esc(conjOf(w)[2])}</small>`:'';
       $('#fbx').innerHTML=`<div class="fb ${ok?'ok':'no'}"><b>${ok?rnd(['Richtig!','Super!','Genau!','Sehr gut!']):'Nicht ganz.'}</b> ${wordHTML(w)} = ${esc(w.en)}${conj}${sen?`<br><span class="pks2">${hlW(sen.de,w)}</span><br><span class="tr" lang="en">${esc(sen.en)}</span>`:''}${why?`<p class="pwhy" lang="en">${why}</p>`:''}${!ok&&!o.cert&&(it.n||0)<2?'<p class="muted" style="margin:4px 0 0;font-size:13px" data-en="This question comes back in a moment – it only counts at the first try, so the word needs another good round.">Kommt gleich nochmal.</p>':''}<div class="pkmini">${ticksHTML(w)}</div></div><div class="acts"><button class="btn" data-act="nx" id="nx">${i<Q.length-1?'Weiter':'Ergebnis'}</button></div>`;
       $('#nx').focus({preventScroll:true});
       speakSeq([{text:ok?rnd(['Richtig!','Genau!']):'Richtig ist:',who:voice},{text:sen&&s!=='w'?sen.de:w.de,who:voice}]);
@@ -812,12 +839,12 @@ function paketTrain(back){back=back||closePanel;const ws=paket();
   const fresh=ws.filter(w=>!PTI.has(w.k)&&mOf(w.k).l.every(x=>x===0));
   const go=()=>{const items=[];for(const ph of [['r','h'],['c','u','w']]){const part=[];for(const w of ws)for(const s of ph)if(mLv(w,s)<2)part.push({w,s,n:Math.floor(Math.random()*2)});items.push(...spread(shuffle(part)))}
     pkRun(items,{title:'🎯 Paket-Training',onEnd:()=>pkSummary(ws,back)})};
-  if(fresh.length)pkIntro(fresh,0,go,back);else go()}
-function pkIntro(list,i,next,back){const w=list[i];PTI.add(w.k);const ex=ctxFor(w,{maxLen:12}).slice(0,3);const cj=kindOf(w)==='v'&&conjOf(w);
+  formsFirst(()=>{if(fresh.length)pkIntro(fresh,0,go,back);else go()})}
+function pkIntro(list,i,next,back){const w=list[i];PTI.add(w.k);ftMark(w);const ex=ctxFor(w,{maxLen:12}).slice(0,3);const cj=kindOf(w)==='v'&&conjOf(w);
   const exs=ex.length?ex:w.ex?[{de:w.ex,en:w.exEn}]:[];
   openPanel(`<div class="pkh"><b>🎯 Neues Paket · Wort ${i+1} von ${list.length}</b><span class="skb">Kennenlernen</span></div><div class="qbar"><i style="width:${(i+1)/list.length*100}%"></i></div>
   <div class="card pkcard">${imgFor(w)}<div><div class="word">${wordHTML(w)} ${say(w.de)}</div><div style="font-size:19px">${esc(w.en)}</div>${w.pl?`<div class="muted">Plural: ${esc(w.pl)}</div>`:''}<div class="wmeta"><em class="bd k-${wKind(w)}">${w.art?'Nomen':/^to /.test(w.en)?'Verb':'Wort'}</em> <em class="bd">#${w.rank}</em> ${ticksHTML(w)}</div></div></div>
-  ${w.art?`<p class="wn gtip" lang="en">${gTip(w.base,w.art)}</p>`:''}${cj?`<div class="fnote">ich <b>${esc(cj[0])}</b> · du <b>${esc(cj[1])}</b> · er/sie/es <b>${esc(cj[2])}</b><small class="bil" style="display:block">The verb changes with the person: I · you · he/she/it</small></div>`:''}
+  ${w.art?`<p class="wn gtip" lang="en">${gTip(w.base,w.art)}</p>`:''}${fInfo(w)?formsHTML(w):cj?`<div class="fnote">ich <b>${esc(cj[0])}</b> · du <b>${esc(cj[1])}</b> · er/sie/es <b>${esc(cj[2])}</b><small class="bil" style="display:block">The verb changes with the person: I · you · he/she/it</small></div>`:''}
   <h3 class="gh" style="margin:8px 0 2px">💬 So benutzt man es <small class="bil">(how it is used)</small></h3>${exs.map(s=>`<div class="ex">${say(s.de)}<p>${hlW(s.de,w)}<br><span class="tr" lang="en">${esc(s.en)}</span></p></div>`).join('')}${ex.length?'':preTeach(w.ex,w)}
   <div class="acts"><button class="btn" data-act="nx">${i<list.length-1?'Nächstes Wort':'Los: Übungsrunde!'}</button></div>`,{nx:()=>{if(i<list.length-1)pkIntro(list,i+1,next,back);else next()}});
   speakSeq([{text:w.de},exs[0]?{text:exs[0].de}:null])}
@@ -835,6 +862,7 @@ function pkFull(after){const ws=paket();const cap=!ws.length&&pendCert().length>
    :`<h2>Erst dein Paket!</h2><p data-en="You learn a handful of words at a time. These words need all 5 skills first – then new words come.">Du lernst immer nur eine Handvoll Wörter. Erst müssen diese sitzen – dann kommen neue.</p>${focusH()}<div class="acts"><button class="btn" data-act="go">Paket trainieren</button><button class="btn alt" data-act="close">Später</button></div>`,{go:()=>paketTrain(after||closePanel)})}
 // the ★ check: on a later day, each sure word is tested again (hear, understand, use, write) – all four right = mastered
 function certCheck(back){back=back||closePanel;const ws=certDue().slice(0,PK);if(!ws.length){pkAfter(back);return}
+  if(ftDue().length){formsFirst(()=>certCheck(back));return}
   const SS=['h','c','u','w'];const items=spread(shuffle(ws.flatMap(w=>SS.map(s=>({w,s,n:Math.floor(Math.random()*2)})))));
   openPanel(`<h2>★-Check</h2><p data-en="These words became sure on an earlier day. Now prove they stayed: every word gets 4 questions (hear, understand, use, write). All 4 right = ★ mastered. A mistake sends the word back into training.">Diese Wörter saßen an einem früheren Tag. Jetzt zeigst du, dass sie geblieben sind: 4 Fragen pro Wort, alle richtig = ★.</p>${pkGrid(ws)}<div class="acts"><button class="btn" data-act="go">Start (${items.length} Fragen)</button><button class="btn alt" data-act="bk">Später</button></div>`,{bk:back,go:()=>
   pkRun(items,{title:'★-Check',cert:true,onEnd:res=>{const ok=[],bad=[];
@@ -895,22 +923,90 @@ function lines(arr){return arr.filter(l=>l&&l.text).map(l=>({text:String(l.text)
 function speak(text,who){speakSeq([{text,who}])}
 /* speech belongs to the page that started it: a new page stops what the old page was saying (and its microphone),
    and speech that arrives late (an AI answer, a timer) is dropped once its page is gone */
-let SPG=0,stopT=0,spokeNow=false,TTS_ON=false;
-const stopAll=()=>{try{if(TTS)TTS.stop().catch(()=>{});speechSynthesis.cancel()}catch(e){}};
+let SPG=0,stopT=0,spokeNow=false,TTS_ON=false,ttsEvt=0,SQ=0,ttsBad=0,ttsFails=0,ttsSaw=0,ttsWhy='',ttsToast=0;
+const SS=window.speechSynthesis||null;
+// the Claude voice is used unless the player chose the browser voice, or it failed a moment ago
+const useTTS=()=>!!TTS&&S.vsrc!=='b'&&Date.now()>ttsBad;
+const stopAll=()=>{try{if(TTS)TTS.stop().catch(()=>{})}catch(e){}bStop()};
 // a new page: speech started in this same step belongs to the new page; anything older is stopped
 function newView(){SPG++;micCb=null;micStop();if(spokeNow||stopT)return;stopT=setTimeout(()=>{stopT=0;stopAll()},0)}
 function hush(){SPG++;clearTimeout(stopT);stopT=0;stopAll()}
 // run f later only if the page is still the same one
 const later=(f,ms)=>{const g=SPG;return setTimeout(()=>{if(g===SPG)f()},ms)};
-const talking=()=>TTS?TTS_ON:!!(window.speechSynthesis&&speechSynthesis.speaking);
-function speakSeq(arr){arr=arr.map(x=>x&&EASY.has(x.text)?{...x,text:EASY.get(x.text)}:x);
+const talking=()=>TTS_ON||!!(SS&&SS.speaking);
+function speakSeq(arr){const again=!!(arr&&arr._b);arr=arr.map(x=>x&&EASY.has(x.text)?{...x,text:EASY.get(x.text)}:x);
   const ls=lines(arr);if(!ls.length)return;const sl=(S.slow?.78:1)*SPD;
   clearTimeout(stopT);stopT=0;if(!spokeNow){spokeNow=true;queueMicrotask(()=>{spokeNow=false})}
-  if(TTS){try{speechSynthesis.cancel()}catch(e){}TTS.speak(ls.map(l=>({text:l.text,voice:l.who.voice,rate:Math.max(.7,Math.min(1.5,l.who.rate*sl)),language:'de'}))).catch(e=>{if(e&&e.code==='unavailable'){TTS=null;fbSpeak(ls,sl)}});return}
-  fbSpeak(ls,sl);
+  const q=++SQ,g=SPG;
+  if(useTTS()){bStop();ttsSaw=0;const st={done:0};
+    // the Claude voice did not start (no sound, no error): stop it and let the browser speak instead
+    const short=ls.reduce((a,l)=>a+l.text.length,0)<60;
+    const wd=setTimeout(()=>{if(st.done||ttsSaw||q!==SQ||g!==SPG||!(ttsEvt||short))return;st.done=1;try{TTS.stop().catch(()=>{})}catch(e){}ttsFail('timeout');fbSpeak(ls,sl,q)},7000);
+    TTS.speak(ls.map(l=>({text:l.text,voice:l.who.voice,rate:Math.max(.7,Math.min(1.5,l.who.rate*sl)),language:'de'})))
+      .then(()=>{st.done=1;clearTimeout(wd);ttsFails=0},e=>{clearTimeout(wd);if(st.done)return;st.done=1;const c=String(e&&e.code||e&&e.message||'');
+        if(q!==SQ||g!==SPG)return; // a newer speech or page took over
+        // "busy" while we think the microphone is off: it is stuck – stop it and say it again once
+        if(c==='busy'){if(!listening&&DICT&&!again){try{DICT.stop().catch(()=>{})}catch(x){}setTimeout(()=>{if(q===SQ&&g===SPG)speakSeq(Object.assign(arr.slice(),{_b:1}))},400)}return}
+        // stopped on purpose (new page, new speech, the player pressed stop): stay quiet
+        if(/stop|cancel|interrupt|replac|abort|viewer/i.test(c))return;
+        ttsFail(c);fbSpeak(ls,sl,q)});
+    return}
+  fbSpeak(ls,sl,q);
 }
-function fbSpeak(ls,sl){try{speechSynthesis.cancel();const vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.startsWith('de'));
-  for(const l of ls){const u=new SpeechSynthesisUtterance(l.text);u.lang='de-DE';u.rate=l.who.rate*sl;u.pitch=l.who.pitch||1;if(vs.length)u.voice=vs[VOICES.indexOf(l.who.voice)%vs.length]||vs[0];speechSynthesis.speak(u)}}catch(e){}}
+// the Claude voice failed: use the browser voice for a while (or for good), and say so once
+function ttsFail(c){ttsWhy=c;
+  if(c==='unavailable'){TTS=null}
+  else if(c==='not_granted'){ttsBad=Infinity}
+  else if(c==='rate_limited'){ttsBad=Date.now()+90e3}
+  else{ttsFails++;ttsBad=Date.now()+(ttsFails>1?10*60e3:30e3)}
+  if(!ttsToast&&bVoices()){ttsToast=1;toast(c==='not_granted'?'Claude-Stimme ist aus – ich nehme die Browser-Stimme (Reisepass → Stimme)':'Claude-Stimme gerade nicht da – ich nehme die Browser-Stimme')}}
+
+/* ---- browser voices: the website, Safari, Firefox, or when the Claude voice is off ----
+   pick the best German voices the browser has (natural/premium voices first) and never the joke voices
+   (Eddy, Flo, Grandma, Grandpa, Reed, Rocko, Sandy, Shelley … on Apple devices) */
+const BAD_V=/\b(eddy|flo|grandma|grandpa|oma|opa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|junior|ralph|kathy|fred|bruce|novelty)\b/i;
+const FEM_V=/anna|helena|petra|katja|hedda|amala|seraphina|marlene|vicki|ingrid|leni|elke|gisela|louisa|maja|tanja|sabine|google deutsch|female|weiblich|frau/i;
+const MAL_V=/markus|yannick|martin|stefan|conrad|florian|killian|hans|jonas|karsten|bernd|christoph|kasper|klaus|ralf|\bmale\b|männlich|mann\b/i;
+const vGen=v=>FEM_V.test(v.name)?'f':MAL_V.test(v.name)?'m':'';
+function vScore(v){const n=v.name||'';if(BAD_V.test(n))return -1;let s=10;
+  if(/natural|neural|wavenet|studio/i.test(n))s+=60;else if(/online/i.test(n))s+=50;
+  if(/premium/i.test(n))s+=55;else if(/enhanced|erweitert|verbessert/i.test(n))s+=45;
+  if(/google/i.test(n))s+=40;
+  if(/^(anna|helena|petra|markus|yannick|martin|katja|hedda|stefan|conrad|amala|seraphina|florian|killian|marlene|hans|ingrid|jonas|leni|karsten)\b/i.test(n.replace(/^microsoft\s+/i,'')))s+=15;
+  if(/^de[-_]DE$/i.test(v.lang||''))s+=5;else if(/^de/i.test(v.lang||''))s+=1;
+  if(v.localService===false)s+=3;
+  return s}
+let BV=null,BQ=[],bT=0;
+function bVoices(){if(BV)return BV;let all=[];try{all=(SS&&SS.getVoices()||[]).filter(v=>/^de\b|^de[-_]/i.test(v.lang||'')||/deutsch|german/i.test(v.name||''))}catch(e){}
+  if(!all.length)return null;
+  let list=all.map(v=>({v,s:vScore(v)})).filter(x=>x.s>=0).sort((a,b)=>b.s-a.s);
+  if(!list.length)list=all.map(v=>({v,s:0}));
+  const own=S.bvoice&&list.find(x=>x.v.voiceURI===S.bvoice||x.v.name===S.bvoice);
+  if(own)list=[own,...list.filter(x=>x!==own)];
+  const top=list[0].s,near=list.filter(x=>x===own||x.s>=top-30);
+  const pool=k=>{const a=near.filter(x=>vGen(x.v)===k);if(a.length)return a.map(x=>x.v);const o=list.find(x=>vGen(x.v)===k&&x.s>=top-60);return o?[o.v]:[]};
+  BV={all:list.map(x=>x.v),best:list[0].v,f:pool('f'),m:pool('m')};return BV}
+if(SS){try{SS.getVoices();SS.addEventListener('voiceschanged',()=>{BV=null})}catch(e){try{SS.onvoiceschanged=()=>{BV=null}}catch(e2){}}}
+// which browser voice a character gets: women and men get a fitting voice; with one voice only, a little pitch change
+function bPick(who){const B=bVoices();if(!B)return null;const i=Math.max(0,VOICES.indexOf(who.voice)),p=who.pitch||1;
+  if(who===NARR)return {v:B.best,p:1};
+  const want=p>1.04?'f':p<.96?'m':(i%2?'m':'f'),pool=want==='f'?B.f:B.m;
+  if(!pool.length){const g=vGen(B.best);return {v:B.best,p:g&&g!==want?(want==='m'?.86:1.1):(p>1.04?1.04:p<.96?.96:1)}}
+  return {v:pool[i%pool.length],p:p>1.04?1.03:p<.96?.97:1}}
+// long text in pieces: some browsers stop speaking after about 15 seconds
+const chunks=t=>{t=String(t).trim();if(t.length<=180)return [t];const out=[];let cur='';
+  for(const s of t.match(/[^.!?;:]+[.!?;:]*\s*/g)||[t]){if(cur&&(cur+s).length>180){out.push(cur.trim());cur=s}else cur+=s}
+  if(cur.trim())out.push(cur.trim());return out};
+function bStop(){clearTimeout(bT);BQ=[];try{if(SS&&(SS.speaking||SS.pending))SS.cancel()}catch(e){}}
+function fbSpeak(ls,sl,q){if(!SS||typeof SpeechSynthesisUtterance==='undefined')return;if(q==null)q=++SQ;const g=SPG,busy=SS.speaking||SS.pending;bStop();
+  const mk=()=>{const us=[];for(const l of ls)for(const part of chunks(l.text)){const u=new SpeechSynthesisUtterance(part),pk=bPick(l.who);
+      u.lang=pk&&pk.v&&pk.v.lang?pk.v.lang.replace('_','-'):'de-DE';if(pk&&pk.v)try{u.voice=pk.v}catch(e){}u.rate=Math.max(.5,Math.min(1.6,l.who.rate*sl));u.pitch=pk?pk.p:1;us.push(u)}return us};
+  const go=retry=>{if(q!==SQ||g!==SPG)return;const us=mk();if(!us.length)return;BQ=us;let ok=0;const seen=()=>{ok=1};
+    try{if(SS.paused)SS.resume()}catch(e){}
+    for(const u of us){u.onstart=seen;u.onboundary=seen;u.onend=seen;try{SS.speak(u)}catch(e){}}
+    // Chrome sometimes drops speech right after cancel(): if nothing started, try once more
+    if(!retry)bT=setTimeout(()=>{if(ok||q!==SQ||g!==SPG||BQ!==us||SS.speaking||SS.pending)return;try{SS.cancel()}catch(e){}bT=setTimeout(()=>go(1),250)},2500)};
+  if(busy)bT=setTimeout(()=>go(0),150);else go(0)}
 let micCb=null,listening=false;
 function wireDict(){if(!DICT||DICT._w)return;DICT._w=1;
   DICT.onPartial(({text})=>{text=deAlias(text);const i=$('#ci');if(i&&micCb===chatMic)i.placeholder=text||'…';const p=$('#micp');if(p)p.textContent=text||'…'});
@@ -1457,12 +1553,140 @@ function spans(text,w){const out=[];for(const f of (w.forms&&w.forms.length?w.fo
 function hl(text,w){const sp=spans(text,w);if(!sp.length)return glossTxt(text);let o='',k=0;for(const [a,b] of sp){o+=glossTxt(text.slice(k,a))+'<mark>'+esc(text.slice(a,b))+'</mark>';k=b}return o+glossTxt(text.slice(k))}
 const CONJ={sein:['bin','bist','ist'],haben:['habe','hast','hat'],werden:['werde','wirst','wird'],können:['kann','kannst','kann'],wollen:['will','willst','will'],müssen:['muss','musst','muss'],mögen:['mag','magst','mag'],wissen:['weiß','weißt','weiß'],dürfen:['darf','darfst','darf'],sollen:['soll','sollst','soll'],nehmen:['nehme','nimmst','nimmt'],geben:['gebe','gibst','gibt'],sehen:['sehe','siehst','sieht'],essen:['esse','isst','isst'],sprechen:['spreche','sprichst','spricht'],fahren:['fahre','fährst','fährt'],lesen:['lese','liest','liest'],schlafen:['schlafe','schläfst','schläft'],laufen:['laufe','läufst','läuft'],helfen:['helfe','hilfst','hilft'],treffen:['treffe','triffst','trifft'],vergessen:['vergesse','vergisst','vergisst'],tun:['tue','tust','tut']};
 function conjOf(w){const b=w.base;if(!/^to /.test(w.en)||/\s/.test(b))return null;if(CONJ[b])return CONJ[b];const m=/^(.+?)(e?n)$/.exec(b);if(!m)return null;let st=m[1];const e=/[td]$|[^aeiouälnrh][mn]$/.test(st)?'e':'';return [st+'e',st+(/[sßzx]$/.test(st)?'t':e+'st'),st+e+'t']}
+/* ================= word forms: every form is taught before a question uses it =================
+   A word that changes (sein → bin/bist/ist…, du → dich/dir, der → den/dem, ein → einen…) gets its
+   whole table on its first card. A question may only use a changed form once its table was shown. */
+const PERS=['ich','du','er/sie/es','wir','ihr','sie/Sie'];
+const V6={sein:['bin','bist','ist','sind','seid','sind'],haben:['habe','hast','hat','haben','habt','haben'],werden:['werde','wirst','wird','werden','werdet','werden'],
+  können:['kann','kannst','kann','können','könnt','können'],müssen:['muss','musst','muss','müssen','müsst','müssen'],wollen:['will','willst','will','wollen','wollt','wollen'],
+  sollen:['soll','sollst','soll','sollen','sollt','sollen'],dürfen:['darf','darfst','darf','dürfen','dürft','dürfen'],mögen:['mag','magst','mag','mögen','mögt','mögen'],
+  wissen:['weiß','weißt','weiß','wissen','wisst','wissen'],tun:['tue','tust','tut','tun','tut','tun']};
+const VEN={sein:['I am','you are','he/she/it is','we are','you (all) are','they are · you are (polite)'],haben:['I have','you have','he/she/it has','we have','you (all) have','they have'],
+  werden:['I become · I will','you become · you will','he/she/it becomes · will','we become · we will','you (all) become · will','they become · will'],
+  können:['I can','you can','he/she/it can','we can','you (all) can','they can'],müssen:['I must','you must','he/she/it must','we must','you (all) must','they must'],
+  wollen:['I want','you want','he/she/it wants','we want','you (all) want','they want'],sollen:['I should','you should','he/she/it should','we should','you (all) should','they should'],
+  dürfen:['I may','you may','he/she/it may','we may','you (all) may','they may'],mögen:['I like','you like','he/she/it likes','we like','you (all) like','they like'],
+  wissen:['I know','you know','he/she/it knows','we know','you (all) know','they know']};
+// more forms of the most important verbs: past, perfect, "would" – [name, German, English, forms]
+const VX={sein:[['Vergangenheit','ich war · du warst · er war · wir waren · ihr wart · sie waren','I was · you were · he was · we were …',['war','warst','waren','wart']],['Perfekt','ich bin gewesen','I have been / I was',['gewesen']],['„würde“','ich wäre · du wärst · er wäre · wir wären','I would be …',['wäre','wärst','wären','wärt']]],
+  haben:[['Vergangenheit','ich hatte · du hattest · er hatte · wir hatten','I had …',['hatte','hattest','hatten','hattet']],['Perfekt','ich habe gehabt','I have had / I had',['gehabt']],['„würde“','ich hätte · du hättest · er hätte · wir hätten','I would have …',['hätte','hättest','hätten','hättet']],['kurz','hab = habe (spoken)','I have',['hab']]],
+  werden:[['Zukunft','ich werde kommen','I will come (werden + verb = future)',[]],['Vergangenheit','ich wurde · du wurdest · er wurde · wir wurden','I became …',['wurde','wurdest','wurden','wurdet']],['Perfekt','ich bin geworden','I have become',['geworden','worden']],['„würde“','ich würde · du würdest · er würde · wir würden','I would …',['würde','würdest','würden','würdet']]],
+  können:[['Vergangenheit','ich konnte · du konntest · wir konnten','I could / was able to',['konnte','konntest','konnten','konntet']],['„würde“','ich könnte · du könntest · wir könnten','I could (would be able to)',['könnte','könntest','könnten','könntet']]],
+  müssen:[['Vergangenheit','ich musste · du musstest · wir mussten','I had to',['musste','musstest','mussten','musstet']],['„würde“','ich müsste · wir müssten','I would have to',['müsste','müsstest','müssten','müsstet']]],
+  wollen:[['Vergangenheit','ich wollte · du wolltest · wir wollten','I wanted',['wollte','wolltest','wollten','wolltet']]],
+  sollen:[['Vergangenheit · „würde“','ich sollte · du solltest · wir sollten','I should / I was supposed to',['sollte','solltest','sollten','solltet']]],
+  dürfen:[['Vergangenheit','ich durfte · du durftest · wir durften','I was allowed to',['durfte','durftest','durften','durftet']],['„würde“','ich dürfte · wir dürften','I would be allowed to / might',['dürfte','dürftest','dürften','dürftet']]],
+  mögen:[['höflich','ich möchte · du möchtest · er möchte · wir möchten · ihr möchtet · sie möchten','I would like … (the polite way to say what you want)',['möchte','möchtest','möchten','möchtet']],['Vergangenheit','ich mochte','I liked',['mochte','mochtest','mochten','mochtet']]],
+  wissen:[['Vergangenheit','ich wusste · du wusstest · wir wussten','I knew',['wusste','wusstest','wussten','wusstet']],['Perfekt','ich habe gewusst','I have known / I knew',['gewusst']]]};
+// personal pronouns: [question, form(s), English, example, managed forms]
+const PRO={ich:[['wer? (wer tut es)','ich','I','Ich bin hier.'],['wen? (das Objekt)','mich','me','Siehst du mich?',['mich']],['wem? (zu/mit …)','mir','(to) me','Gib mir das Buch. · mit mir',['mir']],['wessen?','mein','my','mein Haus']],
+  du:[['wer? (wer tut es)','du','you','Du bist gut.'],['wen? (das Objekt)','dich','you','Ich sehe dich. · Das ist für dich.',['dich']],['wem? (zu/mit …)','dir','(to) you','Wie geht es dir? · mit dir',['dir']],['wessen?','dein','your','dein Buch']],
+  er:[['wer? (wer tut es)','er','he (and „it“ for der-words)','Er ist hier.'],['wen? (das Objekt)','ihn','him / it','Ich sehe ihn.',['ihn']],['wem? (zu/mit …)','ihm','(to) him','Ich helfe ihm. · mit ihm',['ihm']],['wessen?','sein · seine · seinen · seinem','his','sein Hund · seine Mutter',['seine','seinen','seinem','seiner','seines']]],
+  sie:[['wer? (wer tut es)','sie','she · they','Sie ist hier. · Sie sind hier.'],['wen? (das Objekt)','sie','her · them','Ich sehe sie.'],['wem? (zu/mit …)','ihr · ihnen','(to) her · (to) them','mit ihr · mit ihnen',['ihnen']],['wessen?','ihr · ihre · ihren · ihrem','her · their','ihr Haus · ihre Mutter',['ihre','ihren','ihrem','ihrer','ihres']],['höflich (groß)','Sie · Ihnen · Ihr','you · (to) you · your – the polite „you“','Wie heißen Sie?']],
+  es:[['wer? (wer tut es)','es','it','Es ist gut.'],['wen? (das Objekt)','es','it','Ich habe es.'],['wem? (zu/mit …)','ihm','(to) it','',['ihm']]],
+  wir:[['wer? (wer tut es)','wir','we','Wir sind hier.'],['wen? (das Objekt)','uns','us','Er sieht uns.',['uns']],['wem? (zu/mit …)','uns','(to) us','mit uns',['uns']],['wessen?','unser','our','unser Haus']],
+  wer:[['wer? (wer tut es)','wer','who','Wer ist das?'],['wen? (das Objekt)','wen','who(m)','Wen siehst du?',['wen']],['wem? (zu/mit …)','wem','(to) whom','Wem gehört das? · Mit wem?',['wem']],['wessen?','wessen','whose','Wessen Buch ist das?',['wessen']]],
+  ihr:[['wer? (wer tut es)','ihr','you (all) – more than one person','Seid ihr da?'],['wen? (das Objekt)','euch','you (all)','Ich sehe euch.',['euch']],['wem? (zu/mit …)','euch','(to) you (all)','mit euch',['euch']],['wessen?','euer · eure','your (all)','euer Auto',['eure','euren','eurem','eurer','eures']]]};
+const PRO3={wer:['wer','wen','wem'],ich:['ich','mich','mir'],du:['du','dich','dir'],er:['er','ihn','ihm'],sie:['sie','sie','ihr (her) / ihnen (them)'],es:['es','es','ihm'],wir:['wir','uns','uns'],ihr:['ihr','euch','euch']};
+const PRNOTE={ich:'',du:'',er:'',sie:'Careful: sie (small) = she or they – the verb tells you: sie ist = she is, sie sind = they are. Sie (capital) = the polite „you“.',es:'es gibt = there is / there are · Wie geht es dir? = How are you?',wir:'',ihr:'Careful: ihr has more jobs – ihr = you (all) · mit ihr = with her · ihr Haus = her/their house · Ihr (capital) = your (polite).'};
+// articles and words that change like them: rows wer/wen/wem/wessen × der-word, die-word, das-word, plural
+const ARTT={'der, die, das':[['der','die','das','die'],['den','die','das','die'],['dem','der','dem','den'],['des','der','des','der']],
+  'ein, eine':[['ein','eine','ein','–'],['einen','eine','ein','–'],['einem','einer','einem','–'],['eines','einer','eines','–']]};
+const ARTE=[['','e','','e'],['en','e','','e'],['em','er','em','en'],['es','er','es','er']]; // kein, mein, dein, unser, euer
+const DEME=[['er','e','es','e'],['en','e','es','e'],['em','er','em','en'],['es','er','es','er']]; // dieser, jeder, welcher
+const ARTN={'der, die, das':'Only der changes when it is the object: der Hund → Ich sehe den Hund. After mit, zu, bei, von, aus, nach, seit it is dem / der / dem: mit dem Hund, mit der Frau. (des = of the; you mostly read it.)',
+  'ein, eine':'Only ein for der-words changes when it is the object: ein Hund → Ich habe einen Hund. After mit, zu, bei, von, aus, nach, seit: einem / einer / einem: mit einem Hund, mit einer Frau.'};
+const ARTQ=['wer? (wer tut es)','wen? (das Objekt)','wem? (zu/mit …)','wessen? (of …)'];
+const artRows=b=>{if(ARTT[b])return ARTT[b];const st=b==='euer'?'eur':b==='unser'?'unser':b.replace(/er$/,'');const E=/^(dies|jed|welch)$/.test(st)?DEME:ARTE;
+  return E.map((r,i)=>r.map((e,j)=>{if(/^(dies|jed|welch)$/.test(st))return st+e;if(b==='euer'&&!e)return 'euer';if(j===3&&b!=='kein'&&b!=='mein'&&b!=='dein'&&b!=='unser'&&b!=='euer')return '–';return (e?st:b)+e}))};
+const ARTW=new Set(['der, die, das','ein, eine','kein','mein','dein','unser','euer','dieser','jeder','welcher']);
+// one word, several meanings: [German, English, why]
+const MEAN={bitte:[['Einen Kaffee, bitte.','A coffee, please.','bitte = please – when you ask for something'],['Danke! – Bitte!','Thanks! – You’re welcome!','bitte = you’re welcome – the answer to danke'],['Hier, bitte.','Here you are.','bitte = here you are – when you give something'],['Bitte? · Wie bitte?','Pardon? · Sorry, what?','bitte? = pardon? – when you did not understand'],['Ja, bitte!','Yes, please!','']],
+  danken:[['Danke!','Thanks!','danke = thanks (it comes from ich danke = I thank)'],['Danke schön! · Vielen Dank!','Thank you very much!',''],['Nein, danke.','No, thank you.',''],['Ich danke dir.','I thank you.','danken is a verb: ich danke, du dankst, er dankt']],
+  danke:[['Danke!','Thanks!',''],['Danke schön! · Vielen Dank!','Thank you very much!',''],['Danke! – Bitte!','Thanks! – You’re welcome!','the answer to danke is bitte']],
+  ja:[['Ja!','Yes!',''],['Das ist ja gut!','That’s really good!','ja in the middle of a sentence = surprise / „really“, not „yes“']],
+  doch:[['Bist du nicht müde? – Doch!','Aren’t you tired? – Yes, I am!','doch = yes – the answer to a question with nicht or kein'],['Komm doch mit!','Do come along!','doch makes a request friendly'],['Das ist doch gut.','But that’s good! / That’s good after all.','']],
+  mal:[['Hör mal!','Listen!','mal makes a request softer'],['Ich war mal in Berlin.','I was in Berlin once.','mal = once'],['zweimal','twice','zwei + mal = two times']],
+  also:[['Also, was machen wir?','So, what shall we do?','also = so / well then'],['Ich auch!','Me too!','Careful: English „also“ is auch, not also!']],
+  da:[['Da ist der Hund!','There is the dog!','da = there'],['Ich bin da.','I am here.','da sein = to be here / be present'],['Da war ich müde.','Then I was tired.','da = then']],
+  noch:[['Noch Kaffee?','More coffee?','noch = more / another'],['Ich bin noch hier.','I am still here.','noch = still'],['noch nicht','not yet','']],
+  schon:[['Bist du schon hier?','Are you here already?','schon = already'],['Das ist schon gut.','That’s fine, really.','schon = really / sure (it softens)']],
+  denn:[['Ich bleibe hier, denn ich habe Zeit.','I’m staying here, because I have time.','denn = because'],['Was ist denn los?','So what’s wrong?','denn in a question = curious, friendly']],
+  man:[['Was macht man hier?','What does one do here? · What do people do here?','man = one / you / people in general'],['der Mann','the man','Careful: man ≠ Mann!']],
+  los:[['Was ist los?','What’s wrong? · What’s going on?',''],['Los geht’s!','Let’s go!',''],['Los!','Go! · Come on!','']],
+  es:[['Es ist gut.','It is good.','es = it'],['Es gibt Kaffee.','There is coffee.','es gibt = there is / there are'],['Wie geht es dir?','How are you?','']],
+  sein:[['Ich bin hier.','I am here.','sein = to be'],['sein Hund','his dog','sein + a noun = his (a different word that looks the same)']],
+  gut:[['Gut!','Good! · OK!',''],['Mir geht es gut.','I’m fine.',''],['Das Essen ist gut.','The food is good.','']]};
+// which word a changed form belongs to – the lemma's table must have been shown before a question may use it
+let MGD=null;
+function mgd(){if(MGD)return MGD;MGD=new Map();const add=(f,b)=>{f=f.toLowerCase();if(!MGD.has(f))MGD.set(f,new Set());MGD.get(f).add(b)};
+  for(const [b,a] of Object.entries(V6))if(b!=='tun')for(const f of a)if(f!==b)add(f,b);
+  for(const [b,xs] of Object.entries(VX))for(const x of xs)for(const f of x[3])add(f,b);
+  for(const [b,rs] of Object.entries(PRO))for(const r of rs)for(const f of r[4]||[])add(f,b);
+  for(const f of ['ihre','ihren','ihrem','ihrer','ihres'])add(f,'ihr');
+  for(const b of ARTW)for(const r of artRows(b))for(const f of r)if(f!=='–'&&f!==b&&!(b==='der, die, das'&&/^(der|die|das)$/.test(f))&&!(b==='ein, eine'&&/^(ein|eine)$/.test(f)))add(f,b);
+  return MGD}
+let WB=null;const wByBase=b=>(WB||(WB=new Map(WORDS.map(w=>[String(w.de).toLowerCase(),w]).concat(WORDS.filter(w=>w.base).map(w=>[String(w.base).toLowerCase(),w])).reverse()))).get(b);
+// a changed form counts as known only when its word is known and its table was shown
+function mgdKnown(l){const bs=mgd().get(l);if(!bs)return null;
+  {const own=wByBase(l);if(own&&!bs.has(fBase(own))&&known(own.k))return true} // meinen (to mean), weiß (white): words of their own
+  if(!(S.ft&&S.ft[l]))return false;for(const b of bs){const w=wByBase(b);if(w&&known(w.k))return true}return false}
+const fBase=w=>String(w.de).toLowerCase()==='der, die, das'||String(w.de).toLowerCase()==='ein, eine'?String(w.de).toLowerCase():vKey(w);
+// the separable verbs: ich rufe … an
+function sepConj(w){const p=sepP(w);if(!p)return null;const root=vKey(w).slice(p.length);const r=V6[root]||conj3to6(root);return r?r.map(f=>f+' … '+p):null}
+function conj3to6(b){const c=CONJ[b]||(()=>{const m=/^(.+?)(e?n)$/.exec(b);if(!m)return null;const st=m[1];const e=/[td]$|[^aeiouälnrh][mn]$/.test(st)?'e':'';return [st+'e',st+(/[sßzx]$/.test(st)?'t':e+'st'),st+e+'t']})();if(!c)return null;
+  const m=/^(.+?)(e?n)$/.exec(b);const st=m?m[1]:b;const e=/[td]$|[^aeiouälnrh][mn]$/.test(st)?'e':'';return [c[0],c[1],c[2],b,(V6[b]?V6[b][4]:st+e+'t'),b]}
+const en3=v=>{const [a,...r]=v.split(' ');const x=a==='be'?'is':a==='have'?'has':a==='do'?'does':a==='go'?'goes':/(s|sh|ch|x|z|o)$/.test(a)?a+'es':/[^aeiou]y$/.test(a)?a.slice(0,-1)+'ies':a+'s';return [x,...r].join(' ')};
+function verbRows(w){const b=vKey(w);if(!(V6[b]||/^to /.test(w.en))||w.art||/\s/.test(b))return null;const f=V6[b]||sepConj(w)||conj3to6(b);if(!f)return null;
+  const v=enMain(w).replace(/^to\s+/i,'').replace(/\s*\(.*$/,'').trim();const E=VEN[b]||['I '+v,'you '+v,'he/she/it '+en3(v),'we '+v,'you (all) '+v,'they '+v];
+  return PERS.map((p,i)=>[p,f[i],E[i]])}
+// everything a card can teach about how this word changes
+function fInfo(w){const b=fBase(w);const r={b,rows:null,kind:'',x:VX[b]||null,mean:MEAN[b]||MEAN[vKey(w)]||null,note:'',art:null,forms:new Set()};
+  if(PRO[b]){r.kind='pro';r.rows=PRO[b];const c3=PRO3[b];r.note=(c3?`How to choose: the one who does it → ${c3[0]}. The one it is done to (Ich sehe …, für …) → ${c3[1]}. To or with someone (Gib … das Buch, mit …, Wie geht es …?) → ${c3[2]}. `:'')+(PRNOTE[b]||'');for(const x of PRO[b])for(const f of x[4]||[])r.forms.add(f);if(b==='ihr'||b==='sie')for(const f of ['ihre','ihren','ihrem','ihrer','ihres'])r.forms.add(f)}
+  else if(ARTW.has(b)){r.kind='art';r.art=artRows(b);r.note=ARTN[b]||(b==='kein'?'kein works like ein, and it also has a plural: keine Hunde. Only the der-word form changes for the object: Ich habe keinen Hund.':/^(dieser|jeder|welcher)$/.test(b)?'The ending is the same as der / die / das: der → dieser, den → diesen, dem → diesem.':'It works like ein / kein: mein Hund → Ich sehe meinen Hund → mit meinem Hund.');for(const row of r.art)for(const f of row)if(f!=='–')r.forms.add(f)}
+  else{const vr=verbRows(w);if(vr){r.kind='verb';r.rows=vr;if(V6[b])for(const f of V6[b])r.forms.add(f);r.note=V6[b]&&b!=='tun'?b+' is irregular – learn its 6 forms by heart, like a little song.':sepP(w)?'A separable verb: the first part („'+sepP(w)+'“) goes to the end of the sentence.':'The ending changes with the person: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie -en.'}}
+  if(r.x)for(const x of r.x)for(const f of x[3])r.forms.add(f);
+  return r.rows||r.art||r.x||r.mean?r:null}
+const fHas=w=>!!fInfo(w);
+// the table, as HTML; showing it marks its forms as taught
+function formsHTML(w,o={}){const r=fInfo(w);if(!r)return '';ftMark(w,r);let h='';
+  if(r.kind==='verb')h+=`<table class="ft" data-notip><tr><th>wer?</th><th>Form</th><th lang="en">English</th></tr>${r.rows.map(([p,f,e])=>`<tr><td>${esc(p)}</td><td><b>${esc(f)}</b></td><td class="en" lang="en">${esc(e)}</td></tr>`).join('')}</table>`;
+  else if(r.kind==='pro')h+=`<table class="ft" data-notip><tr><th>Frage</th><th>Form</th><th lang="en">English</th><th>Beispiel</th></tr>${r.rows.map(([q,f,e,x])=>`<tr><td>${esc(q)}</td><td><b>${esc(f)}</b></td><td class="en" lang="en">${esc(e)}</td><td>${x?glossTxt(x):''}</td></tr>`).join('')}</table>`;
+  else if(r.kind==='art'){const pl=r.art[0][3]!=='–';h+=`<table class="ft" data-notip><tr><th>Frage</th><th>der-Wort</th><th>die-Wort</th><th>das-Wort</th>${pl?'<th>Plural</th>':''}</tr>${r.art.map((row,i)=>`<tr><td>${ARTQ[i]}</td>${row.slice(0,pl?4:3).map(f=>`<td><b>${esc(f)}</b></td>`).join('')}</tr>`).join('')}</table>`}
+  if(r.x&&!o.short)h+=`<table class="ft ftx" data-notip>${r.x.map(([n,de,en])=>`<tr><td>${esc(n)}</td><td><b>${esc(de)}</b></td><td class="en" lang="en">${esc(en)}</td></tr>`).join('')}</table>`;
+  if(r.note)h+=`<p class="ftn" lang="en">${esc(r.note)}</p>`;
+  const tab=h?`<div class="ftab"><h3 class="gh">🔁 So verändert sich „${esc(w.base||w.de)}“ <small class="bil">(how the word changes – learn these forms)</small></h3>${h}</div>`:'';
+  const mean=r.mean?`<div class="ftab"><h3 class="gh">💡 Ein Wort – mehrere Bedeutungen <small class="bil">(one word, several meanings)</small></h3>${r.mean.map(([de,en,why])=>`<div class="fm">${say(de)}<p><b>${esc(de)}</b> = <span lang="en">${esc(en)}</span>${why?`<small class="bil" style="display:block">${esc(why)}</small>`:''}</p></div>`).join('')}</div>`:'';
+  return tab+mean}
+function ftMark(w,r){r=r||fInfo(w);if(!r)return;S.ft=S.ft||{};S.fs=S.fs||{};for(const f of r.forms)S.ft[f.toLowerCase()]=1;if(!S.fs[w.k]){S.fs[w.k]=1;meta()}}
+// one short line of forms for the answer feedback
+function formsLine(w){const r=fInfo(w);if(!r)return '';
+  if(r.kind==='verb')return r.rows.map(([p,f])=>p.split('/')[0]+' '+f).join(' · ');
+  if(r.kind==='pro')return r.rows.map(x=>x[1]).join(' · ');
+  if(r.kind==='art')return r.art.slice(0,3).map(row=>row.slice(0,3).join('/')).join(' · ');return ''}
+// known words whose forms or meanings were never shown (players from before this was added, or words met elsewhere)
+const ftDue=()=>WORDS.filter(w=>known(w.k)&&!(S.fs&&S.fs[w.k])&&fNeed(w)).sort((a,b)=>a.rank-b.rank);
+// tables that matter: words with changed forms that questions use, or several meanings
+const fNeed=w=>{const r=fInfo(w);return !!r&&(r.forms.size>0||!!r.mean)};
+function formsCatch(list,i,next){const w=list[i];if(!w){next();return}
+  openPanel(`<div class="pkh"><b>📘 Wortformen · ${i+1} von ${list.length}</b><span class="skb">Erst lernen, dann üben</span></div><div class="qbar"><i style="width:${(i+1)/list.length*100}%"></i></div>
+  <p class="muted" style="margin:4px 0" data-en="You already know this word. Here is how it changes in sentences – the questions use these forms.">Du kennst dieses Wort schon. So verändert es sich im Satz:</p>
+  <div class="card pkcard">${imgFor(w)}<div><div class="word">${wordHTML(w)} ${say(w.de)}</div><div style="font-size:19px">${esc(w.en)}</div></div></div>${formsHTML(w)}
+  <div class="acts"><button class="btn" data-act="nx">${i<list.length-1?'Nächstes Wort':'Weiter'}</button></div>`,{nx:()=>formsCatch(list,i+1,next)});
+  speak(w.de)}
+// before any training: show the forms the questions will use (a few at a time)
+function formsFirst(next){const d=ftDue().slice(0,6);if(!d.length){next();return}formsCatch(d,0,next)}
+// the reference: all tables of the words you know
+function formsBook(back){back=back||closePanel;const ws=WORDS.filter(w=>known(w.k)&&fNeed(w)).sort((a,b)=>a.rank-b.rank);
+  openPanel(`<h2>📘 Wortformen</h2><p class="muted" data-en="How your words change in a sentence, and words with several meanings. Tap a word to see its table.">So verändern sich deine Wörter im Satz. Tipp auf ein Wort.</p>
+  <div class="chips" data-notip>${ws.length?ws.map(w=>`<button class="chip" data-act="w" data-k="${esc(w.k)}">${esc(w.de)}</button>`).join(''):'<span class="muted">Noch keine – lerne zuerst ein paar Wörter.</span>'}</div><div id="fbk"></div><div class="acts"><button class="btn alt" data-act="bk">Zurück</button></div>`,
+   {w:b=>{const w=BY[b.dataset.k];if(!w)return;$('#fbk').innerHTML=`<div class="card pkcard" style="margin-top:8px"><div><div class="word">${wordHTML(w)} ${say(w.de)}</div><div style="font-size:19px">${esc(w.en)}</div></div></div>${formsHTML(w)}`;speak(w.de)},bk:back})}
 function preTeach(text,w){if(!text)return '';const names=nameSet();const tgt=new Set(spans(text,w).map(([a,b])=>text.slice(a,b).toLowerCase()));
   const u=[...new Set(unknownIn(text,names).filter(x=>!tgt.has(x.toLowerCase())&&x.toLowerCase()!==String(w.base).toLowerCase()))];if(!u.length)return '';
   const first=(String(text).match(/\p{L}+/u)||[''])[0];
   return `<div class="fnote" style="margin:6px 0">Neue Wörter zuerst: ${u.map(x=>`<b>${esc(x)}</b> = ${esc(glossOf(x,x===first)||'…')}`).join(' · ')}<small class="bil" style="display:block">These words in the sentence below are new too – here is what they mean. You will learn them properly soon.</small></div>`}
 function formNote(w,text){const sp=spans(text,w);const got=sp.map(([a,b])=>text.slice(a,b)).join(' … ');if(!got||norm(got)===norm(w.base)||w.de.includes(','))return '';
-  const c=conjOf(w);const tab=c&&c.map(norm).includes(norm(got))?`<span style="font-size:14px;display:block;margin-top:4px">ich <b>${esc(c[0])}</b> · du <b>${esc(c[1])}</b> · er/sie/es <b>${esc(c[2])}</b></span><small class="bil" style="display:block">ich = I · du = you · er/sie/es = he/she/it — the word changes with the person</small>`:'';
+  const c=!fInfo(w)&&conjOf(w);const tab=c&&c.map(norm).includes(norm(got))?`<span style="font-size:14px;display:block;margin-top:4px">ich <b>${esc(c[0])}</b> · du <b>${esc(c[1])}</b> · er/sie/es <b>${esc(c[2])}</b></span><small class="bil" style="display:block">ich = I · du = you · er/sie/es = he/she/it — the word changes with the person</small>`:'';
   return `<div class="fnote" data-en="“${esc(got)}” is the word “${esc(w.base)}”, changed to fit the sentence.">Im Satz: „<b>${esc(got)}</b>“ = <b>${esc(w.base)}</b><small class="bil" style="display:block">In the sentence the word “${esc(w.base)}” (${esc(w.en.split(/[,;(]/)[0].trim())}) appears as “${esc(got)}”: German changes words to fit the sentence.</small>${tab}</div>`}
 const micBtn=(lbl='Sag es!')=>DICT?`<button class="btn alt mic" data-act="mic" data-l="${lbl}">${lbl}</button>`:'';
 function cardHTML(w,isNew,who,lessonMode){
@@ -1470,6 +1694,7 @@ function cardHTML(w,isNew,who,lessonMode){
   <div class="card">${imgFor(w)}<div><div class="word">${wordHTML(w)}</div><div style="font-size:19px">${esc(w.en)}</div>${w.pl?`<div class="muted">Plural: ${esc(w.pl)}</div>`:''}<div class="wmeta" data-en="${w.art?'noun':/^to /.test(w.en)?'verb':'word'} · the ${w.rank}. most common German word · ${tk(w)} of 5 skills sure${mCert(w)?' · ★ mastered':mSec(w)?' · ★ check comes on a later day':''}"><em class="bd k-${wKind(w)}">${w.art?'Nomen':/^to /.test(w.en)?'Verb':'Wort'}</em> <em class="bd">#${w.rank}</em> ${known(w.k)?ticksHTML(w):''}</div></div></div>
   <div class="ex">${say(w.de,who)}<p><b>${esc(w.de)}</b> <span class="muted">· Wort anhören</span></p></div>
   ${w.ex&&!lessonMode?`${preTeach(w.ex,w)}<div class="ex">${say(w.ex,who)}<p>${hl(w.ex,w)}<br><span class="muted">${esc(w.exEn)}</span></p></div>${formNote(w,w.ex)}`:''}
+  ${formsHTML(w)}
   ${DICT?`<div class="ex"><p style="flex:1">Sprich das Wort nach: <b id="micp"></b><span id="micfb"></span></p></div>`:''}`;
 }
 function micFor(w){return ()=>micToggle((t,all)=>{const ok=saidRight(all,w);if(ok)micStop();const fb=$('#micfb');if(fb)fb.innerHTML=ok?' <b style="color:#16924a">Perfekt ausgesprochen!</b>':` <span style="color:#d92b45">Ich habe „${esc(t)}“ gehört. Nochmal!</span>`;if(ok){grade(w,true);toast('Gut gesagt!')}})}
@@ -1526,7 +1751,7 @@ function openNPC(n){
 }
 function lesson(n,list,back){
   let i=0;
-  const show=()=>{const w=list[i];const isNew=learn(w);PTI.add(w.k);
+  const show=()=>{const w=list[i];const isNew=learn(w);PTI.add(w.k);ftMark(w);
     const ex=w.ex||w.de;const more=ctxFor(w,{maxLen:12}).filter(s=>s.de!==ex).slice(0,2);
     openPanel(`<p class="muted" style="margin:0">${esc(n.name)} · Wort ${i+1} von ${list.length}</p><div class="qbar"><i style="width:${(i+1)/list.length*100}%"></i></div>
     ${preTeach(w.ex,w)}<div class="card" style="grid-template-columns:auto 1fr"><img class="port" alt="" src="${portrait(n)}" style="width:56px;height:56px"><div class="say" style="margin:0" data-notip>${say(ex,n.voice)}<span>${hl(ex,w)}</span></div></div>
@@ -1895,7 +2120,7 @@ function resetAsk(){
   <div class="acts"><button class="btn alt" data-act="back">Abbrechen</button><button class="btn dark" data-act="sure">Ja, alles löschen</button></div>`,{back:passport,sure:resetGame});
 }
 function resetGame(){
-  const keep={pace:S.pace,slow:S.slow};hush();
+  const keep={pace:S.pace,slow:S.slow,vsrc:S.vsrc,bvoice:S.bvoice};hush();
   S=Object.assign(JSON.parse(S0),keep,{ls:{},wr:{},pt:{},mp:{},gmc:{},GT:{},gg:{},lsr:{},seen:{},gd:0,rpd:0});
   S.day=newDay(today());S.st={last:today(),n:1};
   for(let c=0;c<8;c++)dirtyC.add(c);meta();flush();
@@ -1903,6 +2128,17 @@ function resetGame(){
   closePanel();loadVillage(0,false);hud();toast('Alles zurückgesetzt');
   setTimeout(welcome,500);
 }
+// passport: which voice speaks, a test button, and how to get a better voice
+function voiceTest(){speakSeq([{text:'Hallo! So klinge ich.',who:NARR},{text:'Guten Tag, ich bin auch da.',who:{voice:'airy',rate:.9,pitch:1.15}},{text:'Und ich spreche so.',who:{voice:'glassy',rate:.9,pitch:.9}}])}
+function voiceSec(){const B=bVoices(),c=useTTS();let de,en;
+  if(c){de='Es spricht die Claude-Stimme.';en='The Claude voice is speaking.'}
+  else if(B){de='Es spricht die Browser-Stimme <b>'+esc(B.best.name)+'</b>.';en='The browser voice '+esc(B.best.name)+' is speaking.'}
+  else{de='Dein Browser hat keine deutsche Stimme.';en='Your browser has no German voice.'}
+  if(!c&&TTS&&S.vsrc!=='b'&&ttsWhy){const nt=ttsWhy==='not_granted';de+=nt?' (Die Claude-Stimme ist in Claude ausgeschaltet.)':ttsWhy==='rate_limited'?' (Die Claude-Stimme macht kurz Pause.)':' (Die Claude-Stimme antwortet gerade nicht.)';en+=nt?' (The Claude voice is turned off in Claude.)':ttsWhy==='rate_limited'?' (The Claude voice is taking a short break.)':' (The Claude voice is not answering right now.)'}
+  const tip=c?'':`<p class="muted" style="margin:4px 0 0;font-size:14px" data-en="For the best sound: in Edge the game picks a Natural voice, in Chrome Google Deutsch. On iPhone, iPad and Mac: Settings, Accessibility, Spoken Content, Voices, German – download an Enhanced or Premium voice (e.g. Anna). If the browser offers it, the game uses it automatically.">Für den besten Klang: In Edge nimmt das Spiel eine „Natural“-Stimme, in Chrome „Google Deutsch“. Auf iPhone, iPad und Mac: Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Deutsch → eine „Erweitert“- oder „Premium“-Stimme laden (z. B. Anna). Wenn der Browser sie anbietet, nimmt das Spiel sie automatisch.</p>`;
+  return `<h3>Stimme</h3><p style="margin:0" data-en="${en}">${de}</p>
+  <div class="chips" data-notip>${TTS?`<button class="chip ${S.vsrc!=='b'?'on':''}" data-act="vsrc" data-s="c">Claude-Stimme</button><button class="chip ${S.vsrc==='b'?'on':''}" data-act="vsrc" data-s="b">Browser-Stimme</button>`:''}<button class="chip" data-act="vtest" data-en="Listen to a sample">▶ Probe hören</button></div>
+  ${!c&&B&&B.all.length>1?`<label class="muted" style="font-size:14px;display:block;margin-top:6px" data-notip>Browser-Stimme: <select id="bvsel">${B.all.map(v=>`<option value="${esc(v.voiceURI||v.name)}"${v===B.best?' selected':''}>${esc(v.name)}</option>`).join('')}</select></label>`:''}${tip}`}
 function passport(){
   const n=nKnown();const col=WORDS.filter(w=>w.emo&&known(w.k)).length;const t=today();
   const cal=[...Array(28)].map((_,i)=>{const d=t-27+i;return `<i class="${S.cal[d]?'on':''} ${d===t?'t':''}" title="">${new Date(d*864e5).getUTCDate()}</i>`}).join('');
@@ -1916,17 +2152,20 @@ function passport(){
   <h3>Tempo</h3><div class="chips" data-notip>${Object.entries(PACE).map(([k,[m]])=>`<button class="chip ${+k===(S.pace||10)?'on':''}" data-act="pace" data-p="${k}">${m} Min. · ${k} neu</button>`).join('')}</div>
   <p style="margin:4px 0 0" data-en="${nKnown()>=5000?'You have learned all 5000 words!':'At this pace, if you play on most days, you reach 5000 words (B2) in about '+paceLeft()+' months. This includes practising every word to 5 ticks before each new village. Reviews grow with the pace: about 90 a day at 15 min, 160 at 30 min, 270 at 60 min.'}">${nKnown()>=5000?'Alle 5000 Wörter gelernt!':'Bei diesem Tempo: noch ca. <b>'+String(paceLeft()).replace('.',',')+' Monate</b> bis 5000 Wörter (B2), wenn du fast jeden Tag spielst – mit Üben, bis jedes Wort 5 ✓ hat.'}</p>
   ${levelPlan()}
+  ${voiceSec()}
   <h3>Stempel</h3><div class="stamps pg">${VILL.map((V,i)=>`<div class="ss"><img alt="" class="${S.stamps[i]?'':'no'}" src="${stampURL(i,!!S.stamps[i])}" style="transform:rotate(${S.stamps[i]?stampRot(i):0}deg)"><b>${esc(V.name)}</b>${S.stamps[i]?`<button class="lk" data-act="diary" data-v="${i}">Tagebuch</button>`:'<span class="muted">noch offen</span>'}</div>`).join('')}</div>
   <h3>Schwache Wörter</h3><p style="margin:0" data-en="Words you often get wrong.">${weakList().slice(0,8).map(w=>esc(w.de)).join(', ')||'Noch keine.'}</p>
   ${window.WW_PAY?`<h3>Version</h3><p style="margin:0">${window.WW_PAY.ok()?'Vollversion – danke!':'Probeversion · <button class="lk" data-act="buy">Vollversion freischalten</button>'}</p>`:''}
   <h3>Spielstand</h3><p class="muted" style="margin:0;font-size:14px" data-en="Save your progress as a file, or load it on another device.">Speichere deinen Fortschritt als Datei oder lade ihn auf einem anderen Gerät.</p>
   <div class="acts"><button class="btn alt" data-act="exp">Sichern (Datei)</button><button class="btn alt" data-act="imp" data-en="Load a saved file">Laden</button><button class="btn alt" data-act="reset">Neu anfangen</button>${weakList().length?'<button class="btn alt" data-act="weak">Schwache Wörter üben</button>':''}<input type="file" id="impf" accept="application/json,.json" hidden></div><p class="muted" id="impm"></p>`,
-  {buy:()=>paywall(null),diary:b=>diary(+b.dataset.v,passport),weak:weakDrill,pace:b=>{S.pace=+b.dataset.p;S.day.t=Math.min(10*S.pace,Math.max(20,due().length));meta();hud();passport()},
+  {buy:()=>paywall(null),diary:b=>diary(+b.dataset.v,passport),weak:weakDrill,
+   vsrc:b=>{S.vsrc=b.dataset.s==='b'?'b':'';if(S.vsrc!=='b'){ttsBad=0;ttsFails=0;ttsWhy=''}saveSoon();passport();voiceTest()},vtest:voiceTest,pace:b=>{S.pace=+b.dataset.p;S.day.t=Math.min(10*S.pace,Math.max(20,due().length));meta();hud();passport()},
    exp:async()=>{const data=JSON.stringify({app:'wortwelt',v:2,saved:new Date().toISOString(),S});
      try{const dl=window.claude?.use?await window.claude.use('downloads'):null;
        if(dl){await dl.save({filename:'wortwelt-spielstand.json',data});toast('Gesichert!');return}}catch(e){$('#impm').textContent='Nicht gespeichert.';return}
      const blob=new Blob([data],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='wortwelt-spielstand.json';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);toast('Gesichert!')},
    imp:()=>$('#impf').click(),reset:resetAsk});
+  const bvs=$('#bvsel');if(bvs)bvs.addEventListener('change',e=>{S.bvoice=e.target.value;BV=null;saveSoon();passport();voiceTest()});
   $('#impf').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const j=JSON.parse(await f.text());const x=j&&j.S;
     if(!x||typeof x.L!=='object'||j.app!=='wortwelt')throw 0;
     const L={};for(const [k,v] of Object.entries(x.L))if(BY[k]&&Array.isArray(v))L[k]=[Math.max(0,Math.min(IV.length-1,+v[0]||0)),+v[1]||today()];
@@ -2108,18 +2347,19 @@ const IRREG={sei:'sein',seien:'sein',seid:'sein',den:'der',dem:'der',des:'der',e
  liest:'lesen',lies:'lesen',las:'lesen',sprichst:'sprechen',spricht:'sprechen',sprich:'sprechen',triffst:'treffen',trifft:'treffen',fährst:'fahren',fährt:'fahren',fuhr:'fahren',läufst:'laufen',läuft:'laufen',schläfst:'schlafen',schläft:'schlafen',
  hilfst:'helfen',hilft:'helfen',hilf:'helfen',ging:'gehen',gegangen:'gehen',kam:'kommen',gekommen:'kommen',tranken:'trinken',schlug:'schlagen',schlugen:'schlagen',traf:'treffen',trafen:'treffen',schrieben:'schreiben',übernommen:'übernehmen',übernahm:'übernehmen',gefiel:'gefallen',gefielen:'gefallen',unterhielt:'unterhalten',unterhielten:'unterhalten',riet:'raten',versprach:'versprechen',bat:'bitten',baten:'bitten',gebeten:'bitten',worden:'werden',beschrieb:'beschreiben',beschrieben:'beschreiben',litt:'leiden',litten:'leiden',gesunken:'sinken',sank:'sinken',ankamen:'ankommen',ankam:'ankommen',hättest:'haben',hätten:'haben',hättet:'haben',wärst:'sein',wären:'sein',teure:'teuer',teuren:'teuer',teurer:'teuer',überraschende:'überraschen',überraschend:'überraschen',verbracht:'verbringen',verbrachte:'verbringen',erkannt:'erkennen',erkannte:'erkennen',gebracht:'bringen',tat:'tun',tust:'tun',tut:'tun',getan:'tun',sagte:'sagen',gesagt:'sagen',
  mich:'ich',mir:'ich',dich:'du',dir:'du',ihn:'er',ihm:'er',uns:'wir',euch:'ihr',ihnen:'sie',
- am:'an',im:'in',ins:'in',zum:'zu',zur:'zu',beim:'bei',vom:'von',ans:'an',besser:'gut',bessere:'gut',besseren:'gut',besserer:'gut',besseres:'gut',besserem:'gut',beschlossen:'beschließen',entstanden:'entstehen',hohe:'hoch',hoher:'hoch',hohes:'hoch',hohen:'hoch',hohem:'hoch',entworfen:'entwerfen',verschwiegen:'verschweigen',erlitten:'erleiden',lädt:'laden',lädst:'laden',lud:'laden',luden:'laden',ludst:'laden',gerissen:'reißen',riss:'reißen',ausgewichen:'ausweichen',gewichen:'weichen',wich:'weichen',überwiesen:'überweisen',überwies:'überweisen',wies:'weisen',gewiesen:'weisen',überwunden:'überwinden',untergegangen:'untergehen',blieben:'bleiben',hattest:'haben',rangegangen:'rangehen',hochgegangen:'hochgehen',überschritten:'überschreiten',edle:'edel',edles:'edel',dunkle:'dunkel',dunkles:'dunkel',dunklen:'dunkel',dunkler:'dunkel',dunklem:'dunkel',konntest:'können',konntet:'können',entschieden:'entscheiden',gilt:'gelten',behandle:'behandeln',trat:'treten',traten:'treten',tratest:'treten',trittst:'treten',unterschrieben:'unterschreiben',unterschrieb:'unterschreiben',geflohen:'fliehen',begriffen:'begreifen',gestochen:'stechen',stach:'stechen',überlässt:'überlassen',überließ:'überlassen',überlasse:'überlassen',wehgetan:'wehtun',wehzutun:'wehtun',leidgetan:'leidtun',geschieden:'scheiden',schied:'scheiden',benimm:'benehmen',benimmt:'benehmen',übernimmt:'übernehmen',übernahm:'übernehmen',gebissen:'beißen',verhandle:'verhandeln',wandle:'wandeln',sammle:'sammeln',lächle:'lächeln',klingle:'klingeln',zweifle:'zweifeln',achte:'achter',achten:'achter',achtes:'achter',achtem:'achter',verschoben:'verschieben',verschob:'verschieben',stattgefunden:'stattfinden',stattfand:'stattfinden',heruntergeladen:'herunterladen',ertrunken:'ertrinken',ertrank:'ertrinken',eingedrungen:'eindringen',verwickle:'verwickeln',biss:'beißen',bissen:'beißen',verhandle:'verhandeln',wandle:'wandeln',sammle:'sammeln',lächle:'lächeln',klingle:'klingeln',zweifle:'zweifeln',achte:'achter',achten:'achter',achtes:'achter',achtem:'achter',verschoben:'verschieben',verschob:'verschieben',stattgefunden:'stattfinden',stattfand:'stattfinden',heruntergeladen:'herunterladen',ertrunken:'ertrinken',ertrank:'ertrinken',eingedrungen:'eindringen',verwickle:'verwickeln',wem:'wer',wen:'wer',anerkannt:'anerkennen',anerkannte:'anerkennen',erlitten:'erleiden',lädt:'laden',lädst:'laden',lud:'laden',luden:'laden',ludst:'laden',gerissen:'reißen',riss:'reißen',ausgewichen:'ausweichen',gewichen:'weichen',wich:'weichen',überwiesen:'überweisen',überwies:'überweisen',wies:'weisen',gewiesen:'weisen',erlitt:'erleiden',zerrissen:'zerreißen',zerriss:'zerreißen',schmilzt:'schmelzen',geschmolzen:'schmelzen',schmolz:'schmelzen',vollbracht:'vollbringen',vollbrachte:'vollbringen',überwunden:'überwinden',überwand:'überwinden',entzogen:'entziehen',entzog:'entziehen',gemieden:'meiden',mied:'meiden',brät:'braten',gebraten:'braten',briet:'braten',berät:'beraten',berätst:'beraten',beriet:'beraten',beworben:'bewerben',bewarb:'bewerben',rausgeschmissen:'rausschmeißen',geschmissen:'schmeißen',schmiss:'schmeißen',floh:'fliehen',flohen:'fliehen',begriffen:'begreifen',gestochen:'stechen',stach:'stechen',überlässt:'überlassen',überließ:'überlassen',überlasse:'überlassen',wehgetan:'wehtun',wehzutun:'wehtun',leidgetan:'leidtun',geschieden:'scheiden',schied:'scheiden',benimm:'benehmen',benimmt:'benehmen',übernimmt:'übernehmen',übernahm:'übernehmen',gebissen:'beißen',verhandle:'verhandeln',wandle:'wandeln',sammle:'sammeln',lächle:'lächeln',klingle:'klingeln',zweifle:'zweifeln',achte:'achter',achten:'achter',achtes:'achter',achtem:'achter',verschoben:'verschieben',verschob:'verschieben',stattgefunden:'stattfinden',stattfand:'stattfinden',heruntergeladen:'herunterladen',ertrunken:'ertrinken',ertrank:'ertrinken',eingedrungen:'eindringen',verwickle:'verwickeln',biss:'beißen',bissen:'beißen',verhandle:'verhandeln',wandle:'wandeln',sammle:'sammeln',lächle:'lächeln',klingle:'klingeln',zweifle:'zweifeln',achte:'achter',achten:'achter',achtes:'achter',achtem:'achter',verschoben:'verschieben',verschob:'verschieben',stattgefunden:'stattfinden',stattfand:'stattfinden',heruntergeladen:'herunterladen',ertrunken:'ertrinken',ertrank:'ertrinken',eingedrungen:'eindringen',verwickle:'verwickeln',wem:'wer',wen:'wer',teures:'teuer',teurem:'teuer',würdest:'werden',würdet:'werden',wechsle:'wechseln',bedaure:'bedauern',ereignet:'ereignen',ereignete:'ereignen',rumgemacht:'rummachen',rumzumachen:'rummachen',hierhergekommen:'hierherkommen',unterstrichen:'unterstreichen',noble:'nobel',nobles:'nobel',noblen:'nobel',nobler:'nobel',noblem:'nobel',heikle:'heikel',heikles:'heikel',heiklen:'heikel',heikler:'heikel',heiklem:'heikel',geschwollen:'schwellen',schwillt:'schwellen',edlen:'edel',edler:'edel',edlem:'edel',starben:'sterben',abgerissen:'abreißen',beste:'gut',besten:'gut',bester:'gut',bestes:'gut',mehr:'viel',meisten:'viel',meiste:'viel',lieber:'gern',liebsten:'gern',höher:'hoch',höchste:'hoch',näher:'nah',nächste:'nah',größer:'groß',größte:'groß',älter:'alt',älteste:'alt',jünger:'jung',kürzer:'kurz',länger:'lang',wärmer:'warm',kälter:'kalt',stärker:'stark',ärmer:'arm',gegessen:'essen',getrunken:'trinken',gefunden:'finden',geschrieben:'schreiben',gesehen:'sehen',genommen:'nehmen',gegeben:'geben',gesprochen:'sprechen',gelesen:'lesen',gewonnen:'gewinnen',gebracht:'bringen',gedacht:'denken',gewusst:'wissen',gekannt:'kennen',genannt:'nennen',gerannt:'rennen',geschlafen:'schlafen',gefahren:'fahren',getragen:'tragen',gehalten:'halten',gelassen:'lassen',gelaufen:'laufen',geschlagen:'schlagen',gestanden:'stehen',gesessen:'sitzen',gelegen:'liegen',geholfen:'helfen',geworfen:'werfen',getroffen:'treffen',gestorben:'sterben',geblieben:'bleiben',geschienen:'scheinen',geschrien:'schreien',gestiegen:'steigen',geschwiegen:'schweigen',getrieben:'treiben',gegriffen:'greifen',geritten:'reiten',geschnitten:'schneiden',gestritten:'streiten',gelitten:'leiden',geflogen:'fliegen',gezogen:'ziehen',geschlossen:'schließen',geschossen:'schießen',gerochen:'riechen',gelogen:'lügen',gebogen:'biegen',geboten:'bieten',verboten:'verbieten',verloren:'verlieren',gefroren:'frieren',gesungen:'singen',gesprungen:'springen',gezwungen:'zwingen',gebunden:'binden',verschwunden:'verschwinden',empfunden:'empfinden',gestohlen:'stehlen',befohlen:'befehlen',empfohlen:'empfehlen',gebrochen:'brechen',erschrocken:'erschrecken',versprochen:'versprechen',vergessen:'vergessen',gemessen:'messen',gewaschen:'waschen',gewachsen:'wachsen',gebacken:'backen',gerufen:'rufen',angerufen:'anrufen',gestoßen:'stoßen',geheißen:'heißen',gewiesen:'weisen',bewiesen:'beweisen',geschoben:'schieben',verstanden:'verstehen',bekommen:'bekommen',begonnen:'beginnen',angefangen:'anfangen',gefangen:'fangen',gehangen:'hängen',gegolten:'gelten',geschehen:'geschehen',gemocht:'mögen',gekonnt:'können',gemusst:'müssen',gedurft:'dürfen',gewollt:'wollen',gesollt:'sollen',aßen:'essen',trank:'trinken',fand:'finden',fanden:'finden',schrieb:'schreiben',sahen:'sehen',nahmen:'nehmen',gaben:'geben',sprach:'sprechen',brachte:'bringen',dachte:'denken',dachten:'denken',wussten:'wissen',kannte:'kennen',schlief:'schlafen',trug:'tragen',fiel:'fallen',hielt:'halten',ließ:'lassen',lief:'laufen',stand:'stehen',saß:'sitzen',lag:'liegen',half:'helfen',warf:'werfen',traf:'treffen',starb:'sterben',blieb:'bleiben',schien:'scheinen',schrie:'schreien',stieg:'steigen',flog:'fliegen',zog:'ziehen',schloss:'schließen',schoss:'schießen',log:'lügen',verlor:'verlieren',sang:'singen',sprang:'springen',stahl:'stehlen',brach:'brechen',vergaß:'vergessen',rief:'rufen',hieß:'heißen',verstand:'verstehen',bekam:'bekommen',begann:'beginnen',fing:'fangen',hing:'hängen',geschah:'geschehen',mochte:'mögen',konnten:'können',mussten:'müssen',wollten:'wollen',sollten:'sollen',kamen:'kommen',gingen:'gehen'};
-const UNK_OK=new Set(['hallo','tschüss','okay','ok','euro','hm','hmm','ah','oh','na','s','hey','e','mail','deutschland','berlin','hamburg','köln','münchen','paris','england','frankreich']);
+ am:'an',im:'in',ins:'in',zum:'zu',zur:'zu',beim:'bei',vom:'von',ans:'an',aufs:'auf',fürs:'für',durchs:'durch',ums:'um',übers:'über',vors:'vor',unters:'unter',hinters:'hinter',besser:'gut',bessere:'gut',besseren:'gut',besserer:'gut',besseres:'gut',besserem:'gut',beschlossen:'beschließen',entstanden:'entstehen',hohe:'hoch',hoher:'hoch',hohes:'hoch',hohen:'hoch',hohem:'hoch',entworfen:'entwerfen',verschwiegen:'verschweigen',erlitten:'erleiden',lädt:'laden',lädst:'laden',lud:'laden',luden:'laden',ludst:'laden',gerissen:'reißen',riss:'reißen',ausgewichen:'ausweichen',gewichen:'weichen',wich:'weichen',überwiesen:'überweisen',überwies:'überweisen',wies:'weisen',gewiesen:'weisen',überwunden:'überwinden',untergegangen:'untergehen',blieben:'bleiben',hattest:'haben',rangegangen:'rangehen',hochgegangen:'hochgehen',überschritten:'überschreiten',edle:'edel',edles:'edel',dunkle:'dunkel',dunkles:'dunkel',dunklen:'dunkel',dunkler:'dunkel',dunklem:'dunkel',konntest:'können',konntet:'können',entschieden:'entscheiden',gilt:'gelten',behandle:'behandeln',trat:'treten',traten:'treten',tratest:'treten',trittst:'treten',unterschrieben:'unterschreiben',unterschrieb:'unterschreiben',geflohen:'fliehen',begriffen:'begreifen',gestochen:'stechen',stach:'stechen',überlässt:'überlassen',überließ:'überlassen',überlasse:'überlassen',wehgetan:'wehtun',wehzutun:'wehtun',leidgetan:'leidtun',geschieden:'scheiden',schied:'scheiden',benimm:'benehmen',benimmt:'benehmen',übernimmt:'übernehmen',übernahm:'übernehmen',gebissen:'beißen',verhandle:'verhandeln',wandle:'wandeln',sammle:'sammeln',lächle:'lächeln',klingle:'klingeln',zweifle:'zweifeln',achte:'achter',achten:'achter',achtes:'achter',achtem:'achter',verschoben:'verschieben',verschob:'verschieben',stattgefunden:'stattfinden',stattfand:'stattfinden',heruntergeladen:'herunterladen',ertrunken:'ertrinken',ertrank:'ertrinken',eingedrungen:'eindringen',verwickle:'verwickeln',biss:'beißen',bissen:'beißen',verhandle:'verhandeln',wandle:'wandeln',sammle:'sammeln',lächle:'lächeln',klingle:'klingeln',zweifle:'zweifeln',achte:'achter',achten:'achter',achtes:'achter',achtem:'achter',verschoben:'verschieben',verschob:'verschieben',stattgefunden:'stattfinden',stattfand:'stattfinden',heruntergeladen:'herunterladen',ertrunken:'ertrinken',ertrank:'ertrinken',eingedrungen:'eindringen',verwickle:'verwickeln',wem:'wer',wen:'wer',anerkannt:'anerkennen',anerkannte:'anerkennen',erlitten:'erleiden',lädt:'laden',lädst:'laden',lud:'laden',luden:'laden',ludst:'laden',gerissen:'reißen',riss:'reißen',ausgewichen:'ausweichen',gewichen:'weichen',wich:'weichen',überwiesen:'überweisen',überwies:'überweisen',wies:'weisen',gewiesen:'weisen',erlitt:'erleiden',zerrissen:'zerreißen',zerriss:'zerreißen',schmilzt:'schmelzen',geschmolzen:'schmelzen',schmolz:'schmelzen',vollbracht:'vollbringen',vollbrachte:'vollbringen',überwunden:'überwinden',überwand:'überwinden',entzogen:'entziehen',entzog:'entziehen',gemieden:'meiden',mied:'meiden',brät:'braten',gebraten:'braten',briet:'braten',berät:'beraten',berätst:'beraten',beriet:'beraten',beworben:'bewerben',bewarb:'bewerben',rausgeschmissen:'rausschmeißen',geschmissen:'schmeißen',schmiss:'schmeißen',floh:'fliehen',flohen:'fliehen',begriffen:'begreifen',gestochen:'stechen',stach:'stechen',überlässt:'überlassen',überließ:'überlassen',überlasse:'überlassen',wehgetan:'wehtun',wehzutun:'wehtun',leidgetan:'leidtun',geschieden:'scheiden',schied:'scheiden',benimm:'benehmen',benimmt:'benehmen',übernimmt:'übernehmen',übernahm:'übernehmen',gebissen:'beißen',verhandle:'verhandeln',wandle:'wandeln',sammle:'sammeln',lächle:'lächeln',klingle:'klingeln',zweifle:'zweifeln',achte:'achter',achten:'achter',achtes:'achter',achtem:'achter',verschoben:'verschieben',verschob:'verschieben',stattgefunden:'stattfinden',stattfand:'stattfinden',heruntergeladen:'herunterladen',ertrunken:'ertrinken',ertrank:'ertrinken',eingedrungen:'eindringen',verwickle:'verwickeln',biss:'beißen',bissen:'beißen',verhandle:'verhandeln',wandle:'wandeln',sammle:'sammeln',lächle:'lächeln',klingle:'klingeln',zweifle:'zweifeln',achte:'achter',achten:'achter',achtes:'achter',achtem:'achter',verschoben:'verschieben',verschob:'verschieben',stattgefunden:'stattfinden',stattfand:'stattfinden',heruntergeladen:'herunterladen',ertrunken:'ertrinken',ertrank:'ertrinken',eingedrungen:'eindringen',verwickle:'verwickeln',wem:'wer',wen:'wer',teures:'teuer',teurem:'teuer',würdest:'werden',würdet:'werden',wechsle:'wechseln',bedaure:'bedauern',ereignet:'ereignen',ereignete:'ereignen',rumgemacht:'rummachen',rumzumachen:'rummachen',hierhergekommen:'hierherkommen',unterstrichen:'unterstreichen',noble:'nobel',nobles:'nobel',noblen:'nobel',nobler:'nobel',noblem:'nobel',heikle:'heikel',heikles:'heikel',heiklen:'heikel',heikler:'heikel',heiklem:'heikel',geschwollen:'schwellen',schwillt:'schwellen',edlen:'edel',edler:'edel',edlem:'edel',starben:'sterben',abgerissen:'abreißen',beste:'gut',besten:'gut',bester:'gut',bestes:'gut',mehr:'viel',meisten:'viel',meiste:'viel',lieber:'gern',liebsten:'gern',höher:'hoch',höchste:'hoch',näher:'nah',nächste:'nah',größer:'groß',größte:'groß',älter:'alt',älteste:'alt',jünger:'jung',kürzer:'kurz',länger:'lang',wärmer:'warm',kälter:'kalt',stärker:'stark',ärmer:'arm',gegessen:'essen',getrunken:'trinken',gefunden:'finden',geschrieben:'schreiben',gesehen:'sehen',genommen:'nehmen',gegeben:'geben',gesprochen:'sprechen',gelesen:'lesen',gewonnen:'gewinnen',gebracht:'bringen',gedacht:'denken',gewusst:'wissen',gekannt:'kennen',genannt:'nennen',gerannt:'rennen',geschlafen:'schlafen',gefahren:'fahren',getragen:'tragen',gehalten:'halten',gelassen:'lassen',gelaufen:'laufen',geschlagen:'schlagen',gestanden:'stehen',gesessen:'sitzen',gelegen:'liegen',geholfen:'helfen',geworfen:'werfen',getroffen:'treffen',gestorben:'sterben',geblieben:'bleiben',geschienen:'scheinen',geschrien:'schreien',gestiegen:'steigen',geschwiegen:'schweigen',getrieben:'treiben',gegriffen:'greifen',geritten:'reiten',geschnitten:'schneiden',gestritten:'streiten',gelitten:'leiden',geflogen:'fliegen',gezogen:'ziehen',geschlossen:'schließen',geschossen:'schießen',gerochen:'riechen',gelogen:'lügen',gebogen:'biegen',geboten:'bieten',verboten:'verbieten',verloren:'verlieren',gefroren:'frieren',gesungen:'singen',gesprungen:'springen',gezwungen:'zwingen',gebunden:'binden',verschwunden:'verschwinden',empfunden:'empfinden',gestohlen:'stehlen',befohlen:'befehlen',empfohlen:'empfehlen',gebrochen:'brechen',erschrocken:'erschrecken',versprochen:'versprechen',vergessen:'vergessen',gemessen:'messen',gewaschen:'waschen',gewachsen:'wachsen',gebacken:'backen',gerufen:'rufen',angerufen:'anrufen',gestoßen:'stoßen',geheißen:'heißen',gewiesen:'weisen',bewiesen:'beweisen',geschoben:'schieben',verstanden:'verstehen',bekommen:'bekommen',begonnen:'beginnen',angefangen:'anfangen',gefangen:'fangen',gehangen:'hängen',gegolten:'gelten',geschehen:'geschehen',gemocht:'mögen',gekonnt:'können',gemusst:'müssen',gedurft:'dürfen',gewollt:'wollen',gesollt:'sollen',aßen:'essen',trank:'trinken',fand:'finden',fanden:'finden',schrieb:'schreiben',sahen:'sehen',nahmen:'nehmen',gaben:'geben',sprach:'sprechen',brachte:'bringen',dachte:'denken',dachten:'denken',wussten:'wissen',kannte:'kennen',schlief:'schlafen',trug:'tragen',fiel:'fallen',hielt:'halten',ließ:'lassen',lief:'laufen',stand:'stehen',saß:'sitzen',lag:'liegen',half:'helfen',warf:'werfen',traf:'treffen',starb:'sterben',blieb:'bleiben',schien:'scheinen',schrie:'schreien',stieg:'steigen',flog:'fliegen',zog:'ziehen',schloss:'schließen',schoss:'schießen',log:'lügen',verlor:'verlieren',sang:'singen',sprang:'springen',stahl:'stehlen',brach:'brechen',vergaß:'vergessen',rief:'rufen',hieß:'heißen',verstand:'verstehen',bekam:'bekommen',begann:'beginnen',fing:'fangen',hing:'hängen',geschah:'geschehen',mochte:'mögen',konnten:'können',mussten:'müssen',wollten:'wollen',sollten:'sollen',kamen:'kommen',gingen:'gehen'};
+const UNK_OK=new Set(['a','b','c','d','hallo','tschüss','okay','ok','euro','hm','hmm','ah','oh','na','s','hey','e','mail','deutschland','berlin','hamburg','köln','münchen','paris','england','frankreich']);
 let FMAP=null;
 function formMap(){if(FMAP)return FMAP;FMAP=new Map();const add=(x,w)=>{x=x.toLowerCase();if(!x)return;if(!FMAP.has(x))FMAP.set(x,[]);FMAP.get(x).push(w)};
   // whole words only: "das Haus" must not make "das" mean house, and "nach Hause" is not "nach"
   const ART=/^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|eines)\s+/i;
   for(const w of WORDS)for(const f of [w.base,w.de,...(w.forms||[]),...String(w.pl||'').split(',')])for(const part of String(f||'').split(/[,\/]+/)){const x=part.trim().replace(ART,'').replace(/^sich\s+/i,'');if(x&&!/\s/.test(x))add(x.replace(/[^\p{L}]/gu,''),w)}
   return FMAP}
-function knownForm(tok){const M=formMap();const l=tok.toLowerCase();const hit=x=>(M.get(x)||[]).some(w=>known(w.k));
-  if(hit(l))return true;if(IRREG[l]&&hit(IRREG[l]))return true;if(hit(l+'en')||hit(l+'n')||hit(l+'er'))return true;
-  const hitB=x=>(M.get(x)||[]).some(w=>known(w.k)&&String(w.base).toLowerCase().replace(/^sich\s+/,'')===x);
-  for(const suf of ['e','en','er','es','em','n','s','st','t','et','te','ten','test','tet','ern','ste','sten','ster','stes','stem']){if(l.length===suf.length+2&&l.endsWith(suf)){const st=l.slice(0,-suf.length);if(hitB(st+'n')||hitB(st+'en'))return true}if(l.length>suf.length+2&&l.endsWith(suf)){const st=l.slice(0,-suf.length);if(hit(st)||hit(st+'en')||hit(st+'n')||hit(st+'e')||hit(st+'er'))return true;const du=st.replace(/äu/g,'au').replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u');if(du!==st&&(hit(du)||hit(du+'en')))return true;if(/[^aeiouäöü][lr]$|[ae]ur$/.test(st)){const x=st.slice(0,-1)+'e'+st.slice(-1);if((M.get(x)||[]).some(w=>known(w.k)&&!w.art&&String(w.base).toLowerCase()===x))return true}}}
+function knownForm(tok){const M=formMap();const l=tok.toLowerCase();const hit=x=>(x===l||!NOINF.has(x))&&(M.get(x)||[]).some(w=>known(w.k));
+  {const g=mgdKnown(l);if(g!==null)return g}
+  if(hit(l))return true;if(IRREG[l]&&(M.get(IRREG[l])||[]).some(w=>known(w.k)))return true;if(hit(l+'en')||hit(l+'n')||hit(l+'er'))return true;
+  const hitB=x=>!NOINF.has(x)&&(M.get(x)||[]).some(w=>known(w.k)&&String(w.base).toLowerCase().replace(/^sich\s+/,'')===x);
+  for(const suf of ['e','en','er','es','em','n','s','st','t','et','te','ten','test','tet','ern','ste','sten','ster','stes','stem','este','esten','ester','estes','estem']){const adj=SUF_ADJ.test(suf),vb=SUF_VB.test(suf);if(l.length===suf.length+2&&l.endsWith(suf)&&!adj){const st=l.slice(0,-suf.length);if(hitB(st+'n')||hitB(st+'en'))return true}if(l.length>suf.length+2&&l.endsWith(suf)){const st=l.slice(0,-suf.length);if(hit(st)||!adj&&(hit(st+'en')||hit(st+'n'))||!vb&&hit(st+'e')||hit(st+'er'))return true;const du=st.replace(/äu/g,'au').replace(/ä/g,'a').replace(/ö/g,'o').replace(/ü/g,'u');if(du!==st&&(hit(du)||hit(du+'en')))return true;if(/[^aeiouäöü][lr]$|[ae]ur$/.test(st)){const x=st.slice(0,-1)+'e'+st.slice(-1);if((M.get(x)||[]).some(w=>known(w.k)&&!w.art&&String(w.base).toLowerCase()===x))return true}}}
   if(l.startsWith('ge')&&l.length>5){const st=l.slice(2).replace(/(t|en)$/,'');if(hit(st+'en')||hit(st+'n'))return true}
   for(const v of eiStems(l,M))if(hitB(v+'en'))return true;
   for(const v of sepStems(l))if(hitB(v))return true;
@@ -2287,6 +2527,7 @@ function nextGoal(){const g=nextGoal0();if(g&&(!newLeft()||!roomNew())&&/^(Entde
 function nextGoal0(){
   if(!VG)return null;const v=VG.v;const post=findNpc('post'),elder=findNpc('elder'),coach=findNpc('coach');refreshLocks();
   const od=overdue();
+  {const fd=ftDue();if(fd.length)return {de:`📘 Wortformen: so verändern sich ${fd.slice(0,4).map(w=>w.de).join(' · ')}${fd.length>4?' …':''}`,en:`Word forms first: see how ${fd.length===1?'this word changes':'these '+fd.length+' words change'} in a sentence (ich bin, du bist … · du, dich, dir …), so every question makes sense. Click to start.`,ent:coach,fn:()=>formsFirst(closePanel)}}
   if(od>GATE())return {de:`Erst wiederholen: ${od} Wörter sind überfällig. Geh zu Postbote Pit.`,en:`Review first: ${od} words are overdue. The teachers wait until you've reviewed. Go to Pit the postman.`,ent:post};
   const dn=due().length;
   if(dn&&S.warm[v]!==today())return {de:`Aufwärmen: ${Math.min(10,dn)===1?'1 altes Wort':Math.min(10,dn)+' alte Wörter'} mit Postbote Pit`,en:`Warm-up: review ${Math.min(10,dn)} old words with Pit the postman (once a day)`,ent:post};
@@ -2620,10 +2861,10 @@ function grammar(gi,back,step=0){
 function gbook(sec,back){const home=()=>gbook(null,back);
   if(sec==null){const vl=VILL.map((V,v)=>`<h3>${esc(V.name)} <small class="bil">(village ${v+1})</small></h3>`+`<div class="gbl">${gl(v).map(i=>`<button class="gbi gls ${gDone(i)?'done':''}" data-act="l" data-i="${i}"><i>${gDone(i)?'✓':i+1}</i>${esc(GRAM[i].t)} ${gDone(i)?gTicksH(i):''}</button>`).join('')}</div>`).join('');
     openPanel(`<h2>Grammatik-Buch</h2><p class="muted" style="margin:0" lang="en">Every grammar formula in one place. Each coloured box is one part of the sentence – the colours are the same everywhere.</p>${legH([{s:Object.keys(SLOTS).map(k=>['',k])}])}
-     <div class="acts" style="margin:6px 0"><button class="btn" data-act="tz">Trainingszentrum</button>${gNouns().length>=3?'<button class="btn alt" data-act="gg">Der, die, das?</button>':''}</div><h3>Die Grundlagen <small class="bil">(the basics)</small></h3><div class="gchap">${GBOOK.map((c,i)=>`<button class="gbi gch" data-act="c" data-i="${i}"><i>${i+1}</i><span><b>${esc(c.t)}</b><small class="bil">${esc(c.en)}</small></span></button>`).join('')}</div>
+     <div class="acts" style="margin:6px 0"><button class="btn" data-act="tz">Trainingszentrum</button>${gNouns().length>=3?'<button class="btn alt" data-act="gg">Der, die, das?</button>':''}<button class="btn alt" data-act="wf" data-en="How your words change: verb forms, ich/mich/mir, der/den/dem …">📘 Wortformen</button></div><h3>Die Grundlagen <small class="bil">(the basics)</small></h3><div class="gchap">${GBOOK.map((c,i)=>`<button class="gbi gch" data-act="c" data-i="${i}"><i>${i+1}</i><span><b>${esc(c.t)}</b><small class="bil">${esc(c.en)}</small></span></button>`).join('')}</div>
      <h3>Alle Lektionen <small class="bil">(all lessons)</small></h3>${vl}
      <div class="acts">${GRAM.some((_,i)=>gDone(i))?'<button class="btn" data-act="bp">Sätze bauen üben</button>':''}<button class="btn alt" data-act="back">Zurück</button></div>`,
-     {gg:()=>genderDrill(home),tz:()=>trainHub(home),c:b=>gbook('c'+b.dataset.i,back),l:b=>gbook('l'+b.dataset.i,back),bp:()=>buildPractice(home),back:back||closePanel});return}
+     {gg:()=>genderDrill(home),tz:()=>trainHub(home),wf:()=>formsBook(home),c:b=>gbook('c'+b.dataset.i,back),l:b=>gbook('l'+b.dataset.i,back),bp:()=>buildPractice(home),back:back||closePanel});return}
   const i=+sec.slice(1);
   if(sec[0]==='c'){const c=GBOOK[i];
     openPanel(`<div class="ghero"><span class="gnum">📖</span><div><small>Grammatik-Buch · Kapitel ${i+1}</small><b>${esc(c.t)}</b></div></div><h2 hidden>${esc(c.t)}</h2><p class="muted" style="margin:0" lang="en">${esc(c.en)}</p>${c.f?c.f.map(fcard).join(''):''}${tabH(c.tab)}${tabH(c.tab2)}${tabH(c.tab3)}${c.ex?'<h3 class="gh"><span>💬</span>Beispiele</h3>'+c.ex.map(e=>`<div class="exc">${exH(e)}</div>`).join(''):''}${c.irreg?irregTab():''}${c.pron?`<div class="list">${PRON.map(p=>`<div class="li" style="display:block;padding:6px"><b>${esc(p.s)}</b> <span lang="en" style="font-size:14px">– ${esc(p.h)}</span><div class="exl">${p.ex.map(w=>say(w)+`<span class="sg r">${esc(w)}</span>`).join(' ')}</div></div>`).join('')}</div>`:''}${c.note?`<div class="tipb">💡 ${esc(c.note)}</div>`:''}
@@ -3061,7 +3302,7 @@ function start(data){
   setInterval(()=>{if(Math.abs(S.px-P.x)+Math.abs(S.py-P.y)>8){S.px=Math.round(P.x);S.py=Math.round(P.y);saveSoon()}},5000);
   window.claude?.hot?.snapshot?.(()=>S);
   const cl=window.claude;if(cl?.use){
-    cl.use('tts').then(t=>{TTS=t;try{t.onState(({state})=>{TTS_ON=state==='speaking'||state==='paused'})}catch(e){}}).catch(()=>{});
+    cl.use('tts').then(t=>{TTS=t;try{t.onState(({state})=>{ttsEvt=1;TTS_ON=state==='speaking'||state==='paused';if(state==='speaking')ttsSaw=1})}catch(e){}}).catch(()=>{});
     cl.use('dictation').then(x=>{DICT=x;wireDict()}).catch(()=>{});
     cl.use('sample').then(s=>{SAMPLE=s}).catch(()=>{});
     initDB();

@@ -10,7 +10,7 @@ nein||no|Nein, danke.|No, thank you.|||Nein
 und||and|Ich und du.|Me and you.|||und
 nicht||not|Nein, ich bin nicht Anna.|No, I'm not Anna.|||nicht
 gut||good / well|Gut, danke!|Good, thanks!|||Gut
-bitte||please|Ja, bitte!|Yes, please!|||bitte
+bitte||please; you're welcome; pardon?|Ja, bitte!|Yes, please!|||bitte
 danken||to thank|Danke! – Bitte!|Thanks! – You're welcome!|||Danke
 der Mann|die Männer|man; husband|Das ist ein Mann.|That is a man.|👨|platz|Mann
 die Liebe||love|Das ist Liebe.|That is love.|❤️|haus|Liebe
