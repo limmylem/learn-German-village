@@ -397,6 +397,11 @@ textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
 #vtag b{color:#ffe27a}
 #vtag .vb{display:inline-block;width:90px;height:8px;background:#000;border:1px solid #4a5590;position:relative;overflow:hidden}
 #vtag .vb>i{position:absolute;inset:0 auto 0 0;background:linear-gradient(#9cf0a8,#2fb35a);transition:width .4s}
+#vtag .vtime{display:inline-flex;align-items:center;gap:6px;padding-left:8px;border-left:1px solid #4a5590;color:#cfe8ff;white-space:nowrap}
+#vtag .vtime b{color:#fff}
+#vtag .vtime .vb>i{background:linear-gradient(#9fd2ff,#2e6fd1)}
+#vtag .vtime.done .vb>i{background:linear-gradient(#ffe27a,#e0a92e)}
+#vtag .vtime.done{color:#ffe27a}
 #vtag .open{font-size:12px;background:#16924a;color:#fff;border:1px solid #000;padding:0 6px;border-radius:3px}
 #daygoal{border-radius:4px;color:#cfe8ff;background:linear-gradient(#141a30e6,#0d1222e6)}
 #daygoal b{color:#fff}
@@ -420,7 +425,7 @@ textarea.nb:focus{outline:3px solid #ffcc2e;outline-offset:1px}
 .walker{position:absolute;top:2px;left:0;transform:translateX(-50%);transition:left .12s linear}
 .walker img{width:36px;height:36px;image-rendering:pixelated;animation:walkb .3s steps(2) infinite}
 @keyframes walkb{50%{transform:translateY(-3px)}}
-@media(max-width:600px){#toast{right:auto;left:50%;top:46%;transform:translate(-50%,0) scale(.6);opacity:0;transition:transform .25s,opacity .25s;max-width:calc(100% - 24px);white-space:normal;text-align:center}#toast.on{transform:translate(-50%,0) scale(1);opacity:1}#goal,#vtag,#daygoal,#mission{font-size:13px}#goal{min-height:0;padding-top:4px;padding-bottom:4px}#goal::before{width:22px;height:22px;margin-top:-11px;background:radial-gradient(circle,#d92b45 0 2px,#fff 2px 5px,#d92b45 5px 8px,#fff 8px 10px,#d92b45 10px 11px)}#vic{display:none}#vban{top:38%;padding:10px 14px}#vban b{font-size:26px}#vban img{width:48px;height:48px}#goal{padding-left:42px}#vtag .vb{width:60px}}
+@media(max-width:600px){#toast{right:auto;left:50%;top:46%;transform:translate(-50%,0) scale(.6);opacity:0;transition:transform .25s,opacity .25s;max-width:calc(100% - 24px);white-space:normal;text-align:center}#toast.on{transform:translate(-50%,0) scale(1);opacity:1}#goal,#vtag,#daygoal,#mission{font-size:13px}#vtag .vtime{border-left:0;padding-left:0}#goal{min-height:0;padding-top:4px;padding-bottom:4px}#goal::before{width:22px;height:22px;margin-top:-11px;background:radial-gradient(circle,#d92b45 0 2px,#fff 2px 5px,#d92b45 5px 8px,#fff 8px 10px,#d92b45 10px 11px)}#vic{display:none}#vban{top:38%;padding:10px 14px}#vban b{font-size:26px}#vban img{width:48px;height:48px}#goal{padding-left:42px}#vtag .vb{width:60px}}
 @media(prefers-reduced-motion:reduce){#vban.on{animation:none;opacity:1;transform:translate(-50%,0)}#goal::before,.walker img{animation:none}}
 
 /* exam & goals v2 */
@@ -1384,7 +1389,7 @@ function hud(){setTimeout(()=>tipify($('#top')),0);
   const dn=due().length;topLabels(dn);
   if(VG){const v=VG.v;$('#vname').textContent=VILL[v].name;$('#vkind').textContent=VILL[v].kind;
     {const vt=$('#vtag'),k=vKnown(v),q=Math.max(quota(v),VW[v].length),txt=`${VILL[v].name}: ${k} / ${q} Wörter`+(S.u>v?' · Weg offen':'');vt.dataset.en=lookup(txt);
-     vt.innerHTML=`<b>${esc(VILL[v].name)}</b> ${k} / ${q} Wörter<i class="vb"><i style="width:${Math.min(100,k/q*100)}%"></i></i>${S.u>v?'<span class="open">Weg offen</span>':''}`;}
+     vt.innerHTML=`<b>${esc(VILL[v].name)}</b> ${k} / ${q} Wörter<i class="vb"><i style="width:${Math.min(100,k/q*100)}%"></i></i>${S.u>v?'<span class="open">Weg offen</span>':''}<span class="vtime" id="vtime"></span>`;}
     const vi=$('#vic');if(vi&&vi.dataset.v!=v){vi.dataset.v=v;vi.src=iconURL(v,2)}}
   mission();goalBar();
 }
@@ -2315,8 +2320,12 @@ function goalBar(){
   dayTag();
 }
 function dayTag(){
-  const dg=$('#daygoal');if(dg){dg.style.display=nKnown()<10?'none':'';const d=S.day;const tm=Math.floor((d.d===today()?d.s||0:0)/60),tg=+PACE[S.pace||10][0];dg.innerHTML=`Heute: <b>${tm}</b>/${tg} Min.${tm>=tg?' ✓':''} · <b>${Math.min(d.n,S.pace||10)}</b>/${S.pace||10} neu · <b>${Math.min(d.r,rgoal())}</b>/${rgoal()} geübt${S.cal[today()]?' ✓':''} · <span title="">${understood()}% verstanden</span>`;
-    dg.dataset.en=`Today: ${tm} of your ${tg} minutes of study time (counted while you are active) · ${Math.min(d.n,S.pace||10)}/${S.pace||10} new words and ${d.r}/${rgoal()} reviews${S.cal[today()]?' (done!)':''}. Estimated: you understand about ${understood()}% of everyday spoken German.`}
+  const d=S.day;const sec=d.d===today()?d.s||0:0,tm=Math.floor(sec/60),tg=+PACE[S.pace||10][0];
+  // today's study time, in the village box (top left), always visible
+  const vt=$('#vtime');if(vt){const ok=tm>=tg;vt.classList.toggle('done',ok);const h=`⏱ Heute <b>${Math.min(tm,999)}</b> / ${tg} Min.${ok?' ✓':''}<i class="vb"><i style="width:${Math.min(100,sec/(tg*60)*100)}%"></i></i>`;if(vt.dataset.h!==h){vt.dataset.h=h;vt.innerHTML=h}
+    vt.dataset.en=ok?`Today's study time is done: ${tm} of your ${tg} minutes. Extra practice still helps!`:`Study time today: ${tm} of your ${tg} minutes (it counts while you are active in the game). You can change your daily amount in your passport.`}
+  const dg=$('#daygoal');if(dg){dg.style.display='';dg.innerHTML=`Heute: <b>${Math.min(d.n,S.pace||10)}</b>/${S.pace||10} neu · <b>${Math.min(d.r,rgoal())}</b>/${rgoal()} geübt${S.cal[today()]?' ✓':''} · <span title="">${understood()}% verstanden</span>`;
+    dg.dataset.en=`Today: ${Math.min(d.n,S.pace||10)}/${S.pace||10} new words and ${d.r}/${rgoal()} reviews${S.cal[today()]?' (done!)':''}. Estimated: you understand about ${understood()}% of everyday spoken German.`}
 }
 $('#goal').addEventListener('click',()=>{const g=GOAL_;if(!g||panelOpen)return;
   if(g.fn){P.path=null;keys.clear();g.fn();return}
