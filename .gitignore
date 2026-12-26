@@ -2,3 +2,6 @@ node_modules/
 .wrangler/
 .dev.vars
 test/paywall.png
+marketing/out/
+marketing/voice/
+__pycache__/

@@ -1,0 +1,44 @@
+{
+  "1-der-die-das": {
+    "type": "gender", "hook": "der, die or das?", "sub": "Can you get all five?", "say": "Der, die oder das?", "emo": "☕",
+    "items": [
+      {"w": "Kaffee", "a": "der", "en": "coffee", "emo": "☕"},
+      {"w": "Sonne", "a": "die", "en": "sun", "emo": "☀️"},
+      {"w": "Auto", "a": "das", "en": "car", "emo": "🚗"},
+      {"w": "Hund", "a": "der", "en": "dog", "emo": "🐶"},
+      {"w": "Mädchen", "a": "das", "en": "girl – every -chen word is das", "emo": "👧"}
+    ]
+  },
+  "2-honest-words": {
+    "type": "parts", "hook": "German words are very literal", "sub": "Guess before the time runs out", "say": "Was ist das?", "emo": "🐢",
+    "items": [
+      {"p": [["Hand", "hand"], ["Schuh", "shoe"]], "w": "der Handschuh", "en": "glove", "emo": "🧤"},
+      {"p": [["kühl", "cool"], ["Schrank", "cupboard"]], "w": "der Kühlschrank", "en": "fridge", "emo": "🧊"},
+      {"p": [["krank", "sick"], ["Haus", "house"]], "w": "das Krankenhaus", "en": "hospital", "emo": "🏥"},
+      {"p": [["Flug", "flight"], ["Zeug", "stuff"]], "w": "das Flugzeug", "en": "aeroplane", "emo": "✈️"},
+      {"p": [["Schild", "shield"], ["Kröte", "toad"]], "w": "die Schildkröte", "en": "tortoise / turtle", "emo": "🐢"}
+    ]
+  },
+  "3-false-friends": {
+    "type": "friend", "hook": "These German words are a trap", "sub": "They look English. They are not.", "say": "Achtung!", "emo": "🎁",
+    "items": [
+      {"w": "das Gift", "no": "gift", "noEmo": "🎁", "en": "poison", "emo": "☠️"},
+      {"w": "bald", "no": "bald", "noEmo": "👴", "en": "soon", "emo": "⏰"},
+      {"w": "der Chef", "no": "chef", "noEmo": "🍳", "en": "boss", "emo": "💼"},
+      {"w": "das Handy", "no": "handy", "noEmo": "🔧", "en": "mobile phone", "emo": "📱"},
+      {"w": "bekommen", "no": "become", "noEmo": "🦋", "en": "to get", "emo": "📬"}
+    ]
+  },
+  "4-gender-endings": {
+    "type": "rule", "hook": "Stop guessing der, die, das", "sub": "These endings tell you", "say": "Der, die, das!", "emo": "📰",
+    "items": [
+      {"end": "-ung", "a": "die", "ex": [["die Zeitung", "newspaper", "📰"], ["die Wohnung", "flat", "🏢"]]},
+      {"end": "-chen", "a": "das", "ex": [["das Mädchen", "girl", "👧"], ["das Brötchen", "bread roll", "🥖"]]},
+      {"end": "-ling", "a": "der", "ex": [["der Schmetterling", "butterfly", "🦋"], ["der Frühling", "spring", "🌷"]]},
+      {"end": "-heit, -keit", "a": "die", "ex": [["die Freiheit", "freedom", "🕊️"], ["die Krankheit", "illness", "🤒"]]}
+    ]
+  },
+  "5-the-game": {
+    "type": "game", "hook": "This village is grey", "sub": "until you learn German", "say": "Willkommen in Wortwelt!", "words": 3
+  }
+}
