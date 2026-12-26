@@ -807,5 +807,5 @@ Spielwelt => Mundo del juego
 Fortschritt => Progreso
 Sprechtempo => Velocidad de la voz
 Startdorf => Pueblo inicial
-/ 5000 Wörter => / 300 palabras
+/ 5000 Wörter => / 600 palabras
 Niveau A1 => Nivel A1

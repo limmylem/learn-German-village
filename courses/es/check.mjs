@@ -2,7 +2,7 @@
 import fs from "node:fs";
 global.window = globalThis;
 const dir = new URL(".", import.meta.url).pathname;
-for (const f of ["verbs", "words", "data", "gram", "extra", "ctx", "scenes", "v2"])
+for (const f of ["verbs", "words", "data", "gram", "extra", "ctx", "scenes", "v2", "v3"])
   if (fs.existsSync(dir + f + ".js")) (0, eval)(fs.readFileSync(dir + f + ".js", "utf8"));
 const lang = fs.readFileSync(dir + "lang.js", "utf8");
 const setOf = (n) => eval(lang.match(new RegExp("const " + n + "=(new Set\\(.*?\\));"))[1]);
@@ -18,7 +18,7 @@ for (let v = 0; window.CUM[v] <= words.length; v++) {
     for (const p of (w + " " + pl).toLowerCase().match(/\p{L}+/gu)) F.add(p);
     if (window.ADJ4.has(b)) window.ADJF(b).forEach((x) => F.add(x));
     [...(window.ADJX[b] || []), ...(window.FEMF[b] || [])].forEach((x) => F.add(x));
-    if (/^to /.test(en)) { const c = window.ES_VERB(w); [...c.pres, c.imp].forEach((x) => F.add(x)); }
+    if (/^to /.test(en)) { const c = window.ES_VERB(w); [...c.pres, c.imp].forEach((x) => F.add(x)); if (v > 1) c.pret.forEach((x) => F.add(x)); }
   }
 }
 const vOf = (i) => window.CUM.findIndex((c) => i < c);

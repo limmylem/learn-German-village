@@ -1059,4 +1059,836 @@ Invitamos a toda la familia.|We're inviting the whole family.
 Es un libro divertido.|It's a funny book.
 Tu hermano es muy divertido.|Your brother is very funny.
 Bailar es divertido.|Dancing is fun.
+#2
+¿Venden fruta fresca aquí?|Do you sell fresh fruit here?
+Mi tía vende flores en el mercado.|My aunt sells flowers at the market.
+Vendimos el coche el mes pasado.|We sold the car last month.
+Estos zapatos cuestan demasiado.|These shoes cost too much.
+¿Cuánto cuestan los tomates?|How much are the tomatoes?
+El vestido azul cuesta mil pesos.|The blue dress costs a thousand pesos.
+¿Puedo cambiar estos zapatos?|Can I exchange these shoes?
+El tiempo cambia muy rápido aquí.|The weather changes very fast here.
+Mi hermana cambió de trabajo.|My sister changed jobs.
+¿Prefieres té o café?|Do you prefer tea or coffee?
+Preferimos viajar en tren.|We prefer to travel by train.
+Mi novio prefiere la playa.|My boyfriend prefers the beach.
+Elige una carta.|Choose a card.
+Siempre elijo lo mismo del menú.|I always choose the same from the menu.
+¿Qué película elegimos?|Which film shall we choose?
+Prueba este queso, es muy bueno.|Try this cheese, it's very good.
+Quiero probar el vestido rojo.|I want to try the red dress.
+Ayer probé una fruta nueva.|Yesterday I tried a new fruit.
+¿Cuál es el precio de esta bolsa?|What is the price of this bag?
+Los precios son altos en el centro.|Prices are high in the centre.
+¿El precio es por kilo?|Is the price per kilo?
+¿Pagamos la cuenta juntos?|Shall we pay the bill together?
+Tengo una cuenta en este banco.|I have an account at this bank.
+La cuenta es de cien pesos.|The bill is a hundred pesos.
+Un kilo de manzanas, por favor.|A kilo of apples, please.
+Dos kilos cuestan diez pesos.|Two kilos cost ten pesos.
+Necesito medio kilo de arroz.|I need half a kilo of rice.
+Son las ocho y media.|It's half past eight.
+Vuelvo en media hora.|I'll be back in half an hour.
+Me levanto a las seis.|I get up at six.
+Tengo seis monedas en la bolsa.|I have six coins in my bag.
+Mi hija tiene seis años.|My daughter is six years old.
+Cenamos a las siete.|We have dinner at seven.
+Hay siete personas en la mesa.|There are seven people at the table.
+El tren llega a las siete y media.|The train arrives at half past seven.
+Trabajo ocho horas al día.|I work eight hours a day.
+Mi hijo tiene ocho años.|My son is eight.
+Hay ocho sillas para nueve personas.|There are eight chairs for nine people.
+El banco abre a las nueve.|The bank opens at nine.
+El bebé tiene nueve meses.|The baby is nine months old.
+Son las diez y todavía duermes.|It's ten o'clock and you're still sleeping.
+El hotel tiene diez pisos.|The hotel has ten floors.
+¿Me das diez pesos?|Can you give me ten pesos?
+Mi abuela tiene casi cien años.|My grandmother is almost a hundred years old.
+Hay cien sillas y ninguna mesa.|There are a hundred chairs and not one table.
+Gracias, mil gracias.|Thank you, a thousand thanks.
+Está a mil kilómetros de aquí.|It's a thousand kilometres from here.
+Una moneda de cinco pesos.|A five-peso coin.
+No tengo ni un peso.|I don't have a single peso.
+La entrada es gratis los domingos.|Entry is free on Sundays.
+Hoy el café es gratis.|Coffee is free today.
+Nada es gratis en la vida.|Nothing in life is free.
+Ya es suficiente, gracias.|That's enough, thank you.
+No hay sillas suficientes.|There aren't enough chairs.
+Dormí ocho horas, pero no es suficiente.|I slept eight hours, but it isn't enough.
+Un kilo de tomates y una cebolla.|A kilo of tomatoes and an onion.
+Me gusta la ensalada con tomate.|I like salad with tomato.
+La sopa lleva papas y cebolla.|The soup has potatoes and onion in it.
+Las papas están muy calientes.|The potatoes are very hot.
+Hoy cocino pollo con papas.|Today I'm cooking chicken with potatoes.
+¿Cuánto cuesta un kilo de manzanas?|How much is a kilo of apples?
+La manzana verde no es dulce.|The green apple isn't sweet.
+Un vaso de leche y pan con queso.|A glass of milk and bread with cheese.
+El queso de oveja es muy rico.|Sheep's cheese is delicious.
+El arroz blanco es para el niño.|The white rice is for the boy.
+Prefiero arroz con verdura.|I prefer rice with vegetables.
+¿Prefiere usted pollo o pescado?|Do you prefer chicken or fish?
+Comimos pollo en el almuerzo.|We ate chicken at lunch.
+Bebo jugo de naranja en el desayuno.|I drink orange juice at breakfast.
+Las naranjas cuestan cinco pesos el kilo.|The oranges cost five pesos a kilo.
+Lloro cuando veo una cebolla.|I cry when I see an onion.
+Quiero una sopa de cebolla.|I want an onion soup.
+Una ensalada sin cebolla, por favor.|A salad without onion, please.
+Mi hijo come un plátano antes del partido.|My son eats a banana before the match.
+Los plátanos verdes no son dulces.|Green bananas aren't sweet.
+Compra plátanos y naranjas.|Buy bananas and oranges.
+Mi abuela cocina la mejor sopa.|My grandmother cooks the best soup.
+La sopa fría no me gusta.|I don't like cold soup.
+La verdura es fresca y barata.|The vegetables are fresh and cheap.
+Compramos verdura en el mercado.|We buy vegetables at the market.
+Un jugo frío, por favor.|A cold juice, please.
+El jugo está en el vaso azul.|The juice is in the blue glass.
+La ensalada es para mí.|The salad is for me.
+Solo como una ensalada al mediodía.|I only eat a salad at noon.
+Bebo mucha agua cuando hace calor.|I drink a lot of water when it's hot.
+¿Bebes café por la noche?|Do you drink coffee at night?
+Mi tío no bebe cerveza.|My uncle doesn't drink beer.
+Desayunamos en el jardín.|We have breakfast in the garden.
+Hoy no desayuné.|I didn't have breakfast today.
+¿A qué hora desayunas?|What time do you have breakfast?
+Almuerzo con mi jefe los martes.|I have lunch with my boss on Tuesdays.
+¿Dónde almuerzas hoy?|Where are you having lunch today?
+Ayer almorzamos en un restaurante.|Yesterday we had lunch in a restaurant.
+Ceno solo esta noche.|I'm having dinner alone tonight.
+Anoche cenamos muy tarde.|Last night we had dinner very late.
+¿Qué quieres cenar?|What do you want for dinner?
+Después del desayuno, voy a la oficina.|After breakfast I go to the office.
+El desayuno es gratis en este hotel.|Breakfast is free in this hotel.
+Mi desayuno: café, pan y una naranja.|My breakfast: coffee, bread and an orange.
+¿Qué hay para el almuerzo?|What's for lunch?
+Llevo mi almuerzo en la mochila.|I carry my lunch in my backpack.
+El almuerzo está en la mesa.|Lunch is on the table.
+La cena está lista.|Dinner is ready.
+Después de la cena vemos una película.|After dinner we watch a film.
+Mi novio cocina la cena.|My boyfriend is cooking dinner.
+¿Quién sirve la cena?|Who's serving dinner?
+Este cuchillo no sirve.|This knife is no use.
+Aquí sirven muy buen café.|They serve very good coffee here.
+¿Hay un menú en inglés?|Is there a menu in English?
+El menú es muy largo.|The menu is very long.
+No entiendo el menú.|I don't understand the menu.
+El pollo está rico.|The chicken is delicious.
+Mi vecino es muy rico.|My neighbour is very rich.
+¡Qué rica está la sopa!|How delicious the soup is!
+Las naranjas están dulces.|The oranges are sweet.
+Prefiero algo dulce.|I prefer something sweet.
+El té es demasiado dulce.|The tea is too sweet.
+La ducha está caliente.|The shower is hot.
+El plato está muy caliente.|The plate is very hot.
+Bebo leche caliente antes de dormir.|I drink hot milk before sleeping.
+Me gusta el pan fresco.|I like fresh bread.
+¿Está fresca la verdura?|Are the vegetables fresh?
+La noche está fresca.|The night is cool.
+¿Dónde está la sal?|Where is the salt?
+No como mucha sal.|I don't eat much salt.
+El arroz necesita sal.|The rice needs salt.
+Un té sin azúcar, por favor.|A tea without sugar, please.
+Pongo azúcar en el café.|I put sugar in the coffee.
+Hay demasiado azúcar en este jugo.|There's too much sugar in this juice.
+La cerveza está fría.|The beer is cold.
+Dos cervezas y la cuenta.|Two beers and the bill.
+No bebo cerveza en el almuerzo.|I don't drink beer at lunch.
+El té está muy caliente.|The tea is very hot.
+¿Quieres un té con leche?|Do you want tea with milk?
+Bebemos té verde.|We drink green tea.
+Ya estoy lista.|I'm ready.
+Los niños no están listos.|The children aren't ready.
+Tu hermano es muy listo.|Your brother is very clever.
+El vaso está lleno de agua.|The glass is full of water.
+La plaza está llena de gente.|The square is full of people.
+No puedo más, estoy lleno.|I can't eat any more, I'm full.
+La caja está vacía.|The box is empty.
+Las calles están vacías.|The streets are empty.
+El restaurante está vacío hoy.|The restaurant is empty today.
+Esta silla es muy cómoda.|This chair is very comfortable.
+¿Está libre esta silla?|Is this chair free?
+La silla roja es de mi abuelo.|The red chair is my grandfather's.
+Lavas los platos, ¿verdad?|You're washing the dishes, right?
+El plato del día es pescado.|The dish of the day is fish.
+Rompí un vaso anoche.|I broke a glass last night.
+¿Quieres otro vaso de jugo?|Do you want another glass of juice?
+El cuchillo está en la cocina.|The knife is in the kitchen.
+Ese cuchillo es peligroso.|That knife is dangerous.
+¿Tienes otro cuchillo?|Do you have another knife?
+Necesito una cuchara para la sopa.|I need a spoon for the soup.
+Una cuchara de azúcar es suficiente.|One spoonful of sugar is enough.
+La cuchara está sucia.|The spoon is dirty.
+¿Qué hora es en tu reloj?|What time is it on your watch?
+El reloj de la iglesia es muy antiguo.|The church clock is very old.
+Mi abuelo me dejó su reloj.|My grandfather left me his watch.
+La ducha está libre.|The shower is free.
+Canto en la ducha.|I sing in the shower.
+Hay una ducha en la habitación.|There's a shower in the room.
+El sofá verde es feo.|The green sofa is ugly.
+Mi tío duerme en el sofá.|My uncle is sleeping on the sofa.
+Nos sentamos en el sofá.|We sit down on the sofa.
+El espejo del baño está sucio.|The bathroom mirror is dirty.
+Ella se mira en el espejo.|She looks at herself in the mirror.
+¿Hay un espejo aquí?|Is there a mirror here?
+El jardín está lleno de flores.|The garden is full of flowers.
+Desde mi ventana veo el jardín.|I can see the garden from my window.
+Trabajamos en el jardín los sábados.|We work in the garden on Saturdays.
+Hay mucha basura en la playa.|There's a lot of rubbish on the beach.
+Llevo la basura fuera.|I'm taking the rubbish outside.
+Esta caja es basura.|This box is rubbish.
+La televisión está en la habitación.|The television is in the bedroom.
+¿Qué hay en la televisión?|What's on television?
+Los niños ven la televisión en el sofá.|The children watch television on the sofa.
+¿A qué hora te levantas?|What time do you get up?
+Mi esposa se levanta temprano.|My wife gets up early.
+Los domingos nos levantamos tarde.|On Sundays we get up late.
+Me acuesto a las diez.|I go to bed at ten.
+¿Ya te acuestas?|Are you going to bed already?
+Anoche me acosté muy tarde.|Last night I went to bed very late.
+¿Te duchas por la mañana?|Do you shower in the morning?
+Mi hermano se ducha dos veces al día.|My brother showers twice a day.
+Primero me ducho y luego desayuno.|First I shower and then I have breakfast.
+El niño se viste solo.|The boy gets dressed by himself.
+¿Por qué te vistes de negro?|Why do you dress in black?
+Nos vestimos para la fiesta.|We're getting dressed for the party.
+Me siento en la silla azul.|I sit down on the blue chair.
+¿Te sientas con nosotros?|Will you sit with us?
+El perro se sienta delante de la puerta.|The dog sits in front of the door.
+Me despierto a las seis.|I wake up at six.
+El bebé se despierta cada hora.|The baby wakes up every hour.
+Los pájaros me despiertan.|The birds wake me up.
+¿Te quedas a cenar?|Are you staying for dinner?
+Nos quedamos tres días en el hotel.|We're staying three days at the hotel.
+El sábado me quedé en la cama.|On Saturday I stayed in bed.
+Me lavo las manos antes de comer.|I wash my hands before eating.
+¿Quién lava los platos hoy?|Who's washing the dishes today?
+Ayer lavé el coche.|I washed the car yesterday.
+Mi hermano nunca limpia su cuarto.|My brother never cleans his room.
+Limpio la cocina después de cenar.|I clean the kitchen after dinner.
+Ayer limpiamos toda la casa.|Yesterday we cleaned the whole house.
+Al mediodía hace mucho calor.|It's very hot at noon.
+Comemos juntos al mediodía.|We eat together at noon.
+La tienda cierra al mediodía.|The shop closes at noon.
+El lunes tengo un examen.|I have an exam on Monday.
+No me gustan los lunes.|I don't like Mondays.
+Trabajo de lunes a viernes.|I work from Monday to Friday.
+Los martes estudio inglés.|On Tuesdays I study English.
+El martes es mi cumpleaños.|Tuesday is my birthday.
+Hoy es martes.|Today is Tuesday.
+¿Estás libre el miércoles?|Are you free on Wednesday?
+Los miércoles jugamos al fútbol.|On Wednesdays we play football.
+Mañana es miércoles.|Tomorrow is Wednesday.
+El jueves cenamos con mis tíos.|On Thursday we're having dinner with my aunt and uncle.
+El jueves llega mi novia.|My girlfriend arrives on Thursday.
+Hoy es jueves, no viernes.|Today is Thursday, not Friday.
+¡Mañana es viernes!|Tomorrow is Friday!
+El viernes por la noche vamos al cine.|On Friday night we're going to the cinema.
+Los sábados desayuno en la plaza.|On Saturdays I have breakfast in the square.
+El sábado pasado bailamos mucho.|Last Saturday we danced a lot.
+El domingo descansamos.|On Sunday we rest.
+Los domingos la oficina está vacía.|On Sundays the office is empty.
+¿Sabes la fecha del examen?|Do you know the date of the exam?
+La fecha está en el boleto.|The date is on the ticket.
+Tenemos que elegir una fecha.|We have to choose a date.
+Durante el día trabajo mucho.|During the day I work a lot.
+Mi padre duerme durante el partido.|My father sleeps during the match.
+Vivimos aquí durante diez años.|We lived here for ten years.
+No hay jabón en el baño.|There's no soap in the bathroom.
+Necesitamos jabón y papel.|We need soap and paper.
+Este jabón es para la ropa.|This soap is for clothes.
+Tengo los pies fríos.|My feet are cold.
+Vamos a pie, está cerca.|Let's go on foot, it's close.
+Tiene los pies muy grandes.|He has very big feet.
+Tengo dolor en la pierna.|I have a pain in my leg.
+Mis piernas están muy cansadas.|My legs are very tired.
+El pato tiene piernas cortas.|The duck has short legs.
+Lleva al bebé en los brazos.|She carries the baby in her arms.
+Se rompió el brazo.|He broke his arm.
+Mi hermano tiene los brazos largos.|My brother has long arms.
+El niño tiene la nariz roja.|The boy has a red nose.
+Mi nariz es demasiado grande.|My nose is too big.
+Tengo la nariz de mi padre.|I have my father's nose.
+Mi perro tiene una oreja negra.|My dog has one black ear.
+Tengo las orejas frías.|My ears are cold.
+Le habla en la oreja.|She talks into his ear.
+El bebé ya tiene un diente.|The baby already has a tooth.
+Tienes los dientes muy blancos.|You have very white teeth.
+¿Te lavas los dientes después de comer?|Do you brush your teeth after eating?
+El niño tiene pan en la boca.|The boy has bread in his mouth.
+Siempre hablas con la boca llena.|You always talk with your mouth full.
+Tiene una boca muy grande.|He has a very big mouth.
+Esta medicina es muy cara.|This medicine is very expensive.
+¿Dónde compro la medicina?|Where do I buy the medicine?
+La medicina me ayuda a dormir.|The medicine helps me to sleep.
+Tengo fiebre y dolor de cabeza.|I have a fever and a headache.
+Me quedo en cama porque tengo fiebre.|I'm staying in bed because I have a fever.
+¿Todavía tienes fiebre?|Do you still have a fever?
+Hay sangre en tu camisa.|There's blood on your shirt.
+La sangre es roja.|Blood is red.
+El hospital necesita sangre.|The hospital needs blood.
+Mi hija tiene el pelo negro.|My daughter has black hair.
+Me lavo el pelo cada dos días.|I wash my hair every two days.
+Tienes el pelo muy bonito.|You have very pretty hair.
+Doblas a la derecha y ya está.|You turn right and there it is.
+El baño está a la derecha.|The bathroom is on the right.
+Tengo dolor en la pierna derecha.|I have a pain in my right leg.
+La primera calle a la izquierda.|The first street on the left.
+Escribo con la mano izquierda.|I write with my left hand.
+¿A la derecha o a la izquierda?|To the right or to the left?
+Sigues derecho hasta el puente.|You go straight ahead to the bridge.
+Vamos derecho a casa.|We're going straight home.
+Primero derecho y luego a la izquierda.|First straight ahead and then left.
+Te espero en la esquina.|I'll wait for you at the corner.
+Hay un banco en la otra esquina.|There's a bank on the other corner.
+Mi casa está en la esquina de la plaza.|My house is on the corner of the square.
+El edificio blanco es un hospital.|The white building is a hospital.
+Vivimos en un edificio nuevo.|We live in a new building.
+¿Qué hay en ese edificio?|What's in that building?
+Voy al centro en autobús.|I'm going to the centre by bus.
+El centro está lleno de turistas.|The centre is full of tourists.
+¿Está lejos el centro?|Is the centre far?
+En el mercado todo es fresco.|Everything is fresh at the market.
+¿Vienes conmigo al mercado?|Are you coming to the market with me?
+Compré estas flores en el mercado.|I bought these flowers at the market.
+Los niños juegan en la plaza.|The children play in the square.
+Hay música en la plaza.|There's music in the square.
+La iglesia está en la plaza.|The church is in the square.
+El puente es muy antiguo.|The bridge is very old.
+Hay un puente sobre el río.|There's a bridge over the river.
+Después del puente, doblas a la izquierda.|After the bridge, you turn left.
+Es un camino largo.|It's a long way.
+El camino pasa por el bosque.|The path goes through the forest.
+Perdí el camino.|I lost my way.
+La casa está al otro lado del río.|The house is on the other side of the river.
+Me siento a tu lado.|I'm sitting beside you.
+El banco está al lado de la iglesia.|The bank is next to the church.
+El niño cruza la calle.|The boy crosses the street.
+Es peligroso cruzar aquí.|It's dangerous to cross here.
+Cruzas la plaza y ahí está el hotel.|You cross the square and there's the hotel.
+Subimos la montaña.|We're climbing the mountain.
+Los precios suben cada año.|Prices go up every year.
+Sube, el autobús ya sale.|Get on, the bus is leaving.
+¿Bajas en esta estación?|Are you getting off at this station?
+Baja, la cena está lista.|Come down, dinner is ready.
+El gato no baja del árbol.|The cat won't come down from the tree.
+Entro en la tienda.|I go into the shop.
+El gato entra por la ventana.|The cat comes in through the window.
+Entramos juntos.|We go in together.
+¿Este tren para en el centro?|Does this train stop in the centre?
+Paramos a comer algo.|We stop to eat something.
+Aquí no puedes parar.|You can't stop here.
+Dobla a la izquierda, por favor.|Turn left, please.
+Doblamos en la siguiente esquina.|We turn at the next corner.
+Doblo la ropa limpia.|I'm folding the clean clothes.
+Estamos perdidos.|We're lost.
+Busco un gato perdido.|I'm looking for a lost cat.
+¿Está usted perdida, señora?|Are you lost, madam?
+Tengo dos entradas para el cine.|I have two tickets for the cinema.
+La entrada está a la izquierda.|The entrance is on the left.
+¿Cuánto cuesta la entrada?|How much is the ticket?
+La salida está detrás de ti.|The exit is behind you.
+Busco la salida.|I'm looking for the exit.
+Hay dos salidas en este edificio.|There are two exits in this building.
+El tren llega tarde otra vez.|The train is late again.
+¿A qué hora sale el próximo tren?|What time does the next train leave?
+El avión sale en una hora.|The plane leaves in an hour.
+Tengo miedo del avión.|I'm afraid of planes.
+Los niños miran los aviones.|The children are watching the planes.
+Mi bicicleta es amarilla.|My bicycle is yellow.
+¿Usas la bicicleta en la ciudad?|Do you use your bicycle in the city?
+Dejé la bicicleta delante de la casa.|I left the bicycle in front of the house.
+Los taxis son caros aquí.|Taxis are expensive here.
+El taxi espera en la entrada.|The taxi is waiting at the entrance.
+¿Hay un hotel barato cerca?|Is there a cheap hotel nearby?
+Nos quedamos en el mismo hotel.|We're staying at the same hotel.
+El restaurante está lleno.|The restaurant is full.
+¿Conoces un buen restaurante?|Do you know a good restaurant?
+Mi hermana trabaja en un banco.|My sister works in a bank.
+Me siento en un banco de la plaza.|I sit down on a bench in the square.
+La iglesia es el edificio más antiguo.|The church is the oldest building.
+Mis abuelos van a la iglesia los domingos.|My grandparents go to church on Sundays.
+Pregunta a un policía.|Ask a policeman.
+El policía habla inglés.|The policeman speaks English.
+Mi vecino es policía.|My neighbour is a policeman.
+¿Dónde está la estación?|Where is the station?
+Mi hermano me espera en la estación.|My brother is waiting for me at the station.
+El barco va hacia el norte.|The boat is going north.
+Viajamos en barco por el río.|We're travelling by boat on the river.
+Desde la playa veo los barcos.|I can see the boats from the beach.
+La moto es más rápida que el autobús.|The motorbike is faster than the bus.
+Voy en moto a la oficina.|I go to the office by motorbike.
+¿De qué color es tu coche?|What colour is your car?
+Me gustan todos los colores.|I like all colours.
+El color de la puerta es feo.|The colour of the door is ugly.
+La casa blanca es de mi tío.|The white house is my uncle's.
+Compré una camisa blanca.|I bought a white shirt.
+Mi gato es negro.|My cat is black.
+Quiero un café negro.|I want a black coffee.
+Tienes los ojos rojos.|Your eyes are red.
+El coche rojo es muy caro.|The red car is very expensive.
+Tiene los ojos azules.|She has blue eyes.
+El mar es azul y verde.|The sea is blue and green.
+¿Dónde está mi camisa azul?|Where is my blue shirt?
+Me gusta el té verde.|I like green tea.
+Las manzanas verdes son mejores.|Green apples are better.
+Llevo un paraguas amarillo.|I'm carrying a yellow umbrella.
+Las flores amarillas son para mamá.|The yellow flowers are for mum.
+Es una ciudad muy bonita.|It's a very pretty city.
+Tienes unos ojos muy bonitos.|You have very pretty eyes.
+El edificio nuevo es muy feo.|The new building is very ugly.
+Es un perro feo, pero simpático.|He's an ugly dog, but a friendly one.
+Qué zapatos tan feos.|What ugly shoes.
+¡Qué guapa estás hoy!|How good you look today!
+Es guapo e inteligente.|He's good-looking and intelligent.
+Mi novia es muy guapa.|My girlfriend is very pretty.
+Las montañas son muy altas.|The mountains are very high.
+Mi hija ya es más alta que yo.|My daughter is already taller than me.
+La mesa es demasiado baja.|The table is too low.
+Los precios están bajos hoy.|Prices are low today.
+Soy bajo, pero corro rápido.|I'm short, but I run fast.
+Tiene el pelo largo y negro.|She has long black hair.
+Es una historia muy larga.|It's a very long story.
+Prefiero el pelo corto.|I prefer short hair.
+La carta es muy corta.|The letter is very short.
+La vida es corta.|Life is short.
+Mi tía es alta y delgada.|My aunt is tall and slim.
+Estás más delgado.|You're thinner.
+Los pájaros tienen piernas delgadas.|Birds have thin legs.
+Parece fácil, pero no lo es.|It seems easy, but it isn't.
+Me parece una buena idea.|It seems like a good idea to me.
+Los niños parecen contentos.|The children seem happy.
+Esta talla es muy grande para mí.|This size is too big for me.
+¿Tienen otra talla?|Do you have another size?
+Necesito una talla más pequeña.|I need a smaller size.
+Uso la computadora todos los días.|I use the computer every day.
+¿Usas el mapa?|Are you using the map?
+Mi abuela no usa el teléfono.|My grandmother doesn't use the phone.
+Mis manos están limpias.|My hands are clean.
+¿Es limpio el hotel?|Is the hotel clean?
+Quiero un plato limpio.|I want a clean plate.
+Tienes las manos sucias.|Your hands are dirty.
+El coche está muy sucio.|The car is very dirty.
+Lavo la ropa sucia.|I'm washing the dirty clothes.
+Me gusta tu camisa.|I like your shirt.
+La camisa cuesta cien pesos.|The shirt costs a hundred pesos.
+Los pantalones azules están sucios.|The blue trousers are dirty.
+¿Dónde está mi pantalón?|Where are my trousers?
+El vestido rojo es más bonito.|The red dress is prettier.
+Compró un vestido para la fiesta.|She bought a dress for the party.
+¿De quién es esta gorra?|Whose cap is this?
+Lleva una gorra verde.|He's wearing a green cap.
+Mi abuelo siempre usa gorra.|My grandfather always wears a cap.
+Hay tres tomates en la bolsa.|There are three tomatoes in the bag.
+¿Necesita una bolsa?|Do you need a bag?
+Busco un regalo para mi novia.|I'm looking for a present for my girlfriend.
+¡Qué regalo tan bonito!|What a lovely present!
+Recibí muchos regalos.|I got a lot of presents.
+Perdí mi tarjeta.|I lost my card.
+Pago con tarjeta.|I'm paying by card.
+Tu abrigo está en la silla.|Your coat is on the chair.
+Este abrigo es muy cómodo.|This coat is very comfortable.
+¿Tienes una moneda?|Do you have a coin?
+Hay una moneda debajo de la silla.|There's a coin under the chair.
+Llevo el paraguas porque hay lluvia.|I'm taking the umbrella because there's rain.
+Olvidé mi paraguas en el tren.|I forgot my umbrella on the train.
+El gato duerme en una caja.|The cat sleeps in a box.
+Hay seis huevos en la caja.|There are six eggs in the box.
+Tu mochila está muy llena.|Your backpack is very full.
+La mochila negra es de Ana.|The black backpack is Ana's.
+La gente aquí es simpática.|People here are friendly.
+Tus amigos son muy simpáticos.|Your friends are very nice.
+Es un chico simpático y divertido.|He's a nice, funny guy.
+La señora del hotel es amable.|The lady at the hotel is kind.
+Gracias, son ustedes muy amables.|Thank you, you are all very kind.
+El vecino nuevo no es amable.|The new neighbour isn't kind.
+Los perros son animales inteligentes.|Dogs are intelligent animals.
+Tu pregunta es muy inteligente.|Your question is very intelligent.
+¡Qué idea tan tonta!|What a silly idea!
+Es un error tonto.|It's a silly mistake.
+¿Por qué estás tan seria?|Why are you so serious?
+Tenemos un problema serio.|We have a serious problem.
+Los niños están nerviosos hoy.|The children are nervous today.
+Mi hermana está nerviosa antes del viaje.|My sister is nervous before the trip.
+Estoy contenta con mi trabajo.|I'm happy with my job.
+El jefe no está contento.|The boss isn't happy.
+Mi madre está enojada con mi hermano.|My mother is angry with my brother.
+¿Por qué estás tan enojado?|Why are you so angry?
+Estoy preocupado por el examen.|I'm worried about the exam.
+No tienes que estar preocupada.|You don't have to be worried.
+Estoy aburrido, no hay nada que hacer.|I'm bored, there's nothing to do.
+El partido es muy aburrido.|The match is very boring.
+La historia de esta ciudad es interesante.|The history of this city is interesting.
+Conozco a gente muy interesante.|I know very interesting people.
+Mi vecina está un poco loca.|My neighbour is a bit crazy.
+Es una idea loca, pero me gusta.|It's a crazy idea, but I like it.
+¿Para cuántas personas?|For how many people?
+Es la persona más amable del pueblo.|She's the kindest person in the village.
+¿Tu novio habla español?|Does your boyfriend speak Spanish?
+Ella tiene novio.|She has a boyfriend.
+Mi novia vive en otra ciudad.|My girlfriend lives in another city.
+Escribo una carta a mi novia.|I'm writing a letter to my girlfriend.
+Los vecinos hacen una fiesta.|The neighbours are having a party.
+Mi vecino me ayuda siempre.|My neighbour always helps me.
+La vecina tiene un gato blanco.|The neighbour has a white cat.
+Hablé con la vecina ayer.|I talked to the neighbour yesterday.
+Mis tíos viven en el norte.|My aunt and uncle live in the north.
+Mi tío cuenta historias divertidas.|My uncle tells funny stories.
+Mi tía llega el jueves.|My aunt arrives on Thursday.
+Vivo con mi tía y mi tío.|I live with my aunt and uncle.
+Mi hermana está casada.|My sister is married.
+Estamos casados desde el año pasado.|We've been married since last year.
+¿Está casada tu jefa?|Is your boss married?
+Nadamos en el mar.|We swim in the sea.
+La casa está cerca del mar.|The house is near the sea.
+La playa está llena hoy.|The beach is full today.
+Caminamos por la playa.|We walk along the beach.
+Hay nieve en la montaña.|There's snow on the mountain.
+Prefiero la montaña a la playa.|I prefer the mountains to the beach.
+La lluvia empieza otra vez.|The rain is starting again.
+Con esta lluvia no salgo.|I'm not going out in this rain.
+El viento es muy frío.|The wind is very cold.
+El viento cierra la puerta.|The wind closes the door.
+Los niños juegan en la nieve.|The children play in the snow.
+Hay mucha nieve este año.|There's a lot of snow this year.
+El cielo está negro.|The sky is black.
+Miro el cielo por la noche.|I look at the sky at night.
+Contamos las estrellas.|We count the stars.
+Es una estrella muy grande.|It's a very big star.
+Hoy no veo la luna.|I can't see the moon today.
+La luna está detrás de la montaña.|The moon is behind the mountain.
+Hay un pájaro en la ventana.|There's a bird at the window.
+El pájaro azul canta muy bien.|The blue bird sings very well.
+El bosque es peligroso de noche.|The forest is dangerous at night.
+Hay muchos animales en el bosque.|There are many animals in the forest.
+El fuego está caliente.|The fire is hot.
+Nos sentamos cerca del fuego.|We sit down near the fire.
+¿Dónde compro el boleto?|Where do I buy the ticket?
+El boleto cuesta nueve pesos.|The ticket costs nine pesos.
+¿Llevas los boletos?|Do you have the tickets with you?
+La maleta está llena de ropa.|The suitcase is full of clothes.
+¿Me ayudas con las maletas?|Will you help me with the suitcases?
+Necesitas tu pasaporte para el viaje.|You need your passport for the trip.
+El pasaporte está en mi bolsa.|The passport is in my bag.
+Reservé una habitación para dos.|I booked a room for two.
+¿Reservamos los boletos hoy?|Shall we book the tickets today?
+La habitación tiene dos camas.|The room has two beds.
+Mi habitación está en el primer piso.|My room is on the first floor.
+¿En qué piso vives?|Which floor do you live on?
+El piso está limpio.|The floor is clean.
+Los turistas hacen muchas fotos.|Tourists take a lot of photos.
+Una turista busca el mercado.|A tourist is looking for the market.
+Muchos extranjeros viven aquí.|Many foreigners live here.
+Quiero trabajar en el extranjero.|I want to work abroad.
+Quiero aprender otro idioma.|I want to learn another language.
+El español es un idioma bonito.|Spanish is a beautiful language.
+Mi hermano estudia inglés.|My brother is studying English.
+No hablo inglés muy bien.|I don't speak English very well.
+¿Cuándo nos visitas?|When are you visiting us?
+Visitamos la ciudad antigua.|We're visiting the old city.
+El año pasado visité México.|Last year I visited Mexico.
+¿Quién maneja hoy?|Who's driving today?
+Manejo despacio cuando hay nieve.|I drive slowly when there's snow.
+No me gusta manejar de noche.|I don't like driving at night.
+Volamos el lunes por la mañana.|We're flying on Monday morning.
+El avión vuela sobre el mar.|The plane flies over the sea.
+El domingo descanso todo el día.|On Sunday I rest all day.
+Descansa un poco, estás cansada.|Rest a little, you're tired.
+Escribo la dirección en la carta.|I write the address on the letter.
+La dirección del hotel está en el papel.|The hotel's address is on the paper.
+Corro tres kilómetros cada día.|I run three kilometres every day.
+La playa está a un kilómetro.|The beach is one kilometre away.
+El siguiente tren sale a las nueve.|The next train leaves at nine.
+¡El siguiente, por favor!|Next, please!
+El sofá es muy cómodo.|The sofa is very comfortable.
+Estos zapatos son cómodos.|These shoes are comfortable.
+Es peligroso nadar aquí.|It's dangerous to swim here.
+Algunos animales son peligrosos.|Some animals are dangerous.
+En el norte hace frío.|It's cold in the north.
+El tren va hacia el norte.|The train is going north.
+El cerdo come de todo.|The pig eats everything.
+Mi tío tiene seis cerdos.|My uncle has six pigs.
+La oveja negra es la más bonita.|The black sheep is the prettiest.
+Contamos ovejas para dormir.|We count sheep to fall asleep.
+Los patos cruzan la calle.|The ducks are crossing the street.
+Hay patos en el río.|There are ducks in the river.
+El conejo blanco come ensalada.|The white rabbit eats salad.
+Mi hija quiere un conejo.|My daughter wants a rabbit.
+Me gustan los animales.|I like animals.
+¿Qué animal es ese?|What animal is that?
+Mis abuelos tienen tierras en el norte.|My grandparents have land in the north.
+El niño juega con tierra.|The boy is playing with soil.
+¿Qué estudias?|What are you studying?
+Estudiamos juntos para el examen.|We're studying together for the exam.
+Estudié toda la noche.|I studied all night.
+¿Me enseñas la casa?|Will you show me the house?
+Enseño español a extranjeros.|I teach Spanish to foreigners.
+La profesora explica la frase.|The teacher explains the sentence.
+Te explico el camino.|I'll explain the way to you.
+Repito la frase tres veces.|I repeat the sentence three times.
+¿Repites la pregunta, por favor?|Will you repeat the question, please?
+¿Qué significa esta palabra?|What does this word mean?
+Tú significas mucho para mí.|You mean a lot to me.
+¿Por qué no contestas?|Why don't you answer?
+Contesto todos los mensajes por la noche.|I answer all my messages at night.
+Hablo con mi jefa el lunes.|I'm talking to my boss on Monday.
+El jefe está de viaje.|The boss is away on a trip.
+La empresa vende computadoras.|The company sells computers.
+Mi tío tiene una empresa pequeña.|My uncle has a small company.
+Hoy no voy a la oficina.|I'm not going to the office today.
+La oficina cierra a las seis.|The office closes at six.
+Mi equipo siempre gana.|My team always wins.
+¿Cuánto ganas al mes?|How much do you earn a month?
+Ganamos el partido ayer.|We won the match yesterday.
+¿Recibes mis mensajes?|Are you getting my messages?
+Te dejo un mensaje.|I'll leave you a message.
+¿Me envías la dirección?|Will you send me the address?
+Envié el correo esta mañana.|I sent the email this morning.
+¿Cuál es tu correo?|What's your email?
+La carta llega por correo.|The letter comes by post.
+Perdón, tengo una llamada.|Excuse me, I have a call.
+Recibí una llamada de mi tía.|I got a call from my aunt.
+Es una mala noticia.|It's bad news.
+¿Escuchaste la noticia?|Did you hear the news?
+Las noticias empiezan a las ocho.|The news starts at eight.
+No entiendo esta frase.|I don't understand this sentence.
+La frase tiene seis palabras.|The sentence has six words.
+Aprendo de mis errores.|I learn from my mistakes.
+Hay un error en la cuenta.|There's a mistake in the bill.
+Tienes que practicar cada día.|You have to practise every day.
+Practicamos deporte los martes.|We do sport on Tuesdays.
+¿Ya terminaste la tarea?|Have you finished your homework?
+La tarea es muy difícil.|The homework is very difficult.
+Por ejemplo, el lunes.|For example, on Monday.
+Es un buen ejemplo.|It's a good example.
+¿Me das un lápiz?|Can you give me a pencil?
+Hay seis lápices en la caja.|There are six pencils in the box.
+Escribe tu nombre en este papel.|Write your name on this paper.
+El papel está debajo del libro.|The paper is under the book.
+Mi computadora es muy vieja.|My computer is very old.
+Compré una computadora nueva.|I bought a new computer.
+La profesora es muy simpática.|The teacher is very nice.
+El profesor repite la pregunta.|The teacher repeats the question.
+No recuerdo mi número.|I don't remember my number.
+El siete es un buen número.|Seven is a good number.
+La carta es de mi tía.|The letter is from my aunt.
+Recibí una carta del banco.|I got a letter from the bank.
+¿Tienes un mapa de la ciudad?|Do you have a map of the city?
+En el mapa parece cerca.|On the map it looks close.
+Mi abuela siempre cuenta la misma historia.|My grandmother always tells the same story.
+La historia termina bien.|The story ends well.
+El examen es más fácil que la tarea.|The exam is easier than the homework.
+Estudio para los exámenes.|I'm studying for the exams.
+El periódico está en la mesa.|The newspaper is on the table.
+Compro el periódico los domingos.|I buy the newspaper on Sundays.
+La respuesta es no.|The answer is no.
+Es una respuesta muy corta.|It's a very short answer.
+Ayer comí demasiado.|I ate too much yesterday.
+Ayer llegó mi hermana.|My sister arrived yesterday.
+¿Qué comiste ayer?|What did you eat yesterday?
+Anoche no dormí bien.|I didn't sleep well last night.
+¿A qué hora volviste anoche?|What time did you come back last night?
+Anoche vi una película.|Last night I watched a film.
+La semana pasada trabajé en casa.|Last week I worked from home.
+El mes pasado conocí a mi novio.|Last month I met my boyfriend.
+Mi hijo nació en el hospital.|My son was born in the hospital.
+¿Dónde naciste?|Where were you born?
+Mi madre nació en Perú.|My mother was born in Peru.
+Mi abuelo murió el año pasado.|My grandfather died last year.
+Las flores mueren sin agua.|Flowers die without water.
+Tengo tanta hambre que me muero.|I'm so hungry I'm dying.
+¿Me cuentas una historia?|Will you tell me a story?
+Cuento hasta diez.|I count to ten.
+Mi tío me contó la noticia.|My uncle told me the news.
+El bebé ríe mucho.|The baby laughs a lot.
+Reímos toda la noche.|We laughed all night.
+Me gusta oír reír a los niños.|I like hearing the children laugh.
+Lloro con las películas tristes.|I cry at sad films.
+La niña lloró porque perdió su gorra.|The girl cried because she lost her cap.
+Hoy nadie llora.|Nobody is crying today.
+¿Por qué gritas?|Why are you shouting?
+Los niños gritan en el jardín.|The children are shouting in the garden.
+Alguien gritó en la calle.|Someone shouted in the street.
+Mi vecino tuvo un accidente.|My neighbour had an accident.
+Por suerte, no es un accidente serio.|Luckily, it isn't a serious accident.
+Vi el accidente desde la ventana.|I saw the accident from the window.
+Rompí el espejo del baño.|I broke the bathroom mirror.
+El perro rompe todos los zapatos.|The dog destroys all the shoes.
+Las cosas baratas se rompen pronto.|Cheap things break quickly.
+Me caí de la bicicleta.|I fell off my bicycle.
+El vaso cayó al piso.|The glass fell on the floor.
+Si corres así, te caes.|If you run like that, you'll fall.
+Ayer recibimos una carta.|Yesterday we received a letter.
+¿Recibiste mi mensaje?|Did you get my message?
+¿Me dejas entrar?|Will you let me in?
+Dejé mi abrigo en el restaurante.|I left my coat in the restaurant.
+Mis padres no me dejan salir.|My parents don't let me go out.
+Esta foto es un bonito recuerdo.|This photo is a lovely memory.
+Los turistas compran recuerdos.|The tourists buy souvenirs.
+Tengo una sorpresa para ti.|I have a surprise for you.
+La fiesta es una sorpresa.|The party is a surprise.
+Tu historia es increíble.|Your story is incredible.
+Fue un viaje increíble.|It was an incredible trip.
+¡Qué extraño! No hay nadie.|How strange! There's nobody here.
+Es un animal muy extraño.|It's a very strange animal.
+Es la única tienda del pueblo.|It's the only shop in the village.
+Eres único.|You're one of a kind.
+Me gustan los edificios antiguos.|I like old buildings.
+Es un reloj muy antiguo.|It's a very old clock.
+Algunos amigos vienen a cenar.|Some friends are coming to dinner.
+¿Conoces algún restaurante barato?|Do you know any cheap restaurant?
+Algún día voy a vivir en la playa.|Some day I'm going to live on the beach.
+No me queda bien ninguna camisa.|None of the shirts fits me well.
+Ninguno de mis amigos habla inglés.|None of my friends speaks English.
+No hay ninguna silla libre.|There isn't a single free chair.
+¿Ves aquel edificio alto?|Do you see that tall building over there?
+Aquellos niños son mis vecinos.|Those children over there are my neighbours.
+Aquel día llegué tarde.|That day I arrived late.
+No tengo ni hambre ni sed.|I'm neither hungry nor thirsty.
+Ni mi hermano ni yo sabemos nadar.|Neither my brother nor I can swim.
+Ni idea.|No idea.
+Tú no vas y yo tampoco.|You're not going and neither am I.
+A mí tampoco me gusta.|I don't like it either.
+Hoy tampoco hay pan.|There's no bread today either.
+Estoy contra esa idea.|I'm against that idea.
+La bicicleta está contra el árbol.|The bicycle is against the tree.
+Todos están contra mí.|Everyone is against me.
+Caminamos hacia el centro.|We're walking towards the centre.
+Mira hacia la derecha.|Look to the right.
+¿Por qué hablas tanto?|Why do you talk so much?
+Hay tanta gente en la calle.|There are so many people in the street.
+No tengo tantos libros como tú.|I don't have as many books as you.
+Hay un jardín detrás de la casa.|There's a garden behind the house.
+¿Quién está detrás de la puerta?|Who is behind the door?
+El taxi está delante del hotel.|The taxi is in front of the hotel.
+Me siento delante, ¿y tú?|I'm sitting in the front, and you?
+Hay un libro encima de la televisión.|There's a book on top of the television.
+El gato duerme encima de mi ropa.|The cat sleeps on top of my clothes.
+¿Qué hay debajo de la mesa?|What's under the table?
+Mis zapatos están debajo del sofá.|My shoes are under the sofa.
+Solamente tenemos una hora.|We only have one hour.
+Trabajo solamente por la mañana.|I only work in the mornings.
+Normalmente voy en autobús.|I usually go by bus.
+¿Qué desayunas normalmente?|What do you usually have for breakfast?
+Los domingos normalmente descansamos.|On Sundays we usually rest.
+Enseguida le traigo la cuenta.|I'll bring you the bill right away.
+El doctor viene enseguida.|The doctor is coming right away.
+Mi abuelo camina muy despacio.|My grandfather walks very slowly.
+¿Puede hablar más despacio?|Can you speak more slowly?
+¿Realmente quieres ir?|Do you really want to go?
+Es realmente increíble.|It's really incredible.
+Todo es posible.|Everything is possible.
+No es posible entrar ahora.|It's not possible to go in now.
+Es imposible dormir con esta música.|It's impossible to sleep with this music.
+Me parece imposible.|It seems impossible to me.
+¿Es cierto que vendes la casa?|Is it true that you're selling the house?
+Eso no es cierto.|That isn't true.
+¿Sabes nadar?|Can you swim?
+Nado cada mañana en el río.|I swim in the river every morning.
+Ayer nadamos en el mar.|Yesterday we swam in the sea.
+El deporte es bueno para el corazón.|Sport is good for the heart.
+¿Qué deporte te gusta?|Which sport do you like?
+El fútbol es mi vida.|Football is my life.
+Vemos el fútbol en la televisión.|We watch football on television.
+Perdimos el partido.|We lost the match.
+¿Vienes al partido el sábado?|Are you coming to the match on Saturday?
+Hay diez chicos en el equipo.|There are ten boys in the team.
+El equipo azul juega mejor.|The blue team plays better.
+Conozco un juego nuevo.|I know a new game.
+Es solo un juego.|It's only a game.
+El cine está al lado del banco.|The cinema is next to the bank.
+Anoche salimos del cine a las diez.|Last night we left the cinema at ten.
+Me gustó mucho la película.|I liked the film a lot.
+¿Vemos una película esta noche?|Shall we watch a film tonight?
+Cantamos una canción para mamá.|We sing a song for mum.
+Es una canción muy triste.|It's a very sad song.
+No puedes tocar eso.|You can't touch that.
+Mi hermana toca música en la calle.|My sister plays music in the street.
+Ayer caminé diez kilómetros.|Yesterday I walked ten kilometres.
+Me gusta caminar por la playa.|I like walking along the beach.
+¿Caminamos o tomamos un taxi?|Shall we walk or take a taxi?
+Ayer fui al mercado.|Yesterday I went to the market.
+Fuimos a la playa el domingo.|We went to the beach on Sunday.
+¿Qué hiciste ayer?|What did you do yesterday?
+Hice la cena para todos.|I made dinner for everyone.
+Tuve que trabajar el sábado.|I had to work on Saturday.
+Mi tía vino en tren.|My aunt came by train.
+¿Dónde estuviste anoche?|Where were you last night?
+Me dijo la verdad.|He told me the truth.
+No pude dormir por el calor.|I couldn't sleep because of the heat.
+La fiesta fue muy divertida.|The party was great fun.
+Puse las flores en la mesa.|I put the flowers on the table.
+Me trajo un regalo de México.|She brought me a present from Mexico.
+¿Quién te dio esa gorra?|Who gave you that cap?
+Quise ayudar, pero no pude.|I wanted to help, but I couldn't.
+Lleva la bolsa en el brazo.|She carries the bag on her arm.
+Nunca subo a una moto.|I never get on a motorbike.
+Mi tío vende su moto.|My uncle is selling his motorbike.
+El regalo está encima de la cama.|The present is on top of the bed.
+No encuentro mi tarjeta.|I can't find my card.
+La tarjeta del banco es azul.|The bank card is blue.
+Este paraguas es demasiado pequeño para dos.|This umbrella is too small for two.
+¿Por qué haces cosas tan tontas?|Why do you do such silly things?
+El perro parece tonto, pero no lo es.|The dog seems silly, but he isn't.
+Con este viento no puedo abrir el paraguas.|I can't open the umbrella in this wind.
+Los perros miran la luna.|The dogs are looking at the moon.
+La luna sale a las nueve.|The moon comes out at nine.
+El gato duerme cerca del fuego.|The cat sleeps near the fire.
+El fuego es rojo y amarillo.|The fire is red and yellow.
+¿Puedo reservar por teléfono?|Can I book by phone?
+Reserva una mesa para seis, por favor.|Book a table for six, please.
+Siempre reservamos el mismo hotel.|We always book the same hotel.
+Hoy visitamos a la abuela.|Today we're visiting grandma.
+Tengo miedo de volar.|I'm afraid of flying.
+Los patos vuelan hacia el norte.|The ducks are flying north.
+El cerdo duerme en la tierra.|The pig is sleeping on the ground.
+No como cerdo.|I don't eat pork.
+La tierra aquí es negra.|The soil is black.
+Tengo las manos llenas de tierra.|My hands are covered in soil.
+¿Me enseñas a nadar?|Will you teach me to swim?
+Te enseño mis fotos.|I'll show you my photos.
+Nadie contesta la llamada.|Nobody is answering the call.
+¿Puedes contestar el teléfono?|Can you answer the phone?
+Mi empresa está en ese edificio.|My company is in that building.
+Es una empresa muy antigua.|It's a very old company.
+¿Puedes enviar la carta hoy?|Can you send the letter today?
+Leo mis correos por la mañana.|I read my emails in the morning.
+Hago una llamada y vuelvo.|I'll make a call and come back.
+Tienes tres llamadas de tu madre.|You have three calls from your mother.
+¿Ya sabes la noticia?|Do you know the news yet?
+Escribo mi número en el papel.|I'm writing my number on the paper.
+¿Qué número tiene tu casa?|What number is your house?
+¿Qué dice el periódico hoy?|What does the newspaper say today?
+Este periódico es de ayer.|This newspaper is from yesterday.
+Esa no es la respuesta.|That's not the answer.
+Espero tu respuesta.|I'm waiting for your answer.
+Los niños están cansados de la fiesta de anoche.|The children are tired from last night's party.
+¿Dónde está la comida de anoche?|Where is last night's food?
+Este año es mejor que el pasado.|This year is better than last year.
+Ya no pienso en el pasado.|I don't think about the past any more.
+Muchos niños nacen en este hospital.|Many children are born in this hospital.
+Cada minuto nace un bebé.|A baby is born every minute.
+Los gatos nacen muy pequeños.|Cats are born very small.
+Nadie quiere morir joven.|Nobody wants to die young.
+Mi jefe grita mucho.|My boss shouts a lot.
+Tengo miedo de los accidentes.|I'm afraid of accidents.
+Hay muchos accidentes en esta esquina.|There are many accidents on this corner.
+El gato siempre rompe algo.|The cat always breaks something.
+Si juegas en la cocina, rompes los platos.|If you play in the kitchen, you'll break the plates.
+La nieve cae despacio.|The snow falls slowly.
+El niño se cae y llora.|The boy falls and cries.
+Me gusta recibir cartas.|I like getting letters.
+Es increíble, pero cierto.|It's incredible, but true.
+Aquel hombre es mi jefe.|That man over there is my boss.
+Los domingos solamente descanso.|On Sundays I only rest.
+Hay solamente una silla libre.|There's only one free chair.
+Realmente no lo sé.|I really don't know.
+Eres realmente amable.|You are really kind.
+¿Es posible cambiar la fecha?|Is it possible to change the date?
+Contesta pronto, si es posible.|Answer soon, if possible.
+¿Es cierto que hay una fiesta?|Is it true that there's a party?
+No es cierto, tú ganas siempre.|It isn't true, you always win.
+Escucho la misma canción todo el día.|I listen to the same song all day.
+¿Conoces esta canción?|Do you know this song?
+El niño toca todo con las manos sucias.|The boy touches everything with dirty hands.
+¿Quién toca a la puerta?|Who is knocking at the door?
+Las estrellas también nacen y mueren.|Stars are born and die too.
 `;

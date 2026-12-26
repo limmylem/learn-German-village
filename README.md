@@ -80,7 +80,7 @@ Don't test with your own real card: Polar flags that as card testing. Its sandbo
 
 ## The Spanish course (free beta)
 
-It runs on the same game engine as German, at `/es/`. So far the first two villages are finished: 300 words. Nothing is sold there, and its progress is saved separately from German.
+It runs on the same game engine as German, at `/es/`. So far the first three villages are finished: 600 words. Nothing is sold there, and its progress is saved separately from German.
 
 - **Change content:** edit the files in `courses/es/`, then run `npm run build:es`. The build checks that every sentence uses only words the course teaches, and stops if any German is left on screen.
 - **After changing the German game** (`game/`): run `npm run build:es` too. If a changed part no longer fits, the build names it.
