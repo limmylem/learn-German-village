@@ -23,7 +23,7 @@ try {
   const ev = (s) => pg.evaluate((x) => window.__e(x), s);
   const panel = () => pg.textContent("#panel");
   ok(/Hola/.test(await panel()), "welcome is in Spanish");
-  ok(await ev("WORDS.length===100&&TEACH.length===8&&Object.keys(window.CONVO?CONV:{}).length===8"), "100 words, 8 teachers, 8 conversations");
+  ok(await ev("WORDS.length===300&&TEACH.length===8&&Object.keys(window.CONVO?CONV:{}).length===20"), "300 words, 8 teachers in village 1, 20 conversations");
   ok(await ev("TEACH.every(t=>CONV[tkey(t)]&&CONV[tkey(t)].length>=4)"), "every teacher has a conversation test");
   ok(await ev("!PAY()"), "nothing is for sale in the beta");
 
@@ -45,11 +45,11 @@ try {
   ok(gq.length === 0, "grammar questions have three different answers and an English meaning " + gq.slice(0, 5).join(" / "));
   const few = await ev("WORDS.filter(w=>ctxFor(w,{need:1}).length<4).map(w=>w.de)");
   ok(few.length === 0, "every word has at least 4 practice sentences " + few);
-  ok(await ev("scenesNow().length===window.SCENES.length"), "all scenes can be read with the 100 words");
+  ok(await ev("window.SCENES.length===44&&window.SCENES.every(s=>sceneOk(s))"), "all scenes can be read with the 300 words");
 
-  // the whole exam with right answers
-  await ev(`(()=>{const q0=quiz,g0=gquiz;quiz=(qs,...a)=>{window.__qs=qs;window.__k='w';return q0(qs,...a)};gquiz=(qs,...a)=>{window.__qs=qs;window.__k='g';return g0(qs,...a)};DICT=null;closePanel();exam(ENTS.find(e=>e.t==='npc'&&e.n.kind==='elder').n)})()`);
-  const how = await pg.evaluate(async () => {
+  // the whole exam of both villages with right answers
+  await ev(`(()=>{const q0=quiz,g0=gquiz;quiz=(qs,...a)=>{window.__qs=qs;window.__k='w';return q0(qs,...a)};gquiz=(qs,...a)=>{window.__qs=qs;window.__k='g';return g0(qs,...a)};DICT=null})()`);
+  const passExam = async () => { await ev("closePanel();exam(ENTS.find(e=>e.t==='npc'&&e.n.kind==='elder').n)"); return pg.evaluate(async () => {
     const W = (ms) => new Promise((r) => setTimeout(r, ms)), P = document.querySelector("#panel"), seen = [];
     let part = null, i = -1, last = "";
     for (let k = 0; k < 160; k++) {
@@ -72,15 +72,21 @@ try {
       b.click();
     }
     return "never finished: " + P.textContent.slice(0, 160);
-  });
-  ok(/^passed/.test(how), "exam can be passed: " + how);
-  ok(/Ya sabes tus primeras cien palabras/.test(await panel()) && !/Campoverde/.test(await panel()), "after the exam no promise of a village that is not there yet");
-  await ev("closePanel();travel(1,'west')"); await pg.waitForTimeout(200);
-  ok(/en construcción/.test(await panel()), "village 2 is shown as under construction");
+  }); };
+  let how = await passExam();
+  ok(/^passed/.test(how), "village 1: exam can be passed: " + how);
+  ok(/Campoverde/.test(await panel()) && (await ev("S.u")) === 1, "after the first exam the road to Campoverde is open");
+  await ev("closePanel();loadVillage(1)");
+  ok(await ev("VG.v===1&&TEACH.length===12&&TEACH.every(t=>CONV[tkey(t)]&&CONV[tkey(t)].length>=4&&CONV[tkey(t)].every(e=>allKnown(e.q)&&allKnown(e.a)))"), "village 2: 12 teachers, each with a conversation");
+  how = await passExam();
+  ok(/^passed/.test(how), "village 2: exam can be passed: " + how);
+  ok(/Ya sabes tus primeras trescientas palabras/.test(await panel()) && !/Mercadal/.test(await panel()), "after the exam no promise of a village that is not there yet");
+  await ev("closePanel();travel(2,'west')"); await pg.waitForTimeout(200);
+  ok(/en construcción/.test(await panel()), "village 3 is shown as under construction");
   ok(await pg.evaluate(() => localStorage.getItem("wortwelt.v2") === "german-save"), "the German save is not touched");
   await ev("meta();saveSoon()"); await pg.waitForTimeout(1500);
   await pg.reload(); await pg.waitForTimeout(700);
-  ok(await ev("nKnown()===100&&S.u===1"), "progress is kept after a reload");
+  ok(await ev("nKnown()===300&&S.u===2"), "progress is kept after a reload");
   ok(pg.errs.length === 0, "no page errors " + pg.errs.join(" | "));
   ok(pg.ext.length === 0, "no requests to other sites " + pg.ext.join(" "));
 

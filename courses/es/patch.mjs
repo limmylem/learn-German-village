@@ -51,7 +51,7 @@ export const patches = [
   ["out='Hallo!'+(name&&allKnown('Ich bin')?' Ich bin '", "out='¡Hola!'+(name&&allKnown('Soy')?' Soy '"],
   ["v<9?`", "v+1<READY?`", 2],
   ["  if(v<9)return {de:`Reise weiter", "  if(v+1<READY)return {de:`Reise weiter"],
-  ["Fünftausend Wörter! Jetzt kannst du mit Deutschen sprechen.", "Ya sabes tus primeras cien palabras en español."],
+  ["Fünftausend Wörter! Jetzt kannst du mit Deutschen sprechen.", "Ya sabes tus primeras trescientas palabras en español."],
   ["Herzlichen Glückwunsch! Ya", "¡Felicidades! Ya"],
   ["You made it! You're ready for the real world.", "You made it! You know everything in this village.", 0],
   ["en:'You made it! Keep reviewing and chatting with everyone.'", "en:'You finished everything that is ready so far! Keep reviewing and chatting with everyone.'"],
@@ -82,16 +82,17 @@ export const english = [
 export const head = [
   ['<html lang="de">', '<html lang="es">'],
   ["<title>Wortwelt</title>", '<title>Wortwelt – Learn Spanish (beta)</title>\n<link rel="icon" href="../favicon.svg">'],
-  ['<meta name="claude:search" content="', '<meta name="description" content="Learn Spanish in a pixel-art village: 100 first words, spoken aloud, with conversations, grammar and stories. Beta. '],
+  ['<meta name="claude:search" content="', '<meta name="description" content="Learn Spanish in a pixel-art village: 300 first words, spoken aloud, with conversations, grammar and stories. Beta. '],
   ['<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&display=swap" rel="stylesheet">', '<link href="/fonts/pixelify.css" rel="stylesheet">'],
   [".art3{display:grid;grid-template-columns:repeat(3,", ".art3{display:grid;grid-template-columns:repeat(2,"],
   [".a-der{", ".a-el{"], [".a-die{", ".a-la{"], [".wt.k-der{", ".wt.k-el{"], [".wt.k-die{", ".wt.k-la{"], [".bd.k-der{", ".bd.k-el{"], [".bd.k-die{", ".bd.k-la{"],
+  ['<script src="scenes.js"></script>', '<script src="scenes.js"></script>\n<script src="v2.js"></script>'],
   ['<script src="data.js"></script>', '<script src="platform.js"></script>\n<script src="verbs.js"></script>\n<script src="data.js"></script>'],
 ];
 export const platform = [
   ['rec.lang = "de-DE"', 'rec.lang = "es-MX"'],
   ["  window.WW_PAY = {", "  // The Spanish course is a free beta: nothing is for sale here.\n  const unused = {"],
 ];
-export const files = ["verbs.js", "words.js", "data.js", "gram.js", "extra.js", "ctx.js", "scenes.js"];
+export const files = ["verbs.js", "words.js", "data.js", "gram.js", "extra.js", "ctx.js", "scenes.js", "v2.js"];
 // words that look German to the check but are fine: code names, English, names, shared words
 export const allow = ["mode"];

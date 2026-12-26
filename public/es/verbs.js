@@ -28,6 +28,7 @@ const IR={
  cerrar:{p:'cierro cierras cierra cerramos cierran',s:'cierre cierres cierre cerremos cierren'},
  encontrar:{p:'encuentro encuentras encuentra encontramos encuentran',s:'encuentre encuentres encuentre encontremos encuentren'},
  contar:{p:'cuento cuentas cuenta contamos cuentan',s:'cuente cuentes cuente contemos cuenten'},
+ recordar:{p:'recuerdo recuerdas recuerda recordamos recuerdan',s:'recuerde recuerdes recuerde recordemos recuerden'},
  volver:{p:'vuelvo vuelves vuelve volvemos vuelven',q:'vuelto',s:'vuelva vuelvas vuelva volvamos vuelvan'},
  mover:{p:'muevo mueves mueve movemos mueven',s:'mueva muevas mueva movamos muevan'},
  dormir:{p:'duermo duermes duerme dormimos duermen',r:'dormí dormiste durmió dormimos durmieron',g:'durmiendo',s:'duerma duermas duerma durmamos duerman'},

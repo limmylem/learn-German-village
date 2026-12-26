@@ -1,22 +1,22 @@
 // Spanish versions of the language-dependent parts of the game engine.
 // courses/build.mjs replaces each declaration of the same name in game/index.html with the one here.
-const READY=1; // finished villages; the others show "under construction"
-const GOAL=100; // words in the finished villages
+const READY=2; // finished villages; the others show "under construction"
+const GOAL=300; // words in the finished villages
 const LOTNAME={haus:'Casa',markt:'Mercado',natur:'Parque',hof:'Granja',schule:'Escuela',laden:'Tienda',praxis:'Clínica',platz:'Plaza'};
 const ROLE={haus:['Vecina','Vecino'],markt:['Vendedora','Vendedor'],natur:['Jardinera','Jardinero'],hof:['Granjera','Granjero'],schule:['Profesora','Profesor'],laden:['Dependienta','Dependiente'],praxis:['Doctora','Doctor'],platz:['Viajera','Viajero'],band:['Caminante','Caminante']};
 const NAMES_F=['Ana','Lucía','Elena','María','Sofía','Carmen','Clara','Lola','Marta','Inés','Emma','Paula','Julia','Rosa','Nora','Teresa','Irene','Luisa','Eva','Pilar'];
 const NAMES_M=['Pablo','Emilio','Carlos','Félix','Tomás','Óscar','Mateo','Diego','Luis','Leo','Hugo','Javier','Antonio','Marcos','Andrés','Raúl','Bruno','Lucas','Jorge','Miguel'];
 // Soy la alcaldesa Alma, but: Soy Ana
-const dName=(n,cap)=>{const x=n.name;const a=/^(Alcaldesa|Entrenadora|Abuela) /.test(x)?'la ':/^(Cartero|Vigilante) /.test(x)?'el ':'';return a?(cap?a[0].toUpperCase()+a.slice(1):a)+x[0].toLowerCase()+x.slice(1):x};
+const dName=(n,cap)=>{const x=n.name;const a=/^(Alcaldesa|Entrenadora|Abuela) /.test(x)?'la ':/^(Cartero|Vigilante|Granjero) /.test(x)?'el ':'';return a?(cap?a[0].toUpperCase()+a.slice(1):a)+x[0].toLowerCase()+x.slice(1):x};
 const IND={el:'un',la:'una'},ACC={el:'el',la:'la'};
 const LS='wortwelt.es.v1';
 const SKN={r:['Leer','Read: what does the word mean?'],h:['Oír','Hear: what does the spoken word mean?'],w:['Escribir','Write: type the Spanish word (nouns with el/la)'],c:['Entender','Understand: what does a new sentence with the word mean?'],u:['Usar','Use: build or complete a sentence with the word']};
 
 /* ---- word forms: every noun, verb, adjective and pronoun form points back to its dictionary word ---- */
 const ALIASW={el:'el, la',la:'el, la',los:'el, la',las:'el, la',un:'un, una',una:'un, una',al:'a',del:'de'};
-const ADJ_ALT={bueno:['buen'],};
-const adj4=b=>b.endsWith('o')?[b,b.slice(0,-1)+'a',b+'s',b.slice(0,-1)+'as']:[b,b,b+'s',b+'s'];
-const FEM={amigo:['amiga','amigas'],niño:['niña','niñas'],gato:['gata','gatas'],perro:['perra','perras']};
+const ADJ_ALT=window.ADJX;
+const adj4=window.ADJF;
+const FEM=window.FEMF;
 let FTAB=null,PARTS=null;
 const vKey=w=>String(w.base||w.de).toLowerCase().replace(/([aeií]r)se$/,'$1');
 const isVerb=w=>!w.art&&/^to /.test(w.en)&&/[aeií]r(se)?$/.test(w.base);
@@ -65,10 +65,10 @@ const IRREG={};
 const NOINF=new Set();
 const SUF_ADJ=/^$/,SUF_VB=/^$/;
 function glossOf(tok,start){const l=tok.toLowerCase();if(GFIX[l])return GFIX[l];const w=tokW(tok)[0];if(!w){const p=PARTS&&PARTS.get(l);return p?String(p[0].en).split(/\s*[;,\/]\s*/)[0]:''}return String(w.en).split(/\s*[;\/]\s*/)[0].replace(/\s*\([^)]*\)/g,'')}
-const GFIX={días:'days',español:'Spanish',me:'me',te:'you',lo:'him / it',la:'the / her',los:'the / them',las:'the / them',le:'(to) him / her',les:'(to) them',nos:'us',mí:'me',ti:'you',conmigo:'with me',contigo:'with you',al:'to the',del:'of the',el:'the',un:'a',una:'a',es:'is',soy:'am',eres:'are',somos:'are',son:'are',estoy:'am',estás:'are',está:'is',estamos:'are',están:'are',tengo:'have',tienes:'have',tiene:'has',voy:'am going',vas:'are going',va:'is going',vamos:'are going / let’s go',van:'are going',esta:'this',esto:'this',estos:'these',estas:'these',mis:'my',tus:'your',sus:'his / her / their',sé:'know',quisiera:'would like'};
-const PHR=[['buenos días','good morning'],['buenas tardes','good afternoon'],['buenas noches','good evening / good night'],['por favor','please'],['de nada','you’re welcome'],['hasta mañana','see you tomorrow'],['hasta luego','see you later'],['mucho gusto','nice to meet you'],['lo siento','I am sorry'],['muchas gracias','thank you very much'],['me llamo','my name is'],['qué tal','how are things?']];
+const GFIX={cuándo:'when',días:'days',español:'Spanish',me:'me',te:'you',lo:'him / it',la:'the / her',los:'the / them',las:'the / them',le:'(to) him / her',les:'(to) them',nos:'us',mí:'me',ti:'you',se:'himself / herself',gran:'great',conmigo:'with me',contigo:'with you',al:'to the',del:'of the',el:'the',un:'a',una:'a',es:'is',soy:'am',eres:'are',somos:'are',son:'are',estoy:'am',estás:'are',está:'is',estamos:'are',están:'are',tengo:'have',tienes:'have',tiene:'has',voy:'am going',vas:'are going',va:'is going',vamos:'are going / let’s go',van:'are going',esta:'this',esto:'this',estos:'these',estas:'these',mis:'my',tus:'your',sus:'his / her / their',sé:'know',quisiera:'would like'};
+const PHR=[['buenos días','good morning'],['buenas tardes','good afternoon'],['buenas noches','good evening / good night'],['por favor','please'],['de nada','you’re welcome'],['hasta mañana','see you tomorrow'],['hasta luego','see you later'],['mucho gusto','nice to meet you'],['lo siento','I am sorry'],['a veces','sometimes'],['tal vez','maybe'],['otra vez','again'],['muchas gracias','thank you very much'],['me llamo','my name is'],['qué tal','how are things?']];
 const UNK_OK=new Set(['a','español','días','hola','ok','eh','ah','oh','mmm','e','españa','méxico','madrid','argentina','colombia','perú','londres','inglaterra']);
-const ES_NAMES=new Set('ana leo luis marta pablo sofía elena mateo lucía tomás diego rosa carmen julia hugo clara pepe alma sara gustavo helena nora emilio raúl villaluna mamá'.split(' '));
+const ES_NAMES=new Set('ana leo luis marta pablo sofía elena mateo lucía tomás diego rosa carmen julia hugo clara pepe alma sara gustavo helena nora emilio raúl villaluna mamá félix lucas javier eva óscar miguel marcos emma campoverde inés paula ramón luna carlos'.split(' '));
 const NAMES_FIX=ES_NAMES;
 const NAMEW=ES_NAMES;
 function keyOf(a,words){for(const w of words||[]){const sp=wSpans(a,w)[0];if(sp&&sp[1]-sp[0]>=2)return {i:sp[0],s:a.slice(sp[0],sp[1]),w}}
@@ -93,12 +93,14 @@ const CONJ={};
 const cj5=w=>{const c=isVerb(w)&&window.ES_VERB(vKey(w));return c?c.pres:null};
 function conjOf(w){if(vKey(w)==='gustar')return null;const c=cj5(w);return c?c.slice(0,3):null}
 const PERS=['yo','tú','él / ella / usted','nosotros','ellos / ustedes'];
-const VEN={ser:['I am','you are','he/she is · you are (polite)','we are','they are · you all are'],estar:['I am','you are','he/she is · you are (polite)','we are','they are · you all are'],tener:['I have','you have','he/she has','we have','they have · you all have'],ir:['I go','you go','he/she goes','we go · let’s go','they go · you all go'],poder:['I can','you can','he/she can','we can','they can · you all can']};
+const VEN={pasar:['I pass','you pass','he/she passes · it happens','we pass','they pass · you all pass'],llamar:['I call','you call','he/she calls','we call','they call · you all call'],deber:['I should','you should','he/she should','we should','they should · you all should'],ser:['I am','you are','he/she is · you are (polite)','we are','they are · you all are'],estar:['I am','you are','he/she is · you are (polite)','we are','they are · you all are'],tener:['I have','you have','he/she has','we have','they have · you all have'],ir:['I go','you go','he/she goes','we go · let’s go','they go · you all go'],poder:['I can','you can','he/she can','we can','they can · you all can']};
 // irregular verbs: questions use a form only after its table was shown
 const V6=Object.fromEntries(Object.entries(window.ES_IRR).filter(([b,x])=>x.p).map(([b,x])=>[b,x.p.split(' ')]));
 const VX={ir:[['futuro','voy a comer · vas a venir · vamos a ver','I’m going to eat · you’re going to come · we’re going to see (ir + a + verb = future)',[]]],
   querer:[['cortés','quisiera un café','I would like a coffee (politer than quiero)',['quisiera']]],
   tener:[['obligación','tengo que ir · tienes que venir','I have to go · you have to come (tener que + verb)',[]]],
+  llamar:[['mi nombre','me llamo · te llamas · se llama','my name is · your name is · his / her name is',['se']]],
+  estar:[['ahora mismo','estoy comiendo · estás hablando','I am eating (right now) · you are talking',[]]],
   saber:[['muy común','no sé · no lo sé','I don’t know',[]]],
   gustar:[['una cosa','me gusta el café · te gusta · le gusta · nos gusta','I like coffee (word for word: coffee pleases me)',['gusta']],['varias cosas','me gustan los perros · te gustan','I like dogs (more than one thing: gustan)',['gustan']],['cortés','me gustaría un café','I would like a coffee',['gustaría']]]};
 const PRO={yo:[['¿quién?','yo','I','Yo soy Ana. · Soy Ana.'],['a mí: objeto','me','me','¿Me ves?',['me']],['con para, de, a','mí','me','Es para mí.',['mí']],['con + yo','conmigo','with me','¿Vienes conmigo?',['conmigo']]],
@@ -112,10 +114,10 @@ const PRO={yo:[['¿quién?','yo','I','Yo soy Ana. · Soy Ana.'],['a mí: objeto'
 const PRO3={};
 const PRNOTE={yo:'Spanish usually drops yo: the verb ending already says who. Soy Ana = I am Ana. Use yo to stress it: Yo soy Ana, ¡él no!',tú:'tú is for friends, family and children. Strangers and officials: usted. The ending -s tells you it is tú: eres, tienes, hablas.',él:'él (with accent) = he. el (no accent) = the.',ella:'',nosotros:'',ustedes:'ustedes = you all. In Spain people say vosotros to friends; everywhere else ustedes is used for everyone.',ellos:'',usted:'usted takes the same verb form as he / she: usted es, usted tiene.'};
 // [singular el-word, la-word], [plural el-words, la-words]
-const ARTT={'el, la':[['el','la'],['los','las']],'un, una':[['un','una'],['unos','unas']],este:[['este','esta'],['estos','estas'],['esto']],mi:[['mi','mi'],['mis','mis']],tu:[['tu','tu'],['tus','tus']],su:[['su','su'],['sus','sus']],bueno:[adj4('bueno').slice(0,2),adj4('bueno').slice(2)],mucho:[adj4('mucho').slice(0,2),adj4('mucho').slice(2)],todo:[adj4('todo').slice(0,2),adj4('todo').slice(2)],otro:[adj4('otro').slice(0,2),adj4('otro').slice(2)]};
+const ARTT={...Object.fromEntries([...window.ADJ4].map(b=>[b,[adj4(b).slice(0,2),adj4(b).slice(2)]])),'el, la':[['el','la'],['los','las']],'un, una':[['un','una'],['unos','unas']],ese:[['ese','esa'],['esos','esas'],['eso']],este:[['este','esta'],['estos','estas'],['esto']],mi:[['mi','mi'],['mis','mis']],tu:[['tu','tu'],['tus','tus']],su:[['su','su'],['sus','sus']]};
 const ARTE=[],DEME=[];
 const ARTN={'el, la':'Every noun is an el-word or a la-word – learn them together. Plural: el → los, la → las. a + el = al, de + el = del. (el agua is a la-word that borrows el, because it starts with a strong a.)','un, una':'un with el-words, una with la-words. No plural needed: „Tengo libros“ = I have books.',este:'este with el-words, esta with la-words, estos / estas for more than one. esto = this (thing), when you don’t name it: ¿Qué es esto?',mi:'mi for one thing, mis for more than one – it does not matter whether it is an el-word or a la-word.',tu:'tu (no accent) = your. tú (with accent) = you. One thing: tu, more than one: tus.',su:'su can mean his, her, their or your (polite). More than one thing: sus.',
-  bueno:'It copies the noun: el café es bueno, la comida es buena, los libros son buenos. Before an el-word it is short: un buen amigo.',mucho:'With a noun it copies the noun: mucho café, mucha agua, muchos libros, muchas casas. After a verb it never changes: Hablas mucho.',todo:'todo = everything · todos = everyone · toda la casa = the whole house · todos los libros = all the books.',otro:'otro libro, otra casa. Never „un otro“ – just otro café = another coffee.'};
+  bueno:'It copies the noun: el café es bueno, la comida es buena, los libros son buenos. Before an el-word it is short: un buen amigo.',mucho:'With a noun it copies the noun: mucho café, mucha agua, muchos libros, muchas casas. After a verb it never changes: Hablas mucho.',todo:'todo = everything · todos = everyone · toda la casa = the whole house · todos los libros = all the books.',ese:'ese = that (near you), este = this (near me). eso = that (thing), when you don’t name it: ¿Qué es eso?',nuestro:'nuestro padre, nuestra casa, nuestros hijos, nuestras cosas.',grande:'Same form with el and la. Before a noun it is short and means “great”: un gran amigo.',primero:'el primer día (short before an el-word), la primera casa.',malo:'Es malo. Es mala. Before an el-word it is short: un mal día.','cuánto':'¿Cuánto pan? ¿Cuánta leche? ¿Cuántos huevos? ¿Cuántas horas?',poco:'poco pan, poca leche, pocos libros. un poco (de) = a little: un poco de agua.',otro:'otro libro, otra casa. Never „un otro“ – just otro café = another coffee.'};
 const ARTQ=['uno (singular)','varios (plural)','sin nombre'];
 const artRows=b=>ARTT[b];
 const ARTW=new Set(Object.keys(ARTT));
@@ -132,6 +134,28 @@ const MEAN={ser:[['Soy Ana.','I am Ana.','ser = who or what somebody is'],['El c
   nada:[['No veo nada.','I don’t see anything.','Spanish says no twice: no + verb + nada'],['¡De nada!','You’re welcome!','']],
   que:[['Sé que estás aquí.','I know that you are here.','que = that – you can never leave it out'],['más que','more than','que = than'],['Tengo que ir.','I have to go.','tener que + verb = have to']],
   hay:[['Hay un perro.','There is a dog.','hay = there is'],['Hay dos perros.','There are two dogs.','hay = there are – it never changes'],['¿Hay café?','Is there any coffee?','']],
+  llamar:[['Me llamo Ana.','My name is Ana.','llamarse (I call myself): me llamo, te llamas, se llama'],['Te llamo mañana.','I’ll call you tomorrow.','llamar = to call']],
+  tomar:[['Tomo un café.','I’m having a coffee.','with drinks: to have, to drink'],['Tomo el autobús.','I take the bus.','tomar = to take. (In Spain people say coger for the bus.)']],
+  llevar:[['Llevo a mi hijo a la escuela.','I take my son to school.','llevar = to take there'],['Lleva zapatos nuevos.','She’s wearing new shoes.','clothes: to wear'],['¿Me traes un café?','Can you bring me a coffee?','Careful: to bring here → traer']],
+  conocer:[['Conozco a Ana.','I know Ana.','conocer = to know a person or a place'],['Sé que es tarde.','I know that it’s late.','Careful: to know a fact → saber']],
+  pasar:[['¿Qué pasa?','What’s going on?',''],['Paso el día con mi familia.','I spend the day with my family.','with time: to spend']],
+  volver:[['Vuelvo pronto.','I’ll be back soon.',''],['Vuelve a llamar.','He’s calling again.','volver a + verb = to do it again']],
+  pedir:[['Pido un café.','I’m ordering a coffee.','pedir = to ask for something'],['Pregunto dónde está.','I ask where it is.','Careful: to ask a question → preguntar']],
+  sentir:[['Lo siento.','I’m sorry.',''],['Siento frío.','I feel cold.','']],
+  buscar:[['Busco a Ana.','I’m looking for Ana.','No word for “for” – just a before a person']],
+  escuchar:[['Escucho música.','I’m listening to music.','No word for “to”']],
+  deber:[['Debes dormir.','You should sleep.','deber + verb = should, must']],
+  por:[['Gracias por la ayuda.','Thanks for the help.','por = because of, in return for'],['Voy por la calle.','I walk along the street.','por = through, along'],['Es para ti.','It’s for you.','Careful: meant for somebody → para']],
+  tarde:[['Llego tarde.','I’m late.','tarde = late'],['¡Buenas tardes!','Good afternoon!','la tarde = the afternoon']],
+  vez:[['una vez, dos veces','once, twice',''],['otra vez','again',''],['a veces','sometimes','']],
+  tiempo:[['No tengo tiempo.','I have no time.',''],['Hace buen tiempo.','The weather is nice.','with hace: weather']],
+  hora:[['¿Qué hora es? – Es la una.','What time is it? – It’s one o’clock.',''],['Son las tres.','It’s three o’clock.','son las + number, from two o’clock on']],
+  hambre:[['Tengo hambre.','I’m hungry.','Spanish HAS hunger, thirst, cold, fear, sleepiness: tener'],['Tengo mucha hambre.','I’m very hungry.','']],
+  calor:[['Tengo calor.','I’m hot.','a person: tener'],['Hace calor.','It’s hot.','the weather: hace']],
+  razón:[['Tienes razón.','You’re right.','tener razón = to be right']],
+  claro:[['¡Claro!','Of course!',''],['Está claro.','That’s clear.','']],
+  juntos:[['Vivimos juntos.','We live together.','only women: juntas']],
+  sobre:[['un libro sobre perros','a book about dogs','sobre = about'],['El libro está sobre la mesa.','The book is on the table.','sobre = on top of (you can also say en)']],
   todo:[['¡Todo bien!','All good!',''],['Todos están aquí.','Everyone is here.','todos = everyone']],
   creer:[['Creo que sí.','I think so.',''],['Creo que no.','I don’t think so.','']],
   este:[['¿Qué es esto?','What is this?','esto = this thing, no name given'],['Este hombre es mi padre.','This man is my father.','']],
@@ -149,7 +173,7 @@ function verbRows(w){const b=vKey(w);if(b==='gustar'||!isVerb(w))return null;con
   return PERS.map((p,i)=>[p,f[i],E[i]])}
 function fInfo(w){const b=fBase(w);const r={b,rows:null,kind:'',x:VX[b]||null,mean:MEAN[b]||null,note:'',art:null,forms:new Set()};
   if(PRO[b]){r.kind='pro';r.rows=PRO[b];r.note=PRNOTE[b]||'';for(const x of PRO[b])for(const f of x[4]||[])r.forms.add(f)}
-  else if(ARTW.has(b)){r.kind='art';r.art=ARTT[b];r.note=ARTN[b]||'';for(const row of r.art)for(const f of row)r.forms.add(f)}
+  else if(ARTW.has(b)){r.kind='art';r.art=ARTT[b];r.note=ARTN[b]||(b.endsWith('o')?'It copies the noun: -o with el-words, -a with la-words, plus -s for more than one.':'Same form with el and la – only the plural is different.');for(const row of r.art)for(const f of row)r.forms.add(f)}
   else{const vr=verbRows(w);if(vr){r.kind='verb';r.rows=vr;if(V6[b])for(const f of V6[b])r.forms.add(f);
     r.note=V6[b]?b+' is irregular – learn its 5 forms like a little song.':'A regular -'+b.slice(-2)+' verb: take '+b.slice(0,-2)+'- and add '+({ar:'-o, -as, -a, -amos, -an',er:'-o, -es, -e, -emos, -en',ir:'-o, -es, -e, -imos, -en'})[b.slice(-2)]+'.'}
     else if(b==='gustar')r.note='Turn it round: not „I like it“ but „it pleases me“. me = I like, te = you like, le = he/she likes, nos = we like, les = they like.'}
@@ -176,7 +200,7 @@ const TIPRE=[
 [/^¿Qué significa (.+)\?$/,'What does "$1" mean?'],[/^¿Cómo se dice „(.+)“ en español\?$/,'How do you say "$1" in Spanish?'],[/^¿Qué artículo\?/,'Which article: el or la?'],[/^Completa:/,'Fill in the gap'],[/^Escribe en español: „(.+)“/,'Write "$1" in Spanish'],[/^Forma la frase:/,'Build the sentence (tap the words in order)'],
 [/^Metas en (.+)$/,'Goals in $1'],[/^Necesitas (\d+) respuestas correctas\.$/,'You need $1 correct answers.'],[/^Examen de (.+)$/,'Exam of $1'],[/^Tema: (.*)$/,'Topic: $1'],[/^Plural: (.+)$/,'Plural: $1'],[/^He oído: (.*)$/,'Heard: $1'],[/^(\d+) nuevas$/,'$1 new'],[/^(\d+) \/ (\d+)$/,'$1 of $2'],
 [/^(\S+) en (.+)$/,(m,r,p)=>ROLE_EN[r]?roleEn(r)+' in '+p:null]];
-const STORY_EN=['Leo and his dog'];
+const STORY_EN=['Leo and his dog','Grandma’s birthday'];
 const UIW={dominio:'mastery – every word sure in all 5 skills',paquete:'pack – a handful of words you train until you own them',historias:'stories',historia:'story',domina:'master',dominas:'you master',palabras:'words',palabra:'word',nivel:'level',gramática:'grammar',pasaporte:'passport',sello:'stamp',sellos:'stamps',meta:'goal',metas:'goals',racha:'streak',verbos:'verbs',plural:'plural (more than one)',alcaldesa:'mayor (a woman)',cartero:'postman',entrenadora:'coach (a woman)',conversación:'conversation',prueba:'test',modelo:'pattern',examen:'exam',pueblo:'village',plaza:'village square',clínica:'clinic',granja:'farm',mercado:'market',tienda:'shop',vecina:'neighbour (a woman)',vecino:'neighbour',encargo:'errand, task',próxima:'next',siguiente:'next',practicar:'to practise',mapa:'map',continuar:'continue',resultado:'result',volver:'back; to return',correcto:'correct',casi:'almost',pregunta:'question',preguntas:'questions',lección:'lesson',respuesta:'answer',frase:'sentence',frases:'sentences',español:'Spanish',inglés:'English',repasar:'to review',repaso:'review',habla:'speak; he/she speaks',escribe:'write',escucha:'listen',elige:'choose',completa:'complete',traducción:'translation',cerrado:'closed',camino:'road, way',abierto:'open',libre:'free',rápido:'fast',lento:'slow',ayuda:'help',cosas:'things',grises:'grey',artículo:'article (el, la)',sustantivo:'noun',verbo:'verb',tú:'you',ok:'OK'};
 const wordLook=(wd,ctx)=>{const l=wd.toLowerCase();if(GFIX[l]&&!known(BY[l]?.k))return {en:GFIX[l],art:'',base:wd};const w=wordForms().get(l)||tokW(wd)[0];if(w)return w;if(UIW[l])return {en:UIW[l],art:'',base:wd};if(NAMEW.has(l))return {en:'a name',art:'',base:wd};if(VILL.some(V=>V.name.toLowerCase()===l))return {en:'a village name',art:'',base:wd};return null};
 const LISTEN={A1:'Dreaming Spanish (YouTube, Superbeginner) · Coffee Break Spanish (podcast) · Super Easy Spanish (YouTube)',A2:'Dreaming Spanish (YouTube, Beginner) · Easy Spanish (YouTube)',B1:'News in Slow Spanish (podcast) · Español con Juan (podcast)',B2:'Radio Ambulante (podcast) · BBC Mundo'};
@@ -187,6 +211,7 @@ const SEINC=[['de aquí','from here']];
 const VREG=[['hablar','mucho','talk','talks','a lot'],['hablar','con Ana','talk','talks','to Ana'],['necesitar','agua','need','needs','water'],['necesitar','el coche','need','needs','the car'],['necesitar','dinero','need','needs','money'],['comer','aquí','eat','eats','here'],['comer','con mi madre','eat','eats','with my mother'],['comer','mucho','eat','eats','a lot'],['vivir','aquí','live','lives','here'],['vivir','con mi padre','live','lives','with my father'],['creer','que sí','think','thinks','so']];
 const VSUB=[['Yo','I',0],['Tú','You',1],['Él','He',2],['Ana','Ana',2],['Nosotros','We',3],['Ustedes','You all',4],['Ana y Leo','Ana and Leo',4]];
 const vForms=inf=>window.ES_VERB(inf).pres;
+const kNouns=()=>{const ns=WORDS.filter(w=>known(w.k)&&w.art&&!/^(gente|leche|música|pan|carne|pescado|ropa|tiempo|sol|mundo|ayuda|luz|campo|día|noche|hora|semana|año|trabajo)$/.test(w.base));const c=ns.filter(w=>w.emo);return c.length>=4?c:ns.filter(w=>!/^(hambre|sed|suerte|calor|frío|sueño|miedo|dolor|amor|vida|verdad|razón)$/.test(w.base))};
 function genL(gi){const n=nKnown();if(GENC[gi]&&GENC[gi].n===n)return GENC[gi];const q=[],ex=[];const T=GRAM[gi]?.t;
   if(gi===0){for(const [s,se,f,be] of SEIN)for(const [c,ce] of SEINC){q.push([`${s} ___ ${c}. (ser)`,f,...two(f,['soy','eres','es','somos','son']),T,`${se} ${be} ${ce}.`,0]);ex.push({p:[[s,'s'],[f,'v'],[c+'.','r']],en:`${se} ${be} ${ce}.`})}
     for(const w of kNouns()){if(/^(agua|dinero|comida)$/.test(w.base))continue;const a=IND[w.art];q.push([`___ ${a} ${w.base}. (ser)`,'Es','Soy','Son',T,`It is ${aEn(nEn(w))}.`,0])}}
@@ -202,13 +227,14 @@ const qNoun=q=>{for(const m of (q[0].split('___')[1]||'').replace(/\([^)]*\)/g,'
 const gNote=(q,li)=>{const n=GEN_L.includes(li)&&qNoun(q);return n?`<p class="wn">📗 <b>${esc(n[0])}</b> is a <b class="a-${n[1]}">${n[1]}</b>-word: ${n[1]} ${esc(n[0])}</p><p class="wn gtip">${gTip(n[0],n[1])}</p>`:''};
 const whoNote=(q,li)=>{if(li!==0&&li!==2)return '';const s=q[0].split(' ___')[0];const al=/ y /.test(s)?' (= ellos, they)':s==='Ana'?' (= ella, she)':'';return s&&s.length<14&&!s.startsWith('_')?`<p class="wn">👤 Who? <b>${esc(s)}</b>${al} → <b>${esc(q[1])}</b></p>`:''};
 const GEN_L=[1];
-const GF=/\b(mother|sister|daughter|woman|wife|aunt|grandmother|girlfriend|lady|queen|girl|niece)\b/i,GM=/\b(father|brother|son|man|husband|uncle|grandfather|boyfriend|king|boy|grandpa|nephew)\b/i,GTM=/^$/;
+const GF=/\b(mother|sister|daughter|woman|wife|aunt|grandmother|girlfriend|lady|queen|girl|niece)\b/i,GM=/\b(father|brother|son|man|husband|uncle|grandfather|boyfriend|king|boy|grandpa|nephew|gentleman|guy)\b/i,GTM=/^$/;
 const GRULES=[
  ['el',b=>/^(agua|alma|arma|hambre|águila|aula|área|hacha)$/.test(b),'it starts with a strong a-, so it takes el and un – but it stays a la-word inside (el agua buena, las aguas)'],
- ['la',(b,e)=>GF.test(e),'a woman or girl → la'],
- ['el',(b,e)=>GM.test(e),'a man or boy → el'],
+ ['la',(b,e)=>GF.test(e.replace(/\([^)]*\)/g,'')),'a woman or girl → la'],
+ ['el',(b,e)=>GM.test(e.replace(/\([^)]*\)/g,'')),'a man or boy → el'],
  ['la',b=>/(ción|sión|dad|tad|tud|umbre)$/.test(b),'-ción · -sión · -dad · -tad · -tud → always la'],
- ['el',b=>/(ema|oma|ama|aje|or)$/.test(b),'-ma (problema, idioma) · -aje · -or → usually el'],
+ ['la',b=>/[uoe]z$/.test(b),'-z after a vowel (luz, vez, voz) → usually la'],
+ ['el',b=>/(ema|oma|aje|or)$/.test(b),'-ma (problema, idioma) · -aje · -or → usually el'],
  ['la',b=>/a$/.test(b),'ends in -a → almost always la'],
  ['el',b=>/o$/.test(b),'ends in -o → almost always el'],
  ['el',b=>/[eé]$|[lnr]$|[aeiouéíó]n$/.test(b),'ends in -e, -l, -n or -r → usually el'],
@@ -216,7 +242,7 @@ const GRULES=[
 const GTIPS=`<details class="gtips"><summary>🧠 How do I know el or la? <small>(rules)</small></summary><div lang="en"><p>Spanish is kind here: the ending usually tells you.</p><ul>
 <li><b class="a-el">el</b>: ends in <b>-o</b> (el libro, el perro) · men (el hombre, el padre) · <b>-aje, -or</b> · words in <b>-ma</b> from Greek (el problema)</li>
 <li><b class="a-la">la</b>: ends in <b>-a</b> (la casa, la mesa) · women (la mujer, la madre) · <b>-ción, -sión, -dad, -tad</b> (always)</li>
-<li>Exceptions to learn by heart: <b class="a-la">la</b> mano, <b class="a-el">el</b> día. And <b class="a-el">el</b> agua: a la-word that borrows el because of its strong a-.</li></ul></div></details>`;
+<li>Exceptions to learn by heart: <b class="a-la">la</b> mano, foto, flor, noche, calle, leche, gente · <b class="a-el">el</b> día, problema. And <b class="a-el">el</b> agua: a la-word that borrows el because of its strong a-.</li></ul></div></details>`;
 const nounMark=q=>{const h=esc(q[0]);const nn=GEN_L.includes(q[6])&&qNoun(q);if(!nn)return h;const k=h.indexOf('___');return h.slice(0,k)+h.slice(k).replace(new RegExp('(^|[^\\p{L}])('+nn[0]+')(?![\\p{L}])','u'),`$1<b class="${gKnow(nn[0])?'':'a-'+nn[1]+' '}nnq">$2</b>`)};
 const cheatH=(li,open,q)=>{const c=GCHEAT[li];if(!c)return '';const nn=q&&GEN_L.includes(li)&&qNoun(q);
   return `<details class="chs"${open?' open':''}><summary>📌 Hoja de ayuda <small class="bil">(cheat sheet)</small></summary>${nn?(gKnow(nn[0])?`<div class="crs"><details class="cr nn nnpeek" data-art="${nn[1]}"><summary>🧠 <b>${esc(nn[0])}</b>: el or la? You know this one – think first, then pick the column. <u>peek</u></summary><span>= <b class="a-${nn[1]}">${nn[1]}</b>-word</span></details></div>`:`<div class="crs"><span class="cr nn" data-art="${nn[1]}"><span>👉 Look at the word <b>after</b> the gap: <b class="a-${nn[1]}">${esc(nn[0])}</b> = <b class="a-${nn[1]}">${nn[1]}</b>-word</span></span></div><p class="wn gtip" lang="en">${gTip(nn[0],nn[1])}</p>`):''}${c[0][0]==='TABLE'?artTable(nn&&!gKnow(nn[0])&&nn[1]):`<div class="crs">${c.map(r=>`<span class="cr"${r[2]?` data-m="${esc(r[2])}"`:''}><b>${esc(r[0])}</b><i>→</i>${esc(r[1])}</span>`).join('')}</div>`}</details>`};
@@ -246,7 +272,7 @@ const UML={},uml=s=>s;
 
 /* ---- grammar check for free writing and speaking: the most common beginner mistakes ---- */
 const DETS=new Set(),PRN={yo:0,tú:1,él:2,ella:2,usted:2,nosotros:3,nosotras:3,ellos:4,ellas:4,ustedes:4},SUBJ=new Set(),SUBC=new Set(),TIMEW=new Set(),MODAL=new Set(),AUXH=[],AUXS=[],DATP=new Set(),AKKP=new Set();
-function gcData(){if(GC)return GC;const V=new Map(),N=new Map();for(const w of WORDS){if(isVerb(w)&&vKey(w)!=='gustar'){const p=conj3to6(vKey(w));if(p)p.forEach(f=>{if(!V.has(f))V.set(f,p)})}if(w.art){const fem=w.art==='la'||w.base==='agua';N.set(w.base.toLowerCase(),{sg:w.art,g:fem?'f':'m',pl:0});if(w.pl)N.set(w.pl.split(' ')[1],{sg:fem?'las':'los',g:fem?'f':'m',pl:1})}}return GC={V,N}}
+function gcData(){if(GC)return GC;const V=new Map(),N=new Map();for(const w of WORDS){if(isVerb(w)&&vKey(w)!=='gustar'){const p=conj3to6(vKey(w));if(p)p.forEach(f=>{if(!V.has(f))V.set(f,p)})}if(w.art&&!(w.pl&&w.pl.split(' ')[1]===w.base)){const fem=w.art==='la'||/^(agua|hambre)$/.test(w.base);N.set(w.base.toLowerCase(),{sg:w.art,g:fem?'f':'m',pl:0});if(w.pl)N.set(w.pl.split(' ')[1],{sg:fem?'las':'los',g:fem?'f':'m',pl:1})}}return GC={V,N}}
 function gcheck(text){const D=gcData(),out=[];const add=(bad,good,why)=>{if(bad.toLowerCase()!==good.toLowerCase()&&!out.some(o=>o.bad===bad))out.push({bad,good,why})};
   for(const cl of String(text).split(/[.!?,;:¿¡\n]+/)){const tk=cl.match(/\p{L}+/gu)||[],lo=tk.map(t=>t.toLowerCase());
     for(let i=0;i<lo.length;i++){const a=lo[i],b=lo[i+1],c=lo[i+2];if(!b)break;
@@ -255,9 +281,10 @@ function gcheck(text){const D=gcData(),out=[];const add=(bad,good,why)=>{if(bad.
       if(a==='yo'&&/^gust(o|a|an)$/.test(b))add(tk[i]+' '+tk[i+1],'me gusta','gustar is turned round: me gusta = it pleases me.');
       if(a==='soy'&&/^(hambre|sed|frío|calor|sueño|miedo)$/.test(b))add(tk[i]+' '+tk[i+1],'tengo '+b,'Spanish HAS hunger, thirst, cold …: tener, not ser.');
       if(/^(soy|eres|somos)$/.test(a)&&/^(aquí|ahí|bien|en)$/.test(b))add(tk[i]+' '+tk[i+1],{soy:'estoy',eres:'estás',somos:'estamos'}[a]+' '+b,'Where or how somebody is → estar, not ser.');
+      if(/^(soy|eres|somos)$/.test(a)&&/^(cansad|enferm)[oa]s?$|^tristes?$/.test(b))add(tk[i]+' '+tk[i+1],{soy:'estoy',eres:'estás',somos:'estamos'}[a]+' '+b,'How somebody is right now → estar, not ser.');
       if(/^(un|una)$/.test(a)&&/^otr[oa]$/.test(b))add(tk[i]+' '+tk[i+1],b,'Never un/una before otro: otro café.');
       if(a in PRN){let j=i+1;if(/^(no|también|siempre|nunca|ya|solo)$/.test(lo[j]||''))j++;while(/^(me|te|lo|la|los|las|le|les|nos|se)$/.test(lo[j]||''))j++;const p=D.V.get(lo[j]||'');const before=lo[i-1];
         if(p&&!/^(para|con|de|a|que|y|o)$/.test(before||'')&&p[PRN[a]]!==lo[j]&&p.includes(lo[j]))add(tk.slice(i,j+1).join(' '),[...tk.slice(i,j),p[PRN[a]]].join(' '),`With „${a}“ the verb is „${p[PRN[a]]}“.`)}
       const n=D.N.get(b);if(n){const want={un:n.sg==='el'?'un':'una',una:n.sg==='el'?'un':'una',el:n.sg,la:n.sg,los:n.sg,las:n.sg,mi:n.pl?'mis':'mi',tu:n.pl?'tus':'tu',mucho:n.g==='f'?'mucha':'mucho',mucha:n.g==='f'?'mucha':'mucho',este:n.g==='f'?'esta':'este',esta:n.g==='f'?'esta':'este'}[a];
-        if(want&&!(n.pl&&/^(un|una|mucho|mucha|este|esta)$/.test(a))&&want!==a&&!(b==='agua'&&a==='el'))add(tk[i]+' '+tk[i+1],want+' '+tk[i+1],`${tk[i+1]} is ${n.pl?'plural':'an '+n.sg+'-word'}: ${want} ${tk[i+1]}.`)}}}
+        if(want&&!(n.pl&&/^(un|una|mucho|mucha|este|esta)$/.test(a))&&want!==a&&!(/^(agua|hambre)$/.test(b)&&a==='el'))add(tk[i]+' '+tk[i+1],want+' '+tk[i+1],`${tk[i+1]} is ${n.pl?'plural':'an '+n.sg+'-word'}: ${want} ${tk[i+1]}.`)}}}
   return out.slice(0,6)}
