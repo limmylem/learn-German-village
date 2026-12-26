@@ -5,7 +5,7 @@ The game as a website. Players can try the first village for free, then pay **$1
 **What it costs you:** only the domain, about $10 a year. Everything else is free:
 
 - **Cloudflare Pages** hosts the site and runs the licence check on its free plan.
-- **Lemon Squeezy** has no monthly fee. It keeps about 5% + 50¢ of each sale and handles card payments, VAT and sales tax worldwide. You receive about $9 per sale.
+- **Polar** has no monthly fee on its Starter plan. It keeps 5% + 50¢ of each sale (plus 1.5% for cards from outside the US) and handles card payments, VAT and sales tax worldwide. You receive about $9 per sale, minus small payout fees.
 
 ```
 game/                   the game itself (the version that runs as a Claude artifact)
@@ -13,32 +13,31 @@ public/                 the website
   index.html            landing page
   play/                 the game (index.html, data files, config.js, platform.js)
   privacy.html, terms.html, credits.html, imprint.html
-functions/api/license.js  checks licence keys with Lemon Squeezy
+functions/api/license.js  checks licence keys with Polar
 wrangler.toml           Cloudflare settings (your store and product IDs go here)
 update-game.sh          copies the game from game/ into public/play, adapted for the website
 test/                   tests
 ```
 
-## 1. Lemon Squeezy (selling)
+## 1. Polar (selling)
 
-1. Sign up at lemonsqueezy.com and create a store. To get paid, finish the identity check and add your payout details.
-2. Create a product named **Wortwelt**:
-   - set the price to **$10** as a **single payment**;
-   - turn on **Generate license keys**;
+> This used to be Lemon Squeezy, but it closed to new sellers on 16 November 2026 and stops all payments on 31 March 2027.
+
+1. Sign up at polar.sh and create an organization. To get paid, complete the account review and connect a payout account.
+2. Create a product named **Wortwelt** with a **one-time** price of **$10**.
+3. Add a **License Keys** benefit to it:
    - set the activation limit to **3** (devices per buyer);
-   - set keys to **never expire**.
-3. Note three things:
-   - **Store ID:** Settings → Stores. It is the number next to your store.
-   - **Product ID:** the number in the product page's address, or use "Copy ID".
-   - **Checkout link:** the product's **Share** button.
-4. Optional: in the product's confirmation email, add a line such as "Enter your licence key in the game when you leave the first village".
-
-> I couldn't open Lemon Squeezy's documentation from here, so this setup follows their official JavaScript library (v4). If any screen looks different, the parts that matter are the store ID, the product ID, the checkout link and licence keys being turned on.
+   - set no expiry.
+4. Create a **checkout link** for the product.
+5. Note three things:
+   - **Organization ID:** Settings → Identifiers.
+   - **Benefit ID:** the ID of the License Keys benefit.
+   - **Checkout link:** from step 4.
 
 ## 2. Put your details in
 
 - **`public/play/config.js`:** your checkout link. You can also change how many villages are free (`free: 1` means only Lindenau, the first 100 words).
-- **`wrangler.toml`:** your `LS_STORE_ID` and `LS_PRODUCT_ID`.
+- **`wrangler.toml`:** your `POLAR_ORG_ID` and `POLAR_BENEFIT_ID`.
 - **`privacy.html`, `terms.html`, `imprint.html`, `credits.html`:** replace every `[YOUR NAME]`, `[YOUR EMAIL]`, `[YOUR ADDRESS]`, `[DATE]` and `[YEAR]`. In `terms.html`, check that the refund period (`[14]` days) and device limit (`[3]`) match what you chose.
 
 ## 3. Put it online (Cloudflare, free)
@@ -69,16 +68,18 @@ The cheapest place is Cloudflare itself (Dashboard → Domain Registration). It 
 
 ## 5. Test a purchase before going live
 
-1. In Lemon Squeezy, switch on **Test mode**.
-2. In `wrangler.toml`, remove the `#` in front of `ALLOW_TEST_KEYS = "1"`, then run `npm run deploy`.
-3. Buy the game on your site with the test card `4242 4242 4242 4242` (any future date, any CVC). Copy the licence key from the email or order page.
+Don't test with your own real card: Polar flags that as card testing. Its sandbox is a separate copy of the shop with its own account.
+
+1. Sign up at **sandbox.polar.sh** and repeat step 1 there.
+2. Put the sandbox checkout link in `config.js` and the sandbox IDs in `wrangler.toml`, remove the `#` in front of `POLAR_SANDBOX = "1"`, then run `npm run deploy`.
+3. Buy the game on your site with the test card `4242 4242 4242 4242` (any future date, any CVC). Copy the licence key.
 4. Play the free village, walk out of it, and enter the key. The road should open.
-5. Put the `#` back in front of `ALLOW_TEST_KEYS`, turn test mode off, and run `npm run deploy`.
+5. Put the real link and IDs back, put the `#` back in front of `POLAR_SANDBOX`, and run `npm run deploy`.
 
 ## Good to know
 
-- **No accounts.** Progress is saved in the player's browser. The backup file (Pass → Sichern / Laden) moves it to another device. The licence key works on up to 3 devices; to free a device, deactivate it in Lemon Squeezy (Orders → the order → License key).
-- **Refunds:** refunding an order in Lemon Squeezy disables the key. The game re-checks the key about once a week and locks the paid villages again.
+- **No accounts.** Progress is saved in the player's browser. The backup file (Pass → Sichern / Laden) moves it to another device. The licence key works on up to 3 devices; to free a device, remove that activation from the licence key in Polar.
+- **Refunds:** when you refund an order in Polar, also choose to **revoke benefits**; that is what disables the key. The game re-checks the key about once a week and locks the paid villages again.
 - **No AI on the website.** AI would be billed per use, so the website version uses the game's built-in checks for conversations and writing (the same ones the artifact uses when AI isn't available). The villager chats use their scripted conversations.
 - **The unlock happens in the browser,** so someone who knows web development could get around it. That is normal for small one-time-purchase web games. The key check stops casual key sharing, and the price is low enough that most people simply pay.
 - **Speaking** uses the browser's own speech recognition: Chrome, Edge and Safari have it, Firefox doesn't. Voices use the computer's or phone's German voices.
@@ -101,7 +102,7 @@ Then run `npm run deploy`.
 npm test
 ```
 
-runs the licence-check tests (Lemon Squeezy is faked).
+runs the licence-check tests (Polar is faked).
 
 ```bash
 node test/browser.mjs

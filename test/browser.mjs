@@ -38,7 +38,7 @@ try {
   await pg.evaluate(() => localStorage.setItem("ww_licence", JSON.stringify({ key: "NOPE-KEY-1234", instance: "inst-abc", checked: 0 })));
   await pg.reload(); await pg.waitForTimeout(1500);
   ok(await pg.evaluate(() => !localStorage.getItem("ww_licence")), "refunded key is removed on weekly re-check");
-  ok(log.lemon.some(l => l.url.endsWith("validate")), "re-check called validate");
+  ok(log.shop.some(l => l.url.endsWith("validate")), "re-check called validate");
   ok(errs.length === 0, "no page errors " + errs.join(" | "));
   ok(ext.length === 0, "no requests to other sites " + ext.join(" "));
   // fresh visitor on a phone: welcome shows
