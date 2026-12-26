@@ -9,9 +9,11 @@ The game as a website. Players can try the first village for free, then pay **$1
 
 ```
 game/                   the game itself (the version that runs as a Claude artifact)
+courses/es/             the Spanish course: words, sentences, grammar, language rules, screen texts
 public/                 the website
   index.html            landing page
   play/                 the game (index.html, data files, config.js, platform.js)
+  es/                   the Spanish course (made by courses/build.mjs – don't edit it by hand)
   privacy.html, terms.html, credits.html, imprint.html
 functions/api/license.js  checks licence keys with Polar
 wrangler.toml           Cloudflare settings (your store and product IDs go here)
@@ -75,6 +77,15 @@ Don't test with your own real card: Polar flags that as card testing. Its sandbo
 3. Buy the game on your site with the test card `4242 4242 4242 4242` (any future date, any CVC). Copy the licence key.
 4. Play the free village, walk out of it, and enter the key. The road should open.
 5. Put the real link and IDs back, put the `#` back in front of `POLAR_SANDBOX`, and run `npm run deploy`.
+
+## The Spanish course (free beta)
+
+It runs on the same game engine as German, at `/es/`. So far the first village is finished: 100 words. Nothing is sold there, and its progress is saved separately from German.
+
+- **Change content:** edit the files in `courses/es/`, then run `npm run build:es`. The build checks that every sentence uses only words the course teaches, and stops if any German is left on screen.
+- **After changing the German game** (`game/`): run `npm run build:es` too. If a changed part no longer fits, the build names it.
+- **Test it:** `npm run test:es`.
+- **Before you sell it:** have a native speaker read it through.
 
 ## Good to know
 

@@ -5,12 +5,16 @@
   "scripts": {
     "dev": "wrangler pages dev",
     "deploy": "wrangler pages deploy",
-    "test": "node test/unit.mjs"
+    "test": "node test/unit.mjs",
+    "build:es": "node courses/es/check.mjs && node courses/build.mjs es",
+    "test:es": "node test/spanish.mjs"
   },
   "license": "UNLICENSED",
   "private": true,
   "type": "module",
   "devDependencies": {
+    "acorn": "^8.19.2",
+    "acorn-walk": "^8.3.5",
     "wrangler": "^4.173.1"
   }
 }
