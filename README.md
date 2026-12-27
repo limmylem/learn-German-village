@@ -95,7 +95,7 @@ It runs on the same game engine as German, at `/es/`. So far the first three vil
 - **The unlock happens in the browser,** so someone who knows web development could get around it. That is normal for small one-time-purchase web games. The key check stops casual key sharing, and the price is low enough that most people simply pay.
 - **Speaking** uses the browser's own speech recognition: Chrome, Edge and Safari have it, Firefox doesn't. Voices use the computer's or phone's German voices.
 - **Word list licence:** the word ranking comes from FrequencyWords (CC BY-SA 4.0). The credits page gives the attribution and shares the adapted list (`play/words.js`) under the same licence, as that licence requires. This doesn't affect selling the game.
-- **Font:** Pixelify Sans is hosted on your own site instead of loaded from Google, so no visitor data goes to Google.
+- **Font:** Pixelify Sans (with clearer digits from VT323 and Jersey 10, set in `public/fonts/pixelify.css`) is hosted on your own site instead of loaded from Google, so no visitor data goes to Google.
 
 ## Updating the game
 
